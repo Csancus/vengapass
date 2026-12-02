@@ -1,16 +1,21 @@
 import { PageHead, Panel, Stat, StatusPill, Table } from "@/components/dash";
 import { eur, fmtDate } from "@/lib/queries";
+import { maskIban } from "@/lib/partners/contract-fill";
+import { list } from "@/lib/partners/store";
 import { vendorContext } from "../data";
+import { IbanForm } from "./iban-form";
 
 export const metadata = { title: "Pagos" };
 
 export default async function Payouts() {
   const { vendor, myPayouts } = await vendorContext("/panel/pagos");
   const pending = myPayouts.filter((p) => p.status === "pendiente");
+  const app = (await list("application")).find((a) => a.vendorSlug === vendor.slug);
+  const iban = app?.payoutIban ?? app?.contract?.iban;
   const paid = myPayouts.filter((p) => p.status === "pagado");
   return (
     <>
-      <PageHead title="Pagos" sub="Te pagamos por transferencia los bonos canjeados de cada mes, antes del día 10 del mes siguiente." />
+      <PageHead title="Pagos" sub="Te pagamos por transferencia los bonos canjeados de cada mes, hasta el día 15 del mes siguiente. Envíanos antes del día 5 el listado de códigos canjeados (o valídalos en Canjear)." />
       <div className="grid gap-4 sm:grid-cols-3">
         <Stat label="Pendiente de pago" value={eur(pending.reduce((s, p) => s + p.net, 0))} tone="amber" hint="Canjes de noviembre" />
         <Stat label="Pagado (total)" value={eur(paid.reduce((s, p) => s + p.net, 0))} tone="green" />
@@ -33,7 +38,7 @@ export default async function Payouts() {
         </Table>
       </Panel>
       <Panel title="Cuenta bancaria" className="mt-6">
-        <p className="text-sm text-black/60">IBAN terminado en <b>•••• 4821</b> · verificado con Stripe Connect.</p>
+        {app ? <IbanForm current={iban ? maskIban(iban) : undefined} /> : <p className="text-sm text-black/60">IBAN terminado en <b>•••• 4821</b> (demo).</p>}
       </Panel>
     </>
   );

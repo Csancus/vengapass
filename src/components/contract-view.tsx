@@ -20,7 +20,7 @@ export function ContractView({ c, showIban = false }: { c: SignedContract; showI
             Firmado por <b className="text-ink">{c.signerName}</b> (DNI/NIE {c.signerId}) en nombre de <b className="text-ink">{c.legalName}</b> ({c.taxId})
           </div>
           <div>Fecha: {new Date(c.signedAt).toLocaleString("es-ES", { timeZone: "Atlantic/Canary" })} (hora de Canarias)</div>
-          <div>IBAN: {showIban ? c.iban : maskIban(c.iban)}</div>
+          <div>IBAN: {c.iban ? (showIban ? c.iban : maskIban(c.iban)) : "no indicado al firmar (se añade en Panel › Pagos)"}</div>
           <div>IP: {c.ip} · Versión {c.version}</div>
           <div className="break-all">Huella SHA-256 del texto: {c.textHash}</div>
         </dl>

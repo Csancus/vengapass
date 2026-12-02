@@ -51,6 +51,8 @@ export interface PartnerApplication {
   rejectedAt?: string;
   contract?: SignedContract;
   vendorSlug?: string;
+  /** IBAN added later from Panel > Pagos (the contract allows signing without it). */
+  payoutIban?: string;
 }
 
 export type OfferStatus = "pendiente" | "publicada" | "rechazada" | "pausada";

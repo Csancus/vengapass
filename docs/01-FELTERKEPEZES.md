@@ -77,3 +77,14 @@ Felmérés dátuma: 2026-12-02. Csak nyilvános oldalak és a nyilvános REST AP
 - Rank Math beállítások, átirányítások, 404-napló.
 - Felhasználói szerepkörök listája (`administrator`, `vendor`, `pending_vendor`, `customer` stb.).
 - Stripe fiók típusa (sima vagy Connect).
+
+## Régi WP automatizmusok (Administrator-joggal, 2026-12-02, csak olvasva)
+
+- **Fluent Form 3 – „Solicitud de registro de Vendedor”** (54 beküldés): admin-értesítő info@-ra; FluentCRM-kontakt („Vendedores del Marketplace” lista). A „pending_vendor” felhasználó-létrehozás ki van kapcsolva.
+- **Jóváhagyás**: kézzel, FluentCRM-tag hozzáadásával → funnel „01 - Enviar Contrato al Vendedor Aprobado” → e-mail „Finalizar el registro en VENGA!PASS” a szerződés-linkkel.
+- **Fluent Form 5 – „Contratacion vendedor”** (27 beküldés) a /finalizar-registro oldalon: a teljes szerződésszöveg + cégadat, NIF/NIE, cím, jelszó, CONFORMIDAD-pipa; beküldéskor **vendor szerepkörű WP-fiók jön létre**, tag → funnel „02 - Activación Final y Cambio de Rol”, PDF-szerződés az adminnak, visszaigazoló e-mail a partnernek. Egyszer küldhető felhasználónként.
+- **Link-védelem** (Code Snippet 61): csak `?seguridad_token=CONTRATO` kell hozzá – fix érték, bárki megnyithatja. Az új oldalon partnerenként egyedi, egyszer használható token van.
+- **Ajánlat publikálása**: WC Vendors „pending” termék → admin publikálja; a FluentCRM-es „ajánlat jóváhagyva” e-mail snippetjei (80, 81) **ki vannak kapcsolva**, vagyis most nem megy ilyen levél (az új oldalon megy).
+- **Jutalék csak beváltott voucher után** (snippet 70) – kikapcsolva; a szerződés szerint így kell, az új oldalon a liquidación a beváltott bonokból számol.
+- Átvett szövegek: szerződés, jóváhagyó / aláírás utáni / ajánlat-publikálás e-mail. Nem vettük át: menü-, térkép-, ALT-, Elementor-, checkout-mező snippetek (az új oldalon nincs rájuk szükség vagy máshogy van megoldva).
+- **Gyanús plugin: „Charming Quirk” 0.6.0** (szerző: „Local”, kínai leírás: cron-pipeline, POST-ol a site_host-tal) – nem a fejlesztő része, valószínűleg kártevő/adatkiküldő. A WP-ben nem nyúltunk hozzá; jelezve a tulajdonosnak.

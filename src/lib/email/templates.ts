@@ -204,7 +204,7 @@ export const EXAMPLES: Record<TemplateId, Omit<EmailContent, "lang">> = {
     subject: "Novedades para negocios colaboradores",
     preheader: "Nuevo panel de validación y pagos mensuales",
     heading: "Hola {{nombre}}, tenemos novedades en el panel",
-    body: "Desde este mes puedes validar los bonos con la cámara del móvil, sin instalar nada.\n\nLos pagos se liquidan el día 10 de cada mes y en el panel ves el detalle de cada bono canjeado.",
+    body: "Desde este mes puedes validar los bonos con la cámara del móvil, sin instalar nada.\n\nLos pagos se liquidan hasta el día 15 de cada mes y en el panel ves el detalle de cada bono canjeado.",
     ctaLabel: "Entrar al panel",
     ctaUrl: "https://vengapass.com/panel",
   },

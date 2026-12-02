@@ -47,7 +47,8 @@ export default async function ApplicationDetail({ params }: { params: Promise<{ 
           {a.vendorSlug && <Link href={`/vendors/${a.vendorSlug}`} className="btn-ghost btn-sm mt-4">Ver ficha pública</Link>}
         </Panel>
         {a.contract ? (
-          <ContractView c={a.contract} showIban />
+          <>{a.payoutIban && <p className="mb-3 rounded-xl bg-emerald-50 px-3 py-2 text-sm">IBAN para liquidaciones (añadido desde el panel): <b>{a.payoutIban}</b></p>}
+          <ContractView c={a.contract} showIban /></>
         ) : (
           <Panel title="Contrato">
             <p className="text-sm text-black/50">Todavía no se ha firmado.</p>

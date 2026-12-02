@@ -6,7 +6,7 @@ import { getUser } from "@/lib/auth";
 import { categories, offers, vendors } from "@/lib/data/catalog";
 import { users } from "@/lib/data/ops";
 import { notify, notifyAdmin } from "@/lib/email/notify";
-import { contractText, CONTRACT_VERSION, DEFAULT_COMMISSION, hashText, normalizeIban, validIban, validTaxId } from "@/lib/partners/contract";
+import { contractText, CONTRACT_VERSION, DEFAULT_COMMISSION, hashText, maskIban, normalizeIban, validIban, validTaxId } from "@/lib/partners/contract";
 import { findApplicationByToken, get, insert, list, newId, newToken, update, type Feedback, type OfferSubmission, type PartnerApplication } from "@/lib/partners/store";
 import { SITE } from "@/lib/queries";
 import { createAdminClient, supabaseEnabled } from "@/lib/supabase/server";
@@ -77,13 +77,13 @@ async function sendContractLink(a: PartnerApplication) {
   const en = a.lang === "en";
   await notify(a.email, "negocios", {
     lang: a.lang,
-    subject: en ? "Your Vengapass application is approved" : "Tu solicitud en Vengapass está aprobada",
-    preheader: en ? "Sign the agreement to activate your account" : "Firma el contrato para activar tu cuenta",
-    heading: en ? "Welcome, {{nombre}}! One last step" : "¡Bienvenido, {{nombre}}! Falta un paso",
+    subject: en ? "Complete your registration on VENGA!PASS" : "Finalizar el registro en VENGA!PASS",
+    preheader: en ? "Your business has been approved" : "¡Tu negocio ha sido aprobado!",
+    heading: en ? "Your business has been approved! 🎉" : "¡Tu negocio ha sido aprobado! 🎉",
     body: en
-      ? `We have reviewed ${a.company} and everything looks good.\n\nTo activate your account, open the link below, complete your billing details and sign the partnership agreement. It takes about 3 minutes.\n\nThe link is personal: please do not forward it.`
-      : `Hemos revisado los datos de ${a.company} y todo está correcto.\n\nPara activar tu cuenta, abre el enlace, completa los datos de facturación y firma el contrato de colaboración. Son unos 3 minutos.\n\nEl enlace es personal: no lo reenvíes.`,
-    ctaLabel: en ? "Complete registration" : "Finalizar registro",
+      ? `Hi {{nombre}},\n\nWe are happy to let you know that, after reviewing your application, ${a.company} has been approved to join VENGA!PASS. Only one step is left to activate your account:\n\n1. Complete your tax details.\n2. Review the partnership agreement with the conditions agreed for your business.\n3. Sign the agreement digitally.\n\nOnce signed, your account is active and you can publish your first offer. The link is personal: please do not forward it.\n\nIf you have any questions, just reply to this email.`
+      : `Hola {{nombre}},\n\nNos alegra informarte de que, tras revisar tu solicitud, ${a.company} ha sido aprobado para formar parte de VENGA!PASS. Solo queda un último paso para activar tu cuenta:\n\n1. Completa tus datos fiscales.\n2. Revisa el contrato de colaboración, donde encontrarás las condiciones acordadas para tu negocio.\n3. Firma el contrato digitalmente.\n\nUna vez firmado, tu cuenta quedará activada y podrás publicar tu primera oferta. El enlace es personal: no lo reenvíes.\n\nSi tienes cualquier duda, simplemente responde a este correo.`,
+    ctaLabel: en ? "Complete and sign the agreement" : "Completar y firmar contrato",
     ctaUrl: contractLink(a),
   }, a.firstName);
 }
@@ -142,7 +142,7 @@ export async function signContract(_p: FormState, fd: FormData): Promise<FormSta
   if (f.direccion.length < 8) return { status: "error", field: "fiscalAddress", values };
   if (f.representante.length < 4) return { status: "error", field: "signerName", values };
   if (!validTaxId(f.dni)) return { status: "error", field: "signerId", values };
-  if (!validIban(f.iban)) return { status: "error", field: "iban", values };
+  if (f.iban && !validIban(f.iban)) return { status: "error", field: "iban", values }; // optional, as in the old contract (can be added later)
   const signature = String(fd.get("signature") ?? "");
   if (!/^data:image\/png;base64,[A-Za-z0-9+/=]+$/.test(signature) || signature.length < 1500 || signature.length > 400_000) return { status: "error", field: "signature", values };
   if (fd.get("accept") !== "on") return { status: "error", field: "accept", values };
@@ -160,11 +160,11 @@ export async function signContract(_p: FormState, fd: FormData): Promise<FormSta
   const loginUrl = `${SITE.url}${en ? "/en/login" : "/acceder"}?next=%2Fpanel`;
   await notify(a.email, "negocios", {
     lang: a.lang,
-    subject: en ? "Your Vengapass account is active" : "Tu cuenta de Vengapass está activa",
-    heading: en ? "All set, {{nombre}}" : "Todo listo, {{nombre}}",
+    subject: en ? "✅ Agreement confirmed and account activated on VENGA!PASS" : "✅ ¡Contrato confirmado y cuenta activada en VENGA!PASS",
+    heading: en ? "Welcome to VENGA!PASS, {{nombre}}! ❤️" : "¡Bienvenido oficialmente a VENGA!PASS, {{nombre}}! ❤️",
     body: en
       ? `The agreement for ${a.company} is signed and your partner account is active.\n\nLog in with this email address (${a.email}): we send you a login link, no password needed. From your dashboard you can create your first offer, validate vouchers and see your payouts.\n\nYou can download the signed agreement from your dashboard (Business › Agreement).`
-      : `El contrato de ${a.company} está firmado y tu cuenta de colaborador ya está activa.\n\nEntra con este email (${a.email}): te enviamos un enlace de acceso, sin contraseña. Desde tu panel puedes crear tu primera oferta, validar bonos y ver tus pagos.\n\nPuedes descargar el contrato firmado en tu panel (Negocio › Contrato).`,
+      : `Hemos recibido correctamente tu aceptación del Contrato de Colaboración Comercial de ${a.company} y te confirmamos que ha sido firmado digitalmente. Desde este momento tu cuenta está activa.\n\nEntra con este email (${a.email}): te enviamos un enlace de acceso, sin contraseña.\n\nYa puedes subir tu primera oferta con fotos, descripción, precios y condiciones. Nuestro equipo revisará tu publicación antes de hacerla visible al público.\n\nTienes una copia del contrato firmado en tu panel (Negocio › Contrato).${f.iban ? "" : " Recuerda añadir tu IBAN en Panel › Pagos para recibir las liquidaciones."}\n\nSi tienes cualquier duda: info@vengapass.com`,
     ctaLabel: en ? "Go to my dashboard" : "Entrar a mi panel",
     ctaUrl: loginUrl,
   }, a.firstName);
@@ -227,7 +227,7 @@ export async function submitOffer(_p: FormState, fd: FormData): Promise<FormStat
   const o: OfferSubmission = {
     id: newId("off"), createdAt: new Date().toISOString(), status: "pendiente", vendorSlug: u.vendor, vendorName: vendor?.name ?? u.vendor, ownerEmail: u.email,
     title: s(fd, "title", 110), summary: s(fd, "summary", 400), price: Number(fd.get("price")), originalPrice: Number(fd.get("originalPrice")),
-    validityDays: Math.min(365, Math.max(7, Number(fd.get("validityDays")) || 90)), category: s(fd, "category", 30) as CategorySlug, zone: s(fd, "zone", 60),
+    validityDays: Math.min(90, Math.max(7, Number(fd.get("validityDays")) || 90)) /* contract 3.2: max 3 months */, category: s(fd, "category", 30) as CategorySlug, zone: s(fd, "zone", 60),
     image: s(fd, "image", 500), includes: lines("includes"), conditions: lines("conditions"), days: fd.getAll("days").map(String).slice(0, 7),
     stock: Number(fd.get("stock")) > 0 ? Number(fd.get("stock")) : undefined,
   };
@@ -235,6 +235,11 @@ export async function submitOffer(_p: FormState, fd: FormData): Promise<FormStat
   if (!(o.price > 0) || !(o.originalPrice >= o.price)) return { status: "error", message: "El precio Vengapass debe ser mayor que 0 y no superar el precio normal." };
   if (!CATS.has(o.category)) return { status: "error", message: "Elige una categoría." };
   await insert("offer", o);
+  await notify(o.ownerEmail, "negocios", {
+    lang: "es", subject: `Oferta recibida: ${o.title}`, heading: "Hemos recibido tu oferta",
+    body: `Hola {{nombre}},\n\nTu oferta «${o.title}» se ha recibido correctamente y está pendiente de revisión. Normalmente la revisamos en un máximo de 24 horas hábiles.\n\nTe avisaremos por email en cuanto esté publicada.`,
+    ctaLabel: "Ver mis ofertas", ctaUrl: `${SITE.url}/panel/ofertas`,
+  }, u.name.split(" ")[0]);
   await notifyAdmin(`Oferta para revisar: ${o.title}`, `${o.vendorName} ha enviado una oferta: ${o.title}\n\n${o.price} € (antes ${o.originalPrice} €), validez ${o.validityDays} días.`, "Revisar la oferta", `${SITE.url}/admin/ofertas`);
   revalidatePath("/panel/ofertas");
   return { status: "ok", message: "Oferta enviada a revisión. Te avisamos por email cuando esté publicada." };
@@ -248,7 +253,7 @@ export async function reviewOffer(id: string, decision: "publicada" | "rechazada
   if (decision === "publicada") publishedSlug = await publishOffer(o);
   await update("offer", id, { status: decision, note: note.trim().slice(0, 1000) || undefined, publishedSlug });
   await notify(o.ownerEmail, "negocios", decision === "publicada"
-    ? { subject: `Tu oferta está publicada: ${o.title}`, heading: "Tu oferta ya está a la venta", body: `Hemos revisado y publicado «${o.title}». Ya aparece en Vengapass y los clientes pueden comprarla.${note.trim() ? `\n\nNota del equipo: ${note.trim()}` : ""}`, ctaLabel: "Ver la oferta", ctaUrl: `${SITE.url}/producto/${publishedSlug}`, lang: "es" }
+    ? { subject: `Oferta aprobada y publicada: ${o.title}`, heading: "¡Tu oferta ha sido revisada y publicada! 🌟", body: `Después de revisar «${o.title}», te confirmamos que está publicada en VENGA!PASS. Ya aparece en el mapa de ofertas y en el buscador.\n\n¡Esperamos que sea un éxito en ventas! Cuando un cliente la compre lo verás en tu panel.${note.trim() ? `\n\nNota del equipo: ${note.trim()}` : ""}`, ctaLabel: "Ver la oferta", ctaUrl: `${SITE.url}/producto/${publishedSlug}`, lang: "es" }
     : { subject: `Tu oferta necesita cambios: ${o.title}`, heading: "Revisa tu oferta", body: `Hemos revisado «${o.title}» y por ahora no podemos publicarla.${note.trim() ? `\n\nMotivo: ${note.trim()}` : ""}\n\nPuedes crearla de nuevo con los cambios desde tu panel.`, ctaLabel: "Ir a mis ofertas", ctaUrl: `${SITE.url}/panel/ofertas`, lang: "es" });
   revalidatePath("/admin/ofertas");
   revalidatePath("/panel/ofertas");
@@ -306,4 +311,19 @@ export async function moderateFeedback(id: string, status: "publicada" | "oculta
   revalidatePath("/admin/opiniones");
   revalidatePath("/[lang]/vendors/[slug]", "page");
   return { status: "ok", message: status === "publicada" ? "Opinión publicada." : "Opinión oculta." };
+}
+
+// ---------------------------------------------------------------- 6. payout IBAN (can be added after signing)
+
+export async function savePayoutIban(_p: FormState, fd: FormData): Promise<FormState> {
+  const u = await getUser();
+  if (!u || u.role !== "colaborador" || !u.vendor) return { status: "error", message: "Solo el titular del negocio puede cambiar el IBAN." };
+  const iban = normalizeIban(s(fd, "iban", 40));
+  if (!validIban(iban)) return { status: "error", field: "iban", message: "El IBAN no es válido. Revisa los dígitos." };
+  const a = (await list("application")).find((x) => x.vendorSlug === u.vendor);
+  if (!a) return { status: "error", message: "No encontramos el contrato de tu negocio. Escríbenos a info@vengapass.com." };
+  await update("application", a.id, { payoutIban: iban });
+  await notifyAdmin(`IBAN actualizado: ${a.company}`, `${u.name} ha guardado un IBAN para las liquidaciones: ${maskIban(iban)}.`, "Ver la ficha", `${SITE.url}/admin/solicitudes/${a.id}`);
+  revalidatePath("/panel/pagos");
+  return { status: "ok", message: `IBAN guardado (${maskIban(iban)}).` };
 }

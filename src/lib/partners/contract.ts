@@ -7,8 +7,9 @@ import { fillContract, type ContractFields } from "./contract-fill";
 
 export { maskIban, normalizeIban, validIban, validTaxId, fillContract, type ContractFields } from "./contract-fill";
 
-export const CONTRACT_VERSION = "2026-12";
-export const DEFAULT_COMMISSION = 12;
+export const CONTRACT_VERSION = "2026-12-wp"; // text taken from the live WP contract (Fluent Form 5)
+/** Old WP contract: 30 %, "libremente negociado" per partner. */
+export const DEFAULT_COMMISSION = 30;
 
 /** Template with the fixed values filled in; the six partner fields stay as {{placeholders}}. */
 export async function contractTemplate(fecha?: string) {

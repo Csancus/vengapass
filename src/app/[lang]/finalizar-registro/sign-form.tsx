@@ -14,8 +14,8 @@ const T = {
     intro: (c: string) => `Último paso para activar ${c}: completa los datos de facturación, revisa el contrato y fírmalo.`,
     data: "Datos de facturación",
     legalName: "Razón social o nombre del titular", taxId: "CIF / NIF", fiscalAddress: "Domicilio fiscal completo",
-    signerName: "Nombre y apellidos de quien firma", signerId: "DNI / NIE de quien firma", iban: "IBAN para recibir los pagos",
-    ibanHint: "Aquí te transferimos cada mes el importe de los bonos canjeados.",
+    signerName: "Nombre y apellidos de quien firma", signerId: "DNI / NIE de quien firma", iban: "IBAN para recibir los pagos (opcional)",
+    ibanHint: "Puedes añadirlo ahora o más tarde desde tu panel (Pagos). Lo necesitamos para la liquidación mensual.",
     contract: "Contrato de colaboración", sign: "Firma", signHint: "Firma con el dedo o con el ratón dentro del recuadro.", clear: "Borrar",
     accept: "He leído el contrato y lo acepto. Firmo en nombre del negocio indicado.",
     submit: "Firmar y activar mi cuenta", sending: "Firmando…",
@@ -32,8 +32,8 @@ const T = {
     intro: (c: string) => `Last step to activate ${c}: add your billing details, review the agreement and sign it.`,
     data: "Billing details",
     legalName: "Legal name of the business or owner", taxId: "Tax ID (CIF / NIF)", fiscalAddress: "Full registered address",
-    signerName: "Full name of the signatory", signerId: "Signatory's ID (DNI / NIE)", iban: "IBAN for your payouts",
-    ibanHint: "We transfer the redeemed vouchers to this account every month.",
+    signerName: "Full name of the signatory", signerId: "Signatory's ID (DNI / NIE)", iban: "IBAN for your payouts (optional)",
+    ibanHint: "Add it now or later from your dashboard (Payouts). We need it for the monthly payout.",
     contract: "Partnership agreement (Spanish)", sign: "Signature", signHint: "Sign with your finger or mouse inside the box.", clear: "Clear",
     accept: "I have read and accept the agreement. I sign on behalf of the business above.",
     submit: "Sign and activate my account", sending: "Signing…",
@@ -148,7 +148,7 @@ export function SignForm({ token, template, initial, company, email }: { token: 
             {input("signerId", t.signerId, { placeholder: "12345678Z", autoCapitalize: "characters" })}
           </div>
           <div>
-            {input("iban", t.iban, { placeholder: "ES00 0000 0000 0000 0000 0000", autoComplete: "off", inputMode: "text" })}
+            {input("iban", t.iban, { placeholder: "ES00 0000 0000 0000 0000 0000", autoComplete: "off", inputMode: "text", required: false })}
             <p className="mt-1 text-xs text-black/45">{t.ibanHint}</p>
           </div>
         </div>
