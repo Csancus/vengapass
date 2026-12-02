@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vengapass újraépítés</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: projekt-napló az ügyfélnek, tárgyilagos, átfutható
+   IDEA a Vengapass „útlevél”: lila borító, pecsétes oldalak = fázisok
+   PICTURE útlevél-pecsétsor: a régi WP-oldaltól az élesítésig, kész / folyamatban / hátra
+   COLOUR fehér alap, Vengapass-lila #5d45ba sáv, magenta #e32e8b kiemelés, narancs #fa755a figyelmeztetés
+   TYPE Outfit címek + Inter szöveg
+   LAYOUT lila fejsáv a pecsétsorral teljes szélességben, alatta szekciók; telefonon minden egy oszlop */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d1f);--ink:light-dark(#1d1530,#efeaff);--mut:light-dark(#5f5675,#a89fc2);--line:light-dark(#e6e1f2,#2c2442);--pan:light-dark(#f5f2fc,#1b1430);--brand:#5d45ba;--mag:#e32e8b;--org:#fa755a;--ok:light-dark(#1d8a5b,#4fd39a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,50px);font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);font-weight:700;margin-bottom:14px}
+h3{font-size:18px;font-weight:700;margin-bottom:6px}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.top{background:linear-gradient(160deg,#4a3596,#5d45ba 55%,#7a2fa8);color:#fff}
+.top p{color:#e9e2ff;max-width:68ch}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 28px}
+.links a{background:#fff;color:#3b2a85;text-decoration:none;font-weight:600;padding:11px 16px;border-radius:12px;min-height:44px;display:inline-flex;align-items:center}
+.links a.alt{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.stamps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.st{position:relative;background:rgba(255,255,255,.08);border:2px dashed rgba(255,255,255,.35);border-radius:16px;padding:14px 14px 16px}
+.st b{display:block;font-family:Outfit,sans-serif;font-size:17px;margin-bottom:4px}
+.st span{font-size:13.5px;color:#ddd3ff}
+.st i{position:absolute;top:10px;right:10px;font-style:normal;font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;transform:rotate(6deg)}
+.st.done{border-style:solid;border-color:#fff;background:rgba(255,255,255,.16)}
+.st.done i{background:#fff;color:#3b2a85}
+.st.now i{background:var(--mag);color:#fff}
+.st.next i{background:rgba(255,255,255,.2);color:#fff}
+.nav{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+.nav a{flex:none;text-decoration:none;font-size:14px;font-weight:600;color:var(--mut);padding:8px 12px;border-radius:10px}
+.nav a:hover{background:var(--pan);color:var(--ink)}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+html{scroll-padding-top:64px}
+.lead{font-size:17px;max-width:72ch;color:var(--mut);margin:0 0 20px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.card{background:var(--pan);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.card ul{margin:6px 0 0;padding-left:18px;font-size:15px}
+.card li{margin:3px 0}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:99px;background:color-mix(in srgb,var(--brand) 14%,transparent);color:var(--brand);margin:0 4px 4px 0}
+:root[data-theme=dark] .tag{color:#b9a8ff}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--pan);font-weight:600;font-size:13.5px}
+tr:last-child td{border-bottom:0}
+code{font-size:13.5px;background:var(--pan);padding:1px 5px;border-radius:6px;overflow-wrap:anywhere}
+.bars{display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:14.5px}
+.bar div{height:14px;border-radius:99px;background:linear-gradient(90deg,var(--brand),var(--mag))}
+.bar em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.note{border-left:4px solid var(--org);background:color-mix(in srgb,var(--org) 10%,transparent);padding:12px 16px;border-radius:0 12px 12px 0;font-size:15px;margin:16px 0 0}
+.ok{color:var(--ok);font-weight:600}
+.alt-band{background:var(--pan)}
+footer{color:var(--mut);font-size:13.5px;border-top:1px solid var(--line)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:7px 6px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 6px 3px 8.5em}.stack td::before{content:attr(data-l);float:left;width:8em;margin-left:-8.5em;font-weight:600;color:var(--mut)}.bar{grid-template-columns:minmax(0,8em) minmax(0,1fr) 2.6em}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+  <h1>Vengapass újraépítés: a demó él, jön a Supabase</h1>
+  <p>A vengapass.com (WordPress + WooCommerce + WC Vendors) Next.js-es újraírása szebb felülettel, admin- és partnerpanellel, öt szerepkörrel és SEO-, illetve hirdetési landingekkel. Frissítve: 2026-12-02.</p>
+  <div class="links">
+    <a href="https://vengapass.vercel.app">Preview: vengapass.vercel.app</a>
+    <a class="alt" href="https://vengapass.vercel.app/acceder">Demó belépés szerepkörönként</a>
+    <a class="alt" href="https://github.com/Csancus/vengapass">GitHub: Csancus/vengapass (privát)</a>
+  </div>
+  <div class="stamps" id="stamps"></div>
+</div></header>
+
+<nav class="nav scroll" aria-label="Szakaszok">
+  <a href="#allapot">Állapot</a><a href="#felterkepezes">Régi oldal</a><a href="#konkurencia">Konkurencia</a><a href="#seo">SEO-oldalak</a><a href="#szerepkorok">Szerepkörök</a><a href="#supabase">Supabase-terv</a><a href="#kerdesek">Kérdések</a><a href="#naplo">Napló</a>
+</nav>
+
+<section class="band" id="allapot"><div class="wrap">
+  <h2>Mi kész és mi demó még</h2>
+  <p class="lead">A teljes felület kattintható és élesre van tervezve, de demóadatokon fut. A preview minden oldala noindex, a robots.txt tilt, így a Google nem látja.</p>
+  <div class="grid2">
+    <div class="card"><h3 class="ok">Kész</h3><ul>
+      <li>Publikus oldal spanyolul: főoldal, bolt szűrőkkel, 6 kategória, 12 zóna, 72 zóna×kategória oldal, termék- és partneroldalak, blog, jogi oldalak</li>
+      <li>A régi WP-URL-ek megmaradnak (<code>/producto/…</code>, <code>/categoria-producto/…</code>, <code>/vendors/…</code>) vagy 301-gyel átirányítódnak</li>
+      <li>Kosár → pénztár → QR-kódos bón a „Mis bonos” alatt</li>
+      <li>Admin, partneri panel, mobilos QR-beváltó, ügyfélfiók</li>
+      <li>JSON-LD (Product, FAQ, LocalBusiness, Breadcrumb), sitemap, canonical</li>
+      <li>18 végponttól végpontig teszt, mind zöld</li>
+    </ul></div>
+    <div class="card"><h3 style="color:var(--org)">Még demó</h3><ul>
+      <li>Az adatok kódban vannak (<code>src/lib/data</code>), a panelgombok csak helyben változtatnak</li>
+      <li>A DEMO címkés partnerek és ajánlatok kitaláltak. Valódi: a Teide Moto Experience és 6 ajánlata, eredeti árakkal és fotókkal</li>
+      <li>A fizetés szimulált, e-mail nem megy ki</li>
+      <li>A belépés demó-süti (jelszó: <code>demo</code>). Helyette e-mailes belépőlink jön</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="band alt-band" id="felterkepezes"><div class="wrap">
+  <h2>A régi oldal: egy partner, hat ajánlat, sok plugin</h2>
+  <p class="lead">Csak a nyilvános oldalak és a WP REST API alapján. A WP-admin belépés után jön a rendelések, a jutalékbeállítás és a beküldött jelentkezések átnézése.</p>
+  <div class="grid3">
+    <div class="card"><h3>Technika</h3><p>hello-elementor téma, Elementor Pro, WooCommerce + Stripe, WC Vendors Pro, PDF-voucher plugin, Fluent Forms, Rank Math, GTranslate, Complianz.</p></div>
+    <div class="card"><h3>Tartalom</h3><p>1 aktív partner (Teide Moto Experience, Costa Adeje). 4 motoros túra 129–245 €, 2 motorbérlés 65 € és 125 €. Csak az „experiencias” kategóriában van termék.</p></div>
+    <div class="card"><h3>Üzleti szabályok</h3><p>Közvetítő platform. A bón max. 90 napig érvényes, nem visszatéríthető. Ha a partner bezár, 12 hónapos belső kredit jár. Az árakban benne van az IGIC.</p></div>
+  </div>
+  <div class="note">Gyenge pontok, amiket az új verzió javít: lassú Elementor, a GTranslate miatt nem indexelődő fordítások, nincs zóna- és szándékoldal, üres blog, általános eladói panel mobilos beváltás és dolgozói szerepkör nélkül.</div>
+</div></section>
+
+<section class="band" id="konkurencia"><div class="wrap">
+  <h2>Nincs tenerifei helyi bónusz-piactér, a rés nyitott</h2>
+  <p class="lead">A nagyok vagy országosak (Groupon), vagy csak élményt (Civitatis, GetYourGuide), vagy csak éttermet (TheFork) árulnak. Ezekből vettük át a bevált mintákat.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Oldal</th><th>URL-minta</th><th>Mit vettünk át</th><th>Hol van nálunk</th></tr></thead>
+    <tbody id="comp"></tbody>
+  </table></div>
+</div></section>
+
+<section class="band alt-band" id="seo"><div class="wrap">
+  <h2>SEO- és hirdetési oldalak: vevőknek és cégeknek külön</h2>
+  <p class="lead">A zóna×kategória oldal csak 3 ajánlattól indexelhető, így nincs vékony tartalom. A sitemap csak az indexelhetőket listázza. A hirdetési landingek (<code>/lp/…</code>) noindexesek, menü nélküliek.</p>
+  <div class="grid2">
+    <div class="card"><h3>Oldalszám típusonként</h3><div class="bars" id="bars"></div></div>
+    <div class="card"><h3>Példák</h3>
+      <p style="margin-bottom:8px">Vevői szándék</p>
+      <span class="tag">que-hacer-en-tenerife</span><span class="tag">planes-en-pareja-tenerife</span><span class="tag">que-hacer-en-tenerife-cuando-llueve</span><span class="tag">spa-tenerife</span><span class="tag">ofertas-residentes-canarias</span><span class="tag">regalos-tenerife</span>
+      <p style="margin:12px 0 8px">Cégeknek (B2B)</p>
+      <span class="tag">para-negocios</span><span class="tag">captar-turistas-para-tu-negocio-tenerife</span><span class="tag">marketing-restaurantes-tenerife</span><span class="tag">alternativa-groupon-tenerife</span>
+      <p style="margin:12px 0 8px">Hirdetés (Google, Meta)</p>
+      <span class="tag">lp/ofertas-tenerife</span><span class="tag">lp/tenerife-deals (EN)</span><span class="tag">lp/spa-pareja-tenerife</span><span class="tag">lp/negocios-tenerife</span>
+    </div>
+  </div>
+  <p class="lead" style="margin-top:18px">Következő lépés: angol (<code>/en/</code>) és német (<code>/de/</code>) változat hreflanggal. Angol és német turistáknál a konkurencia gyenge.</p>
+</div></section>
+
+<section class="band" id="szerepkorok"><div class="wrap">
+  <h2>Öt szerepkör, mindegyiknek saját felülete</h2>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Szerepkör</th><th>Felület</th><th>Mit tud</th></tr></thead>
+    <tbody id="roles"></tbody>
+  </table></div>
+</div></section>
+
+<section class="band alt-band" id="supabase"><div class="wrap">
+  <h2>Következő fázis: Supabase, e-mailes belépés, Stripe</h2>
+  <p class="lead">Amint elkészül a Supabase-projekt, ide kerül minden adat. A séma kész a repóban (<code>supabase/schema.sql</code>), sorszintű jogosultságokkal (RLS).</p>
+  <div class="grid3">
+    <div class="card"><h3>1. Belépés e-maillel</h3><p>Belépőlink e-mailben, ugyanúgy, mint a Zsuzsi néni platformon: <code>signInWithOtp</code> + <code>/auth/confirm</code> token_hash route, így telefonon nyitott levélből is működik. Google később.</p></div>
+    <div class="card"><h3>2. Adatok és szerepkörök</h3><p>Táblák: profiles (szerepkör), vendors, offers, orders, vouchers, payouts, vendor_applications, credits. A beváltás egy atomikus <code>redeem_voucher</code> függvény.</p></div>
+    <div class="card"><h3>3. Fizetés és levelek</h3><p>Stripe Checkout + webhook hozza létre a rendelést és a bónt. Partnerkifizetés Stripe Connecttel. Resend: bón QR-rel, ajándékbón, lejárati emlékeztető.</p></div>
+    <div class="card"><h3>4. Migráció</h3><p>A WP-admin hozzáférés után: termékek, partnerek, vevők, kiadott bónok és a Rank Math átirányítások átvétele.</p></div>
+    <div class="card"><h3>5. Mérés</h3><p>GA4, Google Ads és Meta konverziók, Consent Mode v2-es cookie-sáv. Az admin már forrás szerint bontja a forgalmat.</p></div>
+    <div class="card"><h3>Ehhez kell tőled</h3><p>Supabase projekt URL + anon és service kulcs a Vercel env-be, majd a WP-admin belépés.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="kerdesek"><div class="wrap">
+  <h2>Nyitott kérdések az ügyfélnek</h2>
+  <div class="grid2" id="qs"></div>
+</div></section>
+
+<section class="band alt-band" id="naplo"><div class="wrap">
+  <h2>Napló</h2>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Dátum</th><th>Mi történt</th></tr></thead>
+    <tbody id="log"></tbody>
+  </table></div>
+</div></section>
+
+<footer class="band"><div class="wrap">Részletes dokumentáció a repóban: <code>docs/01-FELTERKEPEZES.md</code>, <code>docs/02-KONKURENCIA-ES-SEO.md</code>, <code>docs/03-ALLAPOT-ES-UTEMTERV.md</code>. Ezt az oldalt minden kutatási és fejlesztési kör után frissítem.</div></footer>
+
+<script>
+{
+const stamps=[
+  ["done","Feltérképezés","WP-pluginok, oldalak, üzleti szabályok"],
+  ["done","Konkurencia","Groupon, Civitatis, GetYourGuide, TheFork…"],
+  ["done","Új frontend","~150 oldal, admin, panel, fiók"],
+  ["done","Vercel preview","vengapass.vercel.app"],
+  ["now","Supabase","séma kész, e-mailes belépés jön"],
+  ["next","Stripe + e-mail","valódi fizetés, bón levélben"],
+  ["next","WP-migráció","admin-hozzáférés után"],
+  ["next","Élesítés","domain + SITE_INDEXABLE=1"]];
+const lab={done:"Kész",now:"Most",next:"Hátra"};
+document.getElementById("stamps").innerHTML=stamps.map(([s,t,d])=>`<div class="st ${s}"><i>${lab[s]}</i><b>${t}</b><span>${d}</span></div>`).join("");
+
+const comp=[
+  ["Groupon ES","/ofertas/{város}/{kategória}, /biz/{üzlet}","város×kategória oldalak, külön üzleti oldal, heti fizetés beváltott bónért","/tenerife/{zona}/{categoria}, /vendors/{slug}"],
+  ["TheFork","/restaurantes/adeje/promociones","a legnagyobb kedvezmény a title-ben („hasta -40%”)","zónaoldalak címe"],
+  ["GetYourGuide","/tenerife/rainy-day-activities","hangulat-oldalak: esőben, éjjel, párban","/[landing] szándékoldalak"],
+  ["Civitatis","/es/los-cristianos/","településhub, sikerdíj, havi elszámolás, dokumentum csak jóváhagyás után","/para-negocios, rövid jelentkezés"],
+  ["Atrápalo","/actividades/tenerife/…/gastronomia","sziget→település→kategória hierarchia, alkalom-oldalak","zóna- és ajándékoldalak"],
+  ["Fever, Wonderbox","/es/tenerife/tarjetas-regalo","ajándékkártya, alkalom szerinti csomagok","/regalos-tenerife, /tarjeta-regalo-tenerife"],
+  ["Bonos Consumo (Canarias)","közösségi program","a helyiek már ismerik az online vásárlás → QR → bolti beváltás mintát","/ofertas-residentes-canarias"]];
+document.getElementById("comp").innerHTML=comp.map(r=>`<tr>${r.map((c,i)=>`<td>${i==0?"<b>"+c+"</b>":i==1||i==3?"<code>"+c+"</code>":c}</td>`).join("")}</tr>`).join("");
+
+const bars=[["Zóna × kategória",72],["Termék",20],["Zóna",12],["Szándék + ajándék",12],["Kategória",6],["B2B",5],["Blog",4],["Hirdetési LP",4]];
+const max=Math.max(...bars.map(b=>b[1]));
+document.getElementById("bars").innerHTML=bars.map(([n,v])=>`<div class="bar"><span>${n}</span><div style="width:${v/max*100}%"></div><em>${v}</em></div>`).join("");
+
+const roles=[
+  ["Admin","/admin","KPI-k forrás szerint (SEO, Google Ads, Meta), jelentkezések jóváhagyása, partnerek és jutalék, ajánlat-moderálás, rendelések, bónok, kifizetések, felhasználók, SEO-mátrix, beállítások"],
+  ["Szerkesztő","/admin (szűkített)","ajánlat-moderálás, SEO-landingek, blog. Pénzügyet és vevőadatot nem lát"],
+  ["Partner (colaborador)","/panel","áttekintés, QR-beváltás, ajánlatszerkesztő élő és Google-előnézettel, eladások CSV-ben, kifizetések, üzleti adatok, csapat"],
+  ["Dolgozó (empleado)","/panel/canjear","csak bónbeváltás telefonról, kamerával vagy kóddal"],
+  ["Vevő (cliente)","/mi-cuenta","bónok QR-rel, rendelések, profil, megtakarítás"]];
+document.getElementById("roles").innerHTML=roles.map(r=>`<tr><td><b>${r[0]}</b></td><td><code>${r[1]}</code></td><td>${r[2]}</td></tr>`).join("");
+
+const qs=[
+  ["Jutalék","A demóban 0% indulási promó, utána 10–15%. Mennyi legyen, és meddig tart a 0%?"],
+  ["Kifizetés","Havonta vagy hetente? Stripe Connect vagy kézi SEPA-utalás?"],
+  ["Cégadatok","CIF és pontos cím az impresszumhoz. Most csak „Santa Cruz de Tenerife (38612)” szerepel."],
+  ["Foglalás","Kell foglalási naptár, vagy marad a „foglalj a partnernél a rendelésszámmal” modell?"],
+  ["Második nyelv","Angol vagy német legyen előbb?"],
+  ["Demó-ajánlatok","Élesítés előtt törlődnek. Vannak már valódi partnerjelöltek, akiket feltölthetünk?"]];
+document.getElementById("qs").innerHTML=qs.map(([t,d])=>`<div class="card"><h3>${t}</h3><p>${d}</p></div>`).join("");
+
+const log=[
+  ["2026-12-02","Feltérképezés, konkurenciakutatás, teljes új frontend demóadatokkal. 18/18 e2e teszt zöld. GitHub-repó és Vercel preview (vengapass.vercel.app, noindex)."],
+  ["2026-12-02","Döntés: Supabase jön, belépés e-mailes belépőlinkkel (mint a Zsuzsi néni platformon), Google később."]];
+document.getElementById("log").innerHTML=log.map(r=>`<tr><td style="white-space:nowrap">${r[0]}</td><td>${r[1]}</td></tr>`).join("");
+}
+</script>
+</body>
+</html>
