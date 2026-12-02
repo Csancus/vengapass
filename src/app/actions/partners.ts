@@ -149,7 +149,7 @@ export async function signContract(_p: FormState, fd: FormData): Promise<FormSta
 
   const { ip, ua } = await clientInfo();
   if (limited(`sign:${ip}`, 10, 60 * 60_000)) return { status: "error", message: "rate", values };
-  const text = await contractText(f);
+  const text = await contractText(f, undefined, a.commission);
   const signedAt = new Date().toISOString();
   const contract = { version: CONTRACT_VERSION, textHash: hashText(text), text, legalName: f.empresa, taxId: f.cif, fiscalAddress: f.direccion, iban: f.iban, signerName: f.representante, signerId: f.dni, signature, ip, userAgent: ua, signedAt };
 
@@ -186,7 +186,7 @@ async function activatePartner(a: PartnerApplication, legalName: string): Promis
     const db = createAdminClient();
     const { data: v, error } = await db
       .from("vendors")
-      .insert({ slug, name: a.company, category: a.sector, zone, address: [a.address, a.zip, a.city].filter(Boolean).join(", "), phone: a.phone, web: a.web || null, instagram: a.instagram || null, facebook: a.facebook || null, description: a.description, status: "activo", commission: DEFAULT_COMMISSION, tax_name: legalName })
+      .insert({ slug, name: a.company, category: a.sector, zone, address: [a.address, a.zip, a.city].filter(Boolean).join(", "), phone: a.phone, web: a.web || null, instagram: a.instagram || null, facebook: a.facebook || null, description: a.description, status: "activo", commission: a.commission ?? DEFAULT_COMMISSION, tax_name: legalName })
       .select("id")
       .single();
     if (error) throw new Error(error.message);
@@ -203,7 +203,7 @@ async function activatePartner(a: PartnerApplication, legalName: string): Promis
   const vendor: Vendor = {
     slug, name: a.company, category: a.sector, zone, address: [a.address, a.zip, a.city].filter(Boolean).join(", "), phone: a.phone,
     web: a.web || undefined, instagram: a.instagram || undefined, facebook: a.facebook || undefined, description: a.description,
-    rating: 0, reviews: 0, status: "activo", commission: DEFAULT_COMMISSION, joined: new Date().toISOString().slice(0, 10), languages: ["Español"], hours: "",
+    rating: 0, reviews: 0, status: "activo", commission: a.commission ?? DEFAULT_COMMISSION, joined: new Date().toISOString().slice(0, 10), languages: ["Español"], hours: "",
   };
   vendors.push(vendor);
   if (!users.some((u) => u.email === a.email)) users.push({ id: `u-${a.id}`, name: `${a.firstName} ${a.lastName}`.trim(), email: a.email, role: "colaborador", vendor: slug, createdAt: vendor.joined, city: a.city });
@@ -326,4 +326,20 @@ export async function savePayoutIban(_p: FormState, fd: FormData): Promise<FormS
   await notifyAdmin(`IBAN actualizado: ${a.company}`, `${u.name} ha guardado un IBAN para las liquidaciones: ${maskIban(iban)}.`, "Ver la ficha", `${SITE.url}/admin/solicitudes/${a.id}`);
   revalidatePath("/panel/pagos");
   return { status: "ok", message: `IBAN guardado (${maskIban(iban)}).` };
+}
+
+// ---------------------------------------------------------------- 7. per-partner commission (contract clause 5: "libremente negociado")
+
+export async function setApplicationCommission(id: string, _p: FormState, fd: FormData): Promise<FormState> {
+  await requireAdmin();
+  const a = await get("application", id);
+  if (!a) return { status: "error", message: "Solicitud no encontrada." };
+  if (a.status === "firmada") return { status: "error", message: "El contrato ya está firmado con esta comisión. Para cambiarla hace falta un contrato nuevo." };
+  const n = Number(String(fd.get("commission") ?? "").replace(",", "."));
+  if (!Number.isFinite(n) || n < 0 || n > 100) return { status: "error", field: "commission", message: "Indica un porcentaje entre 0 y 100." };
+  const commission = Math.round(n * 10) / 10;
+  await update("application", id, { commission });
+  revalidatePath(`/admin/solicitudes/${id}`);
+  revalidatePath("/admin/solicitudes");
+  return { status: "ok", message: `Comisión guardada: ${commission} %. Se aplicará en el contrato que firme el negocio.` };
 }

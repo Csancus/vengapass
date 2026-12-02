@@ -39,7 +39,7 @@ export default async function CompleteRegistration({ params, searchParams }: Pag
   return (
     <SignForm
       token={token!}
-      template={await contractTemplate()}
+      template={await contractTemplate(undefined, app.commission)}
       initial={{ legalName: app.company, fiscalAddress: [app.address, app.zip, app.city].filter(Boolean).join(", "), signerName: `${app.firstName} ${app.lastName}`.trim() }}
       company={app.company}
       email={app.email}

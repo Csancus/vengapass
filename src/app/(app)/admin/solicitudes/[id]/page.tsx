@@ -2,7 +2,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHead, Panel } from "@/components/dash";
 import { ContractView } from "@/components/contract-view";
+import { setApplicationCommission } from "@/app/actions/partners";
+import { DEFAULT_COMMISSION } from "@/lib/partners/contract";
 import { get } from "@/lib/partners/store";
+import { CommissionForm } from "./commission-form";
 import { getCategory } from "@/lib/queries";
 import { adminOnly } from "../../guard";
 
@@ -45,6 +48,9 @@ export default async function ApplicationDetail({ params }: { params: Promise<{ 
               ))}
           </dl>
           {a.vendorSlug && <Link href={`/vendors/${a.vendorSlug}`} className="btn-ghost btn-sm mt-4">Ver ficha pública</Link>}
+          <div className="mt-6 border-t border-black/5 pt-4">
+            <CommissionForm save={setApplicationCommission.bind(null, a.id)} value={a.commission ?? DEFAULT_COMMISSION} locked={a.status === "firmada"} isDefault={a.commission === undefined} />
+          </div>
         </Panel>
         {a.contract ? (
           <>{a.payoutIban && <p className="mb-3 rounded-xl bg-emerald-50 px-3 py-2 text-sm">IBAN para liquidaciones (añadido desde el panel): <b>{a.payoutIban}</b></p>}

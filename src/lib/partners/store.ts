@@ -53,6 +53,8 @@ export interface PartnerApplication {
   vendorSlug?: string;
   /** IBAN added later from Panel > Pagos (the contract allows signing without it). */
   payoutIban?: string;
+  /** Negotiated commission in % (contract clause 5). Undefined = DEFAULT_COMMISSION. Locked once signed. */
+  commission?: number;
 }
 
 export type OfferStatus = "pendiente" | "publicada" | "rechazada" | "pausada";

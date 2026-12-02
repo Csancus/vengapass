@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { PageHead, Panel } from "@/components/dash";
 import { approveApplication, rejectApplication, resendContract } from "@/app/actions/partners";
+import { DEFAULT_COMMISSION } from "@/lib/partners/contract";
 import { list, type AppStatus } from "@/lib/partners/store";
 import { fmtDate, getCategory } from "@/lib/queries";
 import { adminOnly } from "../guard";
@@ -49,6 +50,9 @@ export default async function Applications() {
                   <Link href={`/admin/solicitudes/${a.id}`} className="mt-2 inline-block text-xs font-semibold text-brand-700 hover:underline">
                     {a.status === "firmada" ? "Ver contrato firmado" : "Ver ficha"}
                   </Link>
+                  <span className="ml-3 text-xs text-black/55">
+                    Comisión {a.commission ?? DEFAULT_COMMISSION} %{a.status !== "firmada" && a.status !== "rechazada" ? <> · <Link href={`/admin/solicitudes/${a.id}`} className="font-semibold text-brand-700 hover:underline">cambiar</Link></> : null}
+                  </span>
                 </div>
                 {a.status === "nueva" && (
                   <ReviewActions

@@ -12,20 +12,20 @@ export const CONTRACT_VERSION = "2026-12-wp"; // text taken from the live WP con
 export const DEFAULT_COMMISSION = 30;
 
 /** Template with the fixed values filled in; the six partner fields stay as {{placeholders}}. */
-export async function contractTemplate(fecha?: string) {
+export async function contractTemplate(fecha?: string, comision?: number) {
   const tpl = await readFile(path.join(process.cwd(), "content/contracts/contrato-colaborador.md"), "utf8");
   const promo = new Date(SITE.launchPromoUntil).toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric" });
   const fixed: Record<string, string> = {
     version: CONTRACT_VERSION,
     fecha: fecha ?? new Date().toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric", timeZone: "Atlantic/Canary" }),
-    comision: String(DEFAULT_COMMISSION),
+    comision: String(comision ?? DEFAULT_COMMISSION),
     promo,
   };
   return tpl.replace(/\{\{(version|fecha|comision|promo)\}\}/g, (_, k: string) => fixed[k]);
 }
 
-export async function contractText(f: ContractFields, fecha?: string) {
-  return fillContract(await contractTemplate(fecha), f);
+export async function contractText(f: ContractFields, fecha?: string, comision?: number) {
+  return fillContract(await contractTemplate(fecha, comision), f);
 }
 
 export const hashText = (t: string) => createHash("sha256").update(t, "utf8").digest("hex");

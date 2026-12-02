@@ -24,7 +24,7 @@ export default async function Vendors() {
               <td className="px-5 py-3">{getZone(v.zone)?.name}</td>
               <td className="px-5 py-3">{offers.filter((o) => o.vendor === v.slug).length}</td>
               <td className="px-5 py-3">
-                <InlineSelect value={String(v.commission)} what="Comisión actualizada" options={[0, 8, 10, 12, 15, 18, 20].map((n) => ({ value: String(n), label: `${n} %` }))} />
+                <InlineSelect value={String(v.commission)} what="Comisión actualizada" options={[...new Set([0, 8, 10, 12, 15, 18, 20, 25, 30, 35, 40, v.commission])].sort((x, y) => x - y).map((n) => ({ value: String(n), label: `${n} %` }))} />
               </td>
               <td className="px-5 py-3">
                 <StatusActions
