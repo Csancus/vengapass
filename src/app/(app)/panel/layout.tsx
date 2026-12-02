@@ -17,6 +17,7 @@ export default async function VendorLayout({ children }: { children: React.React
           { href: "/panel/canjear", label: "Validar bonos", icon: "ScanLine" },
           { href: "/panel/ofertas", label: "Mis ofertas", icon: "Tags" },
           { href: "/panel/ventas", label: "Ventas y bonos", icon: "Ticket" },
+          { href: "/panel/cupones", label: "Cupones", icon: "TicketPercent" },
           { href: "/panel/pagos", label: "Pagos", icon: "Wallet" },
           { href: "/panel/contrato", label: "Contrato", icon: "FileText" },
           { href: "/panel/negocio", label: "Mi negocio", icon: "Store" },

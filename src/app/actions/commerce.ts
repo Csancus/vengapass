@@ -1,0 +1,110 @@
+"use server";
+
+import { revalidatePath } from "next/cache";
+import { getUser } from "@/lib/auth";
+import { allCoupons, getCoupon, getVoucher, newKey, save } from "@/lib/commerce/store";
+import { categories } from "@/lib/data/catalog";
+import { getVendor } from "@/lib/queries";
+import type { CategorySlug, Coupon } from "@/lib/types";
+
+export type FormState = { ok?: boolean; error?: string; message?: string } | null;
+
+/**
+ * No-show (contract clause 4): the customer booked and did not come without cancelling 24 h before.
+ * The partner sends the order/booking reference; staff check it and mark the voucher redeemed.
+ * It then counts for the partner's monthly payout like any redemption. Who/when/why is kept.
+ */
+export async function markNoShow(_: FormState, fd: FormData): Promise<FormState> {
+  const user = await getUser();
+  if (user?.role !== "admin") return { error: "Sin permiso." };
+  const code = String(fd.get("code") ?? "").trim().toUpperCase();
+  const reference = String(fd.get("reference") ?? "").trim().slice(0, 80);
+  if (reference.length < 3) return { error: "Indica el nº de pedido o la referencia de la reserva." };
+  const v = await getVoucher(code);
+  if (!v) return { error: "Bono no encontrado." };
+  if (v.status !== "activo" && v.status !== "caducado") return { error: `No se puede: el bono está ${v.status}.` };
+  await save("voucher", { ...v, status: "canjeado", redeemedAt: new Date().toISOString(), redeemedBy: user.email, redeemReason: "no-show", redeemReference: reference });
+  revalidatePath("/admin/bonos");
+  return { ok: true, message: `${code} marcado como canjeado (no-show).` };
+}
+
+const num = (v: FormDataEntryValue | null) => {
+  const s = String(v ?? "").trim().replace(",", ".");
+  if (!s) return undefined;
+  const n = Number(s);
+  return Number.isFinite(n) ? n : NaN;
+};
+const day = (v: FormDataEntryValue | null) => {
+  const s = String(v ?? "").trim();
+  return /^\d{4}-\d{2}-\d{2}$/.test(s) ? s : undefined;
+};
+
+/** Create or edit a coupon. Admin: any scope. Partner (colaborador): always limited to their own business. */
+export async function saveCoupon(_: FormState, fd: FormData): Promise<FormState> {
+  const user = await getUser();
+  const partner = user?.role === "colaborador" && !!user.vendor;
+  if (!user || (user.role !== "admin" && !partner)) return { error: "Sin permiso." };
+  const id = String(fd.get("id") ?? "");
+  const existing = id ? await getCoupon(id) : undefined;
+  if (id && !existing) return { error: "Cupón no encontrado." };
+  if (existing && partner && (existing.owner !== "partner" || existing.vendor !== user.vendor)) return { error: "Sin permiso." };
+
+  const code = String(fd.get("code") ?? "").trim().toUpperCase().replace(/\s+/g, "");
+  if (!/^[A-Z0-9_-]{3,30}$/.test(code)) return { error: "Código: 3–30 caracteres (letras, números, - o _)." };
+  const kind = fd.get("kind") === "fixed" ? "fixed" : "percent";
+  const value = num(fd.get("value"));
+  if (value === undefined || Number.isNaN(value) || value <= 0 || (kind === "percent" && value > 100) || value > 10000) return { error: kind === "percent" ? "El porcentaje debe estar entre 1 y 100." : "Importe de descuento no válido." };
+  const minAmount = num(fd.get("minAmount"));
+  if (Number.isNaN(minAmount) || (minAmount ?? 0) < 0) return { error: "Compra mínima no válida." };
+  const maxUses = num(fd.get("maxUses"));
+  if (Number.isNaN(maxUses) || (maxUses !== undefined && (maxUses < 1 || !Number.isInteger(maxUses)))) return { error: "Usos máximos: número entero ≥ 1." };
+  const validFrom = day(fd.get("validFrom"));
+  const validTo = day(fd.get("validTo"));
+  if (validFrom && validTo && validTo < validFrom) return { error: "La fecha final es anterior a la inicial." };
+
+  let vendor: string | undefined;
+  let category: CategorySlug | undefined;
+  if (partner) vendor = user.vendor;
+  else {
+    vendor = String(fd.get("vendor") ?? "") || undefined;
+    if (vendor && !getVendor(vendor)) return { error: "Negocio no válido." };
+    const cat = String(fd.get("category") ?? "");
+    category = categories.some((c) => c.slug === cat) ? (cat as CategorySlug) : undefined;
+  }
+
+  const clash = (await allCoupons()).find((c) => c.code === code && c.id !== id);
+  if (clash) return { error: `Ya existe un cupón con el código ${code}.` };
+
+  const rec: Coupon = {
+    id: existing?.id ?? `cp-${Date.now().toString(36)}${newKey().slice(0, 4)}`,
+    code,
+    kind,
+    value: Math.round(value * 100) / 100,
+    minAmount: minAmount || undefined,
+    validFrom,
+    validTo,
+    maxUses,
+    uses: existing?.uses ?? 0,
+    vendor,
+    category,
+    active: existing ? fd.get("active") === "on" : true,
+    owner: partner ? "partner" : (existing?.owner ?? "admin"),
+    createdBy: existing?.createdBy ?? user.email,
+    createdAt: existing?.createdAt ?? new Date().toISOString(),
+  };
+  await save("coupon", rec);
+  revalidatePath(partner ? "/panel/cupones" : "/admin/cupones");
+  return { ok: true, message: existing ? `Cupón ${code} guardado.` : `Cupón ${code} creado.` };
+}
+
+/** Enable / disable a coupon (admin: any; partner: own). */
+export async function toggleCoupon(id: string): Promise<FormState> {
+  const user = await getUser();
+  const c = await getCoupon(String(id));
+  if (!user || !c) return { error: "Cupón no encontrado." };
+  const partnerOwn = user.role === "colaborador" && c.owner === "partner" && c.vendor === user.vendor;
+  if (user.role !== "admin" && !partnerOwn) return { error: "Sin permiso." };
+  await save("coupon", { ...c, active: !c.active });
+  revalidatePath(user.role === "admin" ? "/admin/cupones" : "/panel/cupones");
+  return { ok: true, message: `Cupón ${c.code} ${c.active ? "desactivado" : "activado"}.` };
+}

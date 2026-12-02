@@ -1,15 +1,29 @@
 import "server-only";
-import { orders, vouchers } from "@/lib/data/ops";
+import { voucherPdfPath } from "@/lib/commerce/access";
+import { allOrders, allVouchers } from "@/lib/commerce/store";
 import type { Lang } from "@/lib/i18n/config";
 import { getOfferById, getVendor } from "@/lib/queries";
+import type { User } from "@/lib/types";
 import type { VoucherView } from "@/components/voucher-card";
 
-export function customerVouchers(userId: string, lang: Lang = "es"): VoucherView[] {
-  return vouchers
-    .filter((v) => v.customerId === userId)
-    .map((v) => {
-      const o = getOfferById(v.offerId, lang)!;
-      return {
+// The customer's orders: bought while logged in, or as a guest with the same email.
+const mine = (u: User) => (o: { customerId: string; email: string }) => o.customerId === u.id || (!!u.email && o.email.toLowerCase() === u.email.toLowerCase());
+
+export async function customerOrders(user: User) {
+  return (await allOrders()).filter((o) => o.status !== "pendiente" && mine(user)(o));
+}
+
+async function myVouchers(user: User) {
+  const orderIds = new Set((await customerOrders(user)).map((o) => o.id));
+  return (await allVouchers()).filter((v) => v.customerId === user.id || orderIds.has(v.orderId));
+}
+
+export async function customerVouchers(user: User, lang: Lang = "es"): Promise<VoucherView[]> {
+  return (await myVouchers(user)).flatMap((v) => {
+    const o = getOfferById(v.offerId, lang);
+    if (!o) return [];
+    return [
+      {
         code: v.code,
         title: o.shortTitle,
         vendor: getVendor(o.vendor, lang)?.name ?? "",
@@ -19,17 +33,18 @@ export function customerVouchers(userId: string, lang: Lang = "es"): VoucherView
         orderId: v.orderId,
         status: v.status,
         gift: v.gift,
-        price: o.price,
-      };
-    });
+        price: v.paid ?? o.price,
+        pdfUrl: v.status === "reembolsado" ? undefined : voucherPdfPath(v.code, lang),
+      },
+    ];
+  });
 }
 
-export const customerOrders = (userId: string) => orders.filter((o) => o.customerId === userId);
-
-export const customerSavings = (userId: string) =>
-  vouchers
-    .filter((v) => v.customerId === userId && v.status !== "reembolsado")
+export async function customerSavings(user: User) {
+  return (await myVouchers(user))
+    .filter((v) => v.status !== "reembolsado")
     .reduce((s, v) => {
       const o = getOfferById(v.offerId);
-      return s + (o ? o.originalPrice - o.price : 0);
+      return s + (o ? o.originalPrice - (v.paid ?? o.price) : 0);
     }, 0);
+}

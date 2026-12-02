@@ -20,6 +20,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
     { href: "/admin/ofertas", label: "Ofertas", icon: "Tags", badge: pendingOffers, roles: ["admin", "editor"] },
     { href: "/admin/pedidos", label: "Pedidos", icon: "ShoppingCart", roles: ["admin"] },
     { href: "/admin/bonos", label: "Bonos", icon: "Ticket", roles: ["admin"] },
+    { href: "/admin/cupones", label: "Cupones", icon: "TicketPercent", roles: ["admin"] },
     { href: "/admin/pagos", label: "Pagos a negocios", icon: "Wallet", roles: ["admin"] },
     { href: "/admin/opiniones", label: "Opiniones", icon: "Star", badge: newFeedback, roles: ["admin", "editor"] },
     { href: "/admin/emails", label: "Emails", icon: "Mail", roles: ["admin"] },

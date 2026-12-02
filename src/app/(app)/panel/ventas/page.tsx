@@ -11,7 +11,7 @@ export default async function Sales() {
     .sort((a, b) => b.purchasedAt.localeCompare(a.purchasedAt))
     .map((v) => {
       const o = getOfferById(v.offerId)!;
-      return { code: v.code, orderId: v.orderId, holder: v.holder, offer: o.shortTitle, price: o.price, status: v.status, purchased: fmtDate(v.purchasedAt), expires: fmtDate(v.expiresAt) };
+      return { code: v.code, orderId: v.orderId, holder: v.holder, offer: o.shortTitle, price: v.paid ?? o.price, status: v.status, purchased: fmtDate(v.purchasedAt), expires: fmtDate(v.expiresAt) };
     });
   return (
     <>
