@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CsvLink } from "@/components/csv-link";
 import { Bars, PageHead, Panel, Stat, StatusPill, Table } from "@/components/dash";
 import { offers, vendors } from "@/lib/data/catalog";
 import { orders, vouchers } from "@/lib/data/ops";
@@ -10,7 +11,7 @@ const SOURCE_LABEL: Record<string, string> = { seo: "SEO orgánico", "google-ads
 
 export default async function AdminHome() {
   const applications = await list("application");
-  await staff("/admin");
+  const me = await staff("/admin");
   const now = new Date("2026-12-02").getTime();
   const in30 = orders.filter((o) => o.status === "pagado" && now - new Date(o.createdAt).getTime() < 30 * 86400000);
   const gmv30 = in30.reduce((s, o) => s + o.total, 0);
@@ -99,7 +100,7 @@ export default async function AdminHome() {
         </Panel>
       </div>
 
-      <Panel title="Últimos pedidos" className="mt-6" action={<Link href="/admin/pedidos" className="text-sm font-semibold text-brand-600">Ver todos</Link>}>
+      <Panel title="Últimos pedidos" className="mt-6" action={<span className="flex gap-4">{me.role === "admin" && <CsvLink href="/admin/csv/pedidos" className="flex items-center gap-1 text-sm font-semibold text-brand-600">Exportar CSV</CsvLink>}<Link href="/admin/pedidos" className="text-sm font-semibold text-brand-600">Ver todos</Link></span>}>
         <Table head={["Pedido", "Cliente", "Total", "Origen", "Fecha", "Estado"]}>
           {orders.slice(0, 8).map((o) => (
             <tr key={o.id}>

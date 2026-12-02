@@ -1,5 +1,5 @@
 import "server-only";
-import { getOfferById } from "@/lib/queries";
+import { getVendor, getOfferById } from "@/lib/queries";
 import type { Coupon, Offer } from "@/lib/types";
 import { findCouponByCode } from "./store";
 
@@ -53,7 +53,8 @@ export async function priceCart(items: { offerId: number; qty: number }[], coupo
   for (const i of items) {
     const offer = getOfferById(Number(i.offerId));
     const qty = Math.floor(Number(i.qty));
-    if (!offer || offer.status !== "publicada" || !(qty >= 1 && qty <= 10)) return null;
+    // no sales for unpublished offers or businesses that are leaving / closed (contract clause 9)
+    if (!offer || offer.status !== "publicada" || getVendor(offer.vendor)?.status !== "activo" || !(qty >= 1 && qty <= 10)) return null;
     if (lines.some((l) => l.offer.id === offer.id)) return null;
     lines.push({ offer, qty, price: offer.price, total: round2(offer.price * qty), discount: 0 });
   }

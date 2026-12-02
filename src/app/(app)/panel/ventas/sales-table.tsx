@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Download } from "lucide-react";
+import { CsvLink } from "@/components/csv-link";
 import { StatusPill, Table } from "@/components/dash-ui";
 import { eur } from "@/lib/format";
 
@@ -14,14 +14,6 @@ export function SalesTable({ rows }: { rows: Row[] }) {
     () => rows.filter((r) => (!status || r.status === status) && (!q || `${r.code} ${r.orderId} ${r.holder}`.toLowerCase().includes(q.toLowerCase()))),
     [rows, status, q],
   );
-  const csv = () => {
-    const head = "codigo;pedido;cliente;oferta;precio;estado;compra;caduca";
-    const body = list.map((r) => [r.code, r.orderId, r.holder, r.offer, r.price, r.status, r.purchased, r.expires].join(";")).join("\n");
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([`﻿${head}\n${body}`], { type: "text/csv" }));
-    a.download = "vengapass-ventas.csv";
-    a.click();
-  };
   return (
     <>
       <div className="mb-4 flex flex-wrap items-center gap-2">
@@ -34,7 +26,8 @@ export function SalesTable({ rows }: { rows: Row[] }) {
           <option value="reembolsado">Reembolsado</option>
         </select>
         <span className="text-sm text-black/50">{list.length} bonos</span>
-        <button onClick={csv} className="btn-ghost btn-sm ml-auto"><Download className="size-3.5" /> Exportar CSV</button>
+        <CsvLink href={`/panel/ventas/csv${status ? `?estado=${status}` : ""}`} className="btn-ghost btn-sm ml-auto">Ventas CSV</CsvLink>
+        <CsvLink href="/panel/ventas/csv?tipo=canjes">Canjes CSV</CsvLink>
       </div>
       <Table head={["Pedido", "Código", "Cliente", "Oferta", "Precio", "Compra", "Caduca", "Estado"]}>
         {list.slice(0, 100).map((r) => (
