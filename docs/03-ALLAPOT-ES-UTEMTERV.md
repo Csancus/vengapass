@@ -64,3 +64,5 @@
 - Kell-e foglalási naptár, vagy marad a „foglalj a partnernél a rendelésszámmal” modell?
 - WhatsApp-szám a gombhoz.
 - Cégadatok a jogi oldalakhoz (név, CIF, utca/házszám, cégjegyzék).
+
+**Belépés:** most jelszó nélküli e-mailes belépőlink. **Google-fiókos belépés is lesz** (Supabase Google OAuth) – tervezett, még nincs megcsinálva.
