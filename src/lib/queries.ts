@@ -1,27 +1,36 @@
 import { categories, offers, vendors, zones } from "./data/catalog";
 import type { CategorySlug, Offer } from "./types";
+import type { Lang } from "./i18n/config";
+import { locCategory, locOffer, locVendor, locZone } from "./i18n/localize";
 export { eur, fmtDate } from "./format";
 
 export const SITE = {
   name: "Vengapass",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://vengapass.com",
   email: "info@vengapass.com",
-  tagline: "Creado por locales, pensado para turistas",
+  tagline: { es: "Creado por locales, pensado para turistas", en: "Made by locals, for visitors" },
+  /** WhatsApp number in international format without + (e.g. 34600000000). Empty = button links to the contact page. */
+  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP ?? "",
   launchPromoUntil: "2027-03-31",
 };
 
-export const live = () => offers.filter((o) => o.status === "publicada");
-export const getOffer = (slug: string) => offers.find((o) => o.slug === slug);
-export const getOfferById = (id: number) => offers.find((o) => o.id === id);
-export const getVendor = (slug: string) => vendors.find((v) => v.slug === slug);
-export const getCategory = (slug: string) => categories.find((c) => c.slug === slug);
-export const getZone = (slug: string) => zones.find((z) => z.slug === slug);
+const opt = <T, R>(x: T | undefined, f: (x: T) => R) => (x ? f(x) : undefined);
+
+export const live = (lang: Lang = "es") => offers.filter((o) => o.status === "publicada").map((o) => locOffer(o, lang));
+export const getOffer = (slug: string, lang: Lang = "es") => opt(offers.find((o) => o.slug === slug), (o) => locOffer(o, lang));
+export const getOfferById = (id: number, lang: Lang = "es") => opt(offers.find((o) => o.id === id), (o) => locOffer(o, lang));
+export const getVendor = (slug: string, lang: Lang = "es") => opt(vendors.find((v) => v.slug === slug), (v) => locVendor(v, lang));
+export const getCategory = (slug: string, lang: Lang = "es") => opt(categories.find((c) => c.slug === slug), (c) => locCategory(c, lang));
+export const getZone = (slug: string, lang: Lang = "es") => opt(zones.find((z) => z.slug === slug), (z) => locZone(z, lang));
+export const allCategories = (lang: Lang = "es") => categories.map((c) => locCategory(c, lang));
+export const allZones = (lang: Lang = "es") => zones.map((z) => locZone(z, lang));
+export const allVendors = (lang: Lang = "es") => vendors.map((v) => locVendor(v, lang));
 
 export const discount = (o: Pick<Offer, "price" | "originalPrice">) =>
   Math.round((1 - o.price / o.originalPrice) * 100);
 
-export function filterOffers(opts: { categoria?: string; zona?: string; q?: string; tag?: string; orden?: string; categories?: CategorySlug[]; tags?: string[]; zones?: string[] }) {
-  let list = live();
+export function filterOffers(opts: { categoria?: string; zona?: string; q?: string; tag?: string; orden?: string; categories?: CategorySlug[]; tags?: string[]; zones?: string[] }, lang: Lang = "es") {
+  let list = live(lang);
   if (opts.categoria) list = list.filter((o) => o.category === opts.categoria);
   if (opts.categories?.length) list = list.filter((o) => opts.categories!.includes(o.category));
   if (opts.zona) list = list.filter((o) => o.zones.includes(opts.zona!));

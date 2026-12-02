@@ -182,3 +182,44 @@ create policy "admin applications" on vendor_applications for all using (my_role
 
 create policy "own credits" on credits for select using (customer_id = auth.uid() or my_role() = 'admin');
 -- orders/vouchers are inserted only by the Stripe webhook with the service role key.
+
+-- ---------- auth: profile for every new user (email magic link creates the auth user) ----------
+create or replace function handle_new_user() returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  insert into profiles (id, name, role)
+  values (new.id, coalesce(new.raw_user_meta_data->>'name', split_part(new.email, '@', 1)), 'cliente')
+  on conflict (id) do nothing;
+  return new;
+end $$;
+create trigger on_auth_user_created after insert on auth.users for each row execute function handle_new_user();
+
+-- Users may edit their own name/city/marketing choice, never their role or vendor.
+create policy "own profile update" on profiles for update using (id = auth.uid())
+  with check (id = auth.uid() and role = (select role from profiles where id = auth.uid()) and vendor_id is not distinct from (select vendor_id from profiles where id = auth.uid()));
+
+-- ---------- contact form ----------
+create table contact_messages (
+  id uuid primary key default gen_random_uuid(),
+  kind text not null check (kind in ('cliente', 'negocio', 'otro')),
+  name text not null, email text not null, phone text,
+  message text not null check (length(message) between 10 and 4000),
+  lang text default 'es',
+  handled boolean default false,
+  created_at timestamptz default now()
+);
+alter table contact_messages enable row level security;
+create policy "admin reads contact" on contact_messages for all using (my_role() = 'admin');
+-- inserts come from the server action with the service role key (rate-limited there).
+
+-- ---------- favourites (synced from the browser once logged in) ----------
+create table favorites (
+  user_id uuid references profiles(id) on delete cascade,
+  offer_id bigint references offers(id) on delete cascade,
+  created_at timestamptz default now(),
+  primary key (user_id, offer_id)
+);
+alter table favorites enable row level security;
+create policy "own favorites" on favorites for all using (user_id = auth.uid()) with check (user_id = auth.uid());
+
+-- ---------- map coordinates ----------
+alter table vendors add column lat double precision, add column lng double precision;

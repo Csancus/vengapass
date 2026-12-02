@@ -1,0 +1,108 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { OfferMap } from "@/components/map";
+import { VENDOR_POS } from "@/lib/data/geo";
+import { Clock, Globe, Languages, MapPin, Phone } from "lucide-react";
+import { OfferGrid } from "@/components/offer-card";
+import { Breadcrumbs, DemoBadge, Empty, JsonLd, Stars } from "@/components/ui";
+import { vendors } from "@/lib/data/catalog";
+import { OG_LOCALE, type Lang } from "@/lib/i18n/config";
+import { alternates, lp } from "@/lib/i18n/paths";
+import { SITE, getCategory, getVendor, getZone, live } from "@/lib/queries";
+
+const T = {
+  es: {
+    home: "Inicio",
+    crumb: "Negocios",
+    metaTitle: (n: string, z?: string) => `${n} (${z}) · Ofertas y bonos`,
+    metaDesc: (d: string, n: string) => `${d} Compra bonos de ${n} con descuento en Vengapass.`,
+    web: "Web del negocio",
+    offersOf: (n: string) => `Ofertas de ${n}`,
+    none: "Este negocio no tiene ofertas activas ahora mismo",
+  },
+  en: {
+    home: "Home",
+    crumb: "Businesses",
+    metaTitle: (n: string, z?: string) => `${n} (${z}) · Deals and vouchers`,
+    metaDesc: (d: string, n: string) => `${d} Buy ${n} vouchers at a discount on Vengapass.`,
+    web: "Business website",
+    offersOf: (n: string) => `Deals from ${n}`,
+    none: "This business has no active deals right now",
+  },
+};
+
+export const dynamicParams = false;
+export const generateStaticParams = () => vendors.map((v) => ({ slug: v.slug }));
+
+export async function generateMetadata({ params }: PageProps<"/[lang]/vendors/[slug]">): Promise<Metadata> {
+  const { lang: l, slug } = await params;
+  const lang = l as Lang;
+  const v = getVendor(slug, lang);
+  if (!v) return {};
+  const z = getZone(v.zone, lang);
+  return {
+    title: T[lang].metaTitle(v.name, z?.name),
+    description: T[lang].metaDesc(v.description, v.name),
+    alternates: alternates(lang, `/vendors/${v.slug}`),
+    openGraph: { locale: OG_LOCALE[lang] },
+    ...(v.status !== "activo" ? { robots: { index: false } } : {}),
+  };
+}
+
+export default async function VendorPage({ params }: PageProps<"/[lang]/vendors/[slug]">) {
+  const { lang: l, slug } = await params;
+  const lang = l as Lang;
+  const t = T[lang];
+  const v = getVendor(slug, lang);
+  if (!v) notFound();
+  const z = getZone(v.zone, lang);
+  const c = getCategory(v.category, lang);
+  const list = live(lang).filter((o) => o.vendor === v.slug);
+  const initials = v.name.split(" ").map((w) => w[0]).slice(0, 2).join("");
+  return (
+    <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": v.category === "restaurantes" ? "Restaurant" : "LocalBusiness",
+          inLanguage: lang,
+          name: v.name,
+          address: { "@type": "PostalAddress", streetAddress: v.address, addressRegion: "Santa Cruz de Tenerife", addressCountry: "ES" },
+          telephone: v.phone,
+          url: `${SITE.url}${lp(lang, `/vendors/${v.slug}`)}`,
+          ...(v.reviews > 0 && !v.demo ? { aggregateRating: { "@type": "AggregateRating", ratingValue: v.rating, reviewCount: v.reviews } } : {}),
+        }}
+      />
+      <section className="bg-grain">
+        <div className="container-x py-10">
+          <Breadcrumbs lang={lang} items={[{ href: lp(lang, "/"), label: t.home }, { href: lp(lang, "/negocios"), label: t.crumb }, { label: v.name }]} />
+          <div className="mt-6 flex flex-col gap-6 md:flex-row md:items-center">
+            <span className="grid size-24 shrink-0 place-items-center rounded-3xl bg-gradient-to-br from-brand-600 to-magenta-500 font-display text-3xl font-extrabold text-white shadow-lift">{initials}</span>
+            <div>
+              <p className="text-sm font-semibold text-magenta-500">{c?.emoji} {c?.name} · {z?.name}</p>
+              <h1 className="mt-1 flex items-center gap-3 text-4xl font-extrabold">{v.name} {v.demo && <DemoBadge />}</h1>
+              <Stars value={v.rating} reviews={v.reviews} lang={lang} className="mt-2 text-sm" />
+            </div>
+          </div>
+          <p className="mt-6 max-w-3xl text-lg text-black/65">{v.description}</p>
+          <div className="mt-6 grid gap-3 text-sm sm:grid-cols-2 lg:grid-cols-4">
+            <span className="flex gap-2 rounded-2xl bg-white p-3 shadow-card"><MapPin className="size-4 shrink-0 text-brand-600" />{v.address}</span>
+            <a href={`tel:${v.phone.replace(/\s/g, "")}`} className="flex gap-2 rounded-2xl bg-white p-3 shadow-card"><Phone className="size-4 shrink-0 text-brand-600" />{v.phone}</a>
+            <span className="flex gap-2 rounded-2xl bg-white p-3 shadow-card"><Clock className="size-4 shrink-0 text-brand-600" />{v.hours}</span>
+            <span className="flex gap-2 rounded-2xl bg-white p-3 shadow-card"><Languages className="size-4 shrink-0 text-brand-600" />{v.languages.join(", ")}</span>
+          </div>
+          {v.web && (
+            <a href={v.web} target="_blank" rel="noopener nofollow" className="btn-ghost btn-sm mt-4"><Globe className="size-3.5" /> {t.web}</a>
+          )}
+          {VENDOR_POS[v.slug] && (
+            <OfferMap className="mt-6 h-64" center={VENDOR_POS[v.slug]} zoom={14} label={v.name} pins={[{ pos: VENDOR_POS[v.slug], title: v.name, lines: [v.address, v.hours] }]} />
+          )}
+        </div>
+      </section>
+      <section className="container-x py-10">
+        <h2 className="mb-6 text-2xl font-extrabold">{t.offersOf(v.name)}</h2>
+        {list.length ? <OfferGrid offers={list} lang={lang} /> : <Empty title={t.none} />}
+      </section>
+    </>
+  );
+}

@@ -1,5 +1,7 @@
 "use client";
 
+import { useLang } from "./lang";
+
 import Image from "next/image";
 import { useState } from "react";
 import { clsx } from "clsx";
@@ -30,6 +32,7 @@ export function Gallery({ images, alt }: { images: string[]; alt: string }) {
 }
 
 export function ShareButton({ title }: { title: string }) {
+  const { lang, t } = useLang();
   return (
     <button
       className="text-sm font-semibold text-brand-600 hover:underline"
@@ -39,11 +42,11 @@ export function ShareButton({ title }: { title: string }) {
         else {
           await navigator.clipboard.writeText(url);
           const { toast } = await import("./toast");
-          toast("Enlace copiado");
+          toast(t.linkCopied);
         }
       }}
     >
-      Compartir esta oferta
+      {lang === "en" ? "Share this deal" : "Compartir esta oferta"}
     </button>
   );
 }

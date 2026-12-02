@@ -1,0 +1,64 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Breadcrumbs, DemoBadge, Stars } from "@/components/ui";
+import { OG_LOCALE, type Lang } from "@/lib/i18n/config";
+import { alternates, lp } from "@/lib/i18n/paths";
+import { allVendors, getCategory, getZone, live } from "@/lib/queries";
+
+const T = {
+  es: {
+    title: "Negocios colaboradores en Tenerife",
+    description: "Restaurantes, spas, bares y empresas de actividades de Tenerife que ofrecen bonos con descuento en Vengapass.",
+    home: "Inicio",
+    crumb: "Negocios",
+    h1: "Negocios colaboradores",
+    intro: "Empresas locales de Tenerife que publican sus ofertas en Vengapass.",
+    offers: (n: number) => `${n} ofertas`,
+  },
+  en: {
+    title: "Partner businesses in Tenerife",
+    description: "Restaurants, spas, bars and activity companies in Tenerife that offer discount vouchers on Vengapass.",
+    home: "Home",
+    crumb: "Businesses",
+    h1: "Partner businesses",
+    intro: "Local businesses in Tenerife that list their deals on Vengapass.",
+    offers: (n: number) => (n === 1 ? "1 deal" : `${n} deals`),
+  },
+};
+
+export async function generateMetadata({ params }: PageProps<"/[lang]/negocios">): Promise<Metadata> {
+  const lang = (await params).lang as Lang;
+  const t = T[lang];
+  return { title: t.title, description: t.description, alternates: alternates(lang, "/negocios"), openGraph: { locale: OG_LOCALE[lang] } };
+}
+
+export default async function VendorsIndex({ params }: PageProps<"/[lang]/negocios">) {
+  const lang = (await params).lang as Lang;
+  const t = T[lang];
+  const active = allVendors(lang).filter((v) => v.status === "activo");
+  const offers = live(lang);
+  return (
+    <div className="container-x py-10">
+      <Breadcrumbs lang={lang} items={[{ href: lp(lang, "/"), label: t.home }, { label: t.crumb }]} />
+      <h1 className="mt-4 text-4xl font-extrabold">{t.h1}</h1>
+      <p className="mt-3 max-w-2xl text-black/60">{t.intro}</p>
+      <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {active.map((v) => {
+          const n = offers.filter((o) => o.vendor === v.slug).length;
+          return (
+            <Link key={v.slug} href={lp(lang, `/vendors/${v.slug}`)} className="card flex items-center gap-4 p-5 transition hover:shadow-lift">
+              <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-brand-600 to-magenta-500 font-display text-lg font-extrabold text-white">
+                {v.name.split(" ").map((w) => w[0]).slice(0, 2).join("")}
+              </span>
+              <span className="min-w-0">
+                <span className="flex items-center gap-2 font-display font-bold">{v.name} {v.demo && <DemoBadge />}</span>
+                <span className="block text-xs text-black/50">{getCategory(v.category, lang)?.name} · {getZone(v.zone, lang)?.name}</span>
+                <span className="mt-1 flex items-center gap-3 text-xs"><Stars value={v.rating} reviews={v.reviews} lang={lang} /> <span className="text-black/50">{t.offers(n)}</span></span>
+              </span>
+            </Link>
+          );
+        })}
+      </div>
+    </div>
+  );
+}

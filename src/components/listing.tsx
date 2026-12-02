@@ -5,6 +5,9 @@ import type { Offer } from "@/lib/types";
 import { OfferGrid } from "./offer-card";
 import { Breadcrumbs, Empty, Faq, JsonLd, faqJsonLd } from "./ui";
 import { SITE } from "@/lib/queries";
+import type { Lang } from "@/lib/i18n/config";
+import { COMMON } from "@/lib/i18n/common";
+import { lp } from "@/lib/i18n/paths";
 
 export function ListingHero({
   crumbs,
@@ -13,7 +16,9 @@ export function ListingHero({
   image,
   count,
   children,
+  lang = "es",
 }: {
+  lang?: Lang;
   crumbs: { href?: string; label: string }[];
   title: string;
   intro: string;
@@ -25,10 +30,10 @@ export function ListingHero({
     <section className="bg-grain">
       <div className="container-x grid items-center gap-8 py-10 lg:grid-cols-[1.4fr_1fr] lg:py-14">
         <div>
-          <Breadcrumbs items={crumbs} />
+          <Breadcrumbs items={crumbs} lang={lang} />
           <h1 className="mt-4 text-4xl font-extrabold leading-tight sm:text-5xl">{title}</h1>
           <p className="mt-4 max-w-2xl text-lg text-black/65">{intro}</p>
-          <p className="mt-4 text-sm font-semibold text-brand-700">{count === 1 ? "1 oferta disponible" : `${count} ofertas disponibles`}</p>
+          <p className="mt-4 text-sm font-semibold text-brand-700">{COMMON[lang].offersAvailable(count)}</p>
           {children}
         </div>
         {image && (
@@ -62,23 +67,26 @@ export function ListingBody({
   blocks,
   faq,
   related,
-  emptyText = "Todavía no hay ofertas aquí. Muy pronto añadiremos nuevas.",
+  emptyText,
+  lang = "es",
 }: {
+  lang?: Lang;
   offers: Offer[];
   blocks?: { title: string; body: string }[];
   faq?: { q: string; a: string }[];
   related?: { title: string; links: { href: string; label: string }[] }[];
   emptyText?: string;
 }) {
+  const t = COMMON[lang];
   return (
     <>
       <section className="container-x py-10">
         {offers.length ? (
-          <OfferGrid offers={offers} priorityFirst />
+          <OfferGrid offers={offers} priorityFirst lang={lang} />
         ) : (
-          <Empty title="Sin ofertas por ahora">
-            {emptyText}{" "}
-            <Link href="/tienda" className="font-semibold text-brand-600">Ver todas las ofertas →</Link>
+          <Empty title={t.noOffers}>
+            {emptyText ?? t.noOffersText}{" "}
+            <Link href={lp(lang, "/tienda")} className="font-semibold text-brand-600">{t.seeAllOffers}</Link>
           </Empty>
         )}
       </section>
@@ -87,7 +95,7 @@ export function ListingBody({
           data={{
             "@context": "https://schema.org",
             "@type": "ItemList",
-            itemListElement: offers.slice(0, 20).map((o, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE.url}/producto/${o.slug}`, name: o.title })),
+            itemListElement: offers.slice(0, 20).map((o, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE.url}${lp(lang, `/producto/${o.slug}`)}`, name: o.title })),
           }}
         />
       )}
@@ -103,7 +111,7 @@ export function ListingBody({
       )}
       {!!faq?.length && (
         <section className="container-x max-w-3xl py-10">
-          <h2 className="mb-6 text-2xl font-extrabold">Preguntas frecuentes</h2>
+          <h2 className="mb-6 text-2xl font-extrabold">{t.faq}</h2>
           <Faq items={faq} />
           <JsonLd data={faqJsonLd(faq)} />
         </section>

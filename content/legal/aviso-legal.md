@@ -1,235 +1,110 @@
-# Aviso Legal y Política de Privacidad
+# Aviso Legal
 
-En cumplimiento de lo dispuesto en el artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y del Comercio Electrónico (LSSI-CE), así como del Reglamento (UE) 2016/679 (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD), se pone a disposición de los usuarios la siguiente información general del sitio web:
+En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se facilita a los usuarios la siguiente información general sobre el titular de este sitio web.
 
-Nombre comercial: VENGAPASS
+## 1. Datos del titular
 
-Domicilio fiscal: Santa Cruz de Tenerife (C.P. 38612), Islas Canarias, España
+- Nombre comercial: VENGAPASS
+- Titular (razón social o nombre y apellidos): **[Pendiente: titular]**
+- CIF/NIF: **[Pendiente: CIF]**
+- Domicilio fiscal: Santa Cruz de Tenerife (C.P. 38612), Islas Canarias, España
+- Dirección postal completa: **[Pendiente: calle y número]**
+- Datos registrales: **[Pendiente: datos de inscripción en el Registro Mercantil, si se trata de una sociedad]**
+- Correo electrónico de contacto: info@vengapass.com
+- Sitio web: www.vengapass.com
 
-Correo electrónico de contacto: info@vengapass.com
+VENGAPASS es una marca nacional registrada y concedida por la Oficina Española de Patentes y Marcas.
 
-Sitio web: www.vengapass.com
+## 2. Objeto
 
-## 1. OBJETO
+Este Aviso Legal regula el acceso, la navegación y el uso del sitio web www.vengapass.com (en adelante, "la Plataforma" o "el Sitio Web"), así como las responsabilidades derivadas del uso de sus contenidos y servicios.
 
-El presente Aviso Legal regula las condiciones de acceso, navegación y uso del sitio web www.vengapass.com (en adelante, la Plataforma o el Sitio Web), así como las responsabilidades derivadas de la utilización de sus contenidos, servicios y funciones.
+VENGAPASS presta un servicio de intermediación digital: facilita a los usuarios el acceso a información, promociones, bonos, cupones y experiencias ofrecidos por empresas colaboradoras, actuando exclusivamente como intermediaria entre el usuario y dichas empresas, que son quienes prestan el servicio final.
 
-VENGAPASS, como prestadora de servicios de intermediación digital, facilita a los usuarios el acceso a información, promociones, bonos, cupones y experiencias ofrecidos por terceras empresas colaboradoras, actuando exclusivamente como intermediaria entre el usuario y dichas empresas proveedoras del servicio final.
+Toda persona que accede a este sitio web adquiere la condición de usuario y se compromete a cumplir este Aviso Legal, las Condiciones Generales de Contratación, la Política de Privacidad, la Política de Cookies y cualquier otra disposición legal aplicable.
 
-Toda persona que acceda a este sitio web adquiere la condición de usuario, comprometiéndose a la observancia y cumplimiento de lo dispuesto en el presente Aviso Legal, las Condiciones Generales de Contratación, la Política de Privacidad, la Política de Cookies, y cualquier otra disposición legal que fuera aplicable.
+VENGAPASS puede modificar en cualquier momento el contenido de este Aviso Legal y cualquier otra información del sitio. Las modificaciones surten efecto desde su publicación en la web.
 
-El Prestador se reserva el derecho a modificar en cualquier momento el contenido de este Aviso Legal, así como cualquier otra información del sitio, sin obligación de preaviso. La mera publicación en la web será suficiente para que las modificaciones surtan efecto.
+## 3. Condiciones de acceso y uso
 
-## 2. CONDICIONES DE ACCESO Y USO DE LA WEB
+## 3.1 Acceso gratuito
 
-2.1. Carácter gratuito y ámbito del servicio
+El acceso al sitio web es gratuito. Algunos servicios ofrecidos a través de la Plataforma requieren el pago de un precio, según se indica en cada caso.
 
-El acceso al sitio web tiene carácter gratuito. No obstante, algunos servicios ofrecidos a través de la plataforma pueden requerir el pago de un precio, según lo indicado en cada caso.
+VENGAPASS actúa como intermediaria tecnológica entre el usuario y las empresas colaboradoras y no es responsable de la ejecución, la calidad ni la prestación final del servicio contratado con ellas.
 
-VENGAPASS actúa como intermediaria tecnológica entre el usuario y las empresas colaboradoras, no siendo responsable de la ejecución, calidad o prestación final del servicio contratado con dichas empresas.
+## 3.2 Cuenta de usuario
 
-2.2. Registro de usuario
+Para ver las ofertas no es necesario registrarse. Para comprar cupones y consultarlos en el área personal, el usuario accede a su cuenta mediante un enlace de un solo uso que recibe en su correo electrónico.
 
-La visualización del contenido de las ofertas no exige registro previo. Sin embargo, para adquirir o canjear cupones, realizar reservas o recibir comunicaciones comerciales, es necesario registrarse mediante la creación de una cuenta de usuario.
+El usuario se compromete a facilitar información veraz y actualizada y a mantener el control de su cuenta de correo electrónico, ya que da acceso a su cuenta en VENGAPASS.
 
-El usuario se compromete a facilitar información veraz y actualizada y a custodiar diligentemente sus credenciales de acceso, siendo responsable de cualquier uso indebido de las mismas.
+## 3.3 Veracidad de la información
 
-2.3. Veracidad de la información
+La información que el usuario proporcione debe ser veraz, completa y exacta. El usuario responde de los daños y perjuicios que pueda causar a VENGAPASS o a terceros por facilitar datos falsos o inexactos.
 
-Toda la información que el usuario proporcione debe ser veraz, completa y exacta. El usuario será responsable de los daños y perjuicios que pueda ocasionar a VENGAPASS o a terceros por la facilitación de datos falsos o inexactos.
+## 3.4 Menores de edad
 
-2.4. Menores de edad
+Los menores de 18 años no pueden registrarse ni comprar en el sitio web sin el consentimiento expreso de sus padres o tutores legales, que serán responsables de las actuaciones de los menores a su cargo.
 
-Los menores de 18 años no están autorizados a registrarse ni a realizar compras en el sitio web sin el consentimiento expreso de sus padres o tutores legales, quienes serán responsables de las actuaciones realizadas por los menores a su cargo.
+## 3.5 Uso correcto
 
-2.5. Obligación de uso correcto
+El usuario se compromete a utilizar el sitio web, sus contenidos y servicios de conformidad con la ley, la moral, las buenas costumbres y el orden público. Queda prohibido expresamente:
 
-El usuario se compromete a utilizar el sitio web, sus contenidos y servicios de conformidad con la ley, la moral, las buenas costumbres y el orden público.
+- Utilizar los contenidos con fines ilícitos o contrarios a este Aviso Legal.
+- Introducir o difundir virus, malware o software dañino.
+- Acceder, interferir, alterar o modificar datos de terceros sin autorización.
+- Suplantar la identidad de otros usuarios, de colaboradores o de VENGAPASS.
+- Utilizar la web con fines comerciales sin autorización expresa de VENGAPASS.
 
-Se prohíbe expresamente:
+El incumplimiento puede dar lugar al bloqueo inmediato del acceso al sitio y, en su caso, a acciones legales.
 
-● Utilizar los contenidos con fines ilícitos o contrarios al presente Aviso Legal.
+## 4. Exclusión de garantías y responsabilidad
 
-● Introducir o difundir virus, malware o software dañino.
+VENGAPASS no garantiza la disponibilidad permanente del sitio ni la ausencia de errores técnicos, aunque hará todo lo razonable para asegurar su correcto funcionamiento.
 
-● Acceder, interferir, alterar o modificar datos de terceros sin autorización.
+VENGAPASS no se responsabiliza de los daños o perjuicios que puedan derivarse de:
 
-● Suplantar la identidad de otros usuarios o de VENGAPASS.
-
-● Utilizar la web con fines comerciales sin autorización expresa del Prestador.
-
-El incumplimiento podrá dar lugar al bloqueo inmediato del acceso al sitio y, en su caso, a acciones legales.
-
-## 3. EXCLUSIÓN DE GARANTÍAS Y RESPONSABILIDAD
-
-VENGAPASS no garantiza la disponibilidad permanente del sitio ni la ausencia de errores técnicos, si bien realizará sus mejores esfuerzos para asegurar su correcto funcionamiento.
-
-El Prestador no se responsabiliza de los daños o perjuicios que pudieran derivarse de:
-
-● La falta de disponibilidad, mantenimiento o correcto funcionamiento del sitio.
-
-● La presencia de virus, programas maliciosos o ataques informáticos.
-
-● El uso ilícito, negligente o fraudulento del sitio por parte del usuario o de terceros.
-
-● El incumplimiento por parte de las empresas colaboradoras de las condiciones de prestación de sus servicios.
-
-● Los errores u omisiones en la información contenida en las ofertas o promociones, cuando ésta haya sido facilitada por terceros.
+- La falta de disponibilidad, el mantenimiento o el funcionamiento incorrecto del sitio.
+- La presencia de virus, programas maliciosos o ataques informáticos.
+- El uso ilícito, negligente o fraudulento del sitio por parte del usuario o de terceros.
+- El incumplimiento, por parte de las empresas colaboradoras, de las condiciones de prestación de sus servicios.
+- Los errores u omisiones en la información de las ofertas o promociones, cuando esta haya sido facilitada por terceros.
 
 El acceso y uso del sitio web se realiza bajo la exclusiva responsabilidad del usuario.
 
-VENGAPASS no será responsable de los contenidos, informaciones o servicios ofrecidos por terceros a través de enlaces o hipervínculos externos incluidos en la web.
+## 5. Enlaces a terceros
 
-## 4. COOKIES
+El sitio web puede contener enlaces a páginas de terceros. VENGAPASS no controla el contenido de esos sitios ni asume responsabilidad por los daños que puedan derivarse de su acceso o uso.
 
-El sitio web utiliza cookies para el correcto funcionamiento técnico, la mejora de la experiencia del usuario y la realización de análisis estadísticos anónimos.
+La inclusión de enlaces es meramente informativa y no implica relación, colaboración o dependencia con los titulares de las páginas enlazadas. VENGAPASS retirará de inmediato cualquier enlace que contravenga la ley o vulnere derechos de terceros, tras recibir notificación al respecto.
 
-En ningún caso se utilizan cookies con fines publicitarios sin consentimiento previo.
+## 6. Redes sociales
 
-El usuario puede obtener más información o configurar sus preferencias en la Política de Cookies, accesible en el pie de página del sitio.
+VENGAPASS puede tener perfiles oficiales en redes sociales (Instagram, Facebook, TikTok, etc.) para difundir información sobre sus servicios, promociones y novedades.
 
-## 5. ENLACES A TERCEROS (LINKS)
+Los datos que los usuarios publiquen en esas plataformas se rigen por nuestra Política de Privacidad y por las condiciones de uso de cada red social. VENGAPASS no se responsabiliza de los contenidos ni de las opiniones de terceros publicados en sus perfiles.
 
-El sitio web puede contener enlaces o hipervínculos a páginas de terceros.
+## 7. Propiedad intelectual e industrial
 
-VENGAPASS no controla el contenido de dichos sitios externos ni asume responsabilidad alguna por los daños o perjuicios que puedan derivarse de su acceso o uso.
+Todos los elementos del sitio web (diseño, logotipos, textos, imágenes, bases de datos, software y demás contenidos) son propiedad de VENGAPASS o de sus legítimos titulares y están protegidos por la normativa española y europea sobre propiedad intelectual e industrial. Las imágenes y descripciones de las ofertas pueden haber sido facilitadas por las empresas colaboradoras.
 
-La inclusión de enlaces tiene finalidad meramente informativa y no implica relación, colaboración o dependencia con los titulares de las páginas enlazadas.
+Queda prohibida la reproducción, distribución, comunicación pública, transformación o cualquier otra forma de explotación de estos contenidos sin autorización previa y por escrito del titular. El uso no autorizado puede dar lugar a acciones civiles o penales conforme a los artículos 270 y siguientes del Código Penal.
 
-El Prestador retirará de forma inmediata cualquier enlace que contravenga la ley o pueda vulnerar derechos de terceros, tras recibir notificación al respecto.
+## 8. Protección de datos y cookies
 
-## 6. PROTECCIÓN DE DATOS PERSONALES
+El tratamiento de los datos personales se explica en la Política de privacidad, disponible en /politica-de-privacidad.
 
-VENGAPASS cumple plenamente con el Reglamento (UE) 2016/679 (RGPD), la Ley Orgánica 3/2018 (LOPDGDD) y el Real Decreto 1720/2007, garantizando la confidencialidad, integridad y disponibilidad de los datos personales de los usuarios.
+El uso de cookies se explica en la Política de Cookies, accesible desde el pie de página del sitio.
 
-Para más información sobre la recogida, uso y protección de datos personales, el usuario puede consultar la Política de Privacidad disponible en el sitio web, donde se detallan los derechos, procedimientos y finalidades del tratamiento.
+## 9. Ley aplicable y jurisdicción
 
-## 7. REDES SOCIALES
+Este Aviso Legal se rige íntegramente por la legislación española.
 
-VENGAPASS puede tener presencia oficial en redes sociales (Instagram, Facebook, TikTok, etc.) con la finalidad de difundir información sobre sus servicios, promociones y novedades.
+Para cualquier controversia relacionada con su interpretación o aplicación, las partes se someten a los Juzgados y Tribunales de Santa Cruz de Tenerife (España), salvo que la normativa de consumidores y usuarios establezca otro fuero, en cuyo caso se aplicará este.
 
-El tratamiento de los datos que los usuarios incluyan en dichas plataformas se regirá por la Política de Privacidad del sitio web y por las condiciones de uso de cada red social.
+## 10. Contacto
 
-VENGAPASS no se responsabiliza de los contenidos ni de las opiniones de terceros publicadas en sus perfiles sociales.
+Para cualquier consulta, sugerencia o reclamación, el usuario puede escribir a info@vengapass.com. La atención al usuario es gratuita.
 
-## 8. PROPIEDAD INTELECTUAL E INDUSTRIAL
-
-Todos los elementos del sitio web (diseño, logotipos, textos, imágenes, bases de datos, software y demás contenidos) son propiedad de VENGAPASS o de sus legítimos titulares y se encuentran protegidos por la normativa española y europea sobre propiedad intelectual e industrial.
-
-Queda prohibida la reproducción, distribución, comunicación pública, transformación o cualquier otra forma de explotación de dichos contenidos sin autorización previa y por escrito del titular.
-
-El uso no autorizado podrá dar lugar a las correspondientes acciones civiles o penales conforme a los artículos 270 y siguientes del Código Penal.
-
-## 9. LEY APLICABLE Y JURISDICCIÓN
-
-El presente Aviso Legal se rige íntegramente por la legislación española.
-
-Para la resolución de cualquier conflicto o controversia relacionada con la interpretación o aplicación de este Aviso Legal, las partes se someten expresamente a los Juzgados y Tribunales de Santa Cruz de Tenerife (España), con renuncia expresa a cualquier otro fuero que pudiera corresponderles.
-
-## 10. CONTACTO Y SERVICIO DE ATENCIÓN AL USUARIO
-
-Para cualquier consulta, sugerencia o reclamación, el usuario puede dirigirse a:
-
-📧 info@vengapass.com
-
-La atención al usuario se realiza de forma gratuita, salvo que se utilicen medios de comunicación que impliquen un coste adicional para el usuario.
-
-________________________________________
-
-## II. POLÍTICA DE PRIVACIDAD
-
-En cumplimiento del Capítulo II de la Ley 34/2002 de Servicios de la Sociedad de la Información y Comercio Electrónico (LSSICE), del Reglamento (UE) 2016/679 (RGPD), y de la Ley Orgánica 3/2018 de Protección de Datos Personales y Garantía de los Derechos Digitales , se informa que la presente página web es propiedad de VENGAPASS (en adelante, “la Plataforma” o “el Prestador”), marca nacional registrada y concedida por la Oficina Española de Patentes y Marcas , conforme a la normativa vigente en materia de propiedad industrial.
-
-## 1. FINALIDAD DEL TRATAMIENTO DE DATOS
-
-Los datos personales que el usuario facilite voluntariamente a través de los formularios de www.vengapass.com serán incorporados a un fichero automatizado y/o manual gestionado por la Plataforma con las siguientes finalidades:
-
-● Gestionar el registro de usuarios y colaboradores.
-
-● Facilitar la comunicación entre la Plataforma, los usuarios y los establecimientos colaboradores.
-
-● Tramitar la compra y emisión de cupones digitales (“VENGAPASS”).
-
-● Enviar notificaciones electrónicas relacionadas con el servicio (confirmaciones, avisos, recordatorios).
-
-● Remitir comunicaciones comerciales y promociones de VENGAPASS, siempre con consentimiento previo.
-
-● Atender solicitudes de información o reclamaciones.
-
-● Cumplir con las obligaciones legales, fiscales y contables aplicables.
-
-## 2. LEGITIMACIÓN DEL TRATAMIENTO
-
-La base jurídica para el tratamiento de sus datos es:
-
-● El consentimiento otorgado expresamente por el Usuario mediante la marcación de las casillas de aceptación en los formularios.
-
-● La ejecución de un contrato (compra de cupones o colaboración comercial).
-
-● El cumplimiento de obligaciones legales aplicables al Prestador (fiscales, mercantiles o de protección de datos).
-
-El Usuario podrá retirar su consentimiento en cualquier momento, sin que ello afecte a la licitud del tratamiento basado en el consentimiento previo a su retirada.
-
-## 3. OBLIGATORIEDAD DE FACILITAR DATOS
-
-El envío de datos personales es obligatorio para poder registrarse, realizar compras o contactar con la Plataforma. La falta de alguno de los datos solicitados o la no aceptación de la presente Política de Privacidad impedirá la tramitación de las solicitudes o la prestación de los servicios contratados.
-
-## 4. DERECHOS DE LOS USUARIOS
-
-El Usuario podrá ejercer en cualquier momento sus derechos de Acceso, Rectificación, Supresión, Limitación, Portabilidad y Oposición (ARCO-POL) en los términos previstos en el RGPD, dirigiéndose por escrito a:
-
-VENGAPASS – Atención Protección de Datos
-
-📧 info@vengapass.com
-
-Deberá adjuntarse copia de un documento oficial de identidad (DNI, NIE o pasaporte) para verificar la titularidad.
-
-## 5. CONFIDENCIALIDAD Y CESIÓN DE DATOS A TERCEROS
-
-La Plataforma se compromete a mantener la máxima confidencialidad sobre los datos personales de los usuarios y a no cederlos a terceros, salvo en los siguientes casos:
-
-● A los establecimientos colaboradores, cuando sea necesario para la prestación del servicio contratado (por ejemplo, para validar un cupón o reserva).
-
-● A plataformas de pago (Stripe u otras) para gestionar el cobro de pedidos.
-
-● A proveedores tecnológicos o administrativos que actúan como encargados del tratamiento bajo contrato legalmente válido.
-
-En todos los casos, VENGAPASS garantiza que dichos terceros cumplen con la normativa europea y española en materia de protección de datos.
-
-## 6. SEGURIDAD DE LOS DATOS
-
-La Plataforma ha adoptado todas las medidas técnicas y organizativas necesarias conforme al Real Decreto 1720/2007 y al RGPD, para garantizar la seguridad e integridad de la información y evitar su alteración, pérdida, tratamiento o acceso no autorizado.
-
-Las transacciones se realizan a través de un entorno seguro, con protocolos de encriptación SSL y cumplimiento PCI-DSS en los pagos.
-
-## 7. EXACTITUD Y VERACIDAD DE LOS DATOS
-
-El Usuario garantiza que los datos personales facilitados son veraces, completos y actualizados, y se compromete a comunicar cualquier modificación.
-
-VENGAPASS se exime de cualquier responsabilidad por errores o perjuicios derivados de datos falsos o inexactos aportados por el Usuario.
-
-## 8. COMUNICACIONES COMERCIALES Y NEWSLETTER
-
-De conformidad con la Ley 34/2002 (LSSI-CE), VENGAPASS no realiza prácticas de spam.
-
-El envío de correos comerciales o newsletters se realizará únicamente con el consentimiento previo del Usuario, quien podrá darse de baja en cualquier momento a través del enlace habilitado en cada comunicación o escribiendo a info@vengapass.com.
-
-## 9. PROPIEDAD INTELECTUAL E INDUSTRIAL
-
-Todos los contenidos del sitio web, diseño gráfico, logotipos, textos e imágenes son propiedad exclusiva de VENGAPASS o de sus legítimos titulares, estando protegidos por la legislación vigente en materia de propiedad intelectual e industrial.
-
-Queda prohibida su reproducción total o parcial sin autorización expresa.
-
-## 10. CAMBIOS EN LA POLÍTICA DE PRIVACIDAD
-
-VENGAPASS se reserva el derecho de modificar la presente Política de Privacidad en cualquier momento para adaptarla a cambios legislativos o jurisprudenciales.
-
-En caso de modificación sustancial, se notificará a los usuarios registrados con antelación razonable.
-
-## 11. LEGISLACIÓN Y JURISDICCIÓN
-
-Las relaciones entre VENGAPASS y los usuarios se regirán por la legislación española.
-
-Cualquier controversia relacionada con la interpretación o aplicación de la presente política se someterá expresamente a los Juzgados y Tribunales de Santa Cruz de Tenerife (España).
-
-Última actualización: Octubre 2025
+Última actualización: 2 de diciembre de 2026

@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { ChevronRight, Star } from "lucide-react";
 import { clsx } from "clsx";
+import type { Lang } from "@/lib/i18n/config";
+import { COMMON } from "@/lib/i18n/common";
 
 export function Logo({ className, white }: { className?: string; white?: boolean }) {
   return (
@@ -16,8 +18,8 @@ export function Logo({ className, white }: { className?: string; white?: boolean
   );
 }
 
-export function Stars({ value, reviews, className }: { value: number; reviews?: number; className?: string }) {
-  if (!value) return <span className={clsx("text-xs text-black/40", className)}>Nuevo</span>;
+export function Stars({ value, reviews, className, lang = "es" }: { value: number; reviews?: number; className?: string; lang?: Lang }) {
+  if (!value || !reviews) return <span className={clsx("text-xs text-black/40", className)}>{COMMON[lang].isNew}</span>;
   return (
     <span className={clsx("inline-flex items-center gap-1 text-xs font-semibold", className)}>
       <Star className="size-3.5 fill-amber-400 text-amber-400" />
@@ -27,9 +29,9 @@ export function Stars({ value, reviews, className }: { value: number; reviews?: 
   );
 }
 
-export function Breadcrumbs({ items }: { items: { href?: string; label: string }[] }) {
+export function Breadcrumbs({ items, lang = "es" }: { items: { href?: string; label: string }[]; lang?: Lang }) {
   return (
-    <nav aria-label="Ruta" className="flex flex-wrap items-center gap-1 text-xs text-black/50">
+    <nav aria-label={COMMON[lang].breadcrumb} className="flex flex-wrap items-center gap-1 text-xs text-black/50">
       {items.map((it, i) => (
         <span key={i} className="inline-flex items-center gap-1">
           {i > 0 && <ChevronRight className="size-3" />}

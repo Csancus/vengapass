@@ -2,7 +2,11 @@
 
 ## Mi van kész (1. fázis: kattintható, élesre tervezett frontend demóadatokkal)
 
-**Publikus oldal (spanyol):** főoldal, bolt szűrőkkel, kategória-, zóna-, zóna×kategória oldalak, termékoldal, üzleti oldal, partnerlista, „cómo funciona”, SEO- és ajándék-landingek, B2B-oldalak, blog, jogi oldalak, 404. A régi WordPress-URL-ek megmaradnak vagy 301-gyel átirányítódnak.
+**Nyelvek:** spanyol (régi URL-ek, előtag nélkül) és angol (`/en/…`, angol útvonalnevekkel és landing-slugokkal), hreflang, kétnyelvű sitemap. Belsőleg minden oldal a `src/app/[lang]/<spanyol-szegmens>` alatt van; a `next.config.ts` rewrite-jai fordítanak. Új link: mindig `lp(lang, "/spanyol/utvonal")`.
+
+**Új funkciók (2026-12-02):** e-mailes belépőlink (Supabase-re kész, demóban a demófiókok e-mailjével), kapcsolat-oldal, WhatsApp-gomb (`NEXT_PUBLIC_WHATSAPP`), kedvencek (localStorage, Supabase-tábla kész), térkép (Leaflet + OpenStreetMap), OG-képek, cookie-sáv Consent Mode v2-vel (csak ha `NEXT_PUBLIC_GA_ID` / `NEXT_PUBLIC_ADS_ID` / `NEXT_PUBLIC_META_PIXEL_ID` be van állítva), új jogi oldalak ES+EN (adatkezelési tájékoztató külön oldalon). A jogi szövegekben `[Pendiente: …]` jelöli a hiányzó cégadatokat.
+
+**Publikus oldal:** főoldal, bolt szűrőkkel, kategória-, zóna-, zóna×kategória oldalak, termékoldal, üzleti oldal, partnerlista, „cómo funciona”, SEO- és ajándék-landingek, B2B-oldalak, blog, jogi oldalak, 404. A régi WordPress-URL-ek megmaradnak vagy 301-gyel átirányítódnak.
 
 **Vásárlás:** kosár (localStorage), pénztár (ajándék opció, ÁSZF-pipa, marketing-hozzájárulás), szimulált Stripe-fizetés, visszaigazolás QR-kódos bónnal. A bónok megjelennek a „Mis bonos” alatt.
 
@@ -18,7 +22,7 @@
 
 **Demó belépés:** `/acceder` oldalon egy kattintással szerepkörönként, vagy e-maillel + `demo` jelszóval.
 
-**Tesztek:** 18 Playwright e2e lépés (vásárlás, belépés, jogosultságok, beváltás, noindex, JSON-LD, canonical, sitemap, 404, 301).
+**Tesztek:** 42 Playwright e2e lépés (ES+EN) (vásárlás, belépés, jogosultságok, beváltás, noindex, JSON-LD, canonical, sitemap, 404, 301).
 
 ## Mi demó még (őszintén)
 
@@ -50,4 +54,5 @@
 - Kifizetés: havonta vagy hetente? Stripe Connect vagy kézi SEPA?
 - Van-e már cégadat (CIF, cím) az impresszumhoz? A mostani aviso legal csak „Santa Cruz de Tenerife (38612)”-t ír.
 - Kell-e foglalási naptár, vagy marad a „foglalj a partnernél a rendelésszámmal” modell?
-- Melyik nyelv a második: angol vagy német?
+- WhatsApp-szám a gombhoz.
+- Cégadatok a jogi oldalakhoz (név, CIF, utca/házszám, cégjegyzék).
