@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { clip, pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { clsx } from "clsx";
 import { OfferMap } from "@/components/map";
 import { Breadcrumbs } from "@/components/ui";
 import { TENERIFE_CENTER } from "@/lib/data/geo";
-import { OG_LOCALE, type Lang } from "@/lib/i18n/config";
-import { alternates, lp } from "@/lib/i18n/paths";
+import type { Lang } from "@/lib/i18n/config";
+import { lp } from "@/lib/i18n/paths";
 import { offerPins } from "@/lib/map-pins";
 import { allCategories, filterOffers } from "@/lib/queries";
 
@@ -34,7 +35,7 @@ const T = {
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/mapa">): Promise<Metadata> {
   const lang = (await params).lang as Lang;
-  return { title: T[lang].title, description: T[lang].desc, alternates: alternates(lang, "/mapa"), openGraph: { locale: OG_LOCALE[lang] } };
+  return pageMeta({ lang, esPath: "/mapa", title: T[lang].title, description: clip(T[lang].desc) });
 }
 
 export default async function MapPage({ params, searchParams }: PageProps<"/[lang]/mapa">) {

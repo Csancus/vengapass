@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
+import { clip, pageMeta } from "@/lib/seo";
 import { Check } from "lucide-react";
 import { VendorSignupForm } from "./form";
 import type { Lang } from "@/lib/i18n/config";
-import { alternates } from "@/lib/i18n/paths";
 import { allCategories } from "@/lib/queries";
 
 const T = {
@@ -36,7 +36,7 @@ const T = {
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/registro-de-vendedor">): Promise<Metadata> {
   const lang = (await params).lang as Lang;
-  return { title: T[lang].title, description: T[lang].description, alternates: alternates(lang, "/registro-de-vendedor") };
+  return pageMeta({ lang, esPath: "/registro-de-vendedor", title: T[lang].title, description: clip(T[lang].description) });
 }
 
 export default async function VendorSignup({ params }: PageProps<"/[lang]/registro-de-vendedor">) {

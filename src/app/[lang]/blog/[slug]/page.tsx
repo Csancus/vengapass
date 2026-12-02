@@ -1,13 +1,18 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { BlogContent } from "@/components/blog-content";
+import { Cover } from "@/components/cover";
 import { OfferGrid } from "@/components/offer-card";
 import { Breadcrumbs, JsonLd } from "@/components/ui";
-import { OG_LOCALE, type Lang } from "@/lib/i18n/config";
-import { findPost, postsFor } from "@/lib/i18n/localize";
-import { alternates, lp } from "@/lib/i18n/paths";
+import { blockOfferSlugs } from "@/lib/blog/sanitize";
+import { getLivePost, livePosts, translationsOf } from "@/lib/blog/store";
+import { seedPosts } from "@/lib/blog/seed";
+import { BUSINESS_CATEGORY, postPath, readingMinutes, type BlogPost } from "@/lib/blog/types";
+import type { Lang } from "@/lib/i18n/config";
+import { lp } from "@/lib/i18n/paths";
 import { SITE, fmtDate, getOffer } from "@/lib/queries";
+import { clip, pageMeta } from "@/lib/seo";
 import type { Offer } from "@/lib/types";
 
 const T = {
@@ -15,80 +20,115 @@ const T = {
     home: "Inicio",
     crumb: "Guías",
     read: (n: number) => `${n} min de lectura`,
+    by: "Por",
+    updated: "Actualizado",
     bizTitle: "¿Quieres probarlo en tu negocio?",
     bizText: "Alta gratuita y 0 % de comisión durante el lanzamiento.",
     bizCta: "Registra tu negocio",
     related: "Ofertas relacionadas",
+    more: "Más guías",
   },
   en: {
     home: "Home",
     crumb: "Guides",
     read: (n: number) => `${n} min read`,
+    by: "By",
+    updated: "Updated",
     bizTitle: "Want to try it at your business?",
     bizText: "Free sign-up and 0% commission during the launch.",
     bizCta: "List your business",
     related: "Related deals",
+    more: "More guides",
   },
 };
 
-export const dynamicParams = false;
+// Seed posts are prerendered; posts created in the admin render on first request (ISR).
+export const revalidate = 300;
+export const dynamicParams = true;
 export const generateStaticParams = async ({ params }: { params: Promise<{ lang: string }> | { lang: string } }) => {
   const { lang } = await params;
-  return postsFor(lang as Lang).map((p) => ({ slug: p.slug }));
+  return seedPosts.filter((p) => p.lang === lang && p.status === "publicado").map((p) => ({ slug: p.slug }));
 };
+
+async function hreflang(p: BlogPost): Promise<Metadata["alternates"]> {
+  const versions = await translationsOf(p);
+  const languages: Record<string, string> = Object.fromEntries(versions.map((v) => [v.lang, postPath(v)]));
+  languages["x-default"] = languages.es ?? postPath(p);
+  return { canonical: postPath(p), languages };
+}
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/blog/[slug]">): Promise<Metadata> {
   const { lang: l, slug } = await params;
   const lang = l as Lang;
-  const p = findPost(lang, slug);
+  const p = await getLivePost(lang, slug);
   if (!p) return {};
-  return {
-    title: p.title,
-    description: p.excerpt,
-    alternates: alternates(lang, `/blog/${p.esSlug}`),
-    openGraph: { type: "article", images: [p.image], locale: OG_LOCALE[lang] },
-  };
+  return pageMeta({
+    lang,
+    esPath: postPath(p),
+    alternates: await hreflang(p),
+    title: p.metaTitle || p.title,
+    description: clip(p.metaDescription || p.excerpt),
+    image: p.coverUrl || undefined,
+    type: "article",
+    article: { publishedTime: p.publishedAt, modifiedTime: p.updatedAt, authors: [p.author], tags: p.tags },
+  });
 }
 
 export default async function PostPage({ params }: PageProps<"/[lang]/blog/[slug]">) {
   const { lang: l, slug } = await params;
   const lang = l as Lang;
   const t = T[lang];
-  const p = findPost(lang, slug);
+  const p = await getLivePost(lang, slug);
   if (!p) notFound();
-  const related = (p.related ?? []).map((s) => getOffer(s, lang)).filter((o): o is Offer => !!o && o.status === "publicada");
-  const isBusiness = p.esSlug && postsFor("es").find((x) => x.esSlug === p.esSlug)?.category === "Para negocios";
+  const inBlocks = new Set(blockOfferSlugs(p.html));
+  const related = [...new Set(p.relatedOffers)]
+    .filter((s) => !inBlocks.has(s))
+    .map((s) => getOffer(s, lang))
+    .filter((o): o is Offer => !!o && o.status === "publicada")
+    .slice(0, 4);
+  const more = (await livePosts(lang)).filter((x) => x.id !== p.id).slice(0, 3);
+  const isBusiness = p.category === BUSINESS_CATEGORY[lang];
+  const url = `${SITE.url}${postPath(p)}`;
   return (
     <>
       <JsonLd
         data={{
           "@context": "https://schema.org",
-          "@type": "BlogPosting",
+          "@type": "Article",
           inLanguage: lang,
           headline: p.title,
-          image: p.image,
-          datePublished: p.date,
-          author: { "@type": "Organization", name: "Vengapass" },
+          description: p.metaDescription || p.excerpt,
+          ...(p.coverUrl ? { image: [p.coverUrl] } : {}),
+          datePublished: p.publishedAt,
+          dateModified: p.updatedAt,
+          author: { "@type": "Organization", name: p.author || "Vengapass", url: SITE.url },
           publisher: { "@type": "Organization", name: "Vengapass", logo: { "@type": "ImageObject", url: `${SITE.url}/logo.png` } },
-          mainEntityOfPage: `${SITE.url}${lp(lang, `/blog/${p.esSlug}`)}`,
+          mainEntityOfPage: { "@type": "WebPage", "@id": url },
+          ...(p.tags.length ? { keywords: p.tags.join(", ") } : {}),
+          ...(p.category ? { articleSection: p.category } : {}),
         }}
       />
       <article className="container-x max-w-3xl py-10">
         <Breadcrumbs lang={lang} items={[{ href: lp(lang, "/"), label: t.home }, { href: lp(lang, "/blog"), label: t.crumb }, { label: p.title }]} />
-        <p className="mt-6 text-xs font-bold uppercase tracking-wider text-magenta-500">{p.category}</p>
+        {p.category && <p className="mt-6 text-xs font-bold uppercase tracking-wider text-magenta-500">{p.category}</p>}
         <h1 className="mt-2 text-4xl font-extrabold leading-tight sm:text-5xl">{p.title}</h1>
-        <p className="mt-4 text-sm text-black/45">{fmtDate(p.date, lang)} · {t.read(p.readingMinutes)}</p>
-        <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-[2rem]">
-          <Image src={p.image} alt={p.title} fill priority sizes="768px" className="object-cover" />
+        {p.excerpt && <p className="mt-4 text-lg text-black/65">{p.excerpt}</p>}
+        <p className="mt-4 text-sm text-black/45">
+          {t.by} {p.author} · <time dateTime={p.publishedAt}>{fmtDate(p.publishedAt, lang)}</time> · {t.read(readingMinutes(p.html))}
+        </p>
+        {p.coverUrl && (
+          <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-[2rem]">
+            <Cover src={p.coverUrl} alt={p.coverAlt} priority sizes="(max-width:800px) 100vw, 768px" />
+          </div>
+        )}
+        <div className="mt-8">
+          <BlogContent html={p.html} lang={lang} />
         </div>
-        <div className="prose-vp mt-8">
-          {p.body.map((b, i) => (
-            <div key={i}>
-              {b.h && <h2>{b.h}</h2>}
-              <p>{b.p}</p>
-            </div>
-          ))}
-        </div>
+        {p.tags.length > 0 && (
+          <ul className="mt-10 flex flex-wrap gap-2">
+            {p.tags.map((tag) => <li key={tag} className="chip bg-mist text-black/60">#{tag}</li>)}
+          </ul>
+        )}
         {isBusiness && (
           <div className="mt-10 rounded-3xl bg-ink p-8 text-white">
             <h2 className="text-2xl font-bold">{t.bizTitle}</h2>
@@ -101,6 +141,20 @@ export default async function PostPage({ params }: PageProps<"/[lang]/blog/[slug
         <section className="container-x py-10">
           <h2 className="mb-6 text-2xl font-extrabold">{t.related}</h2>
           <OfferGrid offers={related} lang={lang} />
+        </section>
+      )}
+      {more.length > 0 && (
+        <section className="container-x pb-14">
+          <h2 className="mb-6 text-2xl font-extrabold">{t.more}</h2>
+          <div className="grid gap-6 md:grid-cols-3">
+            {more.map((m) => (
+              <Link key={m.id} href={postPath(m)} className="group rounded-3xl bg-mist p-6">
+                <p className="text-xs font-bold uppercase tracking-wider text-magenta-500">{m.category}</p>
+                <h3 className="mt-1 font-bold group-hover:text-brand-600">{m.title}</h3>
+                <p className="mt-1 line-clamp-2 text-sm text-black/55">{m.excerpt}</p>
+              </Link>
+            ))}
+          </div>
         </section>
       )}
     </>

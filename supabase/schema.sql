@@ -271,3 +271,24 @@ create index on partner_records (kind, created_at desc);
 alter table partner_records enable row level security;
 create policy "staff partner records" on partner_records for all using (my_role() in ('admin', 'editor'));
 -- Public inserts (applications, reviews) and contract signing go through server actions with the service role.
+
+-- Blog engine (Admin › Blog). One row per language version; ES and EN share group_id (hreflang).
+-- The full post (rich-text HTML with embeddable blocks) is in data; HTML is sanitized on render.
+create table blog_posts (
+  id text primary key,
+  group_id text not null,
+  lang text not null check (lang in ('es', 'en')),
+  slug text not null,
+  status text not null check (status in ('borrador', 'publicado')),
+  published_at date not null,
+  deleted_at timestamptz, -- soft delete
+  data jsonb not null,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now()
+);
+create unique index blog_posts_lang_slug on blog_posts (lang, slug) where deleted_at is null;
+create index on blog_posts (lang, status, published_at desc);
+create index on blog_posts (group_id);
+alter table blog_posts enable row level security;
+create policy "public reads live posts" on blog_posts for select using (status = 'publicado' and deleted_at is null and published_at <= current_date);
+create policy "staff manage posts" on blog_posts for all using (my_role() in ('admin', 'editor'));

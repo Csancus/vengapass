@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { clip, pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowRight, BarChart3, Check, Globe2, QrCode, ScanLine, Store, Users, Wallet } from "lucide-react";
 import { Faq, JsonLd, SectionTitle, faqJsonLd } from "@/components/ui";
 import type { Lang } from "@/lib/i18n/config";
 import { landingsFor } from "@/lib/i18n/localize";
-import { alternates, lp } from "@/lib/i18n/paths";
+import { lp } from "@/lib/i18n/paths";
 
 const T = {
   es: {
@@ -117,7 +118,7 @@ const T = {
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/para-negocios">): Promise<Metadata> {
   const lang = (await params).lang as Lang;
-  return { title: T[lang].title, description: T[lang].description, alternates: alternates(lang, "/para-negocios") };
+  return pageMeta({ lang, esPath: "/para-negocios", title: T[lang].title, description: clip(T[lang].description) });
 }
 
 const ICONS = [Store, QrCode, BarChart3, Wallet, Users, Globe2];

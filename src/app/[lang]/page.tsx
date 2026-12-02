@@ -1,13 +1,16 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, Gift, Mail, QrCode, Search, ShieldCheck, Store, Ticket } from "lucide-react";
 import { OfferGrid } from "@/components/offer-card";
 import { Faq, JsonLd, SectionTitle, faqJsonLd } from "@/components/ui";
 import { IMG } from "@/lib/data/catalog";
-import { OG_LOCALE, type Lang } from "@/lib/i18n/config";
-import { postsFor } from "@/lib/i18n/localize";
-import { alternates, lp } from "@/lib/i18n/paths";
+import type { Lang } from "@/lib/i18n/config";
+import { Cover } from "@/components/cover";
+import { livePosts } from "@/lib/blog/store";
+import { postPath } from "@/lib/blog/types";
+import { lp } from "@/lib/i18n/paths";
 import { SITE, allCategories, allZones, eur, filterOffers, live } from "@/lib/queries";
 
 const T = {
@@ -131,9 +134,23 @@ const MOMENTS = [
   { href: "/ofertas-residentes-canarias", emoji: "🏝️", img: IMG.groupDinner },
 ];
 
+// The "guides" strip reads the blog engine; admin saves revalidate this page, the timer is a fallback.
+export const revalidate = 300;
+
+const HOME_META = {
+  es: {
+    title: "Vengapass · Bonos y descuentos en Tenerife",
+    description: "Bonos de descuento en restaurantes, cócteles, spa, actividades y fiesta en Tenerife. Compra online, recibe tu código al instante y paga menos.",
+  },
+  en: {
+    title: "Vengapass · Tenerife deals and discount vouchers",
+    description: "Discount vouchers for restaurants, cocktails, spas, activities and nightlife in Tenerife. Buy online, get your code instantly and pay less.",
+  },
+};
+
 export async function generateMetadata({ params }: PageProps<"/[lang]">): Promise<Metadata> {
   const lang = (await params).lang as Lang;
-  return { alternates: alternates(lang, "/"), openGraph: { locale: OG_LOCALE[lang] } };
+  return pageMeta({ lang, esPath: "/", title: HOME_META[lang].title, description: HOME_META[lang].description, absoluteTitle: true });
 }
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
@@ -141,7 +158,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
   const t = T[lang];
   const categories = allCategories(lang);
   const zones = allZones(lang);
-  const posts = postsFor(lang);
+  const posts = await livePosts(lang);
   const featured = filterOffers({}, lang).slice(0, 8);
   const count = live(lang).length;
   return (
@@ -154,6 +171,16 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           url: SITE.url,
           inLanguage: lang,
           potentialAction: { "@type": "SearchAction", target: `${SITE.url}${lp(lang, "/tienda")}?q={search_term_string}`, "query-input": "required name=search_term_string" },
+        }}
+      />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          name: "Vengapass",
+          url: SITE.url,
+          logo: `${SITE.url}/logo.png`,
+          email: SITE.email,
         }}
       />
       <JsonLd data={faqJsonLd(t.faq)} />
@@ -315,9 +342,9 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         </div>
         <div className="grid gap-6 md:grid-cols-3">
           {posts.slice(0, 3).map((p) => (
-            <Link key={p.slug} href={lp(lang, `/blog/${p.esSlug}`)} className="group">
+            <Link key={p.id} href={postPath(p)} className="group">
               <div className="relative aspect-[16/10] overflow-hidden rounded-3xl">
-                <Image src={p.image} alt={p.title} fill sizes="33vw" className="object-cover transition duration-500 group-hover:scale-105" />
+                <Cover src={p.coverUrl} alt={p.coverAlt} sizes="(max-width:768px) 100vw, 33vw" className="transition duration-500 group-hover:scale-105" />
               </div>
               <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-magenta-500">{p.category}</p>
               <h3 className="mt-1 text-lg font-bold leading-snug group-hover:text-brand-600">{p.title}</h3>

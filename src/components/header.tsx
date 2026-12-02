@@ -21,13 +21,33 @@ const NAV_ITEMS = [
   { href: "/categoria-producto/fiesta", label: { es: "Fiesta", en: "Nightlife" }, emoji: "🎉" },
 ];
 
+/** hreflang alternates of the current page (from <link rel="alternate">), as paths. */
+function useAlternates(path: string) {
+  const [alts, setAlts] = useState<{ path: string; map: Partial<Record<Lang, string>> }>({ path: "", map: {} });
+  useEffect(() => {
+    const map: Partial<Record<Lang, string>> = {};
+    document.querySelectorAll<HTMLLinkElement>('link[rel="alternate"][hreflang]').forEach((l) => {
+      const h = l.getAttribute("hreflang");
+      if (h === "es" || h === "en") {
+        try {
+          map[h] = new URL(l.href).pathname;
+        } catch {}
+      }
+    });
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- reads the <head> after navigation
+    setAlts({ path, map });
+  }, [path]);
+  return alts.path === path ? alts.map : {};
+}
+
 function LangSwitch({ lang, path, className }: { lang: Lang; path: string; className?: string }) {
+  const alts = useAlternates(path);
   return (
     <div className={clsx("flex items-center rounded-full bg-mist p-0.5 text-xs font-bold", className)} role="group" aria-label="Idioma / Language">
       {(["es", "en"] as const).map((l) => (
         <a
           key={l}
-          href={switchLang(path, l)}
+          href={alts[l] ?? switchLang(path, l)}
           hrefLang={l}
           aria-current={l === lang ? "true" : undefined}
           onClick={() => {

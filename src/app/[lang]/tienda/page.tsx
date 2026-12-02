@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { clip, pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { SlidersHorizontal } from "lucide-react";
 import { clsx } from "clsx";
 import { OfferGrid } from "@/components/offer-card";
 import { Breadcrumbs, Empty } from "@/components/ui";
-import { OG_LOCALE, type Lang } from "@/lib/i18n/config";
-import { alternates, lp } from "@/lib/i18n/paths";
+import type { Lang } from "@/lib/i18n/config";
+import { lp } from "@/lib/i18n/paths";
 import { allCategories, allZones, filterOffers } from "@/lib/queries";
 
 const T = {
@@ -62,7 +63,7 @@ const T = {
 export async function generateMetadata({ params }: PageProps<"/[lang]/tienda">): Promise<Metadata> {
   const lang = (await params).lang as Lang;
   const t = T[lang];
-  return { title: t.title, description: t.description, alternates: alternates(lang, "/tienda"), openGraph: { locale: OG_LOCALE[lang] } };
+  return pageMeta({ lang, esPath: "/tienda", title: t.title, description: clip(t.description) });
 }
 
 export default async function Shop({ params, searchParams }: PageProps<"/[lang]/tienda">) {

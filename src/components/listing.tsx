@@ -68,9 +68,12 @@ export function ListingBody({
   faq,
   related,
   emptyText,
+  children,
   lang = "es",
 }: {
   lang?: Lang;
+  /** Editorial content rendered between the offers and the FAQ. */
+  children?: React.ReactNode;
   offers: Offer[];
   blocks?: { title: string; body: string }[];
   faq?: { q: string; a: string }[];
@@ -109,6 +112,7 @@ export function ListingBody({
           ))}
         </section>
       )}
+      {children}
       {!!faq?.length && (
         <section className="container-x max-w-3xl py-10">
           <h2 className="mb-6 text-2xl font-extrabold">{t.faq}</h2>

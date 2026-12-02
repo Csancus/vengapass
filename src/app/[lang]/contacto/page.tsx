@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { clip, pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { Mail, MessageCircle, Store } from "lucide-react";
 import { Breadcrumbs, JsonLd } from "@/components/ui";
-import { OG_LOCALE, type Lang } from "@/lib/i18n/config";
-import { alternates, lp } from "@/lib/i18n/paths";
+import type { Lang } from "@/lib/i18n/config";
+import { lp } from "@/lib/i18n/paths";
 import { SITE } from "@/lib/queries";
 import { ContactForm } from "./form";
 
@@ -40,7 +41,7 @@ const T = {
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/contacto">): Promise<Metadata> {
   const lang = (await params).lang as Lang;
-  return { title: T[lang].title, description: T[lang].desc, alternates: alternates(lang, "/contacto"), openGraph: { locale: OG_LOCALE[lang] } };
+  return pageMeta({ lang, esPath: "/contacto", title: T[lang].title, description: clip(T[lang].desc) });
 }
 
 export default async function Contact({ params, searchParams }: PageProps<"/[lang]/contacto">) {
