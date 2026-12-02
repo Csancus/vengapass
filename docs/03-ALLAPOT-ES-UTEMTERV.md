@@ -25,11 +25,11 @@
 - Az adatok a `src/lib/data/*.ts` fájlokban vannak. A panelek gombjai csak helyileg változtatnak („Modo demo” üzenet).
 - A **DEMO** címkés ajánlatok és partnerek kitaláltak, hogy minden kategória élő legyen. Élesítés előtt törölni kell őket (`demo: true`).
 - A fizetés szimulált, e-mail nem megy ki.
-- A Vercel-előnézet `noindex` és robots-tiltásos. Élesben ez automatikusan kikapcsol (`VERCEL_ENV=production`).
+- A Vercel-előnézet `noindex` és robots-tiltásos. Élesítéskor a `SITE_INDEXABLE=1` env kapcsolja ki.
 
 ## 2. fázis: valódi backend (becslés 2–3 hét)
 
-1. **Supabase**: séma a `supabase/schema.sql`-ben (profilok szerepkörrel, partnerek, ajánlatok, rendelések, bónok, kifizetések, jelentkezések, RLS). Supabase Auth váltja a demó sütit, a `requireRole` változatlan marad.
+1. **Supabase**: séma a `supabase/schema.sql`-ben (profilok szerepkörrel, partnerek, ajánlatok, rendelések, bónok, kifizetések, jelentkezések, RLS). Belépés: **e-mailes belépőlink** (Supabase `signInWithOtp` + `/auth/confirm` token_hash route, ugyanúgy, mint a Zsuzsi-platformon), Google később. A `requireRole` változatlan marad.
 2. **Stripe Checkout + webhook** → rendelés + bón létrehozása. A partnereknek **Stripe Connect** (Express) a havi kifizetéshez és a KYC-hoz.
 3. **Resend** e-mailek: bón QR-rel (PDF), ajándékbón, lejárati emlékeztető, partnernek „új eladás”, admin „új jelentkezés”.
 4. Képfeltöltés (Supabase Storage) az ajánlatszerkesztőbe.

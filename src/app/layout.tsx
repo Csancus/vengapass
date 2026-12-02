@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "Bonos de descuento en restaurantes, cócteles, spa, actividades y fiesta en Tenerife. Compra online, recibe tu código al instante y disfruta pagando menos.",
   openGraph: { siteName: "Vengapass", locale: "es_ES", type: "website" },
   // Preview deployments must never be indexed.
-  robots: process.env.VERCEL_ENV === "production" ? undefined : { index: false, follow: false },
+  robots: process.env.SITE_INDEXABLE === "1" ? undefined : { index: false, follow: false },
 };
 
 export const viewport: Viewport = { themeColor: "#5d45ba" };

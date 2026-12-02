@@ -69,7 +69,7 @@ export function Footer() {
 }
 
 export function PreviewBanner() {
-  if (process.env.VERCEL_ENV === "production" && process.env.NEXT_PUBLIC_DEMO !== "1") return null;
+  if (process.env.SITE_INDEXABLE === "1") return null;
   return (
     <div className="bg-gradient-to-r from-brand-700 via-plum-600 to-magenta-500 px-4 py-1.5 text-center text-xs font-medium text-white">
       Vista previa del nuevo Vengapass · Las ofertas con etiqueta <b>DEMO</b> son de ejemplo ·{" "}

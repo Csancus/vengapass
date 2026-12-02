@@ -49,4 +49,4 @@ src/proxy.ts         védett útvonalak előszűrése
 content/legal/       a WP-ről átvett jogi szövegek
 ```
 
-A Vercel-előnézetek `noindex`-esek. A robots.txt csak `VERCEL_ENV=production` mellett enged indexelést.
+Minden deploy `noindex` + robots-tiltás, amíg a `SITE_INDEXABLE=1` env nincs beállítva (csak az éles vengapass.com domainre kell).
