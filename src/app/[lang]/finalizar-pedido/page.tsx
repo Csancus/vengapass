@@ -2,13 +2,13 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useState } from "react";
-import { CreditCard, Gift, Lock } from "lucide-react";
+import { useRouter, useSearchParams } from "next/navigation";
+import { Suspense, useState } from "react";
+import { CreditCard, Gift, Lock, Tag, X } from "lucide-react";
 import { PURCHASES_KEY, readPurchases, useCart, type PurchasedVoucher } from "@/components/cart";
 import { useLang } from "@/components/lang";
 import { eur } from "@/lib/format";
-import { emailVouchers } from "@/app/actions/vouchers";
+import { placeOrder, quoteCoupon, type QuoteResult } from "@/app/actions/checkout";
 
 const T = {
   es: {
@@ -21,6 +21,13 @@ const T = {
     marketing: "Quiero recibir ofertas de Vengapass por email (opcional).",
     summary: "Resumen", total: "Total", processing: "Procesando…", payBtn: (a: string) => `Pagar ${a}`,
     secure: "Pago seguro procesado por Stripe · IGIC incluido",
+    coupon: "¿Tienes un cupón?", couponPh: "CÓDIGO", apply: "Aplicar", subtotal: "Subtotal", discount: "Descuento", remove: "Quitar cupón",
+    cancelled: "Has cancelado el pago. Tu carrito sigue aquí: puedes intentarlo de nuevo.",
+    errors: {
+      not_found: "Este cupón no existe.", inactive: "Este cupón ya no está activo.", not_started: "Este cupón todavía no es válido.", expired: "Este cupón ha caducado.",
+      used_up: "Este cupón ya se ha agotado.", not_applicable: "Este cupón no vale para los productos del carrito.", min_amount: "Compra mínima para este cupón:",
+      invalid: "Revisa tus datos y el carrito.", rate: "Demasiados intentos. Espera unos minutos.", payment: "No se ha podido abrir el pago. Inténtalo de nuevo.", coupon: "El cupón ya no es válido.",
+    } as Record<string, string>,
   },
   en: {
     nothing: "Nothing to pay for", seeDeals: "See deals", title: "Checkout", yourData: "Your details",
@@ -32,26 +39,43 @@ const T = {
     marketing: "I want to receive Vengapass deals by email (optional).",
     summary: "Summary", total: "Total", processing: "Processing…", payBtn: (a: string) => `Pay ${a}`,
     secure: "Secure payment processed by Stripe · IGIC (Canary Islands tax) included",
+    coupon: "Got a coupon?", couponPh: "CODE", apply: "Apply", subtotal: "Subtotal", discount: "Discount", remove: "Remove coupon",
+    cancelled: "You cancelled the payment. Your cart is still here: you can try again.",
+    errors: {
+      not_found: "This coupon does not exist.", inactive: "This coupon is no longer active.", not_started: "This coupon is not valid yet.", expired: "This coupon has expired.",
+      used_up: "This coupon has been used up.", not_applicable: "This coupon does not apply to the items in your cart.", min_amount: "Minimum spend for this coupon:",
+      invalid: "Please check your details and the cart.", rate: "Too many attempts. Please wait a few minutes.", payment: "We could not open the payment. Please try again.", coupon: "The coupon is no longer valid.",
+    } as Record<string, string>,
   },
 };
 
-const CHARS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-const code = () => {
-  let c = "VP-";
-  for (let i = 0; i < 8; i++) {
-    if (i === 4) c += "-";
-    c += CHARS[Math.floor(Math.random() * CHARS.length)];
-  }
-  return c;
-};
+export default function Page() {
+  return (
+    <Suspense fallback={<div className="container-x py-20" />}>
+      <Checkout />
+    </Suspense>
+  );
+}
 
-export default function Checkout() {
+function Checkout() {
   const { items, total, clear, ready } = useCart();
   const router = useRouter();
+  const cancelled = useSearchParams().get("cancelado") === "1";
   const { lang, href } = useLang();
   const t = T[lang];
   const [gift, setGift] = useState(false);
   const [paying, setPaying] = useState(false);
+  const [error, setError] = useState("");
+  const [code, setCode] = useState("");
+  const [quote, setQuote] = useState<Extract<QuoteResult, { ok: true }> | null>(null);
+  const [quotedFor, setQuotedFor] = useState("");
+  const [couponMsg, setCouponMsg] = useState("");
+  const [checking, setChecking] = useState(false);
+  const cartKey = items.map((i) => `${i.offerId}x${i.qty}`).join(",");
+  // A coupon quote is only valid for the cart it was computed for.
+  const q = quote && quotedFor === cartKey ? quote : null;
+  const errText = (r: { error: string; minAmount?: number }) =>
+    r.error === "min_amount" && r.minAmount ? `${t.errors.min_amount} ${eur(r.minAmount, lang)}` : (t.errors[r.error] ?? t.errors.invalid);
 
   if (!ready) return <div className="container-x py-20" />;
   if (!items.length)
@@ -62,42 +86,65 @@ export default function Checkout() {
       </div>
     );
 
-  const submit = (e: React.FormEvent<HTMLFormElement>) => {
+  const applyCoupon = async () => {
+    if (!code.trim()) return;
+    setChecking(true);
+    setCouponMsg("");
+    const r = await quoteCoupon(code, items.map((i) => ({ offerId: i.offerId, qty: i.qty }))).catch(() => null);
+    setChecking(false);
+    if (r?.ok) {
+      setQuote(r);
+      setQuotedFor(cartKey);
+    } else {
+      setQuote(null);
+      setCouponMsg(r ? errText(r) : t.errors.invalid);
+    }
+  };
+
+  const submit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const fd = new FormData(e.currentTarget);
     setPaying(true);
-    const orderId = `VP${Math.floor(20000 + Math.random() * 9999)}`;
-    const now = new Date();
-    const holder = gift ? String(fd.get("giftName") || fd.get("name")) : String(fd.get("name"));
-    const created: PurchasedVoucher[] = items.flatMap((i) =>
-      Array.from({ length: i.qty }, () => ({
-        code: code(),
-        orderId,
-        offerId: i.offerId,
-        title: i.title,
-        vendor: i.vendor,
-        image: i.image,
-        price: i.price,
-        holder,
-        email: String(fd.get("email")),
-        gift,
-        purchasedAt: now.toISOString(),
-        expiresAt: new Date(now.getTime() + 90 * 86400000).toISOString(),
-      })),
-    );
-    // DEMO: simulates the Stripe Checkout round-trip.
-    void emailVouchers(lang, created.map((v) => ({ code: v.code, orderId: v.orderId, title: v.title, holder: v.holder, email: v.email, purchasedAt: v.purchasedAt, expiresAt: v.expiresAt })));
-    setTimeout(() => {
-      localStorage.setItem(PURCHASES_KEY, JSON.stringify([...created, ...readPurchases()]));
+    setError("");
+    const r = await placeOrder({
+      lang,
+      items: items.map((i) => ({ offerId: i.offerId, qty: i.qty })),
+      coupon: q?.code,
+      name: String(fd.get("name") ?? ""),
+      email: String(fd.get("email") ?? ""),
+      phone: String(fd.get("phone") ?? ""),
+      nif: String(fd.get("nif") ?? ""),
+      gift,
+      giftName: String(fd.get("giftName") ?? ""),
+      giftMessage: String(fd.get("giftMsg") ?? ""),
+      marketing: fd.get("marketing") === "on",
+      terms: fd.get("terms") === "on",
+    }).catch(() => null);
+    if (!r || !r.ok) {
+      setPaying(false);
+      setError(r ? (r.error === "coupon" && r.couponError ? errText({ error: r.couponError }) : t.errors[r.error]) : t.errors.payment);
+      if (r?.error === "coupon") setQuote(null);
+      return;
+    }
+    if (r.vouchers) {
+      // Copy for this browser (guest checkout): the confirmation page and "Mis bonos" read it.
+      const copy: PurchasedVoucher[] = r.vouchers.map((v) => ({ ...v, email: String(fd.get("email") ?? "") }));
+      localStorage.setItem(PURCHASES_KEY, JSON.stringify([...copy, ...readPurchases().filter((p) => p.orderId !== r.orderId)]));
       clear();
-      router.push(`${href("/pedido-confirmado")}?pedido=${orderId}`);
-    }, 1200);
+      router.push(r.redirect);
+    } else {
+      // Stripe Checkout: the cart is emptied on the confirmation page once the payment is confirmed.
+      window.location.assign(r.redirect);
+    }
   };
+
+  const shown = q ? q.total : total;
 
   return (
     <form onSubmit={submit} className="container-x grid gap-10 py-10 lg:grid-cols-[1.4fr_1fr]">
       <div className="space-y-6">
         <h1 className="text-3xl font-extrabold">{t.title}</h1>
+        {cancelled && <p className="rounded-2xl bg-amber-50 px-4 py-3 text-sm text-amber-800">{t.cancelled}</p>}
         <section className="card grid gap-4 p-6 sm:grid-cols-2">
           <h2 className="font-bold sm:col-span-2">{t.yourData}</h2>
           <div><label className="label" htmlFor="name">{t.name}</label><input id="name" name="name" required className="input" autoComplete="name" /></div>
@@ -118,12 +165,12 @@ export default function Checkout() {
         <section className="card p-6">
           <h2 className="flex items-center gap-2 font-bold"><CreditCard className="size-4" /> {t.pay}</h2>
           <p className="mt-2 text-sm text-black/60">{t.payText}</p>
-          <p className="mt-3 rounded-2xl bg-amber-50 px-4 py-3 text-xs text-amber-800">{t.demo}</p>
+          {process.env.NEXT_PUBLIC_STRIPE_LIVE !== "1" && <p className="mt-3 rounded-2xl bg-amber-50 px-4 py-3 text-xs text-amber-800">{t.demo}</p>}
           <label className="mt-4 flex items-start gap-2 text-xs text-black/60">
-            <input type="checkbox" required className="mt-0.5" /> {t.accept1}<Link href={href("/condiciones-generales")} className="underline" target="_blank">{t.terms}</Link>{t.accept2}<Link href={href("/politica-de-privacidad")} className="underline" target="_blank">{t.privacy}</Link>{t.accept3}
+            <input type="checkbox" name="terms" required className="mt-0.5" /> {t.accept1}<Link href={href("/condiciones-generales")} className="underline" target="_blank">{t.terms}</Link>{t.accept2}<Link href={href("/politica-de-privacidad")} className="underline" target="_blank">{t.privacy}</Link>{t.accept3}
           </label>
           <label className="mt-2 flex items-start gap-2 text-xs text-black/60">
-            <input type="checkbox" className="mt-0.5" /> {t.marketing}
+            <input type="checkbox" name="marketing" className="mt-0.5" /> {t.marketing}
           </label>
         </section>
       </div>
@@ -139,9 +186,46 @@ export default function Checkout() {
               </li>
             ))}
           </ul>
-          <div className="mt-4 flex justify-between border-t border-black/5 pt-4 font-display text-xl font-extrabold"><span>{t.total}</span><span>{eur(total, lang)}</span></div>
+          <div className="mt-4 border-t border-black/5 pt-4">
+            {q ? (
+              <div className="flex items-center justify-between gap-2 rounded-2xl bg-emerald-50 px-3 py-2 text-sm text-emerald-800">
+                <span className="flex items-center gap-1.5 font-semibold"><Tag className="size-4" /> {q.code}</span>
+                <button type="button" onClick={() => { setQuote(null); setCode(""); }} aria-label={t.remove} className="rounded-full p-1 hover:bg-emerald-100"><X className="size-4" /></button>
+              </div>
+            ) : (
+              <>
+                <label htmlFor="coupon" className="label">{t.coupon}</label>
+                <div className="flex gap-2">
+                  <input
+                    id="coupon"
+                    value={code}
+                    onChange={(e) => setCode(e.target.value.toUpperCase())}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter") {
+                        e.preventDefault();
+                        void applyCoupon();
+                      }
+                    }}
+                    placeholder={t.couponPh}
+                    className="input min-w-0 flex-1 font-mono uppercase"
+                    autoComplete="off"
+                  />
+                  <button type="button" onClick={() => void applyCoupon()} disabled={checking || !code.trim()} className="btn-ghost shrink-0">{t.apply}</button>
+                </div>
+                {couponMsg && <p role="alert" className="mt-2 text-xs font-semibold text-red-600">{couponMsg}</p>}
+              </>
+            )}
+          </div>
+          {q && (
+            <div className="mt-4 space-y-1 text-sm">
+              <div className="flex justify-between"><span>{t.subtotal}</span><span>{eur(q.subtotal, lang)}</span></div>
+              <div className="flex justify-between font-semibold text-emerald-700"><span>{t.discount}</span><span>-{eur(q.discount, lang)}</span></div>
+            </div>
+          )}
+          <div className="mt-4 flex justify-between border-t border-black/5 pt-4 font-display text-xl font-extrabold"><span>{t.total}</span><span>{eur(shown, lang)}</span></div>
+          {error && <p role="alert" className="mt-4 rounded-2xl bg-red-50 px-4 py-3 text-sm font-semibold text-red-700">{error}</p>}
           <button disabled={paying} className="btn-primary mt-6 w-full py-3.5 text-base">
-            <Lock className="size-4" /> {paying ? t.processing : t.payBtn(eur(total, lang))}
+            <Lock className="size-4" /> {paying ? t.processing : t.payBtn(eur(shown, lang))}
           </button>
           <p className="mt-3 text-center text-xs text-black/45">{t.secure}</p>
         </div>

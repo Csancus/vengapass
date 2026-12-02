@@ -19,10 +19,17 @@ export function VoucherList({ seed, limit }: { seed: VoucherView[]; limit?: numb
   const [local, setLocal] = useState<VoucherView[]>([]);
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- localStorage read after mount
-    setLocal(readPurchases().map((p) => ({ ...p, status: "activo" as const })));
+    setLocal(
+      readPurchases().map((p) => {
+        const st = p.status ?? "activo";
+        return { ...p, status: st === "activo" && new Date(p.expiresAt).getTime() < Date.now() ? "caducado" : st };
+      }),
+    );
   }, []);
   const order = { activo: 0, canjeado: 1, caducado: 2, reembolsado: 3 };
-  const all = [...local, ...seed].sort((a, b) => order[a.status ?? "activo"] - order[b.status ?? "activo"]);
+  // Server list wins; the browser copy only adds vouchers the server does not know (guest purchases).
+  const known = new Set(seed.map((v) => v.code));
+  const all = [...local.filter((v) => !known.has(v.code)), ...seed].sort((a, b) => order[a.status ?? "activo"] - order[b.status ?? "activo"]);
   const list = limit ? all.slice(0, limit) : all;
   if (!list.length)
     return (

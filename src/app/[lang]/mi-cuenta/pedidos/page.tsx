@@ -3,18 +3,19 @@ import { StatusPill } from "@/components/dash";
 import { getUser } from "@/lib/auth";
 import type { Lang } from "@/lib/i18n/config";
 import { eur, fmtDate, getOfferById } from "@/lib/queries";
+import { invoicePdfPath } from "@/lib/commerce/access";
 import { customerOrders } from "../data";
 
 const T = {
-  es: { empty: "Aún no hay pedidos", cols: ["Pedido", "Fecha", "Oferta", "Total", "Estado", "Factura"] },
-  en: { empty: "No orders yet", cols: ["Order", "Date", "Deal", "Total", "Status", "Invoice"] },
+  es: { empty: "Aún no hay pedidos", cols: ["Pedido", "Fecha", "Oferta", "Total", "Estado", "Factura"], pdf: "PDF", pdfLabel: (id: string) => `Factura del pedido ${id} (PDF)`, coupon: "Cupón" },
+  en: { empty: "No orders yet", cols: ["Order", "Date", "Deal", "Total", "Status", "Invoice"], pdf: "PDF", pdfLabel: (id: string) => `Invoice for order ${id} (PDF)`, coupon: "Coupon" },
 };
 
 export default async function MyOrders({ params }: PageProps<"/[lang]/mi-cuenta/pedidos">) {
   const lang = (await params).lang as Lang;
   const t = T[lang];
   const user = (await getUser())!;
-  const list = customerOrders(user.id);
+  const list = await customerOrders(user);
   if (!list.length) return <Empty title={t.empty} />;
   return (
     <div className="overflow-hidden rounded-3xl ring-1 ring-black/5">
@@ -28,9 +29,18 @@ export default async function MyOrders({ params }: PageProps<"/[lang]/mi-cuenta/
               <td className="px-5 py-3 font-mono font-semibold">{o.id}</td>
               <td className="px-5 py-3">{fmtDate(o.createdAt, lang)}</td>
               <td className="px-5 py-3">{o.items.map((i) => `${i.qty} × ${getOfferById(i.offerId, lang)?.shortTitle}`).join(", ")}</td>
-              <td className="px-5 py-3 font-semibold">{eur(o.total, lang)}</td>
+              <td className="px-5 py-3 font-semibold">
+                {eur(o.total, lang)}
+                {o.coupon && <span className="block text-xs font-normal text-emerald-700">{t.coupon} {o.coupon} (-{eur(o.discount ?? 0, lang)})</span>}
+              </td>
               <td className="px-5 py-3"><StatusPill s={o.status} /></td>
-              <td className="px-5 py-3 text-brand-600">PDF</td>
+              <td className="px-5 py-3">
+                {o.status === "pagado" || o.status === "reembolsado" ? (
+                  <a href={invoicePdfPath(o.id, lang)} target="_blank" rel="noopener" aria-label={t.pdfLabel(o.id)} className="font-semibold text-brand-600 hover:underline">{t.pdf}</a>
+                ) : (
+                  "—"
+                )}
+              </td>
             </tr>
           ))}
         </tbody>

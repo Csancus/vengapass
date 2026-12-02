@@ -37,8 +37,7 @@ export default async function AccountHome({ params }: PageProps<"/[lang]/mi-cuen
   const lang = (await params).lang as Lang;
   const t = T[lang];
   const user = (await getUser())!;
-  const vs = customerVouchers(user.id, lang);
-  const saved = customerSavings(user.id);
+  const [vs, saved, orders] = await Promise.all([customerVouchers(user, lang), customerSavings(user), customerOrders(user)]);
   return (
     <div className="grid gap-8 lg:grid-cols-[1fr_320px]">
       <div>
@@ -56,7 +55,7 @@ export default async function AccountHome({ params }: PageProps<"/[lang]/mi-cuen
         </div>
         <div className="card p-6">
           <p className="font-bold">{t.orders}</p>
-          <p className="text-sm text-black/55">{t.ordersN(customerOrders(user.id).length)}</p>
+          <p className="text-sm text-black/55">{t.ordersN(orders.length)}</p>
           <Link href={lp(lang, "/mi-cuenta/pedidos")} className="btn-ghost btn-sm mt-3">{t.seeOrders}</Link>
         </div>
         <div className="card p-6">

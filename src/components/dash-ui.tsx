@@ -31,6 +31,8 @@ const PILL: Record<string, string> = {
   rechazada: "bg-red-100 text-red-700",
   suspendido: "bg-red-100 text-red-700",
   reembolsado: "bg-orange-100 text-orange-700",
+  fallido: "bg-red-100 text-red-700",
+  inactivo: "bg-black/5 text-black/55",
 };
 export function StatusPill({ s }: { s: string }) {
   return <span className={clsx("chip px-2.5 py-0.5 capitalize", PILL[s] ?? "bg-black/5")}>{s}</span>;

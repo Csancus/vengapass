@@ -4,10 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { clsx } from "clsx";
 import {
-  BarChart3, Building2, FileText, Inbox, LayoutDashboard, Mail, MapPinned, ScanLine, Settings, ShoppingCart, Star, Store, Tags, Ticket, UserCog, Users, Wallet,
+  BarChart3, Building2, FileText, Inbox, LayoutDashboard, Mail, MapPinned, ScanLine, Settings, ShoppingCart, Star, Store, Tags, Ticket, TicketPercent, UserCog, Users, Wallet,
 } from "lucide-react";
 
-const Icons = { BarChart3, Building2, FileText, Inbox, LayoutDashboard, Mail, MapPinned, ScanLine, Settings, ShoppingCart, Star, Store, Tags, Ticket, UserCog, Users, Wallet };
+const Icons = { BarChart3, Building2, FileText, Inbox, LayoutDashboard, Mail, MapPinned, ScanLine, Settings, ShoppingCart, Star, Store, Tags, Ticket, TicketPercent, UserCog, Users, Wallet };
 
 export interface NavItem {
   href: string;

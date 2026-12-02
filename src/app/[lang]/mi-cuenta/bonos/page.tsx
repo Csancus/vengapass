@@ -14,7 +14,7 @@ export default async function MyVouchers({ params }: PageProps<"/[lang]/mi-cuent
   return (
     <>
       <p className="mb-6 text-sm text-black/55">{T[lang]}</p>
-      <VoucherList seed={customerVouchers(user.id, lang)} />
+      <VoucherList seed={await customerVouchers(user, lang)} />
     </>
   );
 }

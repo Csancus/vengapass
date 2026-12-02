@@ -4,6 +4,7 @@ import Image from "next/image";
 import QRCode from "qrcode";
 import { useEffect, useState } from "react";
 import { clsx } from "clsx";
+import { FileDown } from "lucide-react";
 import { useLang } from "@/components/lang";
 import { fmtDate } from "@/lib/format";
 
@@ -18,6 +19,7 @@ export interface VoucherView {
   status?: "activo" | "canjeado" | "caducado" | "reembolsado";
   gift?: boolean;
   price?: number;
+  pdfUrl?: string;
 }
 
 const STATUS_C: Record<string, string> = {
@@ -33,12 +35,14 @@ const T = {
     gift: "Regalo",
     info: (h: string, o: string, d: string) => `A nombre de ${h} · Pedido ${o} · Válido hasta ${d}`,
     qr: (c: string) => `QR del bono ${c}`,
+    pdf: "Descargar PDF",
   },
   en: {
     status: { activo: "Active", canjeado: "Redeemed", caducado: "Expired", reembolsado: "Refunded" } as Record<string, string>,
     gift: "Gift",
     info: (h: string, o: string, d: string) => `Issued to ${h} · Order ${o} · Valid until ${d}`,
     qr: (c: string) => `QR code for voucher ${c}`,
+    pdf: "Download PDF",
   },
 };
 
@@ -66,6 +70,11 @@ export function VoucherCard({ v }: { v: VoucherView }) {
           <p className="mt-1 text-xs text-black/45">
             {x.info(v.holder, v.orderId, fmtDate(v.expiresAt, lang))}
           </p>
+          {v.pdfUrl && (
+            <a href={v.pdfUrl} target="_blank" rel="noopener" className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 hover:underline">
+              <FileDown className="size-4" /> {x.pdf}
+            </a>
+          )}
         </div>
         <div className="relative mx-auto size-32 shrink-0 rounded-2xl border border-dashed border-black/15 p-2 sm:mx-0">
           {qr && <Image src={qr} alt={x.qr(v.code)} fill unoptimized className="p-2" />}

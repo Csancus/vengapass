@@ -25,6 +25,8 @@ export interface PurchasedVoucher {
   gift: boolean;
   purchasedAt: string;
   expiresAt: string;
+  status?: "activo" | "canjeado" | "caducado" | "reembolsado";
+  pdfUrl?: string;
 }
 
 interface CartCtx {

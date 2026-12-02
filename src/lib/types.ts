@@ -100,6 +100,14 @@ export interface Voucher {
   expiresAt: string;
   redeemedAt?: string;
   gift?: boolean;
+  /** Amount actually paid for this voucher (price minus its share of a coupon). Payout gross uses this. */
+  paid?: number;
+  /** Who marked it redeemed, and why ("no-show" = contract clause 4, set by staff). */
+  redeemedBy?: string;
+  redeemReason?: "no-show";
+  redeemReference?: string;
+  /** Expiry reminder email sent (once, 14 days before). */
+  reminderSentAt?: string;
 }
 
 export interface Order {
@@ -109,9 +117,44 @@ export interface Order {
   email: string;
   items: { offerId: number; qty: number; price: number }[];
   total: number;
-  status: "pagado" | "reembolsado" | "pendiente";
+  status: "pagado" | "reembolsado" | "pendiente" | "fallido";
   createdAt: string;
   source: "seo" | "google-ads" | "meta-ads" | "directo" | "email";
+  /** Checkout extras (orders placed through the real checkout). */
+  subtotal?: number;
+  discount?: number;
+  coupon?: string;
+  invoiceNumber?: string;
+  paidAt?: string;
+  failedAt?: string;
+  stripeSessionId?: string;
+  accessKey?: string; // lets the buyer open the confirmation page / PDFs without an account
+  lang?: "es" | "en";
+  phone?: string;
+  nif?: string;
+  gift?: boolean;
+  giftName?: string;
+  giftMessage?: string;
+  marketing?: boolean;
+}
+
+export interface Coupon {
+  id: string;
+  code: string; // upper case
+  kind: "percent" | "fixed";
+  value: number; // % or €
+  minAmount?: number;
+  validFrom?: string; // YYYY-MM-DD
+  validTo?: string; // YYYY-MM-DD (inclusive)
+  maxUses?: number;
+  uses: number;
+  /** Only offers of this business. Partner coupons always carry their own vendor. */
+  vendor?: string;
+  category?: CategorySlug;
+  active: boolean;
+  owner: "admin" | "partner";
+  createdBy: string;
+  createdAt: string;
 }
 
 export interface Application {

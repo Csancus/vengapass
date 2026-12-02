@@ -292,3 +292,27 @@ create index on blog_posts (group_id);
 alter table blog_posts enable row level security;
 create policy "public reads live posts" on blog_posts for select using (status = 'publicado' and deleted_at is null and published_at <= current_date);
 create policy "staff manage posts" on blog_posts for all using (my_role() in ('admin', 'editor'));
+
+-- ---------- checkout runtime: orders, vouchers, coupons (src/lib/commerce/store.ts) ----------
+-- One row per record (jsonb payload, like partner_records); written only by server code with the service role
+-- (checkout action, Stripe webhook, daily expiry cron, admin/partner actions).
+alter type order_status add value if not exists 'fallido';
+create table commerce_records (
+  kind text not null check (kind in ('order', 'voucher', 'coupon')),
+  id text not null, -- order id / voucher code / coupon id
+  status text not null,
+  ref text, -- order: stripe session id · voucher: order id · coupon: code
+  data jsonb not null,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now(),
+  primary key (kind, id)
+);
+create index on commerce_records (kind, ref);
+alter table commerce_records enable row level security;
+create policy "admin commerce records" on commerce_records for all using (my_role() = 'admin');
+
+-- Sequential invoice numbers (factura simplificada): F<year>-000001…
+create sequence invoice_seq;
+create or replace function next_invoice_number() returns bigint language sql security definer set search_path = public as
+$$ select nextval('invoice_seq') $$;
+revoke all on function next_invoice_number() from public, anon, authenticated;
