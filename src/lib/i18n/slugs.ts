@@ -1,4 +1,5 @@
-// Spanish slug → English slug. Must match src/lib/data/en/content.ts (checked in localize.ts).
+// Spanish landing slug → English slug. Must match src/lib/data/en/content.ts (checked in localize.ts).
+// Blog posts are not here: each language version has its own slug in the blog engine.
 // Kept separate and tiny so client components (header language switch) can import it.
 
 export const LANDING_SLUGS: Record<string, string> = {
@@ -18,11 +19,4 @@ export const LANDING_SLUGS: Record<string, string> = {
   "marketing-restaurantes-tenerife": "restaurant-marketing-tenerife",
   "promocionar-actividades-turisticas-tenerife": "promote-tourist-activities-tenerife",
   "alternativa-groupon-tenerife": "groupon-alternative-tenerife",
-};
-
-export const POST_SLUGS: Record<string, string> = {
-  "subir-al-teide-en-moto-guia": "ride-motorbike-to-teide-guide",
-  "guachinches-tenerife-que-son": "guachinches-tenerife-what-are-they",
-  "ver-delfines-en-tenerife": "whale-and-dolphin-watching-tenerife",
-  "como-atraer-clientes-temporada-baja-tenerife": "attract-customers-low-season-tenerife",
 };

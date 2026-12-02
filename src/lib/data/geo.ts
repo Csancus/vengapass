@@ -19,7 +19,7 @@ export const ZONE_CENTER: Record<string, LatLng> = {
 };
 
 /** Exact coordinates where we know the address. Real partner: Avenida Europa 25, San Eugenio Alto, Adeje. */
-const KNOWN: Record<string, LatLng> = {
+export const KNOWN_POS: Record<string, LatLng> = {
   "teide-moto-experience": [28.0903, -16.7349],
 };
 
@@ -29,7 +29,7 @@ const KNOWN: Record<string, LatLng> = {
  */
 export const VENDOR_POS: Record<string, LatLng> = Object.fromEntries(
   vendors.map((v, i) => {
-    if (KNOWN[v.slug]) return [v.slug, KNOWN[v.slug]];
+    if (KNOWN_POS[v.slug]) return [v.slug, KNOWN_POS[v.slug]];
     const c = ZONE_CENTER[v.zone] ?? ZONE_CENTER["costa-adeje"];
     const a = (i * 137.5 * Math.PI) / 180;
     return [v.slug, [c[0] + Math.sin(a) * 0.006, c[1] + Math.cos(a) * 0.006] as LatLng];

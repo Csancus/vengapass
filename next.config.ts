@@ -25,7 +25,8 @@ const nextConfig: NextConfig = {
       { source: "/zona/sur", destination: "/tenerife/costa-adeje", permanent: true },
       // Spanish is served without prefix; /es/* is only the internal path.
       { source: "/es", destination: "/", permanent: true },
-      { source: "/es/:path*", destination: "/:path*", permanent: true },
+      // …except the generated share image, which only exists at /es/opengraph-image.
+      { source: "/es/:path((?!opengraph-image).*)", destination: "/:path", permanent: true },
       // English URLs use English segments; the Spanish segment under /en is not public.
       ...segmentPairs.map(([es, en]) => ({ source: `/en/${es}/:path*`, destination: `/en/${en}/:path*`, permanent: true })),
       ...segmentPairs.map(([es, en]) => ({ source: `/en/${es}`, destination: `/en/${en}`, permanent: true })),

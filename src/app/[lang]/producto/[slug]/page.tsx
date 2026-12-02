@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { clip, pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { OfferMap } from "@/components/map";
@@ -11,8 +12,8 @@ import { OfferGrid } from "@/components/offer-card";
 import { Breadcrumbs, DemoBadge, JsonLd, Stars } from "@/components/ui";
 import { offers } from "@/lib/data/catalog";
 import { COMMON } from "@/lib/i18n/common";
-import { OG_LOCALE, type Lang } from "@/lib/i18n/config";
-import { alternates, lp } from "@/lib/i18n/paths";
+import type { Lang } from "@/lib/i18n/config";
+import { lp } from "@/lib/i18n/paths";
 import { SITE, discount, eur, getCategory, getOffer, getVendor, getZone, live } from "@/lib/queries";
 
 const T = {
@@ -65,13 +66,14 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/producto/[
   const o = getOffer(slug, lang);
   if (!o) return {};
   const t = T[lang];
-  return {
+  return pageMeta({
+    lang,
+    esPath: `/producto/${o.slug}`,
     title: t.metaTitle(o.shortTitle, eur(o.price, lang), discount(o)),
-    description: t.metaDesc(o.summary, eur(o.originalPrice, lang), eur(o.price, lang)),
-    alternates: alternates(lang, `/producto/${o.slug}`),
-    openGraph: { images: [o.images[0]], title: o.title, locale: OG_LOCALE[lang] },
+    description: clip(t.metaDesc(o.summary, eur(o.originalPrice, lang), eur(o.price, lang))),
+    image: o.images[0],
     ...(o.status !== "publicada" ? { robots: { index: false } } : {}),
-  };
+  });
 }
 
 export default async function ProductPage({ params }: PageProps<"/[lang]/producto/[slug]">) {
@@ -109,17 +111,6 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/product
             url: `${SITE.url}${lp(lang, `/producto/${o.slug}`)}`,
             seller: { "@type": "Organization", name: "Vengapass" },
           },
-        }}
-      />
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          itemListElement: [
-            { "@type": "ListItem", position: 1, name: t.home, item: `${SITE.url}${lp(lang, "/")}` },
-            { "@type": "ListItem", position: 2, name: c.name, item: `${SITE.url}${lp(lang, `/categoria-producto/${c.slug}`)}` },
-            { "@type": "ListItem", position: 3, name: o.shortTitle },
-          ],
         }}
       />
 

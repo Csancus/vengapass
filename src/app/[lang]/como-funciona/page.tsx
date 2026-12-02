@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { clip, pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { CalendarCheck, CreditCard, Gift, Layers, Mail, QrCode, Search, ShieldCheck, Sparkles, Zap } from "lucide-react";
 import { Faq, JsonLd, SectionTitle, faqJsonLd } from "@/components/ui";
-import { OG_LOCALE, type Lang } from "@/lib/i18n/config";
-import { alternates, lp } from "@/lib/i18n/paths";
+import type { Lang } from "@/lib/i18n/config";
+import { lp } from "@/lib/i18n/paths";
 
 const T = {
   es: {
@@ -82,7 +83,7 @@ const PERK_ICONS = [Sparkles, Layers, Zap, CalendarCheck, Gift, ShieldCheck];
 export async function generateMetadata({ params }: PageProps<"/[lang]/como-funciona">): Promise<Metadata> {
   const lang = (await params).lang as Lang;
   const t = T[lang];
-  return { title: t.title, description: t.description, alternates: alternates(lang, "/como-funciona"), openGraph: { locale: OG_LOCALE[lang] } };
+  return pageMeta({ lang, esPath: "/como-funciona", title: t.title, description: clip(t.description) });
 }
 
 export default async function HowItWorks({ params }: PageProps<"/[lang]/como-funciona">) {

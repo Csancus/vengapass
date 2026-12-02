@@ -1,15 +1,16 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { clip, pageMeta } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { OfferMap } from "@/components/map";
-import { VENDOR_POS } from "@/lib/data/geo";
+import { KNOWN_POS, VENDOR_POS } from "@/lib/data/geo";
 import { Clock, Globe, Languages, MapPin, Phone } from "lucide-react";
 import { OfferGrid } from "@/components/offer-card";
 import { list as listRecords } from "@/lib/partners/store";
 import { Breadcrumbs, DemoBadge, Empty, JsonLd, Stars } from "@/components/ui";
 import { vendors } from "@/lib/data/catalog";
-import { OG_LOCALE, type Lang } from "@/lib/i18n/config";
-import { alternates, lp } from "@/lib/i18n/paths";
+import type { Lang } from "@/lib/i18n/config";
+import { lp } from "@/lib/i18n/paths";
 import { SITE, getCategory, getVendor, getZone, live } from "@/lib/queries";
 
 const T = {
@@ -46,13 +47,13 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/vendors/[s
   const v = getVendor(slug, lang);
   if (!v) return {};
   const z = getZone(v.zone, lang);
-  return {
+  return pageMeta({
+    lang,
+    esPath: `/vendors/${v.slug}`,
     title: T[lang].metaTitle(v.name, z?.name),
-    description: T[lang].metaDesc(v.description, v.name),
-    alternates: alternates(lang, `/vendors/${v.slug}`),
-    openGraph: { locale: OG_LOCALE[lang] },
+    description: clip(T[lang].metaDesc(v.description, v.name)),
     ...(v.status !== "activo" ? { robots: { index: false } } : {}),
-  };
+  });
 }
 
 export default async function VendorPage({ params }: PageProps<"/[lang]/vendors/[slug]">) {
@@ -67,21 +68,31 @@ export default async function VendorPage({ params }: PageProps<"/[lang]/vendors/
   const list = live(lang).filter((o) => o.vendor === v.slug);
   const reviews = (await listRecords("feedback")).filter((f) => f.vendorSlug === v.slug && f.status === "publicada");
   if (reviews.length) v = { ...v, reviews: reviews.length, rating: Math.round((reviews.reduce((a, f) => a + f.rating, 0) / reviews.length) * 10) / 10 };
+  // Profile links only when they look like real URLs (the imported Instagram handle has spaces).
+  const sameAs = [v.web, v.instagram, v.facebook].filter((u): u is string => !!u && /^https:\/\/[^\s%]+$/.test(u));
   const initials = v.name.split(" ").map((w) => w[0]).slice(0, 2).join("");
   return (
     <>
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": v.category === "restaurantes" ? "Restaurant" : "LocalBusiness",
-          inLanguage: lang,
-          name: v.name,
-          address: { "@type": "PostalAddress", streetAddress: v.address, addressRegion: "Santa Cruz de Tenerife", addressCountry: "ES" },
-          telephone: v.phone,
-          url: `${SITE.url}${lp(lang, `/vendors/${v.slug}`)}`,
-          ...(v.reviews > 0 && !v.demo ? { aggregateRating: { "@type": "AggregateRating", ratingValue: v.rating, reviewCount: v.reviews } } : {}),
-        }}
-      />
+      {/* Schema only for real partners and only with data we hold; demo businesses are invented. */}
+      {!v.demo && (
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": v.category === "restaurantes" ? "Restaurant" : "LocalBusiness",
+            "@id": `${SITE.url}${lp("es", `/vendors/${v.slug}`)}#business`,
+            inLanguage: lang,
+            name: v.name,
+            description: v.description,
+            address: { "@type": "PostalAddress", streetAddress: v.address, addressRegion: "Santa Cruz de Tenerife", addressCountry: "ES" },
+            telephone: v.phone,
+            url: `${SITE.url}${lp(lang, `/vendors/${v.slug}`)}`,
+            ...(KNOWN_POS[v.slug] ? { geo: { "@type": "GeoCoordinates", latitude: KNOWN_POS[v.slug][0], longitude: KNOWN_POS[v.slug][1] } } : {}),
+            ...(sameAs.length ? { sameAs } : {}),
+            // Only ratings from published customer feedback, never seeded numbers.
+            ...(reviews.length ? { aggregateRating: { "@type": "AggregateRating", ratingValue: v.rating, reviewCount: reviews.length, bestRating: 5, worstRating: 1 } } : {}),
+          }}
+        />
+      )}
       <section className="bg-grain">
         <div className="container-x py-10">
           <Breadcrumbs lang={lang} items={[{ href: lp(lang, "/"), label: t.home }, { href: lp(lang, "/negocios"), label: t.crumb }, { label: v.name }]} />

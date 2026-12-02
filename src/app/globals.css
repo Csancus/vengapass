@@ -96,6 +96,27 @@
   .prose-vp p {
     @apply my-3 leading-relaxed text-black/75;
   }
+  .prose-vp h3 {
+    @apply mt-8 mb-2 text-lg font-bold;
+  }
+  .prose-vp ul {
+    @apply my-3 list-disc space-y-1 pl-6 text-black/75;
+  }
+  .prose-vp ol {
+    @apply my-3 list-decimal space-y-1 pl-6 text-black/75;
+  }
+  .prose-vp a {
+    @apply font-semibold text-brand-600 underline decoration-brand-200 underline-offset-2 hover:decoration-brand-600;
+  }
+  .prose-vp blockquote {
+    @apply my-6 border-l-4 border-magenta-500 pl-5 text-lg italic text-black/70;
+  }
+  .prose-vp img {
+    @apply my-6 h-auto w-full rounded-3xl;
+  }
+  .prose-vp hr {
+    @apply my-10 border-black/10;
+  }
 }
 
 .bg-grain {

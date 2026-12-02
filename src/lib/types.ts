@@ -154,15 +154,3 @@ export interface Landing {
   faq: { q: string; a: string }[];
   keyword: string;
 }
-
-export interface Post {
-  slug: string;
-  title: string;
-  excerpt: string;
-  date: string;
-  image: string;
-  readingMinutes: number;
-  category: string;
-  body: { h?: string; p: string }[];
-  related?: string[];
-}

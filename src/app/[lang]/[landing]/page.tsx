@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { clip, pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, Check } from "lucide-react";
@@ -6,9 +7,9 @@ import { ListingBody, ListingHero } from "@/components/listing";
 import { Breadcrumbs, Faq, JsonLd, faqJsonLd } from "@/components/ui";
 import { IMG } from "@/lib/data/catalog";
 import { COMMON } from "@/lib/i18n/common";
-import { OG_LOCALE, type Lang } from "@/lib/i18n/config";
+import type { Lang } from "@/lib/i18n/config";
 import { findLanding, landingsFor } from "@/lib/i18n/localize";
-import { alternates, lp } from "@/lib/i18n/paths";
+import { lp } from "@/lib/i18n/paths";
 import { allCategories, allZones, filterOffers } from "@/lib/queries";
 
 const T = {
@@ -51,7 +52,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/[landing]"
   const lang = lg as Lang;
   const l = findLanding(lang, landing);
   if (!l) return {};
-  return { title: l.title, description: l.description, alternates: alternates(lang, `/${l.esSlug}`), openGraph: { locale: OG_LOCALE[lang] } };
+  return pageMeta({ lang, esPath: `/${l.esSlug}`, title: l.title, description: clip(l.description) });
 }
 
 export default async function LandingPage({ params }: PageProps<"/[lang]/[landing]">) {

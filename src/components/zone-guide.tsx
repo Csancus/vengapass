@@ -1,0 +1,37 @@
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import type { GuideSection } from "@/lib/data/zone-guides";
+import type { Lang } from "@/lib/i18n/config";
+import { lp } from "@/lib/i18n/paths";
+
+/** Editorial guide sections of a zone or district page (H2 per section, internal links under each). */
+export function GuideSections({ sections, lang, title }: { sections: GuideSection[]; lang: Lang; title?: string }) {
+  if (!sections.length) return null;
+  const H = title ? "h3" : "h2";
+  return (
+    <section className="container-x py-10">
+      {title && <h2 className="mb-6 text-2xl font-extrabold sm:text-3xl">{title}</h2>}
+      <div className="grid gap-6 md:grid-cols-2">
+        {sections.map((s) => (
+          <div key={s.h} className="rounded-3xl bg-mist p-7 sm:p-8">
+            <H className="text-xl font-bold">{s.h}</H>
+            {s.p.map((p, i) => (
+              <p key={i} className="mt-3 leading-relaxed text-black/70">{p}</p>
+            ))}
+            {!!s.links?.length && (
+              <ul className="mt-4 flex flex-col gap-1.5">
+                {s.links.map((l) => (
+                  <li key={l.href}>
+                    <Link href={lp(lang, l.href)} className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 hover:text-brand-700">
+                      <ArrowRight className="size-3.5" /> {l.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}

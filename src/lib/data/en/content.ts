@@ -1,7 +1,6 @@
-import type { Landing, Post } from "../../types";
+import type { Landing } from "../../types";
 
 type LandingEn = Pick<Landing, "slug" | "title" | "h1" | "description" | "intro" | "blocks" | "faq" | "keyword">;
-type PostEn = Pick<Post, "slug" | "title" | "excerpt" | "category" | "body">;
 
 // Keyed by the SPANISH landing slug; value is the English landing.
 export const landingsEn: Record<string, LandingEn> = {
@@ -191,54 +190,5 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "Clear payouts", body: "You see every voucher sold and redeemed in your dashboard, and what you will be paid that month." },
     ],
     faq: [{ q: "Is there a minimum commitment?", a: "No. You can pause or delete your offers whenever you want." }],
-  },
-};
-
-// Keyed by the SPANISH post slug.
-export const postsEn: Record<string, PostEn> = {
-  "subir-al-teide-en-moto-guia": {
-    slug: "ride-motorbike-to-teide-guide",
-    title: "Riding a Motorbike up Teide: Routes, Rules and Tips",
-    excerpt: "Everything you need to know to ride up to Teide National Park on two wheels: roads, licence and the best time to go.",
-    category: "Experiences",
-    body: [
-      { p: "Teide has four access roads and all of them are a pleasure on a motorbike. The most popular one from the south goes up through Vilaflor, the highest village in Spain, among Canary pines." },
-      { h: "Which road to choose", p: "From Costa Adeje, the TF-51 through Vilaflor is the most direct. From the north, the TF-21 through La Orotava has views over the valley and is usually cooler. For the way down, the TF-38 towards Chío is wide and very scenic." },
-      { h: "Licence and requirements", p: "For a mid-size motorbike you need an A2 licence. Rental companies usually ask for age 21 and two years of experience." },
-      { h: "Best time", p: "Leave early. Before 10:00 there is less traffic and the light is better for photos at Roques de García." },
-    ],
-  },
-  "guachinches-tenerife-que-son": {
-    slug: "guachinches-tenerife-what-are-they",
-    title: "Guachinches in Tenerife: What They Are and How to Pick One",
-    excerpt: "Harvest wine, home cooking and old-time prices. This is how the guachinches of northern Tenerife work.",
-    category: "Food",
-    body: [
-      { p: "A guachinche is a house or winery where the grower sells his wine with a few home-cooked dishes. They started in the north of the island and are now part of Tenerife culture." },
-      { h: "What to order", p: "Goat meat, ribs with potatoes and corn on the cob, grilled cheese with mojo and, of course, the house wine." },
-      { h: "Where to find them", p: "La Orotava, Tacoronte, La Matanza and La Victoria have the best known ones." },
-    ],
-  },
-  "ver-delfines-en-tenerife": {
-    slug: "whale-and-dolphin-watching-tenerife",
-    title: "Dolphin and Whale Watching in Tenerife: When and Where",
-    excerpt: "Los Gigantes is one of the best places in Europe to see cetaceans. Here is how to choose a boat.",
-    category: "Experiences",
-    body: [
-      { p: "Between Tenerife and La Gomera, a population of short-finned pilot whales and bottlenose dolphins lives all year round. That is why you can see them almost every day." },
-      { h: "Boats with the blue flag", p: "Choose companies with the blue flag for responsible whale watching. They respect distances and times." },
-      { h: "Best season", p: "Any month. The sea is usually calmer in the morning." },
-    ],
-  },
-  "como-atraer-clientes-temporada-baja-tenerife": {
-    slug: "attract-customers-low-season-tenerife",
-    title: "How to Attract Customers in Low Season in Tenerife",
-    excerpt: "Practical ideas for restaurants, spas and activities that want to fill the quiet months.",
-    category: "For businesses",
-    body: [
-      { p: "May, June and October are usually quieter in the south. They are good months to win resident customers." },
-      { h: "Offers for locals", p: "A midweek menu or a massage at a resident price attracts people who come back all year." },
-      { h: "Measure what works", p: "With a voucher you know exactly how many customers came because of the promotion. In the Vengapass dashboard you see it in real time." },
-    ],
   },
 };

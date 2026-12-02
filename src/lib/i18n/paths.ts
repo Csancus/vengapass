@@ -1,11 +1,10 @@
 import { ACCOUNT_SEGMENTS, SEGMENTS, type Lang } from "./config";
-import { LANDING_SLUGS, POST_SLUGS } from "./slugs";
+import { LANDING_SLUGS } from "./slugs";
 
 const invert = (o: Record<string, string>) => Object.fromEntries(Object.entries(o).map(([k, v]) => [v, k]));
 const SEG_ES = invert(SEGMENTS);
 const ACC_ES = invert(ACCOUNT_SEGMENTS);
 const LANDING_ES = invert(LANDING_SLUGS);
-const POST_ES = invert(POST_SLUGS);
 
 function split(href: string) {
   const i = href.search(/[?#]/);
@@ -19,7 +18,6 @@ export function lp(lang: Lang, href: string): string {
   const segs = path.split("/").filter(Boolean);
   if (!segs.length) return `/en${rest}`;
   const [first, second] = segs;
-  if (first === "blog" && second) segs[1] = POST_SLUGS[second] ?? second;
   if (first === "mi-cuenta" && second) segs[1] = ACCOUNT_SEGMENTS[second] ?? second;
   segs[0] = SEGMENTS[first] ?? LANDING_SLUGS[first] ?? first;
   return `/en/${segs.join("/")}${rest}`;
@@ -35,12 +33,18 @@ export function toEs(href: string): string {
   if (!segs.length) return `/${rest}`;
   const [first, second] = segs;
   segs[0] = SEG_ES[first] ?? LANDING_ES[first] ?? first;
-  if (segs[0] === "blog" && second) segs[1] = POST_ES[second] ?? second;
   if (segs[0] === "mi-cuenta" && second) segs[1] = ACC_ES[second] ?? second;
   return `/${segs.join("/")}${rest}`;
 }
 
-export const switchLang = (pathname: string, to: Lang) => lp(to, toEs(pathname));
+/**
+ * Same page in another language. Blog posts have a different slug per language, so for them
+ * this falls back to the blog index; the header upgrades the link from the page's hreflang tags.
+ */
+export function switchLang(pathname: string, to: Lang) {
+  const es = toEs(pathname);
+  return /^\/blog\/[^/?#]+/.test(es) ? lp(to, "/blog") : lp(to, es);
+}
 
 /** canonical + hreflang alternates for a page given its Spanish path. */
 export function alternates(lang: Lang, esPath: string) {

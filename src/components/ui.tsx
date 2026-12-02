@@ -29,8 +29,23 @@ export function Stars({ value, reviews, className, lang = "es" }: { value: numbe
   );
 }
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://vengapass.com";
+
+/** Visible breadcrumb trail plus the matching BreadcrumbList JSON-LD (same items, absolute URLs). */
 export function Breadcrumbs({ items, lang = "es" }: { items: { href?: string; label: string }[]; lang?: Lang }) {
+  const ld = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((it, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: it.label,
+      ...(it.href ? { item: it.href.startsWith("http") ? it.href : `${SITE_URL}${it.href}` } : {}),
+    })),
+  };
   return (
+    <>
+    <JsonLd data={ld} />
     <nav aria-label={COMMON[lang].breadcrumb} className="flex flex-wrap items-center gap-1 text-xs text-black/50">
       {items.map((it, i) => (
         <span key={i} className="inline-flex items-center gap-1">
@@ -45,6 +60,7 @@ export function Breadcrumbs({ items, lang = "es" }: { items: { href?: string; la
         </span>
       ))}
     </nav>
+    </>
   );
 }
 
