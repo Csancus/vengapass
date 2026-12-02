@@ -2,13 +2,14 @@ import type { Application, Order, Payout, User, Voucher } from "../types";
 import { offers, vendors } from "./catalog";
 
 // Demo users – one per role. Password for all: "demo".
-export const users: User[] = [
+const G = globalThis as unknown as { __vpUsers?: User[] };
+export const users: User[] = (G.__vpUsers ??= [
   { id: "u-admin", name: "Laura Admin", email: "admin@vengapass.com", role: "admin", createdAt: "2025-09-01" },
   { id: "u-editor", name: "Marcos Editor", email: "contenido@vengapass.com", role: "editor", createdAt: "2026-01-15" },
   { id: "u-vendor", name: "Emiliano", email: "info@teidemotoexperience.com", role: "colaborador", vendor: "teide-moto-experience", createdAt: "2026-08-11" },
   { id: "u-staff", name: "Carla (recepción)", email: "recepcion@teidemotoexperience.com", role: "empleado", vendor: "teide-moto-experience", createdAt: "2026-08-20" },
   { id: "u-client", name: "Sofía Hernández", email: "sofia@example.com", role: "cliente", createdAt: "2026-06-03", city: "La Laguna" },
-];
+]);
 
 // Deterministic pseudo-random generator so the demo data is stable between builds.
 function rng(seed: number) {

@@ -54,7 +54,9 @@ const T = {
   },
 };
 
-export const dynamicParams = false;
+// New partners and approved offers appear without a rebuild; unknown slugs still 404 (notFound()).
+export const dynamicParams = true;
+export const revalidate = 300;
 export const generateStaticParams = () => offers.map((o) => ({ slug: o.slug }));
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/producto/[slug]">): Promise<Metadata> {

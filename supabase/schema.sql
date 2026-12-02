@@ -256,3 +256,18 @@ language sql security definer set search_path = public as $$
   where id in (select id from auth.users where lower(email) = lower(p_email));
 $$;
 revoke all on function set_marketing_opt_out(text) from public, anon, authenticated;
+
+-- ---------- partner lifecycle (application → approval → signed contract → offers → reviews) ----------
+-- One row per record; the app reads/writes the jsonb payload (src/lib/partners/store.ts).
+create table partner_records (
+  id text primary key,
+  kind text not null check (kind in ('application', 'offer', 'feedback')),
+  status text not null,
+  token text unique, -- contract link token (application, until signed)
+  data jsonb not null,
+  created_at timestamptz not null default now()
+);
+create index on partner_records (kind, created_at desc);
+alter table partner_records enable row level security;
+create policy "staff partner records" on partner_records for all using (my_role() in ('admin', 'editor'));
+-- Public inserts (applications, reviews) and contract signing go through server actions with the service role.

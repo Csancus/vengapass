@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
-import { CheckCircle2 } from "lucide-react";
+import { useRouter } from "next/navigation";
+import { useActionState, useEffect } from "react";
+import { submitApplication, type FormState } from "@/app/actions/partners";
 import { useLang } from "@/components/lang";
 import { categories as allCats } from "@/lib/data/catalog";
 
@@ -14,7 +15,8 @@ const T = {
     home: "Volver al inicio",
     title: "Solicitud de registro",
     firstName: "Nombre", lastName: "Apellidos", company: "Nombre de la empresa", email: "Correo electrónico", phone: "Teléfono de contacto",
-    sector: "Sector de tu empresa", pick: "Selecciona un sector", address: "Dirección", city: "Municipio", zip: "Código postal",
+    sector: "Sector de tu empresa", pick: "Selecciona un sector", address: "Dirección", city: "Municipio", state: "Provincia", zip: "Código postal", facebook: "Facebook", fbPh: "URL de tu página de Facebook",
+    invalid: "Revisa los campos obligatorios: nombre, empresa, email, teléfono, sector, municipio y una descripción de al menos 10 caracteres.", rate: "Demasiados intentos. Prueba de nuevo en un rato.", sending: "Enviando…",
     web: "Página web", instagram: "Instagram", igPh: "@tunegocio", description: "Descripción breve del negocio",
     accept1: "Acepto las ", terms: "condiciones generales", accept2: " y la ", privacy: "política de privacidad", accept3: ".",
     submit: "Solicitar alta",
@@ -26,7 +28,8 @@ const T = {
     home: "Back to home",
     title: "Registration request",
     firstName: "First name", lastName: "Last name", company: "Business name", email: "Email", phone: "Contact phone",
-    sector: "Your business sector", pick: "Select a sector", address: "Address", city: "Town", zip: "Postcode",
+    sector: "Your business sector", pick: "Select a sector", address: "Address", city: "Town", state: "Province", zip: "Postcode", facebook: "Facebook", fbPh: "Your Facebook page URL",
+    invalid: "Check the required fields: name, business, email, phone, sector, town and a description of at least 10 characters.", rate: "Too many attempts. Please try again later.", sending: "Sending…",
     web: "Website", instagram: "Instagram", igPh: "@yourbusiness", description: "Short description of the business",
     accept1: "I accept the ", terms: "terms and conditions", accept2: " and the ", privacy: "privacy policy", accept3: ".",
     submit: "Apply to join",
@@ -36,56 +39,49 @@ const T = {
 export function VendorSignupForm({ categories = allCats }: { categories?: { slug: string; name: string }[] }) {
   const { lang, href } = useLang();
   const t = T[lang];
-  const [sent, setSent] = useState<string | null>(null);
-
-  if (sent)
-    return (
-      <div className="card flex flex-col items-center justify-center p-10 text-center">
-        <CheckCircle2 className="size-14 text-emerald-500" />
-        <h2 className="mt-4 text-2xl font-extrabold">{t.sentTitle}</h2>
-        <p className="mt-2 max-w-sm text-black/60">{t.thanks(sent)}</p>
-        <p className="mt-4 rounded-2xl bg-amber-50 px-4 py-3 text-xs text-amber-800">{t.demo}</p>
-        <Link href={href("/")} className="btn-ghost mt-6">{t.home}</Link>
-      </div>
-    );
+  const router = useRouter();
+  const [state, action, pending] = useActionState<FormState, FormData>(submitApplication, { status: "idle" });
+  useEffect(() => {
+    if (state.status === "ok") router.push(href("/registro-enviado"));
+  }, [state.status, router, href]);
+  const v = state.values ?? {};
 
   return (
-    <form
-      className="card grid gap-4 p-6 sm:grid-cols-2 sm:p-8"
-      onSubmit={(e) => {
-        e.preventDefault();
-        const fd = new FormData(e.currentTarget);
-        setSent(String(fd.get("firstName") || ""));
-      }}
-    >
+    <form action={action} className="card grid gap-4 p-6 sm:grid-cols-2 sm:p-8">
       <h2 className="text-xl font-bold sm:col-span-2">{t.title}</h2>
-      <Field name="firstName" label={t.firstName} required />
-      <Field name="lastName" label={t.lastName} required />
-      <Field name="company" label={t.company} required className="sm:col-span-2" />
-      <Field name="email" label={t.email} type="email" required />
-      <Field name="phone" label={t.phone} type="tel" required />
+      <input type="hidden" name="lang" value={lang} />
+      <input type="hidden" name="country" value="España" />
+      <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
+      <Field name="firstName" label={t.firstName} required defaultValue={v.firstName} />
+      <Field name="lastName" label={t.lastName} required defaultValue={v.lastName} />
+      <Field name="company" label={t.company} required className="sm:col-span-2" defaultValue={v.company} />
+      <Field name="email" label={t.email} type="email" required defaultValue={v.email} />
+      <Field name="phone" label={t.phone} type="tel" required defaultValue={v.phone} />
       <div className="sm:col-span-2">
         <label className="label" htmlFor="sector">{t.sector}</label>
-        <select id="sector" name="sector" required className="input" defaultValue="">
+        <select id="sector" name="sector" required className="input" defaultValue={v.sector ?? ""}>
           <option value="" disabled>{t.pick}</option>
           {categories.map((c) => (
             <option key={c.slug} value={c.slug}>{c.name}</option>
           ))}
         </select>
       </div>
-      <Field name="address" label={t.address} className="sm:col-span-2" />
-      <Field name="city" label={t.city} required />
-      <Field name="zip" label={t.zip} />
-      <Field name="web" label={t.web} placeholder="https://" />
-      <Field name="instagram" label={t.instagram} placeholder={t.igPh} />
+      <Field name="address" label={t.address} className="sm:col-span-2" defaultValue={v.address} />
+      <Field name="city" label={t.city} required defaultValue={v.city} />
+      <Field name="state" label={t.state} defaultValue={v.state ?? "Santa Cruz de Tenerife"} />
+      <Field name="zip" label={t.zip} defaultValue={v.zip} />
+      <Field name="web" label={t.web} placeholder="https://" defaultValue={v.web} />
+      <Field name="instagram" label={t.instagram} placeholder={t.igPh} defaultValue={v.instagram} />
+      <Field name="facebook" label={t.facebook} placeholder={t.fbPh} defaultValue={v.facebook} />
       <div className="sm:col-span-2">
         <label className="label" htmlFor="description">{t.description}</label>
-        <textarea id="description" name="description" rows={3} className="input" />
+        <textarea id="description" name="description" rows={3} required minLength={10} className="input" defaultValue={v.description} />
       </div>
       <label className="flex items-start gap-2 text-xs text-black/60 sm:col-span-2">
         <input type="checkbox" required className="mt-0.5" /> {t.accept1}<Link href={href("/condiciones-generales")} className="underline">{t.terms}</Link>{t.accept2}<Link href={href("/politica-de-privacidad")} className="underline">{t.privacy}</Link>{t.accept3}
       </label>
-      <button className="btn-primary py-3.5 text-base sm:col-span-2">{t.submit}</button>
+      {state.status === "error" && <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm font-semibold text-red-700 sm:col-span-2">{state.message === "rate" ? t.rate : t.invalid}</p>}
+      <button disabled={pending} className="btn-primary py-3.5 text-base sm:col-span-2">{pending ? t.sending : t.submit}</button>
     </form>
   );
 }

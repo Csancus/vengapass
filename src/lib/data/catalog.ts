@@ -123,7 +123,9 @@ export const zones: Zone[] = [
   { slug: "anaga", name: "Anaga", area: "Norte", image: IMG.anaga, intro: "Bosque de laurisilva, miradores y carreteras de curvas. Reserva de la Biosfera y paraíso para senderistas y moteros.", highlights: ["Cruz del Carmen", "Taganana", "Roque de las Bodegas"] },
 ];
 
-export const vendors: Vendor[] = [
+// Preview: shared via globalThis so partners/offers added at runtime are seen by every route bundle.
+const G = globalThis as unknown as { __vpVendors?: Vendor[]; __vpOffers?: Offer[] };
+export const vendors: Vendor[] = (G.__vpVendors ??= [
   {
     slug: "teide-moto-experience",
     name: "Teide Moto Experience",
@@ -156,7 +158,7 @@ export const vendors: Vendor[] = [
   { slug: "gigantes-sea-tours", name: "Gigantes Sea Tours", category: "experiencias", zone: "los-gigantes", address: "Puerto de Los Gigantes, pantalán 2", phone: "922 000 111", description: "Barco con fondo de cristal: delfines, calderones y baño frente a los acantilados.", rating: 4.7, reviews: 620, status: "activo", commission: 18, joined: "2026-03-05", languages: ["Español", "English", "Deutsch"], hours: "Salidas 10:00, 13:00 y 16:00", demo: true },
   { slug: "noche-americas", name: "Club Noche Américas", category: "fiesta", zone: "playa-de-las-americas", address: "Centro Comercial Starco, Las Américas", phone: "922 000 112", description: "Discoteca con reservados, terraza y sesiones de house y reguetón.", rating: 4.3, reviews: 410, status: "activo", commission: 15, joined: "2026-05-15", languages: ["Español", "English"], hours: "Jue–Sáb, 23:30–06:00", demo: true },
   { slug: "la-laguna-tapas-tour", name: "La Laguna Tapas Tour", category: "fiesta", zone: "la-laguna", address: "Plaza del Adelantado, La Laguna", phone: "922 000 113", description: "Ruta guiada de bares y tapas por el casco histórico de La Laguna.", rating: 4.8, reviews: 122, status: "pendiente", commission: 12, joined: "2026-11-25", languages: ["Español", "English"], hours: "Vie–Sáb, 20:00", demo: true },
-];
+]);
 
 const motoConditions = [
   "Presentarse 15 minutos antes del inicio.",
@@ -190,7 +192,7 @@ const std = (extra: string[] = []) => [
   ...extra,
 ];
 
-export const offers: Offer[] = [
+export const offers: Offer[] = (G.__vpOffers ??= [
   {
     id: 7795,
     slug: "tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife",
@@ -457,4 +459,4 @@ export const offers: Offer[] = [
     summary: "Cuatro bares del casco histórico con guía local, una tapa y una bebida en cada uno.", sections: [{ title: "Qué incluye", list: ["Guía local", "4 tapas", "4 bebidas"] }],
     conditions: std(), tags: ["noche", "pareja"], sold: 0, rating: 0, reviews: 0, status: "pendiente", demo: true, createdAt: "2026-11-25",
   },
-];
+]);

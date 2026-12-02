@@ -1,13 +1,15 @@
 import Link from "next/link";
 import { Bars, PageHead, Panel, Stat, StatusPill, Table } from "@/components/dash";
 import { offers, vendors } from "@/lib/data/catalog";
-import { applications, orders, vouchers } from "@/lib/data/ops";
+import { orders, vouchers } from "@/lib/data/ops";
+import { list } from "@/lib/partners/store";
 import { eur, fmtDate, getVendor } from "@/lib/queries";
 import { staff } from "./guard";
 
 const SOURCE_LABEL: Record<string, string> = { seo: "SEO orgánico", "google-ads": "Google Ads", "meta-ads": "Meta Ads", directo: "Directo", email: "Email" };
 
 export default async function AdminHome() {
+  const applications = await list("application");
   await staff("/admin");
   const now = new Date("2026-12-02").getTime();
   const in30 = orders.filter((o) => o.status === "pagado" && now - new Date(o.createdAt).getTime() < 30 * 86400000);

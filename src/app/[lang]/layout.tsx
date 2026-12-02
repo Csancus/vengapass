@@ -12,7 +12,7 @@ import { SITE } from "@/lib/queries";
 import { bricolage, inter } from "../fonts";
 import "../globals.css";
 
-export const dynamicParams = false;
+// No dynamicParams=false here: it would also block new product/partner slugs below. Unknown langs 404 via isLang().
 export const generateStaticParams = () => LANGS.map((lang) => ({ lang }));
 
 const META = {

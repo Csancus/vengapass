@@ -2,15 +2,17 @@ import type { Metadata } from "next";
 import { DashShell } from "@/components/dash";
 import type { NavItem } from "@/components/dash-nav";
 import { requireRole } from "@/lib/auth";
-import { applications } from "@/lib/data/ops";
+import { list } from "@/lib/partners/store";
 import { offers } from "@/lib/data/catalog";
 
 export const metadata: Metadata = { title: { default: "Administración", template: "%s · Admin | Vengapass" }, robots: { index: false } };
 
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {
   const user = await requireRole(["admin", "editor"], "/admin");
-  const newApps = applications.filter((a) => a.status === "nueva").length;
-  const pendingOffers = offers.filter((o) => o.status === "pendiente").length;
+  const [apps, subs, fbs] = await Promise.all([list("application"), list("offer"), list("feedback")]);
+  const newApps = apps.filter((a) => a.status === "nueva").length;
+  const pendingOffers = offers.filter((o) => o.status === "pendiente").length + subs.filter((o) => o.status === "pendiente").length;
+  const newFeedback = fbs.filter((f) => f.status === "nueva").length;
   const all: (NavItem & { roles: string[] })[] = [
     { href: "/admin", label: "Resumen", icon: "LayoutDashboard", roles: ["admin", "editor"] },
     { href: "/admin/solicitudes", label: "Solicitudes", icon: "Inbox", badge: newApps, roles: ["admin"] },
@@ -19,6 +21,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
     { href: "/admin/pedidos", label: "Pedidos", icon: "ShoppingCart", roles: ["admin"] },
     { href: "/admin/bonos", label: "Bonos", icon: "Ticket", roles: ["admin"] },
     { href: "/admin/pagos", label: "Pagos a negocios", icon: "Wallet", roles: ["admin"] },
+    { href: "/admin/opiniones", label: "Opiniones", icon: "Star", badge: newFeedback, roles: ["admin", "editor"] },
     { href: "/admin/emails", label: "Emails", icon: "Mail", roles: ["admin"] },
     { href: "/admin/usuarios", label: "Usuarios y roles", icon: "UserCog", roles: ["admin"] },
     { href: "/admin/seo", label: "SEO y landings", icon: "MapPinned", roles: ["admin", "editor"] },

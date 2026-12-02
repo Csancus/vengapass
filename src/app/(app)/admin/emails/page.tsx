@@ -2,6 +2,7 @@ import { PageHead, Panel, Table } from "@/components/dash";
 import { campaignHistory } from "@/app/actions/email";
 import { CATEGORY_LABEL, getAudience, ZONE_LABEL } from "@/lib/email/audience";
 import { EMAIL_FROM, emailEnabled } from "@/lib/email/send";
+import { outbox } from "@/lib/email/notify";
 import { TEMPLATES } from "@/lib/email/templates";
 import { SITE } from "@/lib/queries";
 import { adminOnly } from "../guard";
@@ -20,6 +21,31 @@ export default async function Emails() {
         sub={emailEnabled ? `Remitente: ${EMAIL_FROM}` : "Vista previa: el envío se simula hasta conectar Resend (RESEND_API_KEY)."}
       />
       <Composer contacts={contacts} categories={CATEGORY_LABEL} zones={ZONE_LABEL} siteUrl={SITE.url} live={emailEnabled} />
+      <Panel title="Emails automáticos recientes" className="mt-6">
+        <p className="mb-3 text-xs text-black/50">
+          Solicitudes, aprobaciones, contratos, revisión de ofertas, opiniones y bonos.{" "}
+          {emailEnabled ? "Se envían de verdad; aquí ves los últimos." : "Vista previa: no salen del servidor; abre el enlace para seguir el proceso."}
+        </p>
+        {outbox().length ? (
+          <ul className="divide-y divide-black/5 text-sm" data-testid="outbox">
+            {outbox().map((m, i) => (
+              <li key={i} className="flex flex-wrap items-start justify-between gap-2 py-2.5">
+                <div className="min-w-0">
+                  <p className="font-medium">{m.subject}</p>
+                  <p className="text-xs text-black/50">Para {m.to} · {new Date(m.at).toLocaleString("es-ES", { timeZone: "Atlantic/Canary" })} {m.sent ? "· enviado" : "· simulado"}</p>
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  {m.links.slice(0, 1).map((l) => (
+                    <a key={l} href={l.replace(SITE.url, "")} className="text-xs font-semibold text-brand-700 hover:underline">Abrir enlace del email</a>
+                  ))}
+                </div>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p className="text-sm text-black/50">Todavía no hay emails automáticos.</p>
+        )}
+      </Panel>
       <Panel title="Últimos envíos" className="mt-6">
         {history.length ? (
           <Table head={["Fecha", "Asunto", "Diseño", "Tipo", "Destinatarios", "Enviados", "Por"]}>

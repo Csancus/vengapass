@@ -32,6 +32,9 @@ export const SEGMENTS: Record<string, string> = {
   "politica-de-privacidad": "privacy-policy",
   "politica-de-cookies-ue": "cookie-policy",
   "registro-de-vendedor": "become-a-partner",
+  "registro-enviado": "application-sent",
+  "finalizar-registro": "complete-registration",
+  feedback: "feedback",
 };
 
 /** Second-level segments under /mi-cuenta. */

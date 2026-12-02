@@ -1,40 +1,69 @@
+import Link from "next/link";
 import { PageHead, Panel } from "@/components/dash";
-import { applications } from "@/lib/data/ops";
+import { approveApplication, rejectApplication, resendContract } from "@/app/actions/partners";
+import { list, type AppStatus } from "@/lib/partners/store";
 import { fmtDate, getCategory } from "@/lib/queries";
-import { StatusActions } from "../actions";
 import { adminOnly } from "../guard";
+import { ReviewActions } from "../review-actions";
 
 export const metadata = { title: "Solicitudes de negocios" };
+export const dynamic = "force-dynamic";
+
+const PILL: Record<AppStatus, [string, string]> = {
+  nueva: ["Nueva", "bg-amber-100 text-amber-800"],
+  aprobada: ["Pendiente de firma", "bg-brand-50 text-brand-700"],
+  firmada: ["Contrato firmado · activa", "bg-emerald-100 text-emerald-800"],
+  rechazada: ["Rechazada", "bg-black/5 text-black/55"],
+};
 
 export default async function Applications() {
   await adminOnly("/admin/solicitudes");
+  const apps = await list("application");
   return (
     <>
-      <PageHead title="Solicitudes de alta" sub="Revisa los datos y aprueba. Al aprobar se crea la cuenta del colaborador y se le envía el acceso." />
+      <PageHead
+        title="Solicitudes de alta"
+        sub="1. Revisa los datos y aprueba → 2. el negocio recibe por email el enlace para firmar el contrato → 3. al firmar se crea su cuenta automáticamente."
+      />
       <div className="space-y-4">
-        {applications.map((a) => (
-          <Panel key={a.id}>
-            <div className="flex flex-wrap items-start justify-between gap-4">
-              <div className="min-w-0">
-                <p className="font-display text-lg font-bold">{a.company}</p>
-                <p className="text-sm text-black/55">{getCategory(a.sector)?.name} · {a.city} · {fmtDate(a.createdAt)}</p>
-                <p className="mt-2 max-w-2xl text-sm">{a.description}</p>
-                <p className="mt-2 text-xs text-black/50">
-                  {a.firstName} {a.lastName} · {a.email} · {a.phone}
-                  {a.web ? ` · ${a.web}` : ""}
-                  {a.instagram ? ` · ${a.instagram}` : ""}
-                </p>
+        {apps.map((a) => {
+          const approve = approveApplication.bind(null, a.id);
+          const reject = rejectApplication.bind(null, a.id);
+          const resend = resendContract.bind(null, a.id);
+          return (
+            <Panel key={a.id}>
+              <div className="flex flex-wrap items-start justify-between gap-4">
+                <div className="min-w-0">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <p className="font-display text-lg font-bold">{a.company}</p>
+                    <span className={`chip px-2 py-0.5 text-[11px] ${PILL[a.status][1]}`}>{PILL[a.status][0]}</span>
+                  </div>
+                  <p className="text-sm text-black/55">{getCategory(a.sector)?.name} · {a.city} · {fmtDate(a.createdAt)}</p>
+                  <p className="mt-2 max-w-2xl text-sm">{a.description}</p>
+                  <p className="mt-2 text-xs text-black/50">
+                    {a.firstName} {a.lastName} · {a.email} · {a.phone}
+                    {a.web ? ` · ${a.web}` : ""}
+                    {a.instagram ? ` · ${a.instagram}` : ""}
+                    {a.facebook ? ` · ${a.facebook}` : ""}
+                  </p>
+                  <Link href={`/admin/solicitudes/${a.id}`} className="mt-2 inline-block text-xs font-semibold text-brand-700 hover:underline">
+                    {a.status === "firmada" ? "Ver contrato firmado" : "Ver ficha"}
+                  </Link>
+                </div>
+                {a.status === "nueva" && (
+                  <ReviewActions
+                    actions={[
+                      { label: "Aprobar y enviar contrato", run: approve },
+                      { label: "Rechazar", run: reject, tone: "danger", needsNote: "Motivo para el negocio (opcional, se incluye en el email)" },
+                    ]}
+                  />
+                )}
+                {a.status === "aprobada" && <ReviewActions actions={[{ label: "Reenviar enlace del contrato", run: resend, tone: "ghost" }]} />}
               </div>
-              <StatusActions
-                initial={a.status}
-                actions={[
-                  { label: "Aprobar", to: "aprobada", when: ["nueva"] },
-                  { label: "Rechazar", to: "rechazada", when: ["nueva"], tone: "danger" },
-                ]}
-              />
-            </div>
-          </Panel>
-        ))}
+            </Panel>
+          );
+        })}
+        {!apps.length && <Panel><p className="text-sm text-black/50">No hay solicitudes.</p></Panel>}
       </div>
     </>
   );

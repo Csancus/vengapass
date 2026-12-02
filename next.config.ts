@@ -19,7 +19,10 @@ const nextConfig: NextConfig = {
       { source: "/compra", destination: "/carrito", permanent: true },
       { source: "/dashboard-del-vendedor", destination: "/panel", permanent: true },
       { source: "/vendedor", destination: "/negocios", permanent: true },
-      { source: "/finalizar-registro", destination: "/registro-de-vendedor", permanent: true },
+      { source: "/inicio", destination: "/", permanent: true },
+      { source: "/zona/metropolitana", destination: "/tenerife/santa-cruz-de-tenerife", permanent: true },
+      { source: "/zona/norte", destination: "/tenerife/la-orotava", permanent: true },
+      { source: "/zona/sur", destination: "/tenerife/costa-adeje", permanent: true },
       // Spanish is served without prefix; /es/* is only the internal path.
       { source: "/es", destination: "/", permanent: true },
       { source: "/es/:path*", destination: "/:path*", permanent: true },

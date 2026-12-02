@@ -8,16 +8,17 @@ import { CreditCard, Gift, Lock } from "lucide-react";
 import { PURCHASES_KEY, readPurchases, useCart, type PurchasedVoucher } from "@/components/cart";
 import { useLang } from "@/components/lang";
 import { eur } from "@/lib/format";
+import { emailVouchers } from "@/app/actions/vouchers";
 
 const T = {
   es: {
     nothing: "No hay nada que pagar", seeDeals: "Ver ofertas", title: "Finalizar pedido", yourData: "Tus datos",
     name: "Nombre y apellidos", email: "Email (aquí llega el bono)", phone: "Teléfono (opcional)", nif: "NIF para factura (opcional)",
-    gift: "{t.gift}", giftName: "Nombre de quien lo recibe", giftMsg: "Mensaje (opcional)", giftPh: "¡Feliz cumpleaños!",
+    gift: "Es un regalo (bono sin precio)", giftName: "Nombre de quien lo recibe", giftMsg: "Mensaje (opcional)", giftPh: "¡Feliz cumpleaños!",
     pay: "Pago", payText: "Al pulsar «Pagar» se abre la pasarela segura de Stripe (tarjeta, Apple Pay, Google Pay).",
     demo: "Vista previa: el pago está simulado y no se cobra nada.",
     accept1: "He leído y acepto las ", terms: "condiciones generales de contratación", accept2: " y la ", privacy: "política de privacidad", accept3: ".",
-    marketing: "{t.marketing}",
+    marketing: "Quiero recibir ofertas de Vengapass por email (opcional).",
     summary: "Resumen", total: "Total", processing: "Procesando…", payBtn: (a: string) => `Pagar ${a}`,
     secure: "Pago seguro procesado por Stripe · IGIC incluido",
   },
@@ -85,6 +86,7 @@ export default function Checkout() {
       })),
     );
     // DEMO: simulates the Stripe Checkout round-trip.
+    void emailVouchers(lang, created.map((v) => ({ code: v.code, orderId: v.orderId, title: v.title, holder: v.holder, email: v.email, purchasedAt: v.purchasedAt, expiresAt: v.expiresAt })));
     setTimeout(() => {
       localStorage.setItem(PURCHASES_KEY, JSON.stringify([...created, ...readPurchases()]));
       clear();

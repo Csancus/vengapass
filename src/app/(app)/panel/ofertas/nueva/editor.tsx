@@ -2,9 +2,10 @@
 
 import Image from "next/image";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useActionState, useEffect, useState } from "react";
+import { submitOffer, type FormState } from "@/app/actions/partners";
 import { ImagePlus, MapPin } from "lucide-react";
-import { demoToast } from "@/components/toast";
+import { demoToast, toast } from "@/components/toast";
 import { eur } from "@/lib/format";
 
 type Opt = { value: string; label: string };
@@ -39,6 +40,13 @@ export function OfferEditor({ vendorName, categories, zones, defaultCategory, de
       conditions: "Reserva previa obligatoria indicando el número de pedido.\nVálido 90 días desde la compra.",
     },
   );
+  const [state, action, pending] = useActionState<FormState, FormData>(submitOffer, { status: "idle" });
+  useEffect(() => {
+    if (state.status === "ok") {
+      toast(state.message ?? "Oferta enviada a revisión");
+      router.push("/panel/ofertas");
+    }
+  }, [state, router]);
   const set = <K extends keyof Draft>(k: K, v: Draft[K]) => setD((x) => ({ ...x, [k]: v }));
   const disc = d.originalPrice > 0 ? Math.round((1 - d.price / d.originalPrice) * 100) : 0;
   const zoneLabel = zones.find((z) => z.value === d.zone)?.label;
@@ -47,52 +55,48 @@ export function OfferEditor({ vendorName, categories, zones, defaultCategory, de
     <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr]">
       <form
         className="space-y-5 rounded-3xl bg-white p-6 shadow-card ring-1 ring-black/5"
-        onSubmit={(e) => {
-          e.preventDefault();
-          demoToast("Oferta enviada a revisión");
-          router.push("/panel/ofertas");
-        }}
+        action={action}
       >
         <div>
           <label className="label">Título de la oferta</label>
-          <input required value={d.title} onChange={(e) => set("title", e.target.value)} className="input" placeholder="Ej.: Menú degustación para dos con vistas al mar" maxLength={110} />
+          <input required name="title" value={d.title} onChange={(e) => set("title", e.target.value)} className="input" placeholder="Ej.: Menú degustación para dos con vistas al mar" maxLength={110} />
           <p className="mt-1 text-xs text-black/40">Di qué incluye y dónde. Es lo que aparece en Google.</p>
         </div>
         <div>
           <label className="label">Resumen (1–2 frases)</label>
-          <textarea required rows={2} value={d.summary} onChange={(e) => set("summary", e.target.value)} className="input" />
+          <textarea required name="summary" rows={2} value={d.summary} onChange={(e) => set("summary", e.target.value)} className="input" />
         </div>
         <div className="grid gap-4 sm:grid-cols-3">
-          <div><label className="label">Precio normal (€)</label><input type="number" min={1} value={d.originalPrice} onChange={(e) => set("originalPrice", Number(e.target.value))} className="input" /></div>
-          <div><label className="label">Precio Vengapass (€)</label><input type="number" min={1} value={d.price} onChange={(e) => set("price", Number(e.target.value))} className="input" /></div>
-          <div><label className="label">Validez (días)</label><input type="number" min={7} max={365} value={d.validityDays} onChange={(e) => set("validityDays", Number(e.target.value))} className="input" /></div>
+          <div><label className="label">Precio normal (€)</label><input type="number" name="originalPrice" min={1} step="0.01" value={d.originalPrice} onChange={(e) => set("originalPrice", Number(e.target.value))} className="input" /></div>
+          <div><label className="label">Precio Vengapass (€)</label><input type="number" name="price" min={1} step="0.01" value={d.price} onChange={(e) => set("price", Number(e.target.value))} className="input" /></div>
+          <div><label className="label">Validez (días)</label><input type="number" name="validityDays" min={7} max={365} value={d.validityDays} onChange={(e) => set("validityDays", Number(e.target.value))} className="input" /></div>
         </div>
         {disc < 10 && <p className="rounded-xl bg-amber-50 px-3 py-2 text-xs text-amber-800">Consejo: con un 10–25 % de descuento las ofertas venden bastante más.</p>}
         <div className="grid gap-4 sm:grid-cols-3">
-          <div><label className="label">Categoría</label><select value={d.category} onChange={(e) => set("category", e.target.value)} className="input">{categories.map((c) => <option key={c.value} value={c.value}>{c.label}</option>)}</select></div>
-          <div><label className="label">Zona</label><select value={d.zone} onChange={(e) => set("zone", e.target.value)} className="input">{zones.map((z) => <option key={z.value} value={z.value}>{z.label}</option>)}</select></div>
-          <div><label className="label">Límite de bonos</label><input type="number" placeholder="Sin límite" className="input" /></div>
+          <div><label className="label">Categoría</label><select name="category" value={d.category} onChange={(e) => set("category", e.target.value)} className="input">{categories.map((c) => <option key={c.value} value={c.value}>{c.label}</option>)}</select></div>
+          <div><label className="label">Zona</label><select name="zone" value={d.zone} onChange={(e) => set("zone", e.target.value)} className="input">{zones.map((z) => <option key={z.value} value={z.value}>{z.label}</option>)}</select></div>
+          <div><label className="label">Límite de bonos</label><input type="number" name="stock" min={1} placeholder="Sin límite" className="input" /></div>
         </div>
         <div>
           <label className="label">Fotos</label>
-          <button type="button" onClick={() => demoToast("Subida de fotos")} className="flex w-full flex-col items-center gap-2 rounded-2xl border-2 border-dashed border-black/10 py-8 text-sm text-black/50 hover:border-brand-300 hover:text-brand-600">
-            <ImagePlus className="size-7" /> Arrastra fotos o pulsa para subir (mín. 1200 px)
-          </button>
+          <input name="image" value={d.image === PLACEHOLDER ? "" : d.image} onChange={(e) => set("image", e.target.value || PLACEHOLDER)} className="input" placeholder="https://… (enlace a una foto de al menos 1200 px)" />
+          <p className="mt-1 flex items-center gap-1 text-xs text-black/40"><ImagePlus className="size-3.5" /> La subida directa de fotos llega con el almacenamiento de la base de datos. Mientras, pega un enlace o envíanos las fotos por email.</p>
         </div>
         <div>
           <label className="label">Qué incluye (una línea por punto)</label>
-          <textarea rows={4} value={d.includes} onChange={(e) => set("includes", e.target.value)} className="input" />
+          <textarea name="includes" rows={4} value={d.includes} onChange={(e) => set("includes", e.target.value)} className="input" />
         </div>
         <div>
           <label className="label">Condiciones (una por línea)</label>
-          <textarea rows={4} value={d.conditions} onChange={(e) => set("conditions", e.target.value)} className="input" />
+          <textarea name="conditions" rows={4} value={d.conditions} onChange={(e) => set("conditions", e.target.value)} className="input" />
         </div>
         <div className="grid gap-4 sm:grid-cols-2">
-          <div><label className="label">Días válidos</label><div className="flex flex-wrap gap-1.5">{["L", "M", "X", "J", "V", "S", "D"].map((x) => <label key={x} className="chip cursor-pointer bg-mist has-[:checked]:bg-brand-600 has-[:checked]:text-white"><input type="checkbox" defaultChecked className="hidden" />{x}</label>)}</div></div>
+          <div><label className="label">Días válidos</label><div className="flex flex-wrap gap-1.5">{["L", "M", "X", "J", "V", "S", "D"].map((x) => <label key={x} className="chip cursor-pointer bg-mist has-[:checked]:bg-brand-600 has-[:checked]:text-white"><input type="checkbox" name="days" value={x} defaultChecked className="hidden" />{x}</label>)}</div></div>
           <div><label className="label">Idiomas de la ficha</label><div className="flex gap-1.5">{["ES", "EN", "DE"].map((x) => <span key={x} className="chip bg-brand-50 text-brand-700">{x}</span>)}</div><p className="mt-1 text-xs text-black/40">Traducción automática revisada por Vengapass.</p></div>
         </div>
         <div className="flex flex-wrap gap-3 border-t border-black/5 pt-5">
-          <button className="btn-primary">Enviar a revisión</button>
+          {state.status === "error" && <p role="alert" className="w-full rounded-xl bg-red-50 px-3 py-2 text-sm font-semibold text-red-700">{state.message}</p>}
+          <button disabled={pending} className="btn-primary">{pending ? "Enviando…" : "Enviar a revisión"}</button>
           <button type="button" onClick={() => demoToast("Borrador guardado")} className="btn-ghost">Guardar borrador</button>
         </div>
       </form>

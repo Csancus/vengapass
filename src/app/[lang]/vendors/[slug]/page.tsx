@@ -1,9 +1,11 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { OfferMap } from "@/components/map";
 import { VENDOR_POS } from "@/lib/data/geo";
 import { Clock, Globe, Languages, MapPin, Phone } from "lucide-react";
 import { OfferGrid } from "@/components/offer-card";
+import { list as listRecords } from "@/lib/partners/store";
 import { Breadcrumbs, DemoBadge, Empty, JsonLd, Stars } from "@/components/ui";
 import { vendors } from "@/lib/data/catalog";
 import { OG_LOCALE, type Lang } from "@/lib/i18n/config";
@@ -18,6 +20,7 @@ const T = {
     metaDesc: (d: string, n: string) => `${d} Compra bonos de ${n} con descuento en Vengapass.`,
     web: "Web del negocio",
     offersOf: (n: string) => `Ofertas de ${n}`,
+    reviewsH: "Opiniones de clientes", writeReview: "Escribir una opinión",
     none: "Este negocio no tiene ofertas activas ahora mismo",
   },
   en: {
@@ -27,11 +30,14 @@ const T = {
     metaDesc: (d: string, n: string) => `${d} Buy ${n} vouchers at a discount on Vengapass.`,
     web: "Business website",
     offersOf: (n: string) => `Deals from ${n}`,
+    reviewsH: "Customer reviews", writeReview: "Write a review",
     none: "This business has no active deals right now",
   },
 };
 
-export const dynamicParams = false;
+// New partners and approved offers appear without a rebuild; unknown slugs still 404 (notFound()).
+export const dynamicParams = true;
+export const revalidate = 300;
 export const generateStaticParams = () => vendors.map((v) => ({ slug: v.slug }));
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/vendors/[slug]">): Promise<Metadata> {
@@ -53,11 +59,14 @@ export default async function VendorPage({ params }: PageProps<"/[lang]/vendors/
   const { lang: l, slug } = await params;
   const lang = l as Lang;
   const t = T[lang];
-  const v = getVendor(slug, lang);
-  if (!v) notFound();
+  const found = getVendor(slug, lang);
+  if (!found) notFound();
+  let v = found;
   const z = getZone(v.zone, lang);
   const c = getCategory(v.category, lang);
   const list = live(lang).filter((o) => o.vendor === v.slug);
+  const reviews = (await listRecords("feedback")).filter((f) => f.vendorSlug === v.slug && f.status === "publicada");
+  if (reviews.length) v = { ...v, reviews: reviews.length, rating: Math.round((reviews.reduce((a, f) => a + f.rating, 0) / reviews.length) * 10) / 10 };
   const initials = v.name.split(" ").map((w) => w[0]).slice(0, 2).join("");
   return (
     <>
@@ -88,7 +97,7 @@ export default async function VendorPage({ params }: PageProps<"/[lang]/vendors/
           <div className="mt-6 grid gap-3 text-sm sm:grid-cols-2 lg:grid-cols-4">
             <span className="flex gap-2 rounded-2xl bg-white p-3 shadow-card"><MapPin className="size-4 shrink-0 text-brand-600" />{v.address}</span>
             <a href={`tel:${v.phone.replace(/\s/g, "")}`} className="flex gap-2 rounded-2xl bg-white p-3 shadow-card"><Phone className="size-4 shrink-0 text-brand-600" />{v.phone}</a>
-            <span className="flex gap-2 rounded-2xl bg-white p-3 shadow-card"><Clock className="size-4 shrink-0 text-brand-600" />{v.hours}</span>
+            {v.hours && <span className="flex gap-2 rounded-2xl bg-white p-3 shadow-card"><Clock className="size-4 shrink-0 text-brand-600" />{v.hours}</span>}
             <span className="flex gap-2 rounded-2xl bg-white p-3 shadow-card"><Languages className="size-4 shrink-0 text-brand-600" />{v.languages.join(", ")}</span>
           </div>
           {v.web && (
@@ -102,6 +111,23 @@ export default async function VendorPage({ params }: PageProps<"/[lang]/vendors/
       <section className="container-x py-10">
         <h2 className="mb-6 text-2xl font-extrabold">{t.offersOf(v.name)}</h2>
         {list.length ? <OfferGrid offers={list} lang={lang} /> : <Empty title={t.none} />}
+      </section>
+      <section className="container-x pb-14">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+          <h2 className="text-2xl font-extrabold">{t.reviewsH}</h2>
+          <Link href={`${lp(lang, "/feedback")}?negocio=${v.slug}`} className="btn-ghost btn-sm">{t.writeReview}</Link>
+        </div>
+        {reviews.length > 0 && (
+          <ul className="grid gap-3 md:grid-cols-2">
+            {reviews.map((f) => (
+              <li key={f.id} className="card p-5">
+                <Stars value={f.rating} reviews={1} lang={lang} className="text-sm" />
+                <p className="mt-2 text-sm text-black/75">«{f.comment}»</p>
+                <p className="mt-2 text-xs text-black/45">{f.name.split(" ")[0]} · {new Date(f.createdAt).toLocaleDateString(lang === "en" ? "en-GB" : "es-ES", { month: "long", year: "numeric" })}</p>
+              </li>
+            ))}
+          </ul>
+        )}
       </section>
     </>
   );
