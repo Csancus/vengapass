@@ -24,6 +24,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
     { href: "/admin/opiniones", label: "Opiniones", icon: "Star", badge: newFeedback, roles: ["admin", "editor"] },
     { href: "/admin/emails", label: "Emails", icon: "Mail", roles: ["admin"] },
     { href: "/admin/usuarios", label: "Usuarios y roles", icon: "UserCog", roles: ["admin"] },
+    { href: "/admin/actividad", label: "Actividad", icon: "History", roles: ["admin"] },
     { href: "/admin/seo", label: "SEO y landings", icon: "MapPinned", roles: ["admin", "editor"] },
     { href: "/admin/blog", label: "Blog", icon: "FileText", roles: ["admin", "editor"] },
     { href: "/admin/ajustes", label: "Ajustes", icon: "Settings", roles: ["admin"] },

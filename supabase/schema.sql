@@ -2,12 +2,12 @@
 -- Run in a fresh project: psql or the SQL editor.
 
 create type role as enum ('admin', 'editor', 'colaborador', 'empleado', 'cliente');
-create type offer_status as enum ('borrador', 'pendiente', 'publicada', 'pausada');
-create type vendor_status as enum ('pendiente', 'activo', 'suspendido');
+create type offer_status as enum ('borrador', 'pendiente', 'publicada', 'pausada', 'archivada'); -- archivada: hidden, sold vouchers stay valid
+create type vendor_status as enum ('pendiente', 'activo', 'suspendido', 'baja', 'cerrado'); -- baja/cerrado: contract clause 9
 create type voucher_status as enum ('activo', 'canjeado', 'caducado', 'reembolsado');
 create type order_status as enum ('pendiente', 'pagado', 'reembolsado');
 create type application_status as enum ('nueva', 'aprobada', 'rechazada');
-create type payout_status as enum ('pendiente', 'pagado');
+create type payout_status as enum ('pendiente', 'pagado', 'retenido'); -- retenido: on hold (clause 5)
 
 create table categories (
   slug text primary key,
@@ -261,7 +261,7 @@ revoke all on function set_marketing_opt_out(text) from public, anon, authentica
 -- One row per record; the app reads/writes the jsonb payload (src/lib/partners/store.ts).
 create table partner_records (
   id text primary key,
-  kind text not null check (kind in ('application', 'offer', 'feedback')),
+  kind text not null check (kind in ('application', 'offer', 'feedback', 'activity', 'payout', 'exit')), -- activity: audit log; payout: hold/paid state; exit: partner exits
   status text not null,
   token text unique, -- contract link token (application, until signed)
   data jsonb not null,

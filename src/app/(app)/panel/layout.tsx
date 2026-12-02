@@ -18,12 +18,18 @@ export default async function VendorLayout({ children }: { children: React.React
           { href: "/panel/ofertas", label: "Mis ofertas", icon: "Tags" },
           { href: "/panel/ventas", label: "Ventas y bonos", icon: "Ticket" },
           { href: "/panel/pagos", label: "Pagos", icon: "Wallet" },
+          { href: "/panel/opiniones", label: "Opiniones", icon: "Star" },
           { href: "/panel/contrato", label: "Contrato", icon: "FileText" },
           { href: "/panel/negocio", label: "Mi negocio", icon: "Store" },
           { href: "/panel/equipo", label: "Equipo", icon: "Users" },
         ];
   return (
     <DashShell user={user} nav={nav} area={v?.name ?? "Panel"}>
+      {(v?.status === "baja" || v?.status === "cerrado") && user.role === "colaborador" && (
+        <p role="status" className="mb-6 rounded-2xl bg-orange-50 px-4 py-3 text-sm text-orange-900">
+          {v.status === "baja" ? "Baja en curso" : "Cuenta cerrada"}: tus ofertas no se venden. Los bonos vendidos siguen siendo válidos: valídalos en «Validar bonos».
+        </p>
+      )}
       {children}
     </DashShell>
   );

@@ -3,10 +3,11 @@ import { ROLE_LABEL } from "@/lib/auth";
 import { users } from "@/lib/data/ops";
 import { fmtDate, getVendor } from "@/lib/queries";
 import type { Role } from "@/lib/types";
-import { InlineSelect } from "../actions";
+import { RoleSelect } from "./role-select";
 import { adminOnly } from "../guard";
 
 export const metadata = { title: "Usuarios y roles" };
+export const dynamic = "force-dynamic";
 
 const PERMS: { role: Role; can: string }[] = [
   { role: "admin", can: "Todo: negocios, comisiones, pedidos, reembolsos, pagos, usuarios y ajustes." },
@@ -31,7 +32,7 @@ export default async function Users() {
                 <td className="px-5 py-3">{u.email}</td>
                 <td className="px-5 py-3 text-xs">{u.vendor ? getVendor(u.vendor)?.name : "—"}</td>
                 <td className="px-5 py-3 text-xs">{fmtDate(u.createdAt)}</td>
-                <td className="px-5 py-3"><InlineSelect value={u.role} options={options} what="Rol actualizado" /></td>
+                <td className="px-5 py-3"><RoleSelect userId={u.id} value={u.role} options={options} label={`Rol de ${u.name}`} /></td>
               </tr>
             ))}
           </Table>

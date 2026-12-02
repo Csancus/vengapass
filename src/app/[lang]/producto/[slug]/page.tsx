@@ -64,7 +64,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/producto/[
   const { lang: l, slug } = await params;
   const lang = l as Lang;
   const o = getOffer(slug, lang);
-  if (!o) return {};
+  if (!o || o.status === "archivada") return {};
   const t = T[lang];
   return pageMeta({
     lang,
@@ -82,7 +82,7 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/product
   const t = T[lang];
   const common = COMMON[lang];
   const o = getOffer(slug, lang);
-  if (!o) notFound();
+  if (!o || o.status === "archivada") notFound(); // archived: hidden everywhere (sold vouchers stay valid)
   const v = getVendor(o.vendor, lang)!;
   const c = getCategory(o.category, lang)!;
   const zone = getZone(o.zones[0], lang);

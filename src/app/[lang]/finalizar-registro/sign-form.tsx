@@ -22,7 +22,7 @@ const T = {
     err: {
       legalName: "Indica la razón social.", taxId: "El CIF/NIF no tiene un formato válido.", fiscalAddress: "Indica el domicilio fiscal completo.",
       signerName: "Indica el nombre y apellidos de quien firma.", signerId: "El DNI/NIE no tiene un formato válido.", iban: "El IBAN no es válido. Revisa los dígitos.",
-      signature: "Falta la firma.", accept: "Tienes que aceptar el contrato.", link: "El enlace ya no es válido. Puede que el contrato ya esté firmado.", rate: "Demasiados intentos. Prueba más tarde.",
+      signature: "Falta la firma.", accept: "Tienes que aceptar el contrato.", link: "El enlace ya no es válido. Puede que el contrato ya esté firmado.", expired: "El enlace ha caducado. Pídenos uno nuevo en info@vengapass.com.", rate: "Demasiados intentos. Prueba más tarde.",
     } as Record<string, string>,
     doneH: "¡Cuenta activada!", doneP: (e: string) => `Hemos enviado a ${e} la confirmación. Entra con ese email para crear tu primera oferta.`, login: "Entrar a mi panel",
     legalNote: "El contrato se firma en español. Se guardan la fecha y hora, tu IP y una huella del texto firmado.",
@@ -40,7 +40,7 @@ const T = {
     err: {
       legalName: "Enter the legal name.", taxId: "The tax ID format is not valid.", fiscalAddress: "Enter the full registered address.",
       signerName: "Enter the signatory's full name.", signerId: "The ID format is not valid.", iban: "The IBAN is not valid. Check the digits.",
-      signature: "Please sign.", accept: "You need to accept the agreement.", link: "This link is no longer valid. The agreement may already be signed.", rate: "Too many attempts. Please try later.",
+      signature: "Please sign.", accept: "You need to accept the agreement.", link: "This link is no longer valid. The agreement may already be signed.", expired: "This link has expired. Ask us for a new one at info@vengapass.com.", rate: "Too many attempts. Please try later.",
     } as Record<string, string>,
     doneH: "Account activated!", doneP: (e: string) => `We have sent a confirmation to ${e}. Log in with that email to create your first offer.`, login: "Go to my dashboard",
     legalNote: "The agreement is signed in Spanish. We store the date and time, your IP and a fingerprint of the signed text.",
@@ -173,7 +173,7 @@ export function SignForm({ token, template, initial, company, email }: { token: 
             <input type="checkbox" name="accept" required className="mt-1" checked={accepted} onChange={(e) => setAccepted(e.target.checked)} /> {t.accept}
           </label>
           {err === "accept" && <p className="mt-1 text-xs font-semibold text-red-600">{t.err.accept}</p>}
-          {(err === "link" || err === "rate") && <p role="alert" className="mt-3 rounded-xl bg-red-50 px-3 py-2 text-sm font-semibold text-red-700">{t.err[err]}</p>}
+          {(err === "link" || err === "rate" || err === "expired") && <p role="alert" className="mt-3 rounded-xl bg-red-50 px-3 py-2 text-sm font-semibold text-red-700">{t.err[err]}</p>}
           <button disabled={pending} className="btn-primary mt-5 w-full py-3.5 text-base">{pending ? t.sending : t.submit}</button>
           <p className="mt-3 text-xs text-black/45">{t.legalNote}</p>
         </div>

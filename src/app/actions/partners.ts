@@ -7,7 +7,9 @@ import { categories, offers, vendors } from "@/lib/data/catalog";
 import { users } from "@/lib/data/ops";
 import { notify, notifyAdmin } from "@/lib/email/notify";
 import { contractText, CONTRACT_VERSION, DEFAULT_COMMISSION, hashText, maskIban, normalizeIban, validIban, validTaxId } from "@/lib/partners/contract";
-import { findApplicationByToken, get, insert, list, newId, newToken, update, type Feedback, type OfferSubmission, type PartnerApplication } from "@/lib/partners/store";
+import { findApplicationByToken, get, insert, list, newId, newToken, update, type Feedback, type OfferFields, type OfferSubmission, type PartnerApplication } from "@/lib/partners/store";
+import { applyOfferFields, findOffer, findVendor, linkExpired, offerFields, offerSections, partnerContact, setOfferLiveStatus, vendorCanSell } from "@/lib/partners/lifecycle";
+import { logActivity } from "@/lib/activity";
 import { SITE } from "@/lib/queries";
 import { createAdminClient, supabaseEnabled } from "@/lib/supabase/server";
 import type { CategorySlug, Offer, Vendor } from "@/lib/types";
@@ -37,6 +39,16 @@ async function requireRoleIn(roles: string[]) {
 }
 const requireAdmin = () => requireRoleIn(["admin"]);
 const requireStaff = () => requireRoleIn(["admin", "editor"]); // editors moderate offers and reviews
+type Mail = { subject: string; heading: string; body: string; ctaLabel?: string };
+/** Email to a business owner in their language (application lang, Spanish by default). */
+async function mailPartner(vendorSlug: string, m: { es: Mail; en: Mail }, ctaPath?: string, fallbackEmail?: string) {
+  const c = await partnerContact(vendorSlug);
+  const to = c?.email ?? fallbackEmail;
+  if (!to) return;
+  const lang = c?.lang ?? "es";
+  const x = m[lang];
+  await notify(to, "negocios", { lang, ...x, ctaUrl: ctaPath ? `${SITE.url}${ctaPath}` : undefined }, c?.name);
+}
 const slugify = (t: string) =>
   t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 80);
 
@@ -89,28 +101,35 @@ async function sendContractLink(a: PartnerApplication) {
 }
 
 export async function approveApplication(id: string): Promise<FormState> {
-  await requireAdmin();
+  const me = await requireAdmin();
   const a = await get("application", id);
   if (!a || a.status === "firmada") return { status: "error", message: "No se puede aprobar esta solicitud." };
-  const next = await update("application", id, { status: "aprobada", approvedAt: new Date().toISOString(), token: a.token ?? newToken() });
+  const now = new Date().toISOString();
+  const next = await update("application", id, { status: "aprobada", approvedAt: now, token: newToken(), tokenIssuedAt: now });
   await sendContractLink(next!);
+  await logActivity(me, "solicitud.aprobar", `Solicitud ${a.company} (${a.id})`, `Enlace enviado a ${a.email}`);
   revalidatePath("/admin/solicitudes");
   return { status: "ok", message: `Aprobada. Enlace de contrato enviado a ${a.email}.` };
 }
 
+/** Sends a fresh link: a new token (the old link stops working) valid for CONTRACT_LINK_TTL_DAYS. */
 export async function resendContract(id: string): Promise<FormState> {
-  await requireAdmin();
+  const me = await requireAdmin();
   const a = await get("application", id);
-  if (!a || a.status !== "aprobada" || !a.token) return { status: "error", message: "La solicitud no está pendiente de firma." };
-  await sendContractLink(a);
-  return { status: "ok", message: `Enlace reenviado a ${a.email}.` };
+  if (!a || a.status !== "aprobada") return { status: "error", message: "La solicitud no está pendiente de firma." };
+  const next = await update("application", id, { token: newToken(), tokenIssuedAt: new Date().toISOString() });
+  await sendContractLink(next!);
+  await logActivity(me, "solicitud.reenviar_enlace", `Solicitud ${a.company} (${a.id})`, linkExpired(a) ? "El enlace anterior había caducado" : "Enlace renovado");
+  revalidatePath("/admin/solicitudes");
+  return { status: "ok", message: `Nuevo enlace enviado a ${a.email}.` };
 }
 
 export async function rejectApplication(id: string, reason: string): Promise<FormState> {
-  await requireAdmin();
+  const me = await requireAdmin();
   const a = await get("application", id);
   if (!a || a.status === "firmada") return { status: "error", message: "No se puede rechazar esta solicitud." };
   await update("application", id, { status: "rechazada", rejectedAt: new Date().toISOString(), token: undefined });
+  await logActivity(me, "solicitud.rechazar", `Solicitud ${a.company} (${a.id})`, reason.trim().slice(0, 500) || undefined);
   const en = a.lang === "en";
   await notify(a.email, "sencillo", {
     lang: a.lang,
@@ -132,6 +151,7 @@ export async function signContract(_p: FormState, fd: FormData): Promise<FormSta
   const token = s(fd, "t", 100);
   const a = await findApplicationByToken(token);
   if (!a || a.status !== "aprobada") return { status: "error", message: "link" };
+  if (linkExpired(a)) return { status: "error", message: "expired" };
   const f = {
     empresa: s(fd, "legalName", 160), cif: s(fd, "taxId", 20).toUpperCase().replace(/[\s-]/g, ""), direccion: s(fd, "fiscalAddress", 250),
     representante: s(fd, "signerName", 120), dni: s(fd, "signerId", 20).toUpperCase().replace(/[\s-]/g, ""), iban: normalizeIban(s(fd, "iban", 40)),
@@ -155,6 +175,7 @@ export async function signContract(_p: FormState, fd: FormData): Promise<FormSta
 
   const vendorSlug = await activatePartner(a, f.empresa);
   await update("application", a.id, { status: "firmada", contract, vendorSlug, token: undefined });
+  await logActivity({ email: a.email, name: f.representante, role: "colaborador" }, "contrato.firmar", `Contrato ${a.company} (${a.id})`, { version: CONTRACT_VERSION, ip, comision: a.commission ?? DEFAULT_COMMISSION, negocio: vendorSlug });
 
   const en = a.lang === "en";
   const loginUrl = `${SITE.url}${en ? "/en/login" : "/acceder"}?next=%2Fpanel`;
@@ -219,56 +240,151 @@ const guessZone = (city: string) => ZONE_BY_CITY.find(([re]) => re.test(city))?.
 
 // ---------------------------------------------------------------- 4. offers
 
+const FIELD_KEYS = ["title", "summary", "price", "originalPrice", "validityDays", "category", "zone", "image", "includes", "conditions", "days", "stock"] as const;
+const pickFields = (o: OfferFields): OfferFields => Object.fromEntries(FIELD_KEYS.map((k) => [k, o[k]])) as unknown as OfferFields;
+
+/**
+ * New offer, edit of a live offer (form field "revisionOf": stored as a pending revision, the live offer
+ * stays online unchanged until staff approves) or a fixed rejected submission ("resubmit": rechazada → pendiente).
+ */
 export async function submitOffer(_p: FormState, fd: FormData): Promise<FormState> {
   const u = await getUser();
   if (!u || u.role !== "colaborador" || !u.vendor) return { status: "error", message: "Solo el titular del negocio puede crear ofertas." };
   const vendor = vendors.find((v) => v.slug === u.vendor);
+  if (!vendorCanSell(vendor)) return { status: "error", message: "Tu negocio está dado de baja: no se pueden enviar ofertas. Escríbenos a info@vengapass.com para reactivarlo." };
   const lines = (k: string) => s(fd, k, 3000).split("\n").map((x) => x.trim()).filter(Boolean).slice(0, 20);
-  const o: OfferSubmission = {
-    id: newId("off"), createdAt: new Date().toISOString(), status: "pendiente", vendorSlug: u.vendor, vendorName: vendor?.name ?? u.vendor, ownerEmail: u.email,
+  const f: OfferFields = {
     title: s(fd, "title", 110), summary: s(fd, "summary", 400), price: Number(fd.get("price")), originalPrice: Number(fd.get("originalPrice")),
     validityDays: Math.min(90, Math.max(7, Number(fd.get("validityDays")) || 90)) /* contract 3.2: max 3 months */, category: s(fd, "category", 30) as CategorySlug, zone: s(fd, "zone", 60),
     image: s(fd, "image", 500), includes: lines("includes"), conditions: lines("conditions"), days: fd.getAll("days").map(String).slice(0, 7),
     stock: Number(fd.get("stock")) > 0 ? Number(fd.get("stock")) : undefined,
   };
-  if (o.title.length < 8 || o.summary.length < 10) return { status: "error", message: "Completa el título y el resumen." };
-  if (!(o.price > 0) || !(o.originalPrice >= o.price)) return { status: "error", message: "El precio Vengapass debe ser mayor que 0 y no superar el precio normal." };
-  if (!CATS.has(o.category)) return { status: "error", message: "Elige una categoría." };
-  await insert("offer", o);
-  await notify(o.ownerEmail, "negocios", {
-    lang: "es", subject: `Oferta recibida: ${o.title}`, heading: "Hemos recibido tu oferta",
-    body: `Hola {{nombre}},\n\nTu oferta «${o.title}» se ha recibido correctamente y está pendiente de revisión. Normalmente la revisamos en un máximo de 24 horas hábiles.\n\nTe avisaremos por email en cuanto esté publicada.`,
-    ctaLabel: "Ver mis ofertas", ctaUrl: `${SITE.url}/panel/ofertas`,
-  }, u.name.split(" ")[0]);
-  await notifyAdmin(`Oferta para revisar: ${o.title}`, `${o.vendorName} ha enviado una oferta: ${o.title}\n\n${o.price} € (antes ${o.originalPrice} €), validez ${o.validityDays} días.`, "Revisar la oferta", `${SITE.url}/admin/ofertas`);
+  if (f.title.length < 8 || f.summary.length < 10) return { status: "error", message: "Completa el título y el resumen." };
+  if (!(f.price > 0) || !(f.originalPrice >= f.price)) return { status: "error", message: "El precio Vengapass debe ser mayor que 0 y no superar el precio normal." };
+  if (!CATS.has(f.category)) return { status: "error", message: "Elige una categoría." };
+
+  const revisionOf = Number(fd.get("revisionOf")) || undefined;
+  const resubmit = s(fd, "resubmit", 60) || undefined;
+  const all = await list("offer");
+  let o: OfferSubmission;
+  let kind: "nueva" | "cambios" | "reenvio";
+
+  if (revisionOf) {
+    const live = findOffer(revisionOf);
+    if (!live || live.vendor !== u.vendor) return { status: "error", message: "No encontramos esa oferta." };
+    if (live.status === "archivada") return { status: "error", message: "La oferta está archivada y no se puede editar." };
+    const previous = offerFields(live);
+    if (!f.image) f.image = previous.image; // the editor leaves the photo field empty for the placeholder
+    if (FIELD_KEYS.every((k) => JSON.stringify(previous[k]) === JSON.stringify(f[k]))) return { status: "error", message: "No has cambiado nada." };
+    // One open revision per offer: a new edit replaces the pending one.
+    const open = all.find((x) => x.revisionOf === revisionOf && x.status === "pendiente");
+    o = { ...(open ?? { id: newId("rev"), status: "pendiente" as const }), createdAt: new Date().toISOString(), vendorSlug: u.vendor, vendorName: vendor?.name ?? u.vendor, ownerEmail: u.email, ...f, revisionOf, previous, publishedSlug: live.slug, note: undefined };
+    if (open) await update("offer", open.id, o);
+    else await insert("offer", o);
+    kind = "cambios";
+  } else if (resubmit) {
+    const prev = all.find((x) => x.id === resubmit);
+    if (!prev || prev.vendorSlug !== u.vendor || prev.status !== "rechazada") return { status: "error", message: "Esta oferta ya no se puede reenviar." };
+    const live = prev.revisionOf ? findOffer(prev.revisionOf) : undefined;
+    if (prev.revisionOf && (!live || live.status === "archivada")) return { status: "error", message: "La oferta original ya no existe o está archivada." };
+    o = (await update("offer", prev.id, { ...f, status: "pendiente", resubmittedAt: new Date().toISOString(), note: undefined, previous: live ? offerFields(live) : undefined }))!;
+    kind = prev.revisionOf ? "cambios" : "reenvio";
+  } else {
+    o = { id: newId("off"), createdAt: new Date().toISOString(), status: "pendiente", vendorSlug: u.vendor, vendorName: vendor?.name ?? u.vendor, ownerEmail: u.email, ...f };
+    await insert("offer", o);
+    kind = "nueva";
+  }
+
+  const isChange = kind === "cambios";
+  await mailPartner(u.vendor, {
+    es: {
+      subject: isChange ? `Cambios recibidos: ${o.title}` : `Oferta recibida: ${o.title}`,
+      heading: isChange ? "Hemos recibido los cambios de tu oferta" : "Hemos recibido tu oferta",
+      body: isChange
+        ? `Hola {{nombre}},\n\nLos cambios de «${o.title}» se han recibido correctamente y están pendientes de revisión. Mientras tanto la oferta sigue publicada tal y como estaba.\n\nTe avisaremos por email en cuanto los publiquemos.`
+        : `Hola {{nombre}},\n\nTu oferta «${o.title}» se ha recibido correctamente y está pendiente de revisión. Normalmente la revisamos en un máximo de 24 horas hábiles.\n\nTe avisaremos por email en cuanto esté publicada.`,
+      ctaLabel: "Ver mis ofertas",
+    },
+    en: {
+      subject: isChange ? `Changes received: ${o.title}` : `Offer received: ${o.title}`,
+      heading: isChange ? "We have received the changes to your offer" : "We have received your offer",
+      body: isChange
+        ? `Hi {{nombre}},\n\nThe changes to “${o.title}” have been received and are waiting for review. Meanwhile the offer stays online as it was.\n\nWe will email you as soon as they are published.`
+        : `Hi {{nombre}},\n\nYour offer “${o.title}” has been received and is waiting for review. We usually review offers within 24 business hours.\n\nWe will email you as soon as it is published.`,
+      ctaLabel: "See my offers",
+    },
+  }, "/panel/ofertas", u.email);
+  await notifyAdmin(
+    isChange ? `Cambios de oferta para revisar: ${o.title}` : `Oferta para revisar: ${o.title}`,
+    isChange
+      ? `${o.vendorName} ha editado una oferta publicada: ${o.title}\n\nLa versión actual sigue online hasta que publiques los cambios.`
+      : `${o.vendorName} ha ${kind === "reenvio" ? "corregido y reenviado" : "enviado"} una oferta: ${o.title}\n\n${o.price} € (antes ${o.originalPrice} €), validez ${o.validityDays} días.`,
+    "Revisar la oferta",
+    `${SITE.url}/admin/ofertas`,
+  );
   revalidatePath("/panel/ofertas");
-  return { status: "ok", message: "Oferta enviada a revisión. Te avisamos por email cuando esté publicada." };
+  revalidatePath("/admin/ofertas");
+  return {
+    status: "ok",
+    message: isChange
+      ? "Cambios enviados a revisión. La oferta sigue publicada sin cambios hasta que los aprobemos."
+      : "Oferta enviada a revisión. Te avisamos por email cuando esté publicada.",
+  };
 }
 
 export async function reviewOffer(id: string, decision: "publicada" | "rechazada", note: string): Promise<FormState> {
-  await requireStaff();
+  const me = await requireStaff();
   const o = await get("offer", id);
   if (!o || o.status !== "pendiente") return { status: "error", message: "La oferta ya no está pendiente." };
-  let publishedSlug: string | undefined;
-  if (decision === "publicada") publishedSlug = await publishOffer(o);
-  await update("offer", id, { status: decision, note: note.trim().slice(0, 1000) || undefined, publishedSlug });
-  await notify(o.ownerEmail, "negocios", decision === "publicada"
-    ? { subject: `Oferta aprobada y publicada: ${o.title}`, heading: "¡Tu oferta ha sido revisada y publicada! 🌟", body: `Después de revisar «${o.title}», te confirmamos que está publicada en VENGA!PASS. Ya aparece en el mapa de ofertas y en el buscador.\n\n¡Esperamos que sea un éxito en ventas! Cuando un cliente la compre lo verás en tu panel.${note.trim() ? `\n\nNota del equipo: ${note.trim()}` : ""}`, ctaLabel: "Ver la oferta", ctaUrl: `${SITE.url}/producto/${publishedSlug}`, lang: "es" }
-    : { subject: `Tu oferta necesita cambios: ${o.title}`, heading: "Revisa tu oferta", body: `Hemos revisado «${o.title}» y por ahora no podemos publicarla.${note.trim() ? `\n\nMotivo: ${note.trim()}` : ""}\n\nPuedes crearla de nuevo con los cambios desde tu panel.`, ctaLabel: "Ir a mis ofertas", ctaUrl: `${SITE.url}/panel/ofertas`, lang: "es" });
+  const n = note.trim().slice(0, 1000);
+  const isChange = !!o.revisionOf;
+  let publishedSlug = o.publishedSlug;
+  if (decision === "publicada") {
+    if (isChange) {
+      const live = findOffer(o.revisionOf!);
+      if (!live || live.status === "archivada") return { status: "error", message: "La oferta original ya no existe o está archivada." };
+      await applyOfferFields(live, pickFields(o));
+      publishedSlug = live.slug;
+    } else publishedSlug = await publishOffer(o);
+  }
+  await update("offer", id, { status: decision, note: n || undefined, publishedSlug, reviewedAt: new Date().toISOString() });
+  await logActivity(me, `oferta.${isChange ? "cambios_" : ""}${decision === "publicada" ? "publicar" : "rechazar"}`, `Oferta «${o.title}» de ${o.vendorName} (${o.id})`, n || undefined);
+  const noteEs = n ? `\n\nNota del equipo: ${n}` : "";
+  const noteEn = n ? `\n\nNote from the team: ${n}` : "";
+  const why = n ? `\n\nMotivo: ${n}` : "";
+  const whyEn = n ? `\n\nReason: ${n}` : "";
+  const m =
+    decision === "publicada"
+      ? isChange
+        ? {
+            es: { subject: `Cambios publicados: ${o.title}`, heading: "Los cambios de tu oferta ya están publicados", body: `Hemos revisado los cambios de «${o.title}» y ya se ven en VENGA!PASS. Los bonos ya vendidos mantienen sus condiciones.${noteEs}`, ctaLabel: "Ver la oferta" },
+            en: { subject: `Changes published: ${o.title}`, heading: "The changes to your offer are live", body: `We have reviewed the changes to “${o.title}” and they are now live on VENGA!PASS. Vouchers already sold keep their conditions.${noteEn}`, ctaLabel: "See the offer" },
+          }
+        : {
+            es: { subject: `Oferta aprobada y publicada: ${o.title}`, heading: "¡Tu oferta ha sido revisada y publicada! 🌟", body: `Después de revisar «${o.title}», te confirmamos que está publicada en VENGA!PASS. Ya aparece en el mapa de ofertas y en el buscador.\n\n¡Esperamos que sea un éxito en ventas! Cuando un cliente la compre lo verás en tu panel.${noteEs}`, ctaLabel: "Ver la oferta" },
+            en: { subject: `Offer approved and published: ${o.title}`, heading: "Your offer has been reviewed and published! 🌟", body: `We have reviewed “${o.title}” and it is now live on VENGA!PASS, on the offer map and in search.\n\nWe hope it sells well! You will see every purchase in your dashboard.${noteEn}`, ctaLabel: "See the offer" },
+          }
+      : isChange
+        ? {
+            es: { subject: `Cambios no publicados: ${o.title}`, heading: "Revisa los cambios de tu oferta", body: `Hemos revisado los cambios de «${o.title}» y por ahora no podemos publicarlos. La oferta sigue publicada como estaba.${why}\n\nPuedes corregirlos y reenviarlos desde tu panel.`, ctaLabel: "Ir a mis ofertas" },
+            en: { subject: `Changes not published: ${o.title}`, heading: "Please review the changes to your offer", body: `We have reviewed the changes to “${o.title}” and cannot publish them for now. The offer stays online as it was.${whyEn}\n\nYou can fix them and send them again from your dashboard.`, ctaLabel: "Go to my offers" },
+          }
+        : {
+            es: { subject: `Tu oferta necesita cambios: ${o.title}`, heading: "Revisa tu oferta", body: `Hemos revisado «${o.title}» y por ahora no podemos publicarla.${why}\n\nPuedes corregirla y reenviarla desde tu panel (Mis ofertas › Corregir y reenviar).`, ctaLabel: "Ir a mis ofertas" },
+            en: { subject: `Your offer needs changes: ${o.title}`, heading: "Please review your offer", body: `We have reviewed “${o.title}” and cannot publish it for now.${whyEn}\n\nYou can fix it and send it again from your dashboard (My offers › Fix and resend).`, ctaLabel: "Go to my offers" },
+          };
+  await mailPartner(o.vendorSlug, m, decision === "publicada" ? `/producto/${publishedSlug}` : "/panel/ofertas", o.ownerEmail);
   revalidatePath("/admin/ofertas");
   revalidatePath("/panel/ofertas");
   if (decision === "publicada") revalidatePath("/[lang]", "layout"); // shop, category and zone listings
-  return { status: "ok", message: decision === "publicada" ? "Oferta publicada y negocio avisado." : "Oferta rechazada y negocio avisado." };
+  const what = isChange ? "Cambios" : "Oferta";
+  return { status: "ok", message: decision === "publicada" ? `${what} publicad${isChange ? "os" : "a"} y negocio avisado.` : `${what} rechazad${isChange ? "os" : "a"} y negocio avisado.` };
 }
 
 async function publishOffer(o: OfferSubmission): Promise<string> {
   let slug = slugify(o.title);
   if (offers.some((x) => x.slug === slug)) slug = `${slug}-${o.id.slice(-4)}`;
-  const sections = [
-    { title: "La oferta", body: o.summary },
-    ...(o.includes.length ? [{ title: "Incluye", list: o.includes }] : []),
-    ...(o.days.length && o.days.length < 7 ? [{ title: "Días válidos", body: o.days.join(", ") }] : []),
-  ];
+  const sections = offerSections(o);
   const image = o.image || "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=1200&q=75&auto=format&fit=crop";
   if (supabaseEnabled && process.env.SUPABASE_SERVICE_ROLE_KEY) {
     const db = createAdminClient();
@@ -283,6 +399,33 @@ async function publishOffer(o: OfferSubmission): Promise<string> {
   };
   offers.push(offer);
   return slug;
+}
+
+/**
+ * Pause / reactivate / archive a live offer, by its owner or by staff.
+ * archivada (only from pausada): hidden everywhere; vouchers already sold stay valid and redeemable.
+ * Staff can restore an archived offer to pausada. Reactivating needs an active business.
+ */
+export async function setOfferStatus(offerId: number, to: "publicada" | "pausada" | "archivada"): Promise<FormState> {
+  const u = await getUser();
+  const o = findOffer(offerId);
+  if (!u || !o) return { status: "error", message: "Oferta no encontrada." };
+  const isStaff = u.role === "admin" || u.role === "editor";
+  if (!isStaff && !(u.role === "colaborador" && u.vendor === o.vendor)) return { status: "error", message: "No puedes cambiar esta oferta." };
+  const from = o.status;
+  const allowed =
+    (to === "pausada" && (from === "publicada" || (isStaff && from === "archivada"))) ||
+    (to === "publicada" && (from === "pausada" || (isStaff && (from === "pendiente" || from === "borrador")))) ||
+    (to === "archivada" && from === "pausada");
+  if (!allowed) return { status: "error", message: to === "archivada" ? "Solo se pueden archivar ofertas pausadas. Páusala primero." : "Ese cambio de estado no es posible." };
+  if (to === "publicada" && !vendorCanSell(findVendor(o.vendor))) return { status: "error", message: "El negocio está dado de baja: sus ofertas no se pueden publicar." };
+  await setOfferLiveStatus(o, to);
+  if (isStaff || to === "archivada") await logActivity(u, to === "archivada" ? "oferta.archivar" : "oferta.estado", `Oferta «${o.shortTitle}» (${o.id})`, `${from} → ${to}${isStaff ? "" : " (por el negocio)"}`);
+  revalidatePath("/panel/ofertas");
+  revalidatePath("/admin/ofertas");
+  revalidatePath("/[lang]", "layout");
+  const msg = { publicada: "Oferta activada.", pausada: from === "archivada" ? "Oferta restaurada (pausada)." : "Oferta pausada.", archivada: "Oferta archivada. Los bonos vendidos siguen siendo válidos." };
+  return { status: "ok", message: msg[to] };
 }
 
 // ---------------------------------------------------------------- 5. customer feedback
@@ -305,9 +448,10 @@ export async function submitFeedback(_p: FormState, fd: FormData): Promise<FormS
 }
 
 export async function moderateFeedback(id: string, status: "publicada" | "oculta"): Promise<FormState> {
-  await requireStaff();
+  const me = await requireStaff();
   const f = await update("feedback", id, { status });
   if (!f) return { status: "error", message: "No encontrada." };
+  await logActivity(me, "opinion.moderar", `Opinión de ${f.name} sobre ${vendors.find((v) => v.slug === f.vendorSlug)?.name ?? f.vendorSlug} (${f.id})`, `${f.rating}★ → ${status}`);
   revalidatePath("/admin/opiniones");
   revalidatePath("/[lang]/vendors/[slug]", "page");
   return { status: "ok", message: status === "publicada" ? "Opinión publicada." : "Opinión oculta." };
@@ -331,7 +475,7 @@ export async function savePayoutIban(_p: FormState, fd: FormData): Promise<FormS
 // ---------------------------------------------------------------- 7. per-partner commission (contract clause 5: "libremente negociado")
 
 export async function setApplicationCommission(id: string, _p: FormState, fd: FormData): Promise<FormState> {
-  await requireAdmin();
+  const me = await requireAdmin();
   const a = await get("application", id);
   if (!a) return { status: "error", message: "Solicitud no encontrada." };
   if (a.status === "firmada") return { status: "error", message: "El contrato ya está firmado con esta comisión. Para cambiarla hace falta un contrato nuevo." };
@@ -339,6 +483,7 @@ export async function setApplicationCommission(id: string, _p: FormState, fd: Fo
   if (!Number.isFinite(n) || n < 0 || n > 100) return { status: "error", field: "commission", message: "Indica un porcentaje entre 0 y 100." };
   const commission = Math.round(n * 10) / 10;
   await update("application", id, { commission });
+  await logActivity(me, "solicitud.comision", `Solicitud ${a.company} (${a.id})`, `${a.commission ?? DEFAULT_COMMISSION} % → ${commission} %`);
   revalidatePath(`/admin/solicitudes/${id}`);
   revalidatePath("/admin/solicitudes");
   return { status: "ok", message: `Comisión guardada: ${commission} %. Se aplicará en el contrato que firme el negocio.` };

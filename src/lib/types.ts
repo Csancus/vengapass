@@ -36,7 +36,8 @@ export interface Vendor {
   description: string;
   rating: number;
   reviews: number;
-  status: "activo" | "pendiente" | "suspendido";
+  /** baja = exit requested (contract clause 9): offers off, no new sales, sold vouchers still redeemable; cerrado = settled and closed. */
+  status: "activo" | "pendiente" | "suspendido" | "baja" | "cerrado";
   commission: number; // %
   joined: string;
   languages: string[];
@@ -71,7 +72,8 @@ export interface Offer {
   rating: number;
   reviews: number;
   stock?: number;
-  status: "publicada" | "pendiente" | "pausada" | "borrador";
+  /** archivada = hidden everywhere; sold vouchers stay valid and redeemable. */
+  status: "publicada" | "pendiente" | "pausada" | "borrador" | "archivada";
   featured?: boolean;
   demo?: boolean;
   createdAt: string;
@@ -138,8 +140,10 @@ export interface Payout {
   commission: number;
   net: number;
   vouchers: number;
-  status: "pendiente" | "pagado";
+  /** retenido = on hold by admin (dispute, chargeback, fraud check; contract clause 5). */
+  status: "pendiente" | "pagado" | "retenido";
   paidAt?: string;
+  holdReason?: string;
 }
 
 export interface Landing {

@@ -3,6 +3,7 @@ import { PageHead, Panel } from "@/components/dash";
 import { approveApplication, rejectApplication, resendContract } from "@/app/actions/partners";
 import { DEFAULT_COMMISSION } from "@/lib/partners/contract";
 import { list, type AppStatus } from "@/lib/partners/store";
+import { CONTRACT_LINK_TTL_DAYS, linkExpired, linkExpiresAt } from "@/lib/partners/lifecycle";
 import { fmtDate, getCategory } from "@/lib/queries";
 import { adminOnly } from "../guard";
 import { ReviewActions } from "../review-actions";
@@ -24,7 +25,7 @@ export default async function Applications() {
     <>
       <PageHead
         title="Solicitudes de alta"
-        sub="1. Revisa los datos y aprueba → 2. el negocio recibe por email el enlace para firmar el contrato → 3. al firmar se crea su cuenta automáticamente."
+        sub={`1. Revisa los datos y aprueba → 2. el negocio recibe por email el enlace para firmar el contrato → 3. al firmar se crea su cuenta automáticamente. El enlace caduca a los ${CONTRACT_LINK_TTL_DAYS} días; «Reenviar enlace» genera uno nuevo.`}
       />
       <div className="space-y-4">
         {apps.map((a) => {
@@ -38,6 +39,8 @@ export default async function Applications() {
                   <div className="flex flex-wrap items-center gap-2">
                     <p className="font-display text-lg font-bold">{a.company}</p>
                     <span className={`chip px-2 py-0.5 text-[11px] ${PILL[a.status][1]}`}>{PILL[a.status][0]}</span>
+                    {linkExpired(a) && <span className="chip bg-red-100 px-2 py-0.5 text-[11px] text-red-700">Enlace caducado</span>}
+                    {a.status === "aprobada" && a.token && !linkExpired(a) && linkExpiresAt(a) && <span className="text-[11px] text-black/45">enlace válido hasta {fmtDate(linkExpiresAt(a)!.toISOString())}</span>}
                   </div>
                   <p className="text-sm text-black/55">{getCategory(a.sector)?.name} · {a.city} · {fmtDate(a.createdAt)}</p>
                   <p className="mt-2 max-w-2xl text-sm">{a.description}</p>
@@ -62,7 +65,7 @@ export default async function Applications() {
                     ]}
                   />
                 )}
-                {a.status === "aprobada" && <ReviewActions actions={[{ label: "Reenviar enlace del contrato", run: resend, tone: "ghost" }]} />}
+                {a.status === "aprobada" && <ReviewActions actions={[{ label: "Reenviar enlace", run: resend, tone: linkExpired(a) ? "ok" : "ghost" }]} />}
               </div>
             </Panel>
           );

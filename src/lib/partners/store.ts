@@ -47,6 +47,8 @@ export interface PartnerApplication {
   description: string;
   lang: "es" | "en";
   token?: string; // contract link token, set on approval
+  /** When the current token was issued; links expire CONTRACT_LINK_TTL_DAYS later. Falls back to approvedAt. */
+  tokenIssuedAt?: string;
   approvedAt?: string;
   rejectedAt?: string;
   contract?: SignedContract;
@@ -79,7 +81,17 @@ export interface OfferSubmission {
   stock?: number;
   note?: string; // admin note when asking for changes / rejecting
   publishedSlug?: string;
+  /** Set when this is an edit of a live offer: the live offer stays unchanged until staff approves. */
+  revisionOf?: number;
+  /** Snapshot of the live offer's fields when the edit was sent (for the admin diff). */
+  previous?: OfferFields;
+  /** Set when a rejected submission was fixed and sent again (rechazada → pendiente). */
+  resubmittedAt?: string;
+  reviewedAt?: string;
 }
+
+/** The fields a partner edits in the offer editor (compared in the admin diff). */
+export type OfferFields = Pick<OfferSubmission, "title" | "summary" | "price" | "originalPrice" | "validityDays" | "category" | "zone" | "image" | "includes" | "conditions" | "days" | "stock">;
 
 export interface Feedback {
   id: string;
@@ -94,18 +106,82 @@ export interface Feedback {
   lang: "es" | "en";
 }
 
-type Kind = "application" | "offer" | "feedback";
-type Rec = { application: PartnerApplication; offer: OfferSubmission; feedback: Feedback };
+/** Audit trail entry (src/lib/activity.ts). status = action, so it can be filtered in SQL too. */
+export interface ActivityEntry {
+  id: string;
+  createdAt: string;
+  status: string;
+  actor: string; // email, or "sistema"
+  actorName?: string;
+  actorRole?: string;
+  action: string;
+  target: string;
+  details?: string;
+}
+
+/** Admin state of a monthly payout (the amounts are computed from redeemed vouchers). id = payout id. */
+export interface PayoutState {
+  id: string;
+  createdAt: string;
+  status: "pendiente" | "retenido" | "pagado";
+  vendorSlug: string;
+  holdReason?: string;
+  heldAt?: string;
+  heldBy?: string;
+  releasedAt?: string;
+  paidAt?: string;
+}
+
+/** Report of pending obligations at exit (contract clause 9). */
+export interface ExitReport {
+  activeVouchers: number;
+  activeValue: number;
+  activeOrders: string[]; // order ids of sold, not yet redeemed vouchers
+  lastExpiry?: string;
+  pendingPayouts: { id: string; period: string; net: number; status: string }[];
+  unsettledRedeemed: number; // redeemed after the last liquidated period
+  unsettledNet: number;
+  generatedAt: string;
+}
+
+/** Partner exit (contract clause 9): baja → cerrado (after settlement) or reactivada. */
+export interface PartnerExit {
+  id: string;
+  createdAt: string;
+  status: "baja" | "cerrado" | "reactivada";
+  vendorSlug: string;
+  vendorName: string;
+  requestedBy: "partner" | "admin";
+  requestedByEmail: string;
+  reason?: string;
+  report: ExitReport;
+  pausedOffers: number[];
+  closedAt?: string;
+  reactivatedAt?: string;
+}
+
+type Kind = "application" | "offer" | "feedback" | "activity" | "payout" | "exit";
+type Rec = { application: PartnerApplication; offer: OfferSubmission; feedback: Feedback; activity: ActivityEntry; payout: PayoutState; exit: PartnerExit };
 
 const g = globalThis as unknown as { __vpStore?: { [K in Kind]: Rec[K][] } };
 function mem() {
   if (!g.__vpStore) {
     g.__vpStore = {
-      application: seedApps.map((a) => ({ ...a, lang: "es" as const, status: a.status as AppStatus })),
+      application: seedApps.map((a) =>
+        // Demo: the approved application's contract link has expired ("Enlace caducado" + "Reenviar enlace").
+        a.status === "aprobada"
+          ? { ...a, lang: "es" as const, status: a.status as AppStatus, token: `demo-enlace-caducado-${a.id}`, approvedAt: "2026-11-01T10:00:00.000Z", tokenIssuedAt: "2026-11-01T10:00:00.000Z" }
+          : { ...a, lang: "es" as const, status: a.status as AppStatus },
+      ),
       offer: [],
       feedback: [],
+      activity: [],
+      payout: [],
+      exit: [],
     };
   }
+  // A store created by an older build in the same process (dev reload) may lack newer kinds.
+  for (const k of ["activity", "payout", "exit"] as const) g.__vpStore[k] ??= [];
   return g.__vpStore;
 }
 const dbMode = () => supabaseEnabled && !!process.env.SUPABASE_SERVICE_ROLE_KEY;
@@ -142,6 +218,11 @@ export async function insert<K extends Kind>(kind: K, rec: Rec[K]) {
     .insert({ id: rec.id, kind, status: rec.status, token: "token" in rec ? (rec.token ?? null) : null, data: rec, created_at: rec.createdAt });
   if (error) throw new Error(error.message);
   return rec;
+}
+
+/** Insert or replace a record by id. */
+export async function put<K extends Kind>(kind: K, rec: Rec[K]) {
+  return (await get(kind, rec.id)) ? update(kind, rec.id, rec) : insert(kind, rec);
 }
 
 export async function update<K extends Kind>(kind: K, id: string, patch: Partial<Rec[K]>): Promise<Rec[K] | undefined> {

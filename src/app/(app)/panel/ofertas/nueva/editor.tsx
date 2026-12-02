@@ -20,11 +20,13 @@ interface Draft {
   image: string;
   includes: string;
   conditions: string;
+  days?: string[];
+  stock?: number;
 }
 
 const PLACEHOLDER = "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=1200&q=75&auto=format&fit=crop";
 
-export function OfferEditor({ vendorName, categories, zones, defaultCategory, defaultZone, initial }: { vendorName: string; categories: Opt[]; zones: Opt[]; defaultCategory: string; defaultZone: string; initial?: Draft }) {
+export function OfferEditor({ vendorName, categories, zones, defaultCategory, defaultZone, initial, revisionOf, resubmit }: { vendorName: string; categories: Opt[]; zones: Opt[]; defaultCategory: string; defaultZone: string; initial?: Draft; revisionOf?: number; resubmit?: string }) {
   const router = useRouter();
   const [d, setD] = useState<Draft>(
     initial ?? {
@@ -57,6 +59,8 @@ export function OfferEditor({ vendorName, categories, zones, defaultCategory, de
         className="space-y-5 rounded-3xl bg-white p-6 shadow-card ring-1 ring-black/5"
         action={action}
       >
+        {revisionOf && <input type="hidden" name="revisionOf" value={revisionOf} />}
+        {resubmit && <input type="hidden" name="resubmit" value={resubmit} />}
         <div>
           <label className="label">Título de la oferta</label>
           <input required name="title" value={d.title} onChange={(e) => set("title", e.target.value)} className="input" placeholder="Ej.: Menú degustación para dos con vistas al mar" maxLength={110} />
@@ -75,7 +79,7 @@ export function OfferEditor({ vendorName, categories, zones, defaultCategory, de
         <div className="grid gap-4 sm:grid-cols-3">
           <div><label className="label">Categoría</label><select name="category" value={d.category} onChange={(e) => set("category", e.target.value)} className="input">{categories.map((c) => <option key={c.value} value={c.value}>{c.label}</option>)}</select></div>
           <div><label className="label">Zona</label><select name="zone" value={d.zone} onChange={(e) => set("zone", e.target.value)} className="input">{zones.map((z) => <option key={z.value} value={z.value}>{z.label}</option>)}</select></div>
-          <div><label className="label">Límite de bonos</label><input type="number" name="stock" min={1} placeholder="Sin límite" className="input" /></div>
+          <div><label className="label">Límite de bonos</label><input type="number" name="stock" min={1} defaultValue={d.stock} placeholder="Sin límite" className="input" /></div>
         </div>
         <div>
           <label className="label">Fotos</label>
@@ -91,12 +95,12 @@ export function OfferEditor({ vendorName, categories, zones, defaultCategory, de
           <textarea name="conditions" rows={4} value={d.conditions} onChange={(e) => set("conditions", e.target.value)} className="input" />
         </div>
         <div className="grid gap-4 sm:grid-cols-2">
-          <div><label className="label">Días válidos</label><div className="flex flex-wrap gap-1.5">{["L", "M", "X", "J", "V", "S", "D"].map((x) => <label key={x} className="chip cursor-pointer bg-mist has-[:checked]:bg-brand-600 has-[:checked]:text-white"><input type="checkbox" name="days" value={x} defaultChecked className="hidden" />{x}</label>)}</div></div>
+          <div><label className="label">Días válidos</label><div className="flex flex-wrap gap-1.5">{["L", "M", "X", "J", "V", "S", "D"].map((x) => <label key={x} className="chip cursor-pointer bg-mist has-[:checked]:bg-brand-600 has-[:checked]:text-white"><input type="checkbox" name="days" value={x} defaultChecked={!d.days || d.days.includes(x)} className="hidden" />{x}</label>)}</div></div>
           <div><label className="label">Idiomas de la ficha</label><div className="flex gap-1.5">{["ES", "EN", "DE"].map((x) => <span key={x} className="chip bg-brand-50 text-brand-700">{x}</span>)}</div><p className="mt-1 text-xs text-black/40">Traducción automática revisada por Vengapass.</p></div>
         </div>
         <div className="flex flex-wrap gap-3 border-t border-black/5 pt-5">
           {state.status === "error" && <p role="alert" className="w-full rounded-xl bg-red-50 px-3 py-2 text-sm font-semibold text-red-700">{state.message}</p>}
-          <button disabled={pending} className="btn-primary">{pending ? "Enviando…" : "Enviar a revisión"}</button>
+          <button disabled={pending} className="btn-primary">{pending ? "Enviando…" : revisionOf ? "Enviar cambios a revisión" : resubmit ? "Reenviar a revisión" : "Enviar a revisión"}</button>
           <button type="button" onClick={() => demoToast("Borrador guardado")} className="btn-ghost">Guardar borrador</button>
         </div>
       </form>
