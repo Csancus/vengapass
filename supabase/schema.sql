@@ -223,3 +223,36 @@ create policy "own favorites" on favorites for all using (user_id = auth.uid()) 
 
 -- ---------- map coordinates ----------
 alter table vendors add column lat double precision, add column lng double precision;
+
+-- ---------- admin email sending ----------
+-- Addresses that unsubscribed or bounced/complained: never mailed again.
+create table email_suppressions (
+  email text primary key,
+  reason text not null default 'unsubscribe' check (reason in ('unsubscribe', 'bounce', 'complaint', 'manual')),
+  created_at timestamptz default now()
+);
+alter table email_suppressions enable row level security;
+create policy "admin suppressions" on email_suppressions for all using (my_role() = 'admin');
+
+create table email_campaigns (
+  id uuid primary key default gen_random_uuid(),
+  at timestamptz not null default now(),
+  by text not null,
+  subject text not null,
+  template text not null,
+  purpose text not null check (purpose in ('comercial', 'servicio')),
+  recipients int not null,
+  sent int not null,
+  skipped int not null default 0,
+  simulated boolean not null default false
+);
+alter table email_campaigns enable row level security;
+create policy "admin campaigns" on email_campaigns for all using (my_role() = 'admin');
+
+-- Unsubscribe link → marketing consent off (called with the service role).
+create or replace function set_marketing_opt_out(p_email text) returns void
+language sql security definer set search_path = public as $$
+  update profiles set marketing_opt_in = false
+  where id in (select id from auth.users where lower(email) = lower(p_email));
+$$;
+revoke all on function set_marketing_opt_out(text) from public, anon, authenticated;

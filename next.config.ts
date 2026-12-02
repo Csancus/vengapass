@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 import { ACCOUNT_SEGMENTS, SEGMENTS } from "./src/lib/i18n/config";
 
 // Paths that live outside the public [lang] tree.
-const NOT_PUBLIC = "en|es|admin|panel|lp|auth|api|_next|favicon\\.ico|logo\\.png|robots\\.txt|sitemap\\.xml|opengraph-image|icon|apple-icon";
+const NOT_PUBLIC = "en|es|admin|panel|lp|baja|auth|api|_next|favicon\\.ico|logo\\.png|robots\\.txt|sitemap\\.xml|opengraph-image|icon|apple-icon";
 
 const segmentPairs = Object.entries(SEGMENTS).filter(([es, en]) => es !== en);
 
