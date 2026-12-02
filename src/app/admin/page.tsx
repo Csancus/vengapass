@@ -1,0 +1,116 @@
+import Link from "next/link";
+import { Bars, PageHead, Panel, Stat, StatusPill, Table } from "@/components/dash";
+import { offers, vendors } from "@/lib/data/catalog";
+import { applications, orders, vouchers } from "@/lib/data/ops";
+import { eur, fmtDate, getVendor } from "@/lib/queries";
+import { staff } from "./guard";
+
+const SOURCE_LABEL: Record<string, string> = { seo: "SEO orgánico", "google-ads": "Google Ads", "meta-ads": "Meta Ads", directo: "Directo", email: "Email" };
+
+export default async function AdminHome() {
+  await staff("/admin");
+  const now = new Date("2026-12-02").getTime();
+  const in30 = orders.filter((o) => o.status === "pagado" && now - new Date(o.createdAt).getTime() < 30 * 86400000);
+  const gmv30 = in30.reduce((s, o) => s + o.total, 0);
+  const commission30 = in30.reduce((s, o) => {
+    const v = getVendor(offers.find((x) => x.id === o.items[0].offerId)!.vendor)!;
+    return s + (o.total * v.commission) / 100;
+  }, 0);
+  const redeemed = vouchers.filter((v) => v.status === "canjeado").length;
+  const closed = vouchers.filter((v) => v.status !== "activo").length;
+  const weeks = Array.from({ length: 12 }, (_, i) => {
+    const end = now - (11 - i) * 7 * 86400000;
+    const value = orders.filter((o) => {
+      const t = new Date(o.createdAt).getTime();
+      return o.status === "pagado" && t <= end && t > end - 7 * 86400000;
+    }).reduce((s, o) => s + o.total, 0);
+    return { label: `S${i + 1}`, value };
+  });
+  const bySource = Object.entries(
+    orders.reduce<Record<string, { n: number; gmv: number }>>((acc, o) => {
+      acc[o.source] ??= { n: 0, gmv: 0 };
+      acc[o.source].n++;
+      acc[o.source].gmv += o.total;
+      return acc;
+    }, {}),
+  ).sort((a, b) => b[1].gmv - a[1].gmv);
+  const totalGmv = bySource.reduce((s, [, x]) => s + x.gmv, 0);
+  const topVendors = vendors
+    .map((v) => ({ v, gmv: orders.filter((o) => offers.find((x) => x.id === o.items[0].offerId)?.vendor === v.slug).reduce((s, o) => s + o.total, 0) }))
+    .sort((a, b) => b.gmv - a.gmv)
+    .slice(0, 6);
+
+  return (
+    <>
+      <PageHead title="Resumen de la plataforma" sub="Últimos 30 días frente al total. Datos de ejemplo hasta conectar la base de datos." />
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <Stat label="Ventas brutas (30 d)" value={eur(Math.round(gmv30))} hint={`${in30.length} pedidos`} />
+        <Stat label="Ingresos por comisión (30 d)" value={eur(Math.round(commission30))} tone="green" />
+        <Stat label="Tasa de canje" value={`${Math.round((redeemed / Math.max(1, closed)) * 100)} %`} hint="sobre bonos cerrados" tone="pink" />
+        <Stat label="Negocios activos" value={String(vendors.filter((v) => v.status === "activo").length)} hint={`${applications.filter((a) => a.status === "nueva").length} solicitudes nuevas`} tone="amber" />
+      </div>
+
+      <div className="mt-6 grid gap-6 lg:grid-cols-[1.6fr_1fr]">
+        <Panel title="Ventas por semana">
+          <Bars data={weeks} format={(n) => eur(Math.round(n))} />
+        </Panel>
+        <Panel title="Origen de las ventas">
+          <ul className="space-y-3">
+            {bySource.map(([k, x]) => (
+              <li key={k}>
+                <div className="flex justify-between text-sm"><span>{SOURCE_LABEL[k]}</span><span><b>{eur(Math.round(x.gmv))}</b> <span className="text-black/45">· {x.n}</span></span></div>
+                <div className="mt-1 h-2 rounded-full bg-mist"><div className="h-2 rounded-full bg-gradient-to-r from-brand-600 to-magenta-500" style={{ width: `${(x.gmv / totalGmv) * 100}%` }} /></div>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-4 text-xs text-black/45">Se atribuye por UTM / gclid / fbclid al primer clic.</p>
+        </Panel>
+      </div>
+
+      <div className="mt-6 grid gap-6 lg:grid-cols-2">
+        <Panel title="Pendiente de revisar" action={<Link href="/admin/solicitudes" className="text-sm font-semibold text-brand-600">Ver todo</Link>}>
+          <ul className="divide-y divide-black/5 text-sm">
+            {applications.filter((a) => a.status === "nueva").map((a) => (
+              <li key={a.id} className="flex items-center justify-between py-2.5">
+                <span><b>{a.company}</b> <span className="text-black/45">· solicitud de alta · {a.city}</span></span>
+                <StatusPill s="nueva" />
+              </li>
+            ))}
+            {offers.filter((o) => o.status === "pendiente").map((o) => (
+              <li key={o.id} className="flex items-center justify-between py-2.5">
+                <span><b>{o.shortTitle}</b> <span className="text-black/45">· oferta nueva · {getVendor(o.vendor)?.name}</span></span>
+                <StatusPill s="pendiente" />
+              </li>
+            ))}
+          </ul>
+        </Panel>
+        <Panel title="Negocios con más ventas">
+          <Table head={["Negocio", "Comisión", "Ventas totales"]}>
+            {topVendors.map(({ v, gmv }) => (
+              <tr key={v.slug}>
+                <td className="px-5 py-2.5 font-medium">{v.name}</td>
+                <td className="px-5 py-2.5">{v.commission} %</td>
+                <td className="px-5 py-2.5 font-semibold">{eur(gmv)}</td>
+              </tr>
+            ))}
+          </Table>
+        </Panel>
+      </div>
+
+      <Panel title="Últimos pedidos" className="mt-6" action={<Link href="/admin/pedidos" className="text-sm font-semibold text-brand-600">Ver todos</Link>}>
+        <Table head={["Pedido", "Cliente", "Total", "Origen", "Fecha", "Estado"]}>
+          {orders.slice(0, 8).map((o) => (
+            <tr key={o.id}>
+              <td className="px-5 py-2.5 font-mono text-xs font-semibold">{o.id}</td>
+              <td className="px-5 py-2.5">{o.customerName}</td>
+              <td className="px-5 py-2.5 font-semibold">{eur(o.total)}</td>
+              <td className="px-5 py-2.5 text-xs">{SOURCE_LABEL[o.source]}</td>
+              <td className="px-5 py-2.5 text-xs">{fmtDate(o.createdAt)}</td>
+              <td className="px-5 py-2.5"><StatusPill s={o.status} /></td>
+            </tr>
+          ))}
+        </Table>
+      </Panel>
+    </>
+  );
+}

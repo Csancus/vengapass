@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vengapass (új verzió)
 
-## Getting Started
+Bónusz- és kedvezmény-piactér Tenerifére: helyi partnerek ajánlatai, online vásárlás, QR-bón, beváltás a partnernél.
+A mostani WordPress + WooCommerce + WC Vendors oldal (vengapass.com) újraírása Next.js-ben.
 
-First, run the development server:
+- Stack: Next.js 16 (App Router), React 19, Tailwind CSS 4, TypeScript
+- Deploy: Vercel
+- 2. fázis: Supabase (auth + adatbázis), Stripe Checkout + Connect, Resend
+
+## Dokumentáció
+
+- [docs/01-FELTERKEPEZES.md](docs/01-FELTERKEPEZES.md): a mostani oldal felmérése, URL-térkép, üzleti szabályok
+- [docs/02-KONKURENCIA-ES-SEO.md](docs/02-KONKURENCIA-ES-SEO.md): konkurencia és a SEO-oldalak terve
+- [docs/03-ALLAPOT-ES-UTEMTERV.md](docs/03-ALLAPOT-ES-UTEMTERV.md): mi kész, mi demó, mi jön
+- [supabase/schema.sql](supabase/schema.sql): adatbázis-séma RLS-sel
+
+## Fejlesztés
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build
+npx eslint src
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Demó belépés: `/acceder`, szerepkörönként egy kattintással (jelszó mindenhol: `demo`).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Szerepkör | E-mail | Kezdőoldal |
+|---|---|---|
+| Admin | admin@vengapass.com | /admin |
+| Szerkesztő | contenido@vengapass.com | /admin |
+| Partner | info@teidemotoexperience.com | /panel |
+| Dolgozó | recepcion@teidemotoexperience.com | /panel/canjear |
+| Vevő | sofia@example.com | /mi-cuenta |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Beváltáshoz kipróbálható bón: `VP-TEID-E189`.
 
-## Learn More
+## Szerkezet
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/app/(site)/      publikus oldalak (statikus generálás)
+src/app/(site)/[landing]   SEO-landingek (src/lib/data/landings.ts)
+src/app/lp/[slug]    hirdetési landingek (noindex)
+src/app/panel/       partneri panel (colaborador, empleado)
+src/app/admin/       admin (admin, editor)
+src/lib/data/        demóadatok: catalog (kategóriák, zónák, partnerek, ajánlatok), ops, landings, posts
+src/lib/auth.ts      demó-munkamenet + requireRole (Supabase Auth váltja)
+src/proxy.ts         védett útvonalak előszűrése
+content/legal/       a WP-ről átvett jogi szövegek
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+A Vercel-előnézetek `noindex`-esek. A robots.txt csak `VERCEL_ENV=production` mellett enged indexelést.

@@ -1,0 +1,96 @@
+import Image from "next/image";
+import Link from "next/link";
+import { ChevronRight, Star } from "lucide-react";
+import { clsx } from "clsx";
+
+export function Logo({ className, white }: { className?: string; white?: boolean }) {
+  return (
+    <Image
+      src="/logo.png"
+      alt="Vengapass"
+      width={926}
+      height={264}
+      priority
+      className={clsx("h-9 w-auto", white && "brightness-0 invert", className)}
+    />
+  );
+}
+
+export function Stars({ value, reviews, className }: { value: number; reviews?: number; className?: string }) {
+  if (!value) return <span className={clsx("text-xs text-black/40", className)}>Nuevo</span>;
+  return (
+    <span className={clsx("inline-flex items-center gap-1 text-xs font-semibold", className)}>
+      <Star className="size-3.5 fill-amber-400 text-amber-400" />
+      {value.toFixed(1)}
+      {reviews !== undefined && <span className="font-normal text-black/45">({reviews})</span>}
+    </span>
+  );
+}
+
+export function Breadcrumbs({ items }: { items: { href?: string; label: string }[] }) {
+  return (
+    <nav aria-label="Ruta" className="flex flex-wrap items-center gap-1 text-xs text-black/50">
+      {items.map((it, i) => (
+        <span key={i} className="inline-flex items-center gap-1">
+          {i > 0 && <ChevronRight className="size-3" />}
+          {it.href ? (
+            <Link href={it.href} className="hover:text-brand-600">
+              {it.label}
+            </Link>
+          ) : (
+            <span className="text-black/70">{it.label}</span>
+          )}
+        </span>
+      ))}
+    </nav>
+  );
+}
+
+export function JsonLd({ data }: { data: object }) {
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
+}
+
+export function SectionTitle({ eyebrow, title, sub, center }: { eyebrow?: string; title: React.ReactNode; sub?: string; center?: boolean }) {
+  return (
+    <div className={clsx("mb-8 max-w-2xl", center && "mx-auto text-center")}>
+      {eyebrow && <p className="mb-2 text-xs font-bold uppercase tracking-[.18em] text-magenta-500">{eyebrow}</p>}
+      <h2 className="text-3xl font-extrabold sm:text-4xl">{title}</h2>
+      {sub && <p className="mt-3 text-black/60">{sub}</p>}
+    </div>
+  );
+}
+
+export function Faq({ items }: { items: { q: string; a: string }[] }) {
+  return (
+    <div className="divide-y divide-black/5 overflow-hidden rounded-3xl bg-white ring-1 ring-black/5">
+      {items.map((f) => (
+        <details key={f.q} className="group px-6 py-5 [&_summary::-webkit-details-marker]:hidden">
+          <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">
+            {f.q}
+            <span className="grid size-7 shrink-0 place-items-center rounded-full bg-brand-50 text-brand-600 transition group-open:rotate-45">+</span>
+          </summary>
+          <p className="mt-3 text-sm leading-relaxed text-black/65">{f.a}</p>
+        </details>
+      ))}
+    </div>
+  );
+}
+
+export const faqJsonLd = (items: { q: string; a: string }[]) => ({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: items.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+});
+
+export function DemoBadge({ className }: { className?: string }) {
+  return <span className={clsx("chip bg-amber-100 px-2 py-0.5 text-[10px] uppercase tracking-wider text-amber-800", className)}>Demo</span>;
+}
+
+export function Empty({ title, children }: { title: string; children?: React.ReactNode }) {
+  return (
+    <div className="rounded-3xl border border-dashed border-black/15 p-10 text-center">
+      <p className="font-display text-lg font-bold">{title}</p>
+      {children && <div className="mt-2 text-sm text-black/55">{children}</div>}
+    </div>
+  );
+}
