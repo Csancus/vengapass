@@ -1,5 +1,31 @@
 # Állapot és ütemterv
 
+## HOL TARTUNK (2026-12-03) – innen folytasd
+
+**Kód:** minden funkció-audit hiány kész és élesben a previewn (master `7ca031b`, https://vengapass.vercel.app). Audit: 86 megvan / 5 részben / 1 hiányzik – a hiányzó a Google-belépés (tervezett), a részben kész tételek a Stripe/Supabase éles kulcsaira várnak, plusz „agotada” (elfogyott) ajánlat-állapot és vevői visszatérítés-kérés.
+
+**Artifactok:** állapotoldal (nyilvános, HU/EN/ES) https://claude.ai/artifact/8m4AvrXMr6wPbybEyVtnsZ – forrás `docs/artifact/index.html`; funkció-audit https://claude.ai/artifact/H5AUEiGzEtSxVLzDr9ZMtJ. Minden kör után frissítendő.
+
+**Régi WP:** csak olvasható, a domain-átállásig semmit nem módosítunk. Adminnal feltérképezve (`docs/01-FELTERKEPEZES.md`, „Régi WP automatizmusok”). A tesztpartner (`vp-partner-…@euploading.com`) a vengapass.com-on jóvá van hagyva, de a WP-jelszava nem ismert – partnerszemes ellenőrzéshez jelszó-visszaállítás kell (opcionális, a funkciók adminból ismertek).
+
+**Élesítéshez kell (ügyféltől / beállítás):**
+
+| Mi | Env / teendő |
+|---|---|
+| Supabase | `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY` + `supabase/schema.sql` lefuttatása |
+| Stripe | `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, webhook → `/api/stripe/webhook`, `NEXT_PUBLIC_STRIPE_LIVE=1` |
+| Resend | `RESEND_API_KEY`, `EMAIL_FROM`, `EMAIL_REPLY_TO`, `EMAIL_UNSUB_SECRET` + domain DNS (SPF, DKIM, DMARC) |
+| Titkok | `CRON_SECRET`, `DOWNLOAD_SECRET` |
+| Számla | `INVOICE_SELLER_NAME`, `INVOICE_SELLER_TAX_ID`, `INVOICE_SELLER_ADDRESS`, `INVOICE_IGIC_RATE` |
+| Egyéb | cégadatok a jogi oldalakhoz, WhatsApp-szám, `SITE_INDEXABLE=1` élesítéskor, DataForSEO-hozzáférés (SEO-kutatáshoz) |
+| Migráció | friss WP-export → `scripts/migrate-wp` (`--dry-run` előbb), leírás `docs/MIGRACIO.md`; Rank Math átirányítások kézzel |
+
+**Ügyfélnek jelzett döntések:** a régi WC Vendors 85/15 megosztással fut, a szerződés 30 % jutalékot ír – az új rendszer partnerenként állítható jutalékot használ (alap 30 %). A WP-ben gyanús „Charming Quirk” plugin van – nem nyúltunk hozzá, az ügyfélnek jelezve.
+
+**Következő lépések:** kulcsok beállítása → Supabase-séma → migráció dry-run, majd éles import → Stripe élesítés → domain-átállás (301-ek kész) → Google-belépés.
+
+**Tesztelés:** Playwright-csomagok a session-scratchpadben (e2e 42, vásárlói funkciók 43, partnerfunkciók 60, partnerfolyamat 23, jutalék 8, IBAN 14, e-mail 11, Stripe 11 = 252 lépés, mind zöld 2026-12-03). Futtatás csomagonként külön szerverrel és tiszta `.next`-pillanatképpel, mert az ISR-gyorsítótár a lemezen túléli az újraindítást, és az előző csomag archiválása 404-et okozhat; a szerveroldali per-IP rate limit miatt is kell az újraindítás. Env a teszthez: `CRON_SECRET=testcron`, Stripe-teszthez `STRIPE_SECRET_KEY=sk_test_invalid STRIPE_WEBHOOK_SECRET=whsec_test123`. Előtte: `npx next typegen && npx tsc --noEmit -p . && npx eslint src && npm run build`.
+
 ## Mi van kész (1. fázis: kattintható, élesre tervezett frontend demóadatokkal)
 
 **Nyelvek:** spanyol (régi URL-ek, előtag nélkül) és angol (`/en/…`, angol útvonalnevekkel és landing-slugokkal), hreflang, kétnyelvű sitemap. Belsőleg minden oldal a `src/app/[lang]/<spanyol-szegmens>` alatt van; a `next.config.ts` rewrite-jai fordítanak. Új link: mindig `lp(lang, "/spanyol/utvonal")`.
@@ -34,16 +60,16 @@
 
 **Demó belépés:** `/acceder` oldalon egy kattintással szerepkörönként, vagy e-maillel + `demo` jelszóval.
 
-**Tesztek:** 42 Playwright e2e lépés (ES+EN) (vásárlás, belépés, jogosultságok, beváltás, noindex, JSON-LD, canonical, sitemap, 404, 301).
+**Tesztek:** 252 Playwright-lépés 8 csomagban (lásd fent, „HOL TARTUNK”).
 
 ## Mi demó még (őszintén)
 
-- Az adatok a `src/lib/data/*.ts` fájlokban vannak. A panelek gombjai csak helyileg változtatnak („Modo demo” üzenet).
+- Supabase-kulcs nélkül az adatok memóriában élnek (újraindításkor elvesznek), a katalógus-seed a `src/lib/data/*.ts` fájlokban van.
 - A **DEMO** címkés ajánlatok és partnerek kitaláltak, hogy minden kategória élő legyen. Élesítés előtt törölni kell őket (`demo: true`).
-- A fizetés szimulált, e-mail nem megy ki.
+- Kulcsok nélkül a fizetés szimulált, az e-mailek az Admin › Emails előnézeti postafiókba mennek.
 - A Vercel-előnézet `noindex` és robots-tiltásos. Élesítéskor a `SITE_INDEXABLE=1` env kapcsolja ki.
 
-## 2. fázis: valódi backend (becslés 2–3 hét)
+## 2. fázis: valódi backend (a kód nagy része kész, a kulcsokra vár)
 
 1. **Supabase**: séma a `supabase/schema.sql`-ben (profilok szerepkörrel, partnerek, ajánlatok, rendelések, bónok, kifizetések, jelentkezések, RLS). Belépés: **e-mailes belépőlink** (Supabase `signInWithOtp` + `/auth/confirm` token_hash route, ugyanúgy, mint a Zsuzsi-platformon), Google később. A `requireRole` változatlan marad.
 2. **Stripe Checkout + webhook** → rendelés + bón létrehozása. A partnereknek **Stripe Connect** (Express) a havi kifizetéshez és a KYC-hoz.
@@ -62,7 +88,7 @@
 
 ## Nyitott kérdések az ügyfélnek
 
-- Végleges jutalék (a demóban 0% indulási promó, utána 10–15%)? Meddig tart a 0%-os promó?
+- Jutalék: a szerződés szerint 30 %, partnerenként állítható – a régi WC Vendors 15 %-ot számolt; melyik a valós?
 - Kifizetés: havonta vagy hetente? Stripe Connect vagy kézi SEPA?
 - Van-e már cégadat (CIF, cím) az impresszumhoz? A mostani aviso legal csak „Santa Cruz de Tenerife (38612)”-t ír.
 - Kell-e foglalási naptár, vagy marad a „foglalj a partnernél a rendelésszámmal” modell?
