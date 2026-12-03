@@ -24,7 +24,7 @@
 
 **Következő lépések:** kulcsok beállítása → Supabase-séma → migráció dry-run, majd éles import → Stripe élesítés → domain-átállás (301-ek kész) → Google-belépés.
 
-**Tesztelés:** Playwright-csomagok a session-scratchpadben (e2e 42, vásárlói funkciók 43, partnerfunkciók 60, partnerfolyamat 23, jutalék 8, IBAN 14, e-mail 11, Stripe 11 = 252 lépés, mind zöld 2026-12-03). Futtatás csomagonként külön szerverrel és tiszta `.next`-pillanatképpel, mert az ISR-gyorsítótár a lemezen túléli az újraindítást, és az előző csomag archiválása 404-et okozhat; a szerveroldali per-IP rate limit miatt is kell az újraindítás. Env a teszthez: `CRON_SECRET=testcron`, Stripe-teszthez `STRIPE_SECRET_KEY=sk_test_invalid STRIPE_WEBHOOK_SECRET=whsec_test123`. Előtte: `npx next typegen && npx tsc --noEmit -p . && npx eslint src && npm run build`.
+**Tesztelés:** Playwright-csomagok a `tests/e2e/` mappában: e2e 42, commerce 43, partner-lifecycle 60, partner 23, comm 8, iban 14, email 11, stripe 11 = 252 lépés, mind zöld 2026-12-03. Futtatás: `npx next typegen && npx tsc --noEmit -p . && npx eslint src && npm run build`, majd csomagonként `bash tests/e2e/run.sh <csomag>` (Stripe: `bash tests/e2e/run.sh stripe stripe`). A szkript minden csomagot friss szerverrel és tiszta build-pillanatképpel (`.next-clean`, új build után töröld) futtat, mert az ISR-gyorsítótár túléli az újraindítást, és a per-IP rate limit is újraindítást kér. A gép memóriája kevés: egyszerre csak egy csomag fusson. A `playwright` a felhasználói `node_modules`-ból töltődik.
 
 ## Mi van kész (1. fázis: kattintható, élesre tervezett frontend demóadatokkal)
 

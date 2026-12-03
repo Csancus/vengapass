@@ -1,0 +1,56 @@
+import { chromium } from "playwright";
+import { createHmac } from "node:crypto";
+const base = "http://localhost:3311";
+const WH = "whsec_test123";
+const b = await chromium.launch();
+const ok = (c, m) => { console.log((c ? "PASS " : "FAIL ") + m); if (!c) process.exitCode = 1; };
+const SPA = "circuito-spa-y-masaje-para-dos-costa-adeje";
+
+const p = await (await b.newContext()).newPage();
+await p.goto(base + "/producto/" + SPA);
+await p.getByRole("button", { name: "Comprar ahora" }).click();
+await p.waitForURL("**/finalizar-pedido", { waitUntil: "commit" });
+await p.fill("#name", "Paula Stripe");
+await p.fill("#email", "paula@example.com");
+await p.locator("input[name=terms]").check();
+await p.getByRole("button", { name: /Pagar/ }).click();
+await p.waitForSelector("text=No se ha podido abrir el pago. Inténtalo de nuevo.", { timeout: 20000 });
+ok(p.url().includes("/finalizar-pedido"), "Stripe session failure → error shown, stays on checkout");
+
+const a = await (await b.newContext()).newPage();
+await a.goto(base + "/acceder");
+await a.fill("#email", "admin@vengapass.com");
+await a.getByRole("button", { name: "Enviarme el enlace" }).click();
+await a.waitForURL((u) => !u.pathname.startsWith("/acceder"), { waitUntil: "commit" });
+await a.goto(base + "/admin/pedidos?estado=fallido");
+const row = a.locator("tbody tr", { hasText: "paula@example.com" });
+ok((await row.count()) === 1 && (await row.locator("text=fallido").count()) === 1, "order stored as fallido");
+const orderId = (await row.locator("td").first().textContent()).trim();
+ok((await row.getByRole("link").count()) === 0, "no invoice for failed order");
+ok((await a.request.get(`${base}/api/facturas/${orderId}/pdf`)).status() === 409, "invoice endpoint refuses unpaid order");
+
+const send = async (type, oid, sigOverride) => {
+  const payload = JSON.stringify({ id: "evt_" + Date.now(), type, data: { object: { id: "cs_test_x", client_reference_id: oid, payment_status: "paid", metadata: { order_id: oid } } } });
+  const t = Math.floor(Date.now() / 1000);
+  const sig = sigOverride ?? `t=${t},v1=${createHmac("sha256", WH).update(`${t}.${payload}`).digest("hex")}`;
+  return a.request.post(base + "/api/stripe/webhook", { data: payload, headers: { "stripe-signature": sig, "content-type": "application/json" } });
+};
+ok((await send("checkout.session.completed", orderId, "t=1,v1=deadbeef")).status() === 400, "webhook with bad signature → 400");
+const r = await send("checkout.session.completed", orderId);
+ok(r.status() === 200, "signed checkout.session.completed → 200");
+await a.goto(base + "/admin/pedidos?q=" + orderId);
+const row2 = a.locator("tbody tr", { hasText: orderId });
+ok((await row2.getByRole("link", { name: /^F\d{4}-\d{6}$/ }).count()) === 1, "order paid via webhook (invoice number assigned)");
+await a.goto(base + "/admin/bonos?q=" + orderId);
+const n = await a.locator("tbody tr").count();
+ok(n === 1, "voucher issued by webhook: " + n);
+await send("checkout.session.completed", orderId);
+await a.goto(base + "/admin/bonos?q=" + orderId);
+ok((await a.locator("tbody tr").count()) === 1, "webhook is idempotent (no duplicate vouchers)");
+await send("checkout.session.expired", orderId);
+await a.goto(base + "/admin/pedidos?q=" + orderId);
+ok((await a.locator("tbody tr", { hasText: orderId }).locator("text=fallido").count()) === 0, "expired event does not un-pay a paid order");
+await a.goto(base + "/admin/emails");
+const out = a.locator("[data-testid=outbox]");
+ok((await out.locator("li", { hasText: `Tu código VENGA!PASS · pedido ${orderId}` }).count()) === 1, "voucher email after webhook (spa demo partner has no owner account, so no sale email)");
+await b.close();

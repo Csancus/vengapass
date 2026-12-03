@@ -43,3 +43,7 @@ next-env.d.ts
 .vercel
 
 scripts/migrate-wp/data/
+
+# e2e
+/.next-clean
+/tests/e2e/out
