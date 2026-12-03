@@ -4,7 +4,7 @@
 
 **Kód:** minden funkció-audit hiány kész és élesben a previewn (master `7ca031b`, https://vengapass.vercel.app). Audit: 86 megvan / 5 részben / 1 hiányzik – a hiányzó a Google-belépés (tervezett), a részben kész tételek a Stripe/Supabase éles kulcsaira várnak, plusz „agotada” (elfogyott) ajánlat-állapot és vevői visszatérítés-kérés.
 
-**Artifactok:** állapotoldal (nyilvános, HU/EN/ES) https://claude.ai/artifact/8m4AvrXMr6wPbybEyVtnsZ – forrás `docs/artifact/index.html`; funkció-audit https://claude.ai/artifact/H5AUEiGzEtSxVLzDr9ZMtJ. Minden kör után frissítendő.
+**Artifactok:** állapotoldal (nyilvános, HU/EN/ES) https://claude.ai/artifact/8m4AvrXMr6wPbybEyVtnsZ – forrás `docs/artifact/index.html`; funkció-audit https://claude.ai/artifact/H5AUEiGzEtSxVLzDr9ZMtJ. Minden kör után frissítendő. Az audit-oldal generátora: `python docs/audit/gen_audit.py <kimenet.html>` (állapotok a fájlban, összevetés a `cmp_all.json`-ban), publikálás a meglévő artifactra.
 
 **Régi WP:** csak olvasható, a domain-átállásig semmit nem módosítunk. Adminnal feltérképezve (`docs/01-FELTERKEPEZES.md`, „Régi WP automatizmusok”). A tesztpartner (`vp-partner-…@euploading.com`) a vengapass.com-on jóvá van hagyva, de a WP-jelszava nem ismert – partnerszemes ellenőrzéshez jelszó-visszaállítás kell (opcionális, a funkciók adminból ismertek).
 
