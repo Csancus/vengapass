@@ -314,8 +314,61 @@ def section(lang):
 {panel(E(u['migrH']), migr_body)}
 </section>"""
 
+# ---------------------------------------------------------------- to-do tab (go-live tasks after the 2026-12-04 code audit)
+TODO_UI = {
+    "tab": L(["Audit", "Teendők"], ["Audit", "To-do"], ["Auditoría", "Pendientes"]),
+    "h": L("Élesítés előtti teendők", "Before go-live", "Antes de salir en producción"),
+    "lead": L("A 2026-12-04-i kódaudit javításai után maradt feladatok. A pipák csak ebben a böngészőben maradnak meg.",
+              "Tasks left after the fixes from the 4 Dec 2026 code audit. Ticks are kept in this browser only.",
+              "Tareas pendientes tras las correcciones de la auditoría de código del 4/12/2026. Las marcas solo se guardan en este navegador."),
+    "done": L("kész", "done", "hecho"),
+    "reset": L("Pipák törlése", "Clear ticks", "Borrar marcas"),
+}
+TODO = [
+    (L("Adatbázis (Supabase)", "Database (Supabase)", "Base de datos (Supabase)"), [
+        ("sql", L("Az új increment_coupon_use függvény futtatása", "Run the new increment_coupon_use function", "Ejecutar la nueva función increment_coupon_use"),
+         L("supabase/schema.sql vége. Amíg nincs fent, egyidejű rendeléseknél elveszhet egy-egy kuponhasználat.",
+           "End of supabase/schema.sql. Until it is in place, a coupon use can be lost when orders arrive at the same time.",
+           "Final de supabase/schema.sql. Mientras no esté, puede perderse algún uso de cupón con pedidos simultáneos.")),
+        ("push", L("A javítások feltöltése (push)", "Push the fixes", "Subir las correcciones (push)"),
+         L("A commit helyben megvan, még nincs fent.", "The commit exists locally, not pushed yet.", "El commit está en local, aún sin subir.")),
+    ]),
+    (L("Tesztelés valódi adatbázissal", "Testing with the real database", "Pruebas con la base de datos real"), [
+        ("redeem", L("Beváltás két eszközről egyszerre", "Redeem from two devices at once", "Canjear desde dos dispositivos a la vez"),
+         L("Csak az egyik sikerülhet; frissítés után is beváltott marad.", "Only one may succeed; it stays redeemed after reload.", "Solo uno puede funcionar; sigue canjeado al recargar.")),
+        ("webhook", L("Stripe-esemény kétszer, egyszerre", "Stripe event delivered twice at once", "Evento de Stripe recibido dos veces a la vez"),
+         L("Egy bónkészlet, egy számlaszám, egy e-mail.", "One set of vouchers, one invoice number, one email.", "Un juego de bonos, un número de factura, un email.")),
+        ("coupon", L("Kuponhasználat egyidejű rendeléseknél", "Coupon count with simultaneous orders", "Usos de cupón con pedidos simultáneos"),
+         L("Két rendelés után pontosan +2.", "Exactly +2 after two orders.", "Exactamente +2 tras dos pedidos.")),
+        ("offer", L("Ajánlat publikálása foglalt URL-lel", "Publish an offer whose URL is taken", "Publicar una oferta con URL ocupada"),
+         L("Utótagos URL vagy hibaüzenet, hamis siker nem.", "Suffixed URL or an error, never a false success.", "URL con sufijo o error, nunca un falso éxito.")),
+        ("unsub", L("Egykattintásos leiratkozás Gmailből", "One-click unsubscribe from Gmail", "Baja con un clic desde Gmail"),
+         L("Bekerül a tiltólistára, a következő kampány kihagyja.", "Added to the suppression list; the next campaign skips it.", "Entra en la lista de exclusión; la siguiente campaña lo omite.")),
+        ("login", L("Belépőlink szerepkörönként", "Login link per role", "Enlace de acceso por rol"),
+         L("Admin → /admin, partner → /panel, dolgozó → beváltás, angol → angol oldal.", "Admin → /admin, partner → /panel, staff → redeem, English → English page.", "Admin → /admin, negocio → /panel, empleado → canje, inglés → página en inglés.")),
+    ]),
+    (L("Opcionális", "Optional", "Opcional"), [
+        ("oldpanel", L("A régi eladói panel átnézése egy partnerfiókkal", "Review the current partner dashboard with a partner account", "Revisar el panel de negocio actual con una cuenta de negocio"),
+         L("Csak olvasva, engedély után.", "Read-only, once approved.", "Solo lectura, previa autorización.")),
+    ]),
+]
+
+
+def todo_section(lang):
+    u = {k: tx(v, lang) for k, v in TODO_UI.items()}
+    groups = "".join(
+        f'<div class="tgrp"><h3>{E(tx(g, lang))}</h3><ul class="todo">'
+        + "".join(f'<li><label><input type="checkbox" data-k="{k}"><span><b>{E(tx(t, lang))}</b><small>{E(tx(n, lang))}</small></span></label></li>' for k, t, n in items)
+        + "</ul></div>"
+        for g, items in TODO)
+    return (f'<section class="lang" data-lang="{lang}" lang="{lang}"{"" if lang == "hu" else " hidden"}>'
+            f'<h1>{E(u["h"])}</h1><p class="lead">{E(u["lead"])}</p>'
+            f'<p class="tcount"><span class="tc">0</span> / <span class="tt">0</span> {E(u["done"])} <button type="button" class="treset">{E(u["reset"])}</button></p>{groups}</section>')
+
 
 body = "".join(section(l) for l in LANGS)
+todo_body = "".join(todo_section(l) for l in LANGS)
+TABS = {l: tx(TODO_UI["tab"], l) for l in LANGS}
 page = f"""<!DOCTYPE html>
 <html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vengapass – funkció-audit</title>
@@ -348,16 +401,35 @@ svg .fig{{stroke:var(--mag);stroke-width:1.6;fill:none}}.ucgrid{{display:grid;gr
 .cmp h3.ok{{color:var(--ok)}}.cmp h3.part{{color:var(--part)}}.cmp ul{{padding-left:18px;margin:6px 0}}.cmp li{{margin:4px 0}}
 ul.gaps{{list-style:none;padding:0}}ul.gaps li{{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0}}
 .p{{font-size:11px;font-weight:800;padding:2px 7px;border-radius:6px}}.p1{{background:var(--missb);color:var(--miss)}}.p2{{background:var(--partb);color:var(--part)}}.p3{{background:var(--okb);color:var(--ok)}}
+.tabs{{display:flex;gap:4px;max-width:1180px;margin:0 auto;padding:0 20px 8px}}.tabs button{{border:0;background:rgb(255 255 255 / .16);color:#fff;font:700 14px system-ui;padding:8px 16px;min-height:40px;border-radius:10px;cursor:pointer}}.tabs button[aria-selected=true]{{background:#fff;color:#5d45ba}}
+.tgrp{{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:6px 18px 8px;margin:12px 0}}.tgrp h3{{font:800 17px 'Bricolage Grotesque',system-ui,sans-serif;margin:12px 0 4px}}
+ul.todo{{list-style:none;margin:0;padding:0}}ul.todo li{{border-top:1px solid var(--line)}}ul.todo li:first-child{{border-top:0}}ul.todo label{{display:flex;gap:12px;padding:12px 0;cursor:pointer;align-items:flex-start}}
+ul.todo input{{width:20px;height:20px;margin:2px 0 0;accent-color:var(--acc);flex:none}}ul.todo b{{display:block;font-weight:600}}ul.todo small{{display:block;color:var(--mut);font-size:13px;margin-top:2px}}
+ul.todo input:checked+span b{{text-decoration:line-through;color:var(--mut)}}.tcount{{font-weight:700}}.treset{{margin-left:10px;font:600 13px system-ui;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}}
 </style></head><body>
 <header class="top"><div class="in"><b>Vengapass</b><div class="sw" role="group" aria-label="Nyelv / Language / Idioma">
-<button type="button" data-l="hu" aria-pressed="true">HU</button><button type="button" data-l="en" aria-pressed="false">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button></div></div></header>
-<main>{body}</main>
+<button type="button" data-l="hu" aria-pressed="true">HU</button><button type="button" data-l="en" aria-pressed="false">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button></div></div>
+<div class="tabs" role="tablist"><button type="button" role="tab" data-tab="audit" aria-selected="true">{E(TABS["hu"][0])}</button><button type="button" role="tab" data-tab="todo" aria-selected="false">{E(TABS["hu"][1])}</button></div></header>
+<main id="audit">{body}</main>
+<main id="todo" hidden>{todo_body}</main>
 <script>
 const T={{hu:"Vengapass – funkció-audit",en:"Vengapass – feature audit",es:"Vengapass – auditoría de funciones"}};
 function setLang(l){{document.querySelectorAll("section.lang").forEach(s=>s.hidden=s.dataset.lang!==l);
 document.querySelectorAll(".sw button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));document.documentElement.lang=l;document.title=T[l];}}
 document.querySelectorAll(".sw button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.l)));
 const nav=(navigator.language||"hu").slice(0,2);if(nav==="es"||nav==="en")setLang(nav);
+const TABS={json.dumps(TABS, ensure_ascii=False)};
+function tabLabels(l){{document.querySelectorAll(".tabs button").forEach((b,i)=>b.textContent=TABS[l][i]);}}
+document.querySelectorAll(".sw button").forEach(b=>b.addEventListener("click",()=>tabLabels(b.dataset.l)));tabLabels(document.documentElement.lang);
+function showTab(t){{if(t!=="todo")t="audit";document.getElementById("audit").hidden=t!=="audit";document.getElementById("todo").hidden=t!=="todo";
+document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===t));}}
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{{showTab(b.dataset.tab);try{{history.replaceState(null,"",b.dataset.tab==="todo"?"#todo":location.pathname+location.search)}}catch(e){{}}}}));
+addEventListener("hashchange",()=>showTab(location.hash.slice(1)));showTab(location.hash.slice(1));
+const K="vp-todo-",get=k=>{{try{{return localStorage.getItem(K+k)==="1"}}catch(e){{return false}}}},put=(k,v)=>{{try{{v?localStorage.setItem(K+k,"1"):localStorage.removeItem(K+k)}}catch(e){{}}}};
+const boxes=[...document.querySelectorAll("#todo input[type=checkbox]")];
+function syncTodo(){{document.querySelectorAll("#todo section.lang").forEach(s=>{{const bs=[...s.querySelectorAll("input[type=checkbox]")];s.querySelector(".tc").textContent=bs.filter(b=>b.checked).length;s.querySelector(".tt").textContent=bs.length;}});}}
+boxes.forEach(b=>{{b.checked=get(b.dataset.k);b.addEventListener("change",()=>{{put(b.dataset.k,b.checked);boxes.filter(x=>x.dataset.k===b.dataset.k).forEach(x=>x.checked=b.checked);syncTodo();}});}});
+document.querySelectorAll(".treset").forEach(r=>r.addEventListener("click",()=>{{boxes.forEach(b=>{{b.checked=false;put(b.dataset.k,false)}});syncTodo();}}));syncTodo();
 </script>
 </body></html>"""
 open(sys.argv[1], "w", encoding="utf-8").write(page)
