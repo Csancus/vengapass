@@ -22,7 +22,10 @@ export interface OutMail {
   subject: string;
   html: string;
   text: string;
+  /** Unsubscribe page linked in the body. */
   unsubUrl?: string;
+  /** RFC 8058 one-click target for the List-Unsubscribe header (must unsubscribe on POST). */
+  oneClickUrl?: string;
 }
 
 /**
@@ -41,9 +44,11 @@ export async function sendMany(mails: OutMail[]): Promise<{ sent: number; failed
       html: m.html,
       text: m.text,
       ...(EMAIL_REPLY_TO ? { reply_to: EMAIL_REPLY_TO } : {}),
-      ...(m.unsubUrl
-        ? { headers: { "List-Unsubscribe": `<${m.unsubUrl}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" } }
-        : {}),
+      ...(m.oneClickUrl
+        ? { headers: { "List-Unsubscribe": `<${m.oneClickUrl}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" } }
+        : m.unsubUrl
+          ? { headers: { "List-Unsubscribe": `<${m.unsubUrl}>` } }
+          : {}),
     }));
     const res = await fetch("https://api.resend.com/emails/batch", {
       method: "POST",

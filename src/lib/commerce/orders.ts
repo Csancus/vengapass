@@ -7,7 +7,7 @@ import { voucherPdfPath } from "./access";
 import { sendSaleNotifications, sendVoucherEmail } from "./emails";
 import { round2, unitPaid, type Priced } from "./pricing";
 import { stripeEnabled } from "./stripe";
-import { allVouchers, findCouponByCode, getOrder, getVoucher, newKey, nextInvoiceNumber, save, vouchersOfOrder } from "./store";
+import { allVouchers, claimOrder, findCouponByCode, getOrder, getVoucher, incrementCouponUse, newKey, nextInvoiceNumber, releaseOrder, save, vouchersOfOrder } from "./store";
 
 const DAY = 86400000;
 
@@ -70,12 +70,34 @@ export async function createOrder(priced: Priced, input: NewOrderInput): Promise
 /**
  * Payment confirmed (Stripe webhook, or right away in the simulated checkout):
  * issues the vouchers, numbers the invoice, counts the coupon use, emails buyer and partners.
- * Idempotent: a second call for a paid order returns the existing vouchers.
+ * Idempotent and safe under concurrent calls (Stripe retries, completed + async_payment_succeeded):
+ * only the caller that claims the order issues vouchers; the others return what exists.
  */
 export async function fulfillOrder(orderId: string): Promise<{ order: Order; vouchers: Voucher[] } | null> {
-  const order = await getOrder(orderId);
-  if (!order) return null;
-  if (order.status === "pagado" || order.status === "reembolsado") return { order, vouchers: await vouchersOfOrder(orderId) };
+  const first = await getOrder(orderId);
+  if (!first) return null;
+  if (first.status === "pagado" || first.status === "reembolsado") return { order: first, vouchers: await vouchersOfOrder(orderId) };
+  if (!(await claimOrder(orderId))) {
+    const cur = (await getOrder(orderId)) ?? first;
+    return { order: cur, vouchers: await vouchersOfOrder(orderId) };
+  }
+  let done = false;
+  try {
+    // Re-read after the claim: another caller may have finished in between.
+    const order = (await getOrder(orderId)) ?? first;
+    if (order.status === "pagado" || order.status === "reembolsado") {
+      done = true;
+      return { order, vouchers: await vouchersOfOrder(orderId) };
+    }
+    const result = await issue(order);
+    done = true;
+    return result;
+  } finally {
+    await releaseOrder(orderId, done ? undefined : first.status);
+  }
+}
+
+async function issue(order: Order): Promise<{ order: Order; vouchers: Voucher[] }> {
   const now = new Date();
   const holder = (order.gift && order.giftName) || order.customerName;
   const issued: Voucher[] = [];
@@ -120,7 +142,7 @@ export async function fulfillOrder(orderId: string): Promise<{ order: Order; vou
   for (const v of issued) await save("voucher", v);
   const paid: Order = { ...order, status: "pagado", paidAt: now.toISOString(), failedAt: undefined, invoiceNumber: order.invoiceNumber ?? (await nextInvoiceNumber(now)) };
   await save("order", paid);
-  if (coupon) await save("coupon", { ...coupon, uses: coupon.uses + 1 });
+  if (coupon) await incrementCouponUse(coupon.id);
   // Simulated payments never email real people: they only land in the preview outbox.
   const previewOnly = !stripeEnabled;
   await sendVoucherEmail(paid, issued, previewOnly);

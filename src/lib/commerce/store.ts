@@ -48,6 +48,77 @@ export async function save<K extends Kind>(kind: K, rec: Rec[K]): Promise<Rec[K]
   return rec;
 }
 
+/**
+ * Writes `rec` only if the stored record's status is one of `from` (or there is no stored record yet
+ * and `seedStatus` is in `from`). Atomic in Postgres (conditional update / insert-if-absent), so two
+ * concurrent callers can't both win. Returns false if someone else changed the status first.
+ */
+export async function saveIf<K extends Kind>(kind: K, rec: Rec[K], from: string[], seedStatus?: string): Promise<boolean> {
+  const id = (idOf[kind] as (r: Rec[K]) => string)(rec);
+  const status = (statusOf[kind] as (r: Rec[K]) => string)(rec);
+  if (!dbMode()) {
+    const map = mem()[kind] as Map<string, Rec[K]>;
+    const cur = map.get(id);
+    const curStatus = cur ? (statusOf[kind] as (r: Rec[K]) => string)(cur) : seedStatus;
+    if (!curStatus || !from.includes(curStatus)) return false;
+    map.set(id, rec);
+    return true;
+  }
+  const db = createAdminClient();
+  const row = { kind, id, status, ref: (refOf[kind] as (r: Rec[K]) => string | null)(rec), data: rec, updated_at: new Date().toISOString() };
+  const upd = await db.from("commerce_records").update(row).eq("kind", kind).eq("id", id).in("status", from).select("id");
+  if (upd.error) throw new Error(upd.error.message);
+  if (upd.data?.length) return true;
+  if (!seedStatus || !from.includes(seedStatus)) return false;
+  const ins = await db.from("commerce_records").upsert(row, { onConflict: "kind,id", ignoreDuplicates: true }).select("id");
+  if (ins.error) throw new Error(ins.error.message);
+  return !!ins.data?.length;
+}
+
+/**
+ * Exclusive fulfilment claim on a pending/failed order: sets the row's status column to "procesando"
+ * (the payload keeps its own status). A claim older than 10 minutes counts as abandoned.
+ */
+export async function claimOrder(id: string): Promise<boolean> {
+  if (!dbMode()) {
+    const m = mem();
+    const locks = ((m as unknown as { locks?: Set<string> }).locks ??= new Set());
+    if (locks.has(id)) return false;
+    locks.add(id);
+    return true;
+  }
+  const stale = new Date(Date.now() - 10 * 60000).toISOString();
+  const { data, error } = await createAdminClient()
+    .from("commerce_records")
+    .update({ status: "procesando", updated_at: new Date().toISOString() })
+    .eq("kind", "order")
+    .eq("id", id)
+    .or(`status.in.(pendiente,fallido),and(status.eq.procesando,updated_at.lt.${stale})`)
+    .select("id");
+  if (error) throw new Error(error.message);
+  return !!data?.length;
+}
+
+/** Drops the claim (after save() wrote the final status, or to retry after an error). */
+export async function releaseOrder(id: string, status?: string) {
+  if (!dbMode()) {
+    (mem() as unknown as { locks?: Set<string> }).locks?.delete(id);
+    return;
+  }
+  if (status) await createAdminClient().from("commerce_records").update({ status }).eq("kind", "order").eq("id", id).eq("status", "procesando");
+}
+
+/** Counts one coupon use atomically (Postgres function), falling back to read-modify-write. */
+export async function incrementCouponUse(id: string) {
+  if (dbMode()) {
+    const { error } = await createAdminClient().rpc("increment_coupon_use", { p_id: id });
+    if (!error) return;
+    if (error.code !== "PGRST202") throw new Error(error.message); // PGRST202: function not deployed yet
+  }
+  const c = await getOne("coupon", id);
+  if (c) await save("coupon", { ...c, uses: c.uses + 1 });
+}
+
 async function getOne<K extends Kind>(kind: K, id: string): Promise<Rec[K] | undefined> {
   if (!dbMode()) return (mem()[kind] as Map<string, Rec[K]>).get(id);
   const { data } = await createAdminClient().from("commerce_records").select("data").eq("kind", kind).eq("id", id).maybeSingle();

@@ -1,7 +1,8 @@
 "use server";
 
 import { getUser } from "@/lib/auth";
-import { getAudience } from "@/lib/email/audience";
+import { getAudience, suppressedEmails } from "@/lib/email/audience";
+import { allOrders, isLiveOrder } from "@/lib/commerce/store";
 import { emailEnabled, sendMany, unsubToken, type OutMail } from "@/lib/email/send";
 import { BULK_WARN, HARD_LIMIT, renderEmail, TEMPLATES, type EmailContent, type TemplateId } from "@/lib/email/templates";
 import { SITE } from "@/lib/queries";
@@ -67,6 +68,11 @@ export async function sendCampaign(_prev: SendState, fd: FormData): Promise<Send
   const test = fd.get("mode") === "test";
   const audience = await getAudience();
   const byEmail = new Map(audience.map((c) => [c.email.toLowerCase(), c]));
+  const suppressed = purpose === "comercial" && !test ? await suppressedEmails() : new Set<string>();
+  // Guest buyers who ticked the marketing box at checkout (they have no account/profile).
+  const guestOptIn = purpose === "comercial" && !test
+    ? new Set((await allOrders()).filter((o) => isLiveOrder(o) && o.marketing).map((o) => o.email.toLowerCase()))
+    : new Set<string>();
 
   // Recipients: picked from the lists + typed by hand. Deduplicated, case-insensitive.
   let list: string[];
@@ -86,18 +92,28 @@ export async function sendCampaign(_prev: SendState, fd: FormData): Promise<Send
   const mails: OutMail[] = [];
   for (const email of list) {
     const c = byEmail.get(email);
-    // Commercial email to a customer needs their consent (LSSI art. 21).
-    if (!test && purpose === "comercial" && c?.kind === "cliente" && !c.marketing) {
-      skipped.push(`${email} (sin consentimiento comercial)`);
-      continue;
+    // Commercial email needs consent (LSSI art. 21): never to unsubscribed addresses, and
+    // only to known contacts (business partners, customers who opted in, opted-in guest buyers).
+    if (!test && purpose === "comercial") {
+      if (suppressed.has(email)) {
+        skipped.push(`${email} (dado de baja)`);
+        continue;
+      }
+      const consent = c ? c.kind === "negocio" || c.marketing : guestOptIn.has(email);
+      if (!consent) {
+        skipped.push(`${email} (sin consentimiento comercial)`);
+        continue;
+      }
     }
     if (!test && isPlaceholder(email)) {
       skipped.push(`${email} (contacto de demostración)`);
       continue;
     }
-    const unsubUrl = purpose === "comercial" ? `${SITE.url}/baja?e=${encodeURIComponent(email)}&t=${unsubToken(email)}` : undefined;
+    const q = `e=${encodeURIComponent(email)}&t=${unsubToken(email)}`;
+    const unsubUrl = purpose === "comercial" ? `${SITE.url}/baja?${q}` : undefined;
+    const oneClickUrl = purpose === "comercial" ? `${SITE.url}/api/unsubscribe?${q}` : undefined;
     const r = renderEmail(template, content, { name: c?.name ?? (test ? user.name : ""), unsubUrl, siteUrl: SITE.url });
-    mails.push({ to: email, subject: test ? `[Prueba] ${r.subject}` : r.subject, html: r.html, text: r.text, unsubUrl });
+    mails.push({ to: email, subject: test ? `[Prueba] ${r.subject}` : r.subject, html: r.html, text: r.text, unsubUrl, oneClickUrl });
   }
 
   let sent = 0;

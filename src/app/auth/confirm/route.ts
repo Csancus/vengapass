@@ -13,7 +13,9 @@ const TYPES: EmailOtpType[] = ["email", "magiclink", "signup", "invite", "email_
 export async function GET(req: NextRequest) {
   const url = req.nextUrl;
   const rawNext = url.searchParams.get("next") ?? "";
-  const next = rawNext.startsWith("/") && !rawNext.startsWith("//") ? rawNext : "/mi-cuenta";
+  const lang = url.searchParams.get("lang") === "en" || rawNext.startsWith("/en") ? "en" : "es";
+  const validNext = rawNext.startsWith("/") && !rawNext.startsWith("//");
+  const next = validNext ? rawNext : lang === "en" ? "/en/account" : "/mi-cuenta";
   const loginUrl = new URL(`${next.startsWith("/en") ? "/en/login" : "/acceder"}?error=link&next=${encodeURIComponent(next)}`, url.origin);
   if (!supabaseEnabled) return NextResponse.redirect(loginUrl);
 
@@ -33,7 +35,7 @@ export async function GET(req: NextRequest) {
   const role = ((p?.role as Role) ?? "cliente") satisfies Role;
   const name = (p?.name as string) || (data.user.email ?? "").split("@")[0];
   // Staff roles go to their dashboard unless a specific page was requested.
-  const target = rawNext ? next : homeFor(role, next.startsWith("/en") ? "en" : "es");
+  const target = validNext ? next : homeFor(role, lang);
   const res = NextResponse.redirect(new URL(target, url.origin));
   res.cookies.set("vp_who", JSON.stringify({ name, home: homeFor(role) }), { path: "/", sameSite: "lax", maxAge: 60 * 60 * 24 * 30 });
   return res;

@@ -63,6 +63,7 @@ export function LoginForm({ next, linkError }: { next: string; linkError?: boole
   return (
     <form action={action} className="mt-6 space-y-4">
       <input type="hidden" name="next" value={next} />
+      <input type="hidden" name="lang" value={lang} />
       <div>
         <label className="label" htmlFor="email">{t.email}</label>
         <input id="email" name="email" type="email" required className="input" autoComplete="email" defaultValue={state.email} />

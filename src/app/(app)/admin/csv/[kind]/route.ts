@@ -1,6 +1,6 @@
 import { getUser } from "@/lib/auth";
 import { offers, vendors } from "@/lib/data/catalog";
-import { orders } from "@/lib/data/ops";
+import { allOrders } from "@/lib/commerce/store";
 import { csvDate, csvResponse } from "@/lib/csv";
 import { payoutsWithState } from "@/lib/partners/lifecycle";
 import { list } from "@/lib/partners/store";
@@ -17,7 +17,7 @@ export async function GET(_req: Request, ctx: RouteContext<"/admin/csv/[kind]">)
   const vendorName = (slug?: string) => vendors.find((v) => v.slug === slug)?.name ?? slug ?? "";
 
   if (kind === "pedidos")
-    return csvResponse(`vengapass-pedidos-${date}.csv`, ["pedido", "fecha", "cliente", "email", "lineas", "negocios", "total", "estado", "origen"], orders.map((o) => [
+    return csvResponse(`vengapass-pedidos-${date}.csv`, ["pedido", "fecha", "cliente", "email", "lineas", "negocios", "total", "estado", "origen"], (await allOrders()).map((o) => [
       o.id, csvDate(o.createdAt), o.customerName, o.email,
       o.items.map((i) => `${i.qty} x ${offer(i.offerId)?.shortTitle ?? i.offerId}`).join(" | "),
       [...new Set(o.items.map((i) => vendorName(offer(i.offerId)?.vendor)))].join(" | "),

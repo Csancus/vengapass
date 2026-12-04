@@ -77,5 +77,13 @@ export async function getAudience(): Promise<Contact[]> {
   return out;
 }
 
+/** Addresses that unsubscribed (never get commercial email, whatever list they come from). */
+export async function suppressedEmails(): Promise<Set<string>> {
+  if (!supabaseEnabled || !process.env.SUPABASE_SERVICE_ROLE_KEY) return new Set();
+  const { data, error } = await createAdminClient().from("email_suppressions").select("email");
+  if (error) throw new Error(error.message);
+  return new Set((data ?? []).map((s) => s.email.toLowerCase()));
+}
+
 export const CATEGORY_LABEL = Object.fromEntries(categories.map((c) => [c.slug, c.name])) as Record<string, string>;
 export const ZONE_LABEL = Object.fromEntries(zones.map((z) => [z.slug, z.name])) as Record<string, string>;

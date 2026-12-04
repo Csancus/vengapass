@@ -1,6 +1,6 @@
 import { getUser } from "@/lib/auth";
 import { offers, vendors } from "@/lib/data/catalog";
-import { vouchers } from "@/lib/data/ops";
+import { allVouchers } from "@/lib/commerce/store";
 import { csvDate, csvResponse } from "@/lib/csv";
 import { payoutsFor } from "@/lib/partners/lifecycle";
 
@@ -21,14 +21,15 @@ export async function GET(req: Request) {
   const pct = vendors.find((v) => v.slug === u.vendor)?.commission ?? 0;
   const mine = new Map(offers.filter((o) => o.vendor === u.vendor).map((o) => [o.id, o]));
   const byPeriod = new Map(pos.map((p) => [p.period, p]));
-  const lines = vouchers
+  const lines = (await allVouchers())
     .filter((v) => mine.has(v.offerId) && v.status === "canjeado" && v.redeemedAt)
     .sort((a, b) => b.redeemedAt!.localeCompare(a.redeemedAt!))
     .map((v) => {
       const o = mine.get(v.offerId)!;
       const period = v.redeemedAt!.slice(0, 7);
-      const commission = round((o.price * pct) / 100);
-      return [period, v.code, v.orderId, o.shortTitle, csvDate(v.redeemedAt), o.price, commission, round(o.price - commission), byPeriod.get(period)?.status ?? "sin liquidar"];
+      const gross = v.paid ?? o.price; // what the buyer paid (after coupons), as in livePayouts
+      const commission = round((gross * pct) / 100);
+      return [period, v.code, v.orderId, o.shortTitle, csvDate(v.redeemedAt), gross, commission, round(gross - commission), byPeriod.get(period)?.status ?? "sin liquidar"];
     });
   return csvResponse(`vengapass-lineas-liquidacion-${date}.csv`, ["periodo", "codigo", "pedido", "oferta", "canjeado", "bruto", "comision", "neto", "estado_liquidacion"], lines);
 }

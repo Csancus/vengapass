@@ -139,13 +139,15 @@ export async function exitReport(vendorSlug: string): Promise<ExitReport> {
   const vs = (await allVouchers()).filter((x) => mine.has(x.offerId));
   const active = vs.filter((x) => x.status === "activo");
   const pos = await payoutsFor(vendorSlug);
-  const lastPeriod = pos.map((p) => p.period).sort().at(-1) ?? "";
-  const unsettled = vs.filter((x) => x.status === "canjeado" && x.redeemedAt && x.redeemedAt.slice(0, 7) > lastPeriod);
-  const gross = unsettled.reduce((s, x) => s + (mine.get(x.offerId)?.price ?? 0), 0);
+  // Redeemed vouchers whose monthly payout is not paid yet (pending or on hold).
+  const paidPeriods = new Set(pos.filter((p) => p.status === "pagado").map((p) => p.period));
+  const unsettled = vs.filter((x) => x.status === "canjeado" && x.redeemedAt && !paidPeriods.has(x.redeemedAt.slice(0, 7)));
+  const price = (x: (typeof vs)[number]) => x.paid ?? mine.get(x.offerId)?.price ?? 0;
+  const gross = unsettled.reduce((s, x) => s + price(x), 0);
   const commission = Math.round(gross * (v?.commission ?? 0)) / 100;
   return {
     activeVouchers: active.length,
-    activeValue: active.reduce((s, x) => s + (mine.get(x.offerId)?.price ?? 0), 0),
+    activeValue: Math.round(active.reduce((s, x) => s + price(x), 0) * 100) / 100,
     activeOrders: [...new Set(active.map((x) => x.orderId))],
     lastExpiry: active.map((x) => x.expiresAt).sort().at(-1),
     pendingPayouts: pos.filter((p) => p.status !== "pagado").map((p) => ({ id: p.id, period: p.period, net: p.net, status: p.status })),

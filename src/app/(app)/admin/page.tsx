@@ -2,23 +2,32 @@ import Link from "next/link";
 import { CsvLink } from "@/components/csv-link";
 import { Bars, PageHead, Panel, Stat, StatusPill, Table } from "@/components/dash";
 import { offers, vendors } from "@/lib/data/catalog";
-import { orders, vouchers } from "@/lib/data/ops";
+import { allOrders, allVouchers } from "@/lib/commerce/store";
 import { list } from "@/lib/partners/store";
 import { eur, fmtDate, getVendor } from "@/lib/queries";
 import { staff } from "./guard";
 
 const SOURCE_LABEL: Record<string, string> = { seo: "SEO orgánico", "google-ads": "Google Ads", "meta-ads": "Meta Ads", directo: "Directo", email: "Email" };
 
+/** Request time (outside render so the purity lint rule is satisfied; the page is dynamic anyway). */
+const requestTime = () => Date.now();
+
 export default async function AdminHome() {
   const applications = await list("application");
   const me = await staff("/admin");
-  const now = new Date("2026-12-02").getTime();
+  const [orders, vouchers] = await Promise.all([allOrders(), allVouchers()]);
+  const now = requestTime();
+  // Commission per line (an order can mix businesses with different rates); coupon discount spread pro rata.
+  const commissionOf = (o: (typeof orders)[number]) => {
+    const sub = o.items.reduce((s, i) => s + i.price * i.qty, 0) || 1;
+    return o.items.reduce((s, i) => {
+      const v = getVendor(offers.find((x) => x.id === i.offerId)?.vendor ?? "");
+      return s + ((i.price * i.qty * o.total) / sub) * ((v?.commission ?? 0) / 100);
+    }, 0);
+  };
   const in30 = orders.filter((o) => o.status === "pagado" && now - new Date(o.createdAt).getTime() < 30 * 86400000);
   const gmv30 = in30.reduce((s, o) => s + o.total, 0);
-  const commission30 = in30.reduce((s, o) => {
-    const v = getVendor(offers.find((x) => x.id === o.items[0].offerId)!.vendor)!;
-    return s + (o.total * v.commission) / 100;
-  }, 0);
+  const commission30 = in30.reduce((s, o) => s + commissionOf(o), 0);
   const redeemed = vouchers.filter((v) => v.status === "canjeado").length;
   const closed = vouchers.filter((v) => v.status !== "activo").length;
   const weeks = Array.from({ length: 12 }, (_, i) => {
@@ -30,7 +39,7 @@ export default async function AdminHome() {
     return { label: `S${i + 1}`, value };
   });
   const bySource = Object.entries(
-    orders.reduce<Record<string, { n: number; gmv: number }>>((acc, o) => {
+    orders.filter((o) => o.status === "pagado").reduce<Record<string, { n: number; gmv: number }>>((acc, o) => {
       acc[o.source] ??= { n: 0, gmv: 0 };
       acc[o.source].n++;
       acc[o.source].gmv += o.total;
@@ -39,13 +48,13 @@ export default async function AdminHome() {
   ).sort((a, b) => b[1].gmv - a[1].gmv);
   const totalGmv = bySource.reduce((s, [, x]) => s + x.gmv, 0);
   const topVendors = vendors
-    .map((v) => ({ v, gmv: orders.filter((o) => offers.find((x) => x.id === o.items[0].offerId)?.vendor === v.slug).reduce((s, o) => s + o.total, 0) }))
+    .map((v) => ({ v, gmv: orders.filter((o) => o.status === "pagado").reduce((s, o) => s + o.items.filter((i) => offers.find((x) => x.id === i.offerId)?.vendor === v.slug).reduce((t, i) => t + i.price * i.qty, 0), 0) }))
     .sort((a, b) => b.gmv - a.gmv)
     .slice(0, 6);
 
   return (
     <>
-      <PageHead title="Resumen de la plataforma" sub="Últimos 30 días frente al total. Datos de ejemplo hasta conectar la base de datos." />
+      <PageHead title="Resumen de la plataforma" sub="Últimos 30 días frente al total (pedidos pagados)." />
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <Stat label="Ventas brutas (30 d)" value={eur(Math.round(gmv30))} hint={`${in30.length} pedidos`} />
         <Stat label="Ingresos por comisión (30 d)" value={eur(Math.round(commission30))} tone="green" />

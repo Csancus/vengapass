@@ -47,3 +47,5 @@ scripts/migrate-wp/data/
 # e2e
 /.next-clean
 /tests/e2e/out
+
+.next-clean/

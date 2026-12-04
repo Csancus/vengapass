@@ -316,3 +316,9 @@ create sequence invoice_seq;
 create or replace function next_invoice_number() returns bigint language sql security definer set search_path = public as
 $$ select nextval('invoice_seq') $$;
 revoke all on function next_invoice_number() from public, anon, authenticated;
+
+-- Atomic coupon use counter (concurrent paid orders must not lose increments).
+create or replace function increment_coupon_use(p_id text) returns void language sql security definer set search_path = public as
+$$ update commerce_records set data = jsonb_set(data, '{uses}', to_jsonb(coalesce((data->>'uses')::int, 0) + 1)), updated_at = now()
+   where kind = 'coupon' and id = p_id $$;
+revoke all on function increment_coupon_use(text) from public, anon, authenticated;

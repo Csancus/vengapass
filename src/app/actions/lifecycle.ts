@@ -195,6 +195,9 @@ export async function markPayoutPaid(id: string): Promise<FormState> {
   if (!p) return { status: "error", message: "Pago no encontrado." };
   if (p.status === "retenido") return { status: "error", message: "El pago está retenido. Libéralo antes de pagarlo." };
   if (p.status !== "pendiente") return { status: "error", message: "El pago ya está pagado." };
+  // The month is still open: later redemptions would land in a payout already marked paid.
+  const thisMonth = new Intl.DateTimeFormat("sv-SE", { timeZone: "Atlantic/Canary", year: "numeric", month: "2-digit" }).format(new Date());
+  if (p.period >= thisMonth) return { status: "error", message: `El mes ${p.period} aún no ha terminado. Se liquida a partir del día 1 del mes siguiente.` };
   const paidAt = new Date().toISOString().slice(0, 10);
   await savePayoutState(id, p.vendor, { status: "pagado", paidAt });
   await logActivity(me, "pago.pagar", `Liquidación ${p.period} de ${findVendor(p.vendor)?.name ?? p.vendor} (${p.id})`, eur(p.net));

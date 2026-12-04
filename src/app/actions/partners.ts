@@ -345,7 +345,13 @@ export async function reviewOffer(id: string, decision: "publicada" | "rechazada
       if (!live || live.status === "archivada") return { status: "error", message: "La oferta original ya no existe o está archivada." };
       await applyOfferFields(live, pickFields(o));
       publishedSlug = live.slug;
-    } else publishedSlug = await publishOffer(o);
+    } else {
+      try {
+        publishedSlug = await publishOffer(o);
+      } catch (e) {
+        return { status: "error", message: `No se pudo publicar la oferta: ${e instanceof Error ? e.message : "error de base de datos"}. La solicitud sigue pendiente.` };
+      }
+    }
   }
   await update("offer", id, { status: decision, note: n || undefined, publishedSlug, reviewedAt: new Date().toISOString() });
   await logActivity(me, `oferta.${isChange ? "cambios_" : ""}${decision === "publicada" ? "publicar" : "rechazar"}`, `Oferta «${o.title}» de ${o.vendorName} (${o.id})`, n || undefined);
@@ -388,9 +394,17 @@ async function publishOffer(o: OfferSubmission): Promise<string> {
   const image = o.image || "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=1200&q=75&auto=format&fit=crop";
   if (supabaseEnabled && process.env.SUPABASE_SERVICE_ROLE_KEY) {
     const db = createAdminClient();
-    const { data: v } = await db.from("vendors").select("id").eq("slug", o.vendorSlug).single();
-    await db.from("offers").insert({ slug, vendor_id: v?.id, category: o.category, zones: [o.zone], title: o.title, short_title: o.title.slice(0, 60), summary: o.summary, sections, conditions: o.conditions, images: [image], price: o.price, original_price: o.originalPrice, validity_days: o.validityDays, stock: o.stock ?? null, status: "publicada" });
-    return slug;
+    const { data: v, error: vErr } = await db.from("vendors").select("id").eq("slug", o.vendorSlug).maybeSingle();
+    if (vErr) throw new Error(vErr.message);
+    if (!v?.id) throw new Error(`el negocio ${o.vendorSlug} no existe en la base de datos`);
+    const row = { vendor_id: v.id, category: o.category, zones: [o.zone], title: o.title, short_title: o.title.slice(0, 60), summary: o.summary, sections, conditions: o.conditions, images: [image], price: o.price, original_price: o.originalPrice, validity_days: o.validityDays, stock: o.stock ?? null, status: "publicada" };
+    // The slug may already be taken by an offer that only exists in the database: retry with a suffix.
+    for (const candidate of [slug, `${slugify(o.title)}-${o.id.slice(-4)}`, `${slugify(o.title)}-${Date.now().toString(36)}`]) {
+      const { error } = await db.from("offers").insert({ ...row, slug: candidate });
+      if (!error) return candidate;
+      if (error.code !== "23505") throw new Error(error.message);
+    }
+    throw new Error("no hay un slug libre para la oferta");
   }
   const offer: Offer = {
     id: Math.max(...offers.map((x) => x.id)) + 1, slug, title: o.title, shortTitle: o.title.slice(0, 60), vendor: o.vendorSlug, category: o.category, zones: [o.zone],

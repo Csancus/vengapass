@@ -1,18 +1,16 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useTransition } from "react";
 import { AlertTriangle, Camera, CheckCircle2, Search, XCircle } from "lucide-react";
 import { clsx } from "clsx";
 import { toast } from "@/components/toast";
+import { lookupVoucher, redeemVoucher, type RedeemView } from "@/app/actions/redeem";
 
-export interface RedeemVoucher {
-  code: string;
+export interface RecentRedeem {
+  key: string;
   holder: string;
-  orderId: string;
-  status: "activo" | "canjeado" | "caducado" | "reembolsado";
   offer: string;
-  expires: string;
-  redeemedAt?: string;
+  redeemedAt: string;
 }
 
 type Detector = { detect: (src: CanvasImageSource) => Promise<{ rawValue: string }[]> };
@@ -22,10 +20,11 @@ const normalize = (s: string) => {
   return raw.length === 8 ? `VP-${raw.slice(0, 4)}-${raw.slice(4)}` : s.toUpperCase().trim();
 };
 
-export function Redeemer({ vouchers }: { vouchers: RedeemVoucher[] }) {
-  const [list, setList] = useState(vouchers);
+export function Redeemer({ recent: initialRecent }: { recent: RecentRedeem[] }) {
+  const [recent, setRecent] = useState(initialRecent);
   const [input, setInput] = useState("");
-  const [found, setFound] = useState<RedeemVoucher | null | "none">(null);
+  const [found, setFound] = useState<RedeemView | null | "none">(null);
+  const [pending, start] = useTransition();
   const [scanning, setScanning] = useState(false);
   const videoRef = useRef<HTMLVideoElement>(null);
   const streamRef = useRef<MediaStream | null>(null);
@@ -33,14 +32,24 @@ export function Redeemer({ vouchers }: { vouchers: RedeemVoucher[] }) {
   const lookup = (raw: string) => {
     const code = normalize(raw);
     setInput(code);
-    setFound(list.find((v) => v.code === code) ?? "none");
+    start(async () => {
+      const r = await lookupVoucher(code).catch(() => null);
+      if (!r) return toast("No se pudo comprobar el código. Inténtalo de nuevo.", "info");
+      if (r.ok) setFound(r.voucher);
+      else if (r.error === "not-found") setFound("none");
+      else toast(r.error, "info");
+    });
   };
 
   const redeem = (code: string) => {
-    const today = new Date().toLocaleDateString("es-ES", { day: "numeric", month: "short", year: "numeric" });
-    setList((l) => l.map((v) => (v.code === code ? { ...v, status: "canjeado", redeemedAt: today } : v)));
-    setFound((f) => (f && f !== "none" ? { ...f, status: "canjeado", redeemedAt: today } : f));
-    toast("Bono canjeado. Se sumará a tu próximo pago.");
+    start(async () => {
+      const r = await redeemVoucher(code).catch(() => null);
+      if (!r) return toast("No se pudo canjear. Revisa la conexión e inténtalo de nuevo.", "info");
+      if (r.voucher) setFound(r.voucher);
+      if (!r.ok) return toast(r.error === "not-found" ? "Código no encontrado." : r.error, "info");
+      setRecent((l) => [{ key: `new-${Date.now()}`, holder: r.voucher.holder, offer: r.voucher.offer, redeemedAt: r.voucher.redeemedAt ?? "" }, ...l].slice(0, 8));
+      toast("Bono canjeado. Se sumará a tu próximo pago.");
+    });
   };
 
   const stop = () => {
@@ -84,8 +93,6 @@ export function Redeemer({ vouchers }: { vouchers: RedeemVoucher[] }) {
     }
   };
 
-  const recent = list.filter((v) => v.status === "canjeado" && v.redeemedAt).slice(0, 8);
-
   return (
     <div className="grid gap-6 lg:grid-cols-[1.2fr_1fr]">
       <div className="space-y-4">
@@ -105,7 +112,7 @@ export function Redeemer({ vouchers }: { vouchers: RedeemVoucher[] }) {
               className="input h-14 flex-1 font-mono text-lg tracking-wider"
               aria-label="Código del bono"
             />
-            <button className="btn-dark h-14 px-6"><Search className="size-5" /></button>
+            <button disabled={pending} className="btn-dark h-14 px-6"><Search className="size-5" /></button>
           </form>
           <button onClick={scanning ? stop : scan} className="btn-primary mt-3 h-14 w-full text-base">
             <Camera className="size-5" /> {scanning ? "Cancelar escaneo" : "Escanear QR con la cámara"}
@@ -131,8 +138,8 @@ export function Redeemer({ vouchers }: { vouchers: RedeemVoucher[] }) {
               <dt className="text-black/50">Válido hasta</dt><dd>{found.expires}</dd>
             </dl>
             {found.status === "activo" && (
-              <button onClick={() => redeem(found.code)} className="btn mt-4 h-12 w-full bg-emerald-600 text-base text-white hover:bg-emerald-700">
-                Canjear ahora
+              <button disabled={pending} onClick={() => redeem(found.code)} className="btn mt-4 h-12 w-full bg-emerald-600 text-base text-white hover:bg-emerald-700">
+                {pending ? "Canjeando…" : "Canjear ahora"}
               </button>
             )}
           </Result>
@@ -143,7 +150,7 @@ export function Redeemer({ vouchers }: { vouchers: RedeemVoucher[] }) {
         <h2 className="font-display text-lg font-bold">Canjes recientes</h2>
         <ul className="mt-3 divide-y divide-black/5">
           {recent.map((v) => (
-            <li key={v.code} className="flex items-center justify-between gap-3 py-2.5 text-sm">
+            <li key={v.key} className="flex items-center justify-between gap-3 py-2.5 text-sm">
               <span className="min-w-0">
                 <span className="block truncate font-medium">{v.holder}</span>
                 <span className="block truncate text-xs text-black/45">{v.offer}</span>

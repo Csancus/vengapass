@@ -62,6 +62,12 @@ await step("login", async () => {
   await p.getByRole("button", { name: "Canjear ahora" }).click();
   await p.waitForSelector("text=/Ya canjeado/");
   ok(true, "redeem VP-TEID-E189 → valid → redeemed");
+  ok(!/VP-(?!XXXX)[A-Z0-9]{4}-(?!E189)[A-Z0-9]{4}/.test(await p.content()), "no other voucher codes in the redeem page");
+  await p.reload();
+  await p.fill('input[aria-label="Código del bono"]', "VP-TEID-E189");
+  await p.keyboard.press("Enter");
+  await p.waitForSelector("text=/Ya canjeado/");
+  ok(true, "redemption saved on the server (still redeemed after reload)");
   await p.fill('input[aria-label="Código del bono"]', "VP-XXXX-0000");
   await p.keyboard.press("Enter");
   await p.waitForSelector("text=Código no encontrado");

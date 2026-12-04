@@ -1,6 +1,6 @@
 import { getUser } from "@/lib/auth";
 import { offers } from "@/lib/data/catalog";
-import { vouchers } from "@/lib/data/ops";
+import { allVouchers } from "@/lib/commerce/store";
 import { csvDate, csvResponse } from "@/lib/csv";
 
 export const dynamic = "force-dynamic";
@@ -13,7 +13,7 @@ export async function GET(req: Request) {
   const tipo = sp.get("tipo") === "canjes" ? "canjes" : "ventas";
   const estado = sp.get("estado") ?? "";
   const mine = new Map(offers.filter((o) => o.vendor === u.vendor).map((o) => [o.id, o]));
-  let list = vouchers.filter((v) => mine.has(v.offerId));
+  let list = (await allVouchers()).filter((v) => mine.has(v.offerId));
   if (tipo === "canjes") list = list.filter((v) => v.status === "canjeado" && v.redeemedAt).sort((a, b) => b.redeemedAt!.localeCompare(a.redeemedAt!));
   else list = list.filter((v) => !estado || v.status === estado).sort((a, b) => b.purchasedAt.localeCompare(a.purchasedAt));
   // The partner only learns the code when the customer shows it (the old voucher rules): unredeemed codes stay masked.
@@ -22,10 +22,10 @@ export async function GET(req: Request) {
   if (tipo === "canjes")
     return csvResponse(`vengapass-canjes-${date}.csv`, ["codigo", "pedido", "cliente", "oferta", "precio", "compra", "canjeado"], list.map((v) => {
       const o = mine.get(v.offerId)!;
-      return [v.code, v.orderId, v.holder, o.shortTitle, o.price, csvDate(v.purchasedAt), csvDate(v.redeemedAt)];
+      return [v.code, v.orderId, v.holder, o.shortTitle, v.paid ?? o.price, csvDate(v.purchasedAt), csvDate(v.redeemedAt)];
     }));
   return csvResponse(`vengapass-ventas-${date}.csv`, ["pedido", "codigo", "cliente", "oferta", "precio", "estado", "compra", "caduca", "canjeado"], list.map((v) => {
     const o = mine.get(v.offerId)!;
-    return [v.orderId, code(v.code, v.status), v.holder, o.shortTitle, o.price, v.status, csvDate(v.purchasedAt), csvDate(v.expiresAt), csvDate(v.redeemedAt)];
+    return [v.orderId, code(v.code, v.status), v.holder, o.shortTitle, v.paid ?? o.price, v.status, csvDate(v.purchasedAt), csvDate(v.expiresAt), csvDate(v.redeemedAt)];
   }));
 }

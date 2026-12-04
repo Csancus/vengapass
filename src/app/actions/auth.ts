@@ -46,10 +46,12 @@ export async function sendLoginLink(_prev: LoginState, formData: FormData): Prom
   }
 
   const supabase = await createClient();
-  const confirm = `${SITE.url}/auth/confirm?next=${encodeURIComponent(next || (langOf(next) === "en" ? "/en/account" : "/mi-cuenta"))}`;
+  // Without a requested page, /auth/confirm sends each role to its own home (admin, panel, account).
+  const lang = next ? langOf(next) : formData.get("lang") === "en" ? "en" : "es";
+  const confirm = `${SITE.url}/auth/confirm?${next ? `next=${encodeURIComponent(next)}` : `lang=${lang}`}`;
   const { error } = await supabase.auth.signInWithOtp({
     email,
-    options: { shouldCreateUser: true, emailRedirectTo: confirm, data: { locale: langOf(next) } },
+    options: { shouldCreateUser: true, emailRedirectTo: confirm, data: { locale: lang } },
   });
   if (error) return { status: "error", email, code: /rate|seconds/i.test(error.message) ? "rate" : "failed" };
   return { status: "sent", email };
