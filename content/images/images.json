@@ -1,4 +1,55 @@
 {
+  "adeje-barranco-del-infierno": {
+    "file": "/places/adeje/sendero-barranco-del-infierno.webp",
+    "w": 1200,
+    "h": 794,
+    "author": "Ronny Siegel",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barranco_del_Infierno_-_Tenerife_-_05.jpg",
+    "alt": {
+      "es": "Sendero por el verde Barranco del Infierno, entre tuneras y laderas",
+      "en": "Footpath through the green Barranco del Infierno ravine, past prickly pears",
+      "fr": "Sentier dans le ravin verdoyant du Barranco del Infierno, entre figuiers de Barbarie",
+      "de": "Pfad durch die grüne Schlucht Barranco del Infierno, vorbei an Feigenkakteen",
+      "it": "Sentiero nel verde Barranco del Infierno, tra fichi d'India e pendii",
+      "ru": "Тропа по зелёному ущелью Барранко-дель-Инфьерно мимо опунций"
+    }
+  },
+  "adeje-calle-grande": {
+    "file": "/places/adeje/calle-grande.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ESP_Tenerife,_Adeje,_Calle_Grande_0006.jpg",
+    "alt": {
+      "es": "La calle Grande de Adeje, arbolada, con terrazas y casas de colores",
+      "en": "Tree-lined Calle Grande in Adeje, with café terraces and colourful houses",
+      "fr": "La Calle Grande d'Adeje, bordée d'arbres, terrasses et maisons colorées",
+      "de": "Die baumgesäumte Calle Grande in Adeje mit Terrassen und bunten Häusern",
+      "it": "La alberata Calle Grande di Adeje, con dehors e case colorate",
+      "ru": "Улица Калье-Гранде в Адехе с деревьями, террасами кафе и цветными домами"
+    }
+  },
+  "adeje-casa-fuerte": {
+    "file": "/places/adeje/casa-fuerte.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Mike Peel (www.mikepeel.net)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Casa_Fuerte_de_Adeje_2020_022.jpg",
+    "alt": {
+      "es": "Muros de piedra de la Casa Fuerte de Adeje y su torre blanca",
+      "en": "Stone walls of the Casa Fuerte in Adeje and its white tower",
+      "fr": "Murs de pierre de la Casa Fuerte d'Adeje et sa tour blanche",
+      "de": "Steinmauern der Casa Fuerte in Adeje mit ihrem weißen Turm",
+      "it": "Mura in pietra della Casa Fuerte di Adeje e la sua torre bianca",
+      "ru": "Каменные стены Каса-Фуэрте в Адехе и белая башня"
+    }
+  },
   "adeje-cover": {
     "file": "/places/adeje/barranco-del-infierno.webp",
     "w": 1600,
@@ -14,6 +65,176 @@
       "de": "Schroffe Gipfel und Wände des Barranco del Infierno oberhalb von Adeje",
       "it": "Picchi e pareti del Barranco del Infierno sopra Adeje",
       "ru": "Скалистые вершины ущелья Барранко-дель-Инфьерно над Адехе"
+    }
+  },
+  "adeje-la-caleta": {
+    "file": "/places/adeje/la-caleta.webp",
+    "w": 1200,
+    "h": 819,
+    "author": "Marc Ryckaert",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Caleta_R04.jpg",
+    "alt": {
+      "es": "La Caleta de Adeje, casas blancas frente al mar y su pequeña cala",
+      "en": "La Caleta in Adeje, white waterfront houses and its small cove",
+      "fr": "La Caleta d'Adeje, maisons blanches face à la mer et sa petite crique",
+      "de": "La Caleta in Adeje, weiße Häuser am Wasser und kleine Bucht",
+      "it": "La Caleta di Adeje, case bianche sul mare e la piccola cala",
+      "ru": "Ла-Калета в Адехе: белые дома у воды и маленькая бухта"
+    }
+  },
+  "adeje-paseo-maritimo-costa-adeje": {
+    "file": "/places/adeje/paseo-maritimo.webp",
+    "w": 1200,
+    "h": 862,
+    "author": "Marc Ryckaert",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Costa_Adeje_R15.jpg",
+    "alt": {
+      "es": "Paseo marítimo de Costa Adeje con palmeras, farolas y jardines",
+      "en": "Costa Adeje seafront promenade with palms, lamps and gardens",
+      "fr": "La promenade de Costa Adeje, palmiers, lampadaires et jardins",
+      "de": "Strandpromenade von Costa Adeje mit Palmen, Laternen und Gärten",
+      "it": "Lungomare di Costa Adeje con palme, lampioni e giardini",
+      "ru": "Набережная Коста-Адехе с пальмами, фонарями и садами"
+    }
+  },
+  "adeje-playa-del-duque": {
+    "file": "/places/adeje/playa-del-duque.webp",
+    "w": 1200,
+    "h": 402,
+    "author": "Marc Ryckaert",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tenerife_Playa_El_Duque_R03.jpg",
+    "alt": {
+      "es": "Agua turquesa y arena dorada en Playa del Duque, Costa Adeje",
+      "en": "Turquoise water and golden sand at Playa del Duque, Costa Adeje",
+      "fr": "Eau turquoise et sable doré à la Playa del Duque, Costa Adeje",
+      "de": "Türkisfarbenes Wasser und goldener Sand an der Playa del Duque, Costa Adeje",
+      "it": "Acqua turchese e sabbia dorata a Playa del Duque, Costa Adeje",
+      "ru": "Бирюзовая вода и золотой песок пляжа Дуке, Коста-Адехе"
+    }
+  },
+  "adeje-playa-diego-hernandez": {
+    "file": "/places/adeje/playa-diego-hernandez.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Karmelo26",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Playa_Nudista_Diego_Hern%C3%A1ndez._(_Tenerife).jpg",
+    "alt": {
+      "es": "Arena clara y rocas en la playa de Diego Hernández, con barcos en el mar",
+      "en": "Light sand and rocks at Diego Hernández beach, boats out at sea",
+      "fr": "Sable clair et rochers à la plage de Diego Hernández, bateaux au large",
+      "de": "Heller Sand und Felsen am Strand Diego Hernández, Boote auf dem Meer",
+      "it": "Sabbia chiara e scogli alla spiaggia di Diego Hernández, barche al largo",
+      "ru": "Светлый песок и камни на пляже Диего-Эрнандес, в море лодки"
+    }
+  },
+  "adeje-puerto-colon": {
+    "file": "/places/adeje/puerto-colon.webp",
+    "w": 1200,
+    "h": 734,
+    "author": "giggel",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Teneriffa_-_Costa_Adeje_-_Yachthafen_Puerto_Col%C3%B3n_-_panoramio_(1).jpg",
+    "alt": {
+      "es": "Barcos amarrados en Puerto Colón, Costa Adeje, con las montañas de Adeje detrás",
+      "en": "Boats moored in Puerto Colón marina, Costa Adeje, with mountains behind",
+      "fr": "Bateaux amarrés à Puerto Colón, Costa Adeje, montagnes en arrière-plan",
+      "de": "Boote im Jachthafen Puerto Colón, Costa Adeje, dahinter die Berge",
+      "it": "Barche ormeggiate a Puerto Colón, Costa Adeje, con le montagne dietro",
+      "ru": "Лодки в марине Пуэрто-Колон, Коста-Адехе, на фоне гор"
+    }
+  },
+  "adeje-siam-park": {
+    "file": "/places/adeje/siam-park-entrada.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Mataparda",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Siamparkentrada1.JPG",
+    "alt": {
+      "es": "Entrada de estilo tailandés de Siam Park, con sus dos torres, en Adeje",
+      "en": "Thai-style entrance of Siam Park with its two ornate towers, Adeje",
+      "fr": "L'entrée de style thaï de Siam Park et ses deux tours ornées, Adeje",
+      "de": "Eingang im Thai-Stil des Siam Park mit zwei verzierten Türmen, Adeje",
+      "it": "Ingresso in stile thailandese del Siam Park con due torri decorate, Adeje",
+      "ru": "Вход в Сиам-парк в тайском стиле с двумя башнями, Адехе"
+    }
+  },
+  "adeje-vistas-costa-sur": {
+    "file": "/places/adeje/adeje-y-costa.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Fujnky",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barranco_del_Infierno_2.JPG",
+    "alt": {
+      "es": "Adeje y la costa suroeste vistos desde las laderas de arriba",
+      "en": "Adeje and the south-west coast seen from the slopes above",
+      "fr": "Adeje et la côte sud-ouest vus depuis les pentes",
+      "de": "Adeje und die Südwestküste von den Hängen oberhalb gesehen",
+      "it": "Adeje e la costa sud-occidentale viste dai pendii sovrastanti",
+      "ru": "Адехе и юго-западное побережье со склонов"
+    }
+  },
+  "anaga-afur-barranco": {
+    "file": "/places/anaga/playa-de-tamadiste.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Beneharo Hdez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Playa_del_Tamadiste_(Tenerife).JPG",
+    "alt": {
+      "es": "Playa de Tamadiste, en la desembocadura del barranco de Afur, Anaga",
+      "en": "Playa de Tamadiste where the Afur ravine meets the sea, Anaga",
+      "fr": "La plage de Tamadiste, à l'embouchure du ravin d'Afur, Anaga",
+      "de": "Playa de Tamadiste an der Mündung der Afur-Schlucht, Anaga",
+      "it": "La spiaggia di Tamadiste alla foce del burrone di Afur, Anaga",
+      "ru": "Пляж Тамадисте в устье ущелья Афур, Анага"
+    }
+  },
+  "anaga-chamorga": {
+    "file": "/places/anaga/chamorga.webp",
+    "w": 1200,
+    "h": 751,
+    "author": "Michal Klajban",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chamorga,_Macizo_de_Anaga,_Tenerife,_Spain_35.jpg",
+    "alt": {
+      "es": "Chamorga, caserío con bancales en un valle verde del extremo de Anaga",
+      "en": "Chamorga, a hamlet with terraced plots in a green valley at the tip of Anaga",
+      "fr": "Chamorga, hameau aux cultures en terrasses dans une vallée verte d'Anaga",
+      "de": "Chamorga, Weiler mit Terrassenfeldern in einem grünen Tal am Ende von Anaga",
+      "it": "Chamorga, borgo con terrazzamenti in una valle verde all'estremità di Anaga",
+      "ru": "Чаморга: деревушка с террасами в зелёной долине на краю Анаги"
+    }
+  },
+  "anaga-chinamada": {
+    "file": "/places/anaga/chinamada-casas-cueva.webp",
+    "w": 1200,
+    "h": 791,
+    "author": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chinamada_-_Tenerife_03.jpg",
+    "alt": {
+      "es": "Casas cueva de Chinamada excavadas en la roca, en una cresta de Anaga",
+      "en": "Cave houses of Chinamada built into the rock on an Anaga ridge",
+      "fr": "Maisons troglodytes de Chinamada creusées dans la roche, sur une crête d'Anaga",
+      "de": "Höhlenhäuser von Chinamada im Fels auf einem Grat im Anaga-Gebirge",
+      "it": "Case grotta di Chinamada scavate nella roccia su una cresta di Anaga",
+      "ru": "Пещерные дома Чинамады, вырубленные в скале на хребте Анаги"
     }
   },
   "anaga-cover": {
@@ -33,6 +254,142 @@
       "ru": "Хребты и ущелья массива Анага в сумерках, на горизонте Тейде"
     }
   },
+  "anaga-cruz-del-carmen": {
+    "file": "/places/anaga/mirador-cruz-del-carmen.webp",
+    "w": 1200,
+    "h": 675,
+    "author": "Mentxuwiki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cruz_del_Carmen_4.jpg",
+    "alt": {
+      "es": "Pérgola del Mirador de Cruz del Carmen con vistas a la vega de La Laguna",
+      "en": "Pergola of the Mirador de Cruz del Carmen overlooking the La Laguna plain",
+      "fr": "Pergola du Mirador de Cruz del Carmen, vue sur la plaine de La Laguna",
+      "de": "Pergola am Mirador de Cruz del Carmen mit Blick auf die Ebene von La Laguna",
+      "it": "Pergolato del Mirador de Cruz del Carmen con vista sulla piana di La Laguna",
+      "ru": "Пергола смотровой площадки Крус-дель-Кармен с видом на равнину Ла-Лагуны"
+    }
+  },
+  "anaga-el-pijaral": {
+    "file": "/places/anaga/el-pijaral.webp",
+    "w": 1200,
+    "h": 676,
+    "author": "Tanja Freibott",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DSC08872_El_Pijaral_(Anaga,_Tenerife,_Canarias).jpg",
+    "alt": {
+      "es": "Troncos cubiertos de musgo en la laurisilva de El Pijaral, en Anaga",
+      "en": "Moss-draped trunks in the El Pijaral laurel forest, Anaga",
+      "fr": "Troncs couverts de mousse dans la laurisylve d'El Pijaral, Anaga",
+      "de": "Moosbehangene Stämme im Lorbeerwald von El Pijaral, Anaga",
+      "it": "Tronchi coperti di muschio nella laurisilva di El Pijaral, Anaga",
+      "ru": "Покрытые мхом стволы в лавровом лесу Эль-Пихараль, Анага"
+    }
+  },
+  "anaga-igueste-de-san-andres": {
+    "file": "/places/anaga/igueste-de-san-andres.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "crosathorian",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Igueste_de_San_Andr%C3%A9s2008.jpg",
+    "alt": {
+      "es": "Casas blancas de Igueste de San Andrés sobre huertas, con montañas de Anaga",
+      "en": "White houses of Igueste de San Andrés above orchards, Anaga mountains behind",
+      "fr": "Maisons blanches d'Igueste de San Andrés au-dessus des vergers, montagnes d'Anaga",
+      "de": "Weiße Häuser von Igueste de San Andrés über Gärten, dahinter Anaga-Berge",
+      "it": "Case bianche di Igueste de San Andrés sopra gli orti, con i monti di Anaga",
+      "ru": "Белые дома Игесте-де-Сан-Андрес над садами, за ними горы Анаги"
+    }
+  },
+  "anaga-las-teresitas": {
+    "file": "/places/anaga/san-andres-teresitas.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Beneharo Hdez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Localidad_de_San_Andr%C3%A9s_(Tenerife).JPG",
+    "alt": {
+      "es": "Vista sobre las casas de San Andrés hacia la playa de Las Teresitas",
+      "en": "View over the houses of San Andrés towards Las Teresitas beach",
+      "fr": "Vue sur les maisons de San Andrés vers la plage de Las Teresitas",
+      "de": "Blick über die Häuser von San Andrés zum Strand Las Teresitas",
+      "it": "Vista sulle case di San Andrés verso la spiaggia di Las Teresitas",
+      "ru": "Вид на дома Сан-Андреса и пляж Лас-Тереситас"
+    }
+  },
+  "anaga-pico-del-ingles": {
+    "file": "/places/anaga/pico-del-ingles.webp",
+    "w": 1200,
+    "h": 2133,
+    "author": "Mentxuwiki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mirador_Pico_del_Ingl%C3%A9s,_Parque_Rural_de_Anaga_(Tenerife)_8.jpg",
+    "alt": {
+      "es": "Vista desde el Mirador Pico del Inglés sobre las crestas de Anaga",
+      "en": "View from the Mirador Pico del Inglés over the ridges of Anaga",
+      "fr": "Vue depuis le Mirador Pico del Inglés sur les crêtes d'Anaga",
+      "de": "Blick vom Mirador Pico del Inglés über die Grate des Anaga-Gebirges",
+      "it": "Vista dal Mirador Pico del Inglés sulle creste di Anaga",
+      "ru": "Вид со смотровой площадки Пико-дель-Инглес на хребты Анаги"
+    }
+  },
+  "anaga-playa-de-benijo": {
+    "file": "/places/anaga/playa-de-benijo.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "FrDr",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Playa_de_Benijo_(Parque_Rural_de_Anaga_-_Reserva_de_la_Biosfera_Macizo_de_Anaga)_01.jpg",
+    "alt": {
+      "es": "Playa de Benijo desde el acantilado, con oleaje y los Roques de Anaga en el mar",
+      "en": "Benijo beach from the cliff path, with surf and the Roques de Anaga offshore",
+      "fr": "La plage de Benijo vue de la falaise, vagues et Roques de Anaga au large",
+      "de": "Playa de Benijo vom Klippenweg, Brandung und die Roques de Anaga im Meer",
+      "it": "La spiaggia di Benijo dalla scogliera, con le onde e i Roques de Anaga",
+      "ru": "Пляж Бенихо с обрыва: прибой и скалы Рокес-де-Анага в море"
+    }
+  },
+  "anaga-roque-de-las-bodegas": {
+    "file": "/places/anaga/roque-de-las-bodegas.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Beneharo Hdez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roque_de_las_Bodegas_(Taganana).JPG",
+    "alt": {
+      "es": "Roque de las Bodegas, caserío costero con su playa y la costa norte de Anaga",
+      "en": "Roque de las Bodegas, a coastal hamlet with its beach and the Anaga north coast",
+      "fr": "Roque de las Bodegas, hameau côtier avec sa plage et la côte nord d'Anaga",
+      "de": "Roque de las Bodegas, Küstenweiler mit Strand an der Nordküste von Anaga",
+      "it": "Roque de las Bodegas, borgo costiero con la spiaggia e la costa nord di Anaga",
+      "ru": "Роке-де-лас-Бодегас: прибрежная деревушка с пляжем на севере Анаги"
+    }
+  },
+  "anaga-taganana": {
+    "file": "/places/anaga/taganana-iglesia.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "CARLOS TEIXIDOR CADENAS",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_de_las_Nieves,_Taganana,_Santa_Cruz_de_Tenerife,_Islas_Canarias,_Espa%C3%B1a.jpg",
+    "alt": {
+      "es": "Iglesia de Nuestra Señora de las Nieves en Taganana, entre casas blancas",
+      "en": "Church of Nuestra Señora de las Nieves in Taganana among white houses",
+      "fr": "L'église Nuestra Señora de las Nieves à Taganana, entre des maisons blanches",
+      "de": "Kirche Nuestra Señora de las Nieves in Taganana zwischen weißen Häusern",
+      "it": "La chiesa di Nuestra Señora de las Nieves a Taganana, tra case bianche",
+      "ru": "Церковь Нуэстра-Сеньора-де-лас-Ньевес в Тагананe среди белых домов"
+    }
+  },
   "arafo-cover": {
     "file": "/places/arafo/volcan-de-arafo.webp",
     "w": 1600,
@@ -48,6 +405,57 @@
       "de": "Der Vulkan von Arafo über einem Wolkenmeer, am Horizont Gran Canaria",
       "it": "Il vulcano di Arafo sopra un mare di nuvole, con Gran Canaria all'orizzonte",
       "ru": "Вулкан Арафо над морем облаков, на горизонте Гран-Канария"
+    }
+  },
+  "area-metropolitana-auditorio": {
+    "file": "/places/area-metropolitana/auditorio-noche.webp",
+    "w": 1200,
+    "h": 709,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Auditorio_de_Tenerife,_Santa_Cruz_de_Tenerife,_Espa%C3%B1a,_2012-12-15,_DD_24.jpg",
+    "alt": {
+      "es": "El Auditorio de Tenerife iluminado de noche, reflejado en el agua",
+      "en": "The Auditorio de Tenerife lit up at night, reflected in the water",
+      "fr": "L'Auditorio de Tenerife illuminé la nuit, reflété dans l'eau",
+      "de": "Das beleuchtete Auditorio de Tenerife bei Nacht, im Wasser gespiegelt",
+      "it": "L'Auditorio de Tenerife illuminato di notte, riflesso nell'acqua",
+      "ru": "Аудиторио-де-Тенерифе ночью в подсветке, отражение в воде"
+    }
+  },
+  "area-metropolitana-benijo": {
+    "file": "/places/area-metropolitana/roques-de-anaga-benijo.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "FrDr",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Playa_de_Benijo_(Parque_Rural_de_Anaga_-_Reserva_de_la_Biosfera_Macizo_de_Anaga)_13.jpg",
+    "alt": {
+      "es": "Los Roques de Anaga frente a la playa de Benijo, entre olas espumosas",
+      "en": "The jagged Roques de Anaga off Benijo beach among foaming waves",
+      "fr": "Les Roques de Anaga déchiquetés face à la plage de Benijo, parmi les vagues",
+      "de": "Die zackigen Roques de Anaga vor dem Strand von Benijo in schäumender Brandung",
+      "it": "I frastagliati Roques de Anaga davanti alla spiaggia di Benijo, tra le onde",
+      "ru": "Зубчатые скалы Рокес-де-Анага у пляжа Бенихо среди пенных волн"
+    }
+  },
+  "area-metropolitana-carnaval": {
+    "file": "/places/area-metropolitana/carnaval-letrero.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Carlos Teixidor Cadenas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Anuncio_luminoso_del_Carnaval_chicharrero_(de_Santa_Cruz_de_Tenerife),_Canarias,_Espa%C3%B1a.JPG",
+    "alt": {
+      "es": "Letrero luminoso del Carnaval con el chicharro, símbolo de Santa Cruz",
+      "en": "Illuminated Carnaval sign with the chicharro fish, symbol of Santa Cruz",
+      "fr": "Enseigne lumineuse Carnaval avec le chicharro, symbole de Santa Cruz",
+      "de": "Leuchtschrift „Carnaval“ mit dem Chicharro-Fisch, Symbol von Santa Cruz",
+      "it": "Insegna luminosa del Carnevale con il chicharro, simbolo di Santa Cruz",
+      "ru": "Светящаяся надпись «Карнавал» с рыбкой чичарро, символом Санта-Круса"
     }
   },
   "area-metropolitana-cover": {
@@ -67,6 +475,74 @@
       "ru": "Санта-Крус-де-Тенерифе с высоты: порт и горы Анага на заднем плане"
     }
   },
+  "area-metropolitana-cruz-del-carmen": {
+    "file": "/places/area-metropolitana/sendero-cruz-del-carmen.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Lolatower",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sendero_Cruz_del_Carmen_-_Las_Carboneras_Hiking.jpg",
+    "alt": {
+      "es": "Sendero de Cruz del Carmen a Las Carboneras, con lomas verdes y el mar al fondo",
+      "en": "Trail from Cruz del Carmen to Las Carboneras, green hills and the sea beyond",
+      "fr": "Sentier de Cruz del Carmen à Las Carboneras, collines vertes et mer au loin",
+      "de": "Wanderweg von Cruz del Carmen nach Las Carboneras, grüne Hügel und Meer",
+      "it": "Sentiero da Cruz del Carmen a Las Carboneras, colline verdi e mare sullo sfondo",
+      "ru": "Тропа от Крус-дель-Кармен к Лас-Карбонерас, зелёные холмы и море вдали"
+    }
+  },
+  "area-metropolitana-las-teresitas": {
+    "file": "/places/area-metropolitana/san-andres-las-teresitas.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Mike Peel (www.mikepeel.net)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:At_Tenerife_2022_080.jpg",
+    "alt": {
+      "es": "San Andrés y la playa de Las Teresitas con sus espigones, Santa Cruz al fondo",
+      "en": "San Andrés and Las Teresitas beach with its breakwaters, Santa Cruz beyond",
+      "fr": "San Andrés et la plage de Las Teresitas avec ses digues, Santa Cruz au loin",
+      "de": "San Andrés und der Strand Las Teresitas mit Wellenbrechern, dahinter Santa Cruz",
+      "it": "San Andrés e la spiaggia di Las Teresitas con i frangiflutti, Santa Cruz sullo sfondo",
+      "ru": "Сан-Андрес и пляж Лас-Тереситас с волнорезами, вдали Санта-Крус"
+    }
+  },
+  "area-metropolitana-mercado-de-africa": {
+    "file": "/places/area-metropolitana/mercado-de-africa-patio.webp",
+    "w": 1200,
+    "h": 676,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercado_de_Nuestra_Se%C3%B1ora_de_%C3%81frica,_Santa_Cruz_de_Tenerife,_Espa%C3%B1a,_2012-12-15,_DD_01.jpg",
+    "alt": {
+      "es": "Patio del Mercado de Nuestra Señora de África con sus arcos",
+      "en": "Courtyard of the Mercado de Nuestra Señora de África with its arches",
+      "fr": "Cour du Mercado de Nuestra Señora de África et ses arcades",
+      "de": "Innenhof des Mercado de Nuestra Señora de África mit Arkaden",
+      "it": "Cortile del Mercado de Nuestra Señora de África con i suoi archi",
+      "ru": "Двор рынка Нуэстра-Сеньора-де-Африка с арками"
+    }
+  },
+  "area-metropolitana-muna": {
+    "file": "/places/area-metropolitana/muna-vitrinas.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Mike Peel (www.mikepeel.net)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:At_Museo_de_la_Naturaleza_y_el_Hombre_2023_015.jpg",
+    "alt": {
+      "es": "Vitrinas con hallazgos arqueológicos en el museo MUNA de Santa Cruz",
+      "en": "Cases of archaeological finds in the MUNA museum, Santa Cruz",
+      "fr": "Vitrines de découvertes archéologiques au musée MUNA de Santa Cruz",
+      "de": "Vitrinen mit archäologischen Funden im Museum MUNA in Santa Cruz",
+      "it": "Vetrine con reperti archeologici nel museo MUNA di Santa Cruz",
+      "ru": "Витрины с археологическими находками в музее MUNA, Санта-Крус"
+    }
+  },
   "arico-cover": {
     "file": "/places/arico/arico-view.webp",
     "w": 1600,
@@ -82,6 +558,23 @@
       "de": "Häuser von Arico an einem trockenen Terrassenhang, am Horizont das Meer",
       "it": "Case di Arico su un pendio secco a terrazze, con il mare all'orizzonte",
       "ru": "Дома Арико на сухом террасированном склоне, на горизонте море"
+    }
+  },
+  "arona-casco-iglesia-san-antonio-abad": {
+    "file": "/places/arona/iglesia-san-antonio-abad.webp",
+    "w": 1200,
+    "h": 928,
+    "author": "Zitumassin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arona_Tenerife.jpg",
+    "alt": {
+      "es": "Plaza del casco de Arona ante la iglesia de San Antonio Abad",
+      "en": "Square in Arona old town in front of the San Antonio Abad church",
+      "fr": "Place du centre ancien d'Arona devant l'église San Antonio Abad",
+      "de": "Platz in der Altstadt von Arona vor der Kirche San Antonio Abad",
+      "it": "Piazza del centro storico di Arona davanti alla chiesa di San Antonio Abad",
+      "ru": "Площадь старого центра Ароны перед церковью Сан-Антонио-Абад"
     }
   },
   "arona-cover": {
@@ -101,6 +594,176 @@
       "ru": "Пляж Лас-Вистас с лежаками и зонтиками, за ним Лос-Кристианос и горы"
     }
   },
+  "arona-faro-de-rasca": {
+    "file": "/places/arona/faro-de-rasca.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Jorge Saturno",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Faro_de_Punta_de_Rasca.jpg",
+    "alt": {
+      "es": "Faro de Punta de Rasca sobre la costa de lava del Malpaís de Rasca",
+      "en": "Punta de Rasca lighthouse on the lava coast of the Malpaís de Rasca",
+      "fr": "Le phare de Punta de Rasca sur la côte de lave du Malpaís de Rasca",
+      "de": "Leuchtturm Punta de Rasca an der Lavaküste des Malpaís de Rasca",
+      "it": "Il faro di Punta de Rasca sulla costa lavica del Malpaís de Rasca",
+      "ru": "Маяк Пунта-де-Раска на лавовом берегу заповедника Мальпаис-де-Раска"
+    }
+  },
+  "arona-las-galletas": {
+    "file": "/places/arona/marina-las-galletas.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Brian Fagan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Las_Galletas_I.jpg",
+    "alt": {
+      "es": "Barcos en el puerto deportivo de Las Galletas, con el pueblo detrás",
+      "en": "Boats in the Las Galletas marina, with the village behind",
+      "fr": "Bateaux au port de plaisance de Las Galletas, le village derrière",
+      "de": "Boote im Jachthafen von Las Galletas, dahinter der Ort",
+      "it": "Barche nel porticciolo di Las Galletas, con il paese dietro",
+      "ru": "Лодки в марине Лас-Гальетас, за ними посёлок"
+    }
+  },
+  "arona-montana-de-guaza": {
+    "file": "/places/arona/montana-de-guaza.webp",
+    "w": 1200,
+    "h": 546,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Monta%C3%B1a_de_Guaza,_Tenerife,_Espa%C3%B1a,_2022-01-07,_DD_01.jpg",
+    "alt": {
+      "es": "La Montaña de Guaza, de cima plana, sobre la costa sur",
+      "en": "The flat-topped Montaña de Guaza above the south coast",
+      "fr": "La Montaña de Guaza, au sommet plat, au-dessus de la côte sud",
+      "de": "Der flache Tafelberg Montaña de Guaza über der Südküste",
+      "it": "La Montaña de Guaza, dalla cima piatta, sopra la costa sud",
+      "ru": "Плосковершинная гора Гуаса над южным побережьем"
+    }
+  },
+  "arona-playa-de-las-americas-noche": {
+    "file": "/places/arona/las-americas-noche.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Kawon Kez Sel",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Playa_de_las_Américas_by_night,_Tenerife,_December_2025.jpg",
+    "alt": {
+      "es": "Playa de las Américas de noche, con hoteles y bares iluminados frente a la playa",
+      "en": "Playa de las Américas at night, lit-up hotels and bars behind the beach",
+      "fr": "Playa de las Américas la nuit, hôtels et bars illuminés derrière la plage",
+      "de": "Playa de las Américas bei Nacht, beleuchtete Hotels und Bars hinter dem Strand",
+      "it": "Playa de las Américas di notte, hotel e bar illuminati dietro la spiaggia",
+      "ru": "Плайя-де-лас-Америкас ночью: огни отелей и баров за пляжем"
+    }
+  },
+  "arona-playa-de-las-vistas": {
+    "file": "/places/arona/playa-de-las-vistas.webp",
+    "w": 1600,
+    "h": 900,
+    "author": "Mataparda",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Playa_de_Las_Vistas.jpg",
+    "alt": {
+      "es": "Playa de Las Vistas en Los Cristianos, con hamacas, sombrillas y agua tranquila",
+      "en": "Playa de Las Vistas in Los Cristianos, sunbeds, parasols and calm water",
+      "fr": "La Playa de Las Vistas à Los Cristianos, transats, parasols et eau calme",
+      "de": "Playa de Las Vistas in Los Cristianos mit Liegen, Schirmen und ruhigem Wasser",
+      "it": "Playa de Las Vistas a Los Cristianos, lettini, ombrelloni e acqua calma",
+      "ru": "Пляж Лас-Вистас в Лос-Кристианосе: лежаки, зонтики и спокойная вода"
+    }
+  },
+  "arona-playa-de-los-cristianos": {
+    "file": "/places/arona/playa-los-cristianos-barca.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Mike Peel (www.mikepeel.net)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:At_Tenerife_2023_088_-_Playa_Honda,_Los_Cristianos.jpg",
+    "alt": {
+      "es": "Barca de madera en la arena de la playa de Los Cristianos, con montañas al fondo",
+      "en": "Wooden boat on the sand of Los Cristianos beach, hills behind",
+      "fr": "Barque en bois sur le sable de la plage de Los Cristianos, collines derrière",
+      "de": "Holzboot im Sand des Strandes von Los Cristianos, dahinter Hügel",
+      "it": "Barca di legno sulla sabbia della spiaggia di Los Cristianos, colline dietro",
+      "ru": "Деревянная лодка на песке пляжа Лос-Кристианоса, за ней горы"
+    }
+  },
+  "arona-puerto-los-cristianos-ferry": {
+    "file": "/places/arona/ferry-los-cristianos.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Gomera-b",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Benchi_Express_Los_Christianos.JPG",
+    "alt": {
+      "es": "Ferry rápido atracado en el puerto de Los Cristianos, con la ciudad detrás",
+      "en": "Fast ferry moored in the port of Los Cristianos, the town behind",
+      "fr": "Ferry rapide à quai dans le port de Los Cristianos, la ville derrière",
+      "de": "Schnellfähre im Hafen von Los Cristianos, dahinter die Stadt",
+      "it": "Traghetto veloce ormeggiato nel porto di Los Cristianos, la città dietro",
+      "ru": "Скоростной паром в порту Лос-Кристианоса на фоне города"
+    }
+  },
+  "arona-roque-del-conde": {
+    "file": "/places/arona/roque-del-conde.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "9002Jack",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roque_del_Conde,_Vento.jpg",
+    "alt": {
+      "es": "El Roque del Conde, de cima plana, visto desde el camino de Vento",
+      "en": "The flat-topped Roque del Conde seen from the path near Vento",
+      "fr": "Le Roque del Conde au sommet plat, vu depuis le chemin de Vento",
+      "de": "Der Tafelberg Roque del Conde vom Weg bei Vento aus gesehen",
+      "it": "Il Roque del Conde dalla cima piatta, visto dal sentiero di Vento",
+      "ru": "Плосковершинная гора Роке-дель-Конде с тропы у Венто"
+    }
+  },
+  "arona-vista-costa-sur": {
+    "file": "/places/arona/arona-sur-guaza.webp",
+    "w": 1200,
+    "h": 537,
+    "author": "Bjoertvedt",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arona_IMG_6514_Montana_de_Guaza._Guaza.jpg",
+    "alt": {
+      "es": "Vista sobre las tierras bajas del sur de Arona y la Montaña de Guaza hacia la costa",
+      "en": "View over the southern lowlands of Arona and Montaña de Guaza towards the coast",
+      "fr": "Vue sur les basses terres du sud d'Arona et la Montaña de Guaza vers la côte",
+      "de": "Blick über das südliche Tiefland von Arona und den Montaña de Guaza zur Küste",
+      "it": "Vista sulle pianure meridionali di Arona e la Montaña de Guaza verso la costa",
+      "ru": "Вид на южные равнины Ароны и гору Гуаса у побережья"
+    }
+  },
+  "buenavista-del-norte-atardecer": {
+    "file": "/places/buenavista-del-norte/faro-de-teno-atardecer.webp",
+    "w": 1200,
+    "h": 1602,
+    "author": "Elimedina",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Teno.faro.jpg",
+    "alt": {
+      "es": "El faro de Punta de Teno al atardecer, con el sol dorado sobre el mar",
+      "en": "Punta de Teno lighthouse at sunset, golden light over the sea",
+      "fr": "Le phare de la Punta de Teno au coucher du soleil, lumière dorée sur la mer",
+      "de": "Der Leuchtturm der Punta de Teno bei Sonnenuntergang, goldenes Licht über dem Meer",
+      "it": "Il faro di Punta de Teno al tramonto, luce dorata sul mare",
+      "ru": "Маяк на мысе Тено на закате, золотой свет над морем"
+    }
+  },
   "buenavista-del-norte-cover": {
     "file": "/places/buenavista-del-norte/masca-valley.webp",
     "w": 1600,
@@ -116,6 +779,108 @@
       "de": "Das Masca-Tal mit steilen Graten und der Serpentinenstraße hinunter zum Weiler",
       "it": "La valle di Masca con creste ripide e la strada che scende a tornanti verso il borgo",
       "ru": "Долина Маска: крутые хребты и серпантин, ведущий к деревне"
+    }
+  },
+  "buenavista-del-norte-el-palmar": {
+    "file": "/places/buenavista-del-norte/valle-el-palmar.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Patrick.charpiat",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ElPalmar1.JPG",
+    "alt": {
+      "es": "Cono volcánico con bancales en el valle de El Palmar, con huertas delante",
+      "en": "Terraced volcanic cone in the El Palmar valley, with vegetable plots in front",
+      "fr": "Cône volcanique en terrasses dans la vallée d'El Palmar, potagers devant",
+      "de": "Terrassierter Vulkankegel im Tal von El Palmar, davor Gemüsegärten",
+      "it": "Cono vulcanico terrazzato nella valle di El Palmar, con orti davanti",
+      "ru": "Вулканический конус с террасами в долине Эль-Пальмар, впереди огороды"
+    }
+  },
+  "buenavista-del-norte-iglesia-los-remedios": {
+    "file": "/places/buenavista-del-norte/iglesia-los-remedios.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "CARLOS TEIXIDOR CADENAS",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_Nuestra_Se%C3%B1ora_de_los_Remedios,_en_Buenavista_del_Norte._Tenerife._Canarias._Espa%C3%B1a,_Spain.jpg",
+    "alt": {
+      "es": "Iglesia de Nuestra Señora de los Remedios y palmeras en Buenavista del Norte al anochecer",
+      "en": "Church of Nuestra Señora de los Remedios and palms in Buenavista del Norte at dusk",
+      "fr": "L'église Nuestra Señora de los Remedios et ses palmiers à Buenavista del Norte au crépuscule",
+      "de": "Kirche Nuestra Señora de los Remedios mit Palmen in Buenavista del Norte in der Dämmerung",
+      "it": "Chiesa di Nuestra Señora de los Remedios e palme a Buenavista del Norte al crepuscolo",
+      "ru": "Церковь Нуэстра-Сеньора-де-лос-Ремедиос и пальмы в Буэнависта-дель-Норте в сумерках"
+    }
+  },
+  "buenavista-del-norte-masca": {
+    "file": "/places/buenavista-del-norte/caserio-de-masca.webp",
+    "w": 1200,
+    "h": 797,
+    "author": "Marc Ryckaert",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tenerife_Masca_R07.jpg",
+    "alt": {
+      "es": "Caserío de Masca, casas de piedra y palmeras sobre una cresta entre picos de Teno",
+      "en": "Masca hamlet, stone houses and palms on a ridge among the Teno peaks",
+      "fr": "Le hameau de Masca, maisons de pierre et palmiers sur une crête du massif de Teno",
+      "de": "Der Weiler Masca mit Steinhäusern und Palmen auf einem Grat im Teno-Gebirge",
+      "it": "Il borgo di Masca, case in pietra e palme su una cresta tra i picchi di Teno",
+      "ru": "Деревня Маска: каменные дома и пальмы на гребне среди пиков Тено"
+    }
+  },
+  "buenavista-del-norte-mirador-de-baracan": {
+    "file": "/places/buenavista-del-norte/mirador-de-baracan.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Buenavista_del_Norte_(Tenerife,_Spain),_Mirador_Altos_de_Barac%C3%A1n,_Blick_auf_die_K%C3%BCste_--_2026_--_5547.jpg",
+    "alt": {
+      "es": "Vista desde el mirador Altos de Baracán sobre los barrancos de Teno, con tuneras",
+      "en": "View from the Altos de Baracán viewpoint over the Teno ravines, prickly pears in front",
+      "fr": "Vue du mirador Altos de Baracán sur les ravins de Teno, figuiers de Barbarie devant",
+      "de": "Blick vom Mirador Altos de Baracán über die Teno-Schluchten, vorn Feigenkakteen",
+      "it": "Vista dal belvedere Altos de Baracán sui burroni di Teno, fichi d'India in primo piano",
+      "ru": "Вид со смотровой площадки Альтос-де-Баракан на ущелья Тено, впереди опунции"
+    }
+  },
+  "buenavista-del-norte-punta-de-teno": {
+    "file": "/places/buenavista-del-norte/faro-de-teno.webp",
+    "w": 1200,
+    "h": 802,
+    "author": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Faro_de_Teno_-_Tenerife_01.jpg",
+    "alt": {
+      "es": "Faro rojo y blanco de la Punta de Teno sobre roca volcánica",
+      "en": "The red and white Punta de Teno lighthouse on volcanic rock",
+      "fr": "Le phare rouge et blanc de la Punta de Teno sur la roche volcanique",
+      "de": "Der rot-weiße Leuchtturm der Punta de Teno auf Vulkangestein",
+      "it": "Il faro bianco e rosso di Punta de Teno sulla roccia vulcanica",
+      "ru": "Красно-белый маяк на мысе Тено на вулканической скале"
+    }
+  },
+  "buenavista-del-norte-teno-alto": {
+    "file": "/places/buenavista-del-norte/teno-alto.webp",
+    "w": 1200,
+    "h": 904,
+    "author": "3berp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Teno_Alto.jpg",
+    "alt": {
+      "es": "Meseta verde de Teno Alto con campos y muros de piedra, el mar al fondo",
+      "en": "Green plateau of Teno Alto with fields and stone walls, the sea beyond",
+      "fr": "Le plateau verdoyant de Teno Alto, champs et murets, la mer au loin",
+      "de": "Grüne Hochebene von Teno Alto mit Feldern und Steinmauern, dahinter das Meer",
+      "it": "Altopiano verde di Teno Alto con campi e muretti, il mare sullo sfondo",
+      "ru": "Зелёное плато Тено-Альто с полями и каменными оградами, вдали море"
     }
   },
   "candelaria-cover": {
@@ -169,6 +934,40 @@
       "ru": "Сад с пальмами перед церковью Сан-Педро-Апостол в Эль-Саусале"
     }
   },
+  "el-tanque-charcas-de-erjos": {
+    "file": "/places/el-tanque/charcas-de-erjos.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Martely|Noemi M.M",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Charcas_de_Erjos_1.JPG",
+    "alt": {
+      "es": "Charca de Erjos rodeada de juncos y lomas verdes",
+      "en": "One of the Erjos ponds, ringed by reeds and green hills",
+      "fr": "Une des mares d'Erjos, entourée de joncs et de collines vertes",
+      "de": "Einer der Teiche von Erjos zwischen Schilf und grünen Hügeln",
+      "it": "Uno degli stagni di Erjos tra canneti e colline verdi",
+      "ru": "Пруд Чаркас-де-Эрхос среди камыша и зелёных холмов"
+    }
+  },
+  "el-tanque-chinyero": {
+    "file": "/places/el-tanque/volcan-chinyero.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Marco Felhofer",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chinyero_Tenerife_October_2014.jpg",
+    "alt": {
+      "es": "El volcán Chinyero sobre un campo de lava negra con pinos canarios",
+      "en": "Chinyero volcano above a black lava field with Canary pines",
+      "fr": "Le volcan Chinyero au-dessus d'un champ de lave noire et de pins canariens",
+      "de": "Der Vulkan Chinyero über schwarzem Lavafeld mit Kanarischen Kiefern",
+      "it": "Il vulcano Chinyero sopra un campo di lava nera con pini canari",
+      "ru": "Вулкан Чиньеро над полем чёрной лавы с канарскими соснами"
+    }
+  },
   "el-tanque-cover": {
     "file": "/places/el-tanque/el-tanque-aerial.webp",
     "w": 1600,
@@ -184,6 +983,40 @@
       "de": "Luftbild über Felder und Hügel von El Tanque Richtung Nordküste",
       "it": "Veduta aerea dei campi e delle colline di El Tanque verso la costa nord",
       "ru": "Поля и холмы Эль-Танке с высоты, вдали северное побережье"
+    }
+  },
+  "el-tanque-monte-del-agua": {
+    "file": "/places/los-silos/monte-del-agua.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Martely|Noemi M. M",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Monte_del_Agua_2.JPG",
+    "alt": {
+      "es": "Sendero por la laurisilva del Monte del Agua, con troncos cubiertos de musgo",
+      "en": "Footpath through the Monte del Agua laurel forest, mossy trunks overhead",
+      "fr": "Sentier dans la laurisylve du Monte del Agua, troncs moussus au-dessus",
+      "de": "Pfad durch den Lorbeerwald Monte del Agua unter bemoosten Stämmen",
+      "it": "Sentiero nella laurisilva del Monte del Agua, tronchi coperti di muschio",
+      "ru": "Тропа через лавровый лес Монте-дель-Агуа под замшелыми стволами"
+    }
+  },
+  "el-tanque-vista-garachico": {
+    "file": "/places/garachico/garachico-desde-lo-alto.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vista_de_Garachico_y_su_roque,_Tenerife,_Espa%C3%B1a,_2022-01-07,_DD_64.jpg",
+    "alt": {
+      "es": "Garachico desde las laderas de arriba, con sus tejados, las piscinas y el Roque",
+      "en": "Garachico from the slopes above: rooftops, seafront pools and the Roque",
+      "fr": "Garachico depuis les pentes : toits, piscines du littoral et le Roque",
+      "de": "Garachico von den Hängen oberhalb: Dächer, Meeresbecken und der Roque",
+      "it": "Garachico dai pendii sovrastanti: tetti, piscine sul mare e il Roque",
+      "ru": "Гарачико со склонов: крыши, морские бассейны и скала Роке"
     }
   },
   "fasnia-cover": {
@@ -203,6 +1036,57 @@
       "ru": "Скала Рокес-де-Фасния у прибрежной деревушки и синее море"
     }
   },
+  "garachico-casco-historico": {
+    "file": "/places/garachico/calle-casco.webp",
+    "w": 1200,
+    "h": 1098,
+    "author": "Ronny Siegel",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Garachico_-_03.jpg",
+    "alt": {
+      "es": "Calle del casco de Garachico con casas de colores y la ladera verde al fondo",
+      "en": "Street in Garachico old town with colourful houses and the green cliff behind",
+      "fr": "Rue du centre ancien de Garachico, maisons colorées et falaise verte derrière",
+      "de": "Gasse in der Altstadt von Garachico mit bunten Häusern vor grünem Steilhang",
+      "it": "Via del centro storico di Garachico con case colorate e il pendio verde dietro",
+      "ru": "Улица старого Гарачико с цветными домами на фоне зелёного склона"
+    }
+  },
+  "garachico-castillo-san-miguel": {
+    "file": "/places/garachico/castillo-san-miguel.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Mike Peel (www.mikepeel.net)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:At_Garachico,_Tenerife_2019_014.jpg",
+    "alt": {
+      "es": "Castillo de San Miguel, fortaleza de piedra oscura en el litoral de Garachico",
+      "en": "Castillo de San Miguel, a dark stone fort on the Garachico seafront",
+      "fr": "Le Castillo de San Miguel, fort de pierre sombre sur le front de mer de Garachico",
+      "de": "Castillo de San Miguel, Festung aus dunklem Stein an der Küste von Garachico",
+      "it": "Il Castillo de San Miguel, forte di pietra scura sul lungomare di Garachico",
+      "ru": "Крепость Кастильо-де-Сан-Мигель из тёмного камня на набережной Гарачико"
+    }
+  },
+  "garachico-convento-san-francisco": {
+    "file": "/places/garachico/convento-san-francisco.webp",
+    "w": 1200,
+    "h": 746,
+    "author": "Gerd Eichmann",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Teneriffa-Garachico-02-Convento_de_San_Francisco-2015-gje.jpg",
+    "alt": {
+      "es": "Antiguo convento de San Francisco en la plaza de la Libertad de Garachico",
+      "en": "Former convent of San Francisco on the Plaza de la Libertad in Garachico",
+      "fr": "L'ancien couvent de San Francisco sur la Plaza de la Libertad, à Garachico",
+      "de": "Ehemaliges Kloster San Francisco an der Plaza de la Libertad in Garachico",
+      "it": "L'ex convento di San Francisco in Plaza de la Libertad a Garachico",
+      "ru": "Бывший монастырь Сан-Франсиско на площади Свободы в Гарачико"
+    }
+  },
   "garachico-cover": {
     "file": "/places/garachico/garachico-roque.webp",
     "w": 1600,
@@ -218,6 +1102,74 @@
       "de": "Garachico von oben auf seiner Lavaplattform, vor der Küste der Roque de Garachico",
       "it": "Garachico dall'alto sulla piattaforma di lava, con il Roque de Garachico al largo",
       "ru": "Гарачико сверху на лавовом мысу, в море скала Роке-де-Гарачико"
+    }
+  },
+  "garachico-el-caleton": {
+    "file": "/places/garachico/el-caleton.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Txo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Garachico_vista_parcial.jpg",
+    "alt": {
+      "es": "Piscinas naturales de El Caletón entre rocas volcánicas en Garachico",
+      "en": "El Caletón natural rock pools among volcanic rocks in Garachico",
+      "fr": "Piscines naturelles d'El Caletón dans la roche volcanique, à Garachico",
+      "de": "Naturbecken von El Caletón im Lavagestein von Garachico",
+      "it": "Piscine naturali di El Caletón tra le rocce vulcaniche di Garachico",
+      "ru": "Природные бассейны Эль-Калетон среди вулканических скал в Гарачико"
+    }
+  },
+  "garachico-puerta-de-tierra": {
+    "file": "/places/garachico/puerta-de-tierra.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Mike Peel (www.mikepeel.net)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:At_Garachico,_Tenerife_2019_029.jpg",
+    "alt": {
+      "es": "La Puerta de Tierra, antigua puerta del puerto de Garachico, en su parque",
+      "en": "Puerta de Tierra, the old harbour gate of Garachico, in its small park",
+      "fr": "La Puerta de Tierra, ancienne porte du port de Garachico, dans son parc",
+      "de": "Die Puerta de Tierra, altes Hafentor von Garachico, in ihrem Park",
+      "it": "La Puerta de Tierra, antica porta del porto di Garachico, nel suo parco",
+      "ru": "Пуэрта-де-Тьерра — старые ворота порта Гарачико в небольшом парке"
+    }
+  },
+  "garachico-roque": {
+    "file": "/places/garachico/roque-de-garachico.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Wolfgang Sauber",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roque_de_Garachico_1.jpg",
+    "alt": {
+      "es": "El Roque de Garachico en el mar, con olas sobre la costa de lava",
+      "en": "The Roque de Garachico islet offshore, waves breaking on the lava shore",
+      "fr": "L'îlot du Roque de Garachico au large, vagues sur la côte de lave",
+      "de": "Die Felsinsel Roque de Garachico, Wellen brechen an der Lavaküste",
+      "it": "L'isolotto del Roque de Garachico, onde sulla costa di lava",
+      "ru": "Скала-островок Роке-де-Гарачико, волны у лавового берега"
+    }
+  },
+  "garachico-san-juan-del-reparo": {
+    "file": "/places/garachico/garachico-desde-lo-alto.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vista_de_Garachico_y_su_roque,_Tenerife,_Espa%C3%B1a,_2022-01-07,_DD_64.jpg",
+    "alt": {
+      "es": "Garachico desde las laderas de arriba, con sus tejados, las piscinas y el Roque",
+      "en": "Garachico from the slopes above: rooftops, seafront pools and the Roque",
+      "fr": "Garachico depuis les pentes : toits, piscines du littoral et le Roque",
+      "de": "Garachico von den Hängen oberhalb: Dächer, Meeresbecken und der Roque",
+      "it": "Garachico dai pendii sovrastanti: tetti, piscine sul mare e il Roque",
+      "ru": "Гарачико со склонов: крыши, морские бассейны и скала Роке"
     }
   },
   "granadilla-de-abona-cover": {
@@ -237,6 +1189,91 @@
       "ru": "Гора Монтанья-Роха у пляжа с тёмным песком возле Эль-Медано"
     }
   },
+  "guia-de-isora-alcala": {
+    "file": "/places/guia-de-isora/playa-de-alcala.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "TDT",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alcala_1.jpg",
+    "alt": {
+      "es": "Playa y bahía de aguas turquesa de Alcalá, con casas blancas junto al mar",
+      "en": "Beach and turquoise bay of Alcalá, white houses along the seafront",
+      "fr": "Plage et baie turquoise d'Alcalá, maisons blanches en bord de mer",
+      "de": "Strand und türkisfarbene Bucht von Alcalá mit weißen Häusern am Meer",
+      "it": "Spiaggia e baia turchese di Alcalá, case bianche sul lungomare",
+      "ru": "Пляж и бирюзовая бухта Алькалы, белые дома у моря"
+    }
+  },
+  "guia-de-isora-atardecer-la-gomera": {
+    "file": "/places/guia-de-isora/atardecer-costa-guia.webp",
+    "w": 1200,
+    "h": 799,
+    "author": "Tatiana Bashinskaya",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gu%C3%ADa_de_Isora,_Santa_Cruz_de_Tenerife,_Spain_-_panoramio_(2).jpg",
+    "alt": {
+      "es": "Atardecer dorado sobre el mar desde un paseo de la costa de Guía de Isora",
+      "en": "Golden sunset over the sea from a seafront terrace on the Guía de Isora coast",
+      "fr": "Coucher de soleil doré sur la mer depuis une terrasse de la côte de Guía de Isora",
+      "de": "Goldener Sonnenuntergang über dem Meer an der Küste von Guía de Isora",
+      "it": "Tramonto dorato sul mare da una terrazza della costa di Guía de Isora",
+      "ru": "Золотой закат над морем с набережной на побережье Гия-де-Исоры"
+    }
+  },
+  "guia-de-isora-carretera-tf38": {
+    "file": "/places/guia-de-isora/pinar-samara.webp",
+    "w": 1200,
+    "h": 801,
+    "author": "Flocci Nivis",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20250708_Mirador_de_S%C3%A1mara,_Gu%C3%ADa_de_Isora_02.jpg",
+    "alt": {
+      "es": "Pinos canarios sobre laderas volcánicas en el Mirador de Sámara, junto a la TF-38",
+      "en": "Canary pines on volcanic slopes at the Mirador de Sámara, by the TF-38",
+      "fr": "Pins des Canaries sur des pentes volcaniques au Mirador de Sámara, près de la TF-38",
+      "de": "Kanarische Kiefern auf Vulkanhängen am Mirador de Sámara an der TF-38",
+      "it": "Pini canari su pendii vulcanici al Mirador de Sámara, lungo la TF-38",
+      "ru": "Канарские сосны на вулканических склонах у смотровой площадки Самара, трасса TF-38"
+    }
+  },
+  "guia-de-isora-chirche": {
+    "file": "/places/guia-de-isora/mirador-de-chirche.webp",
+    "w": 1200,
+    "h": 801,
+    "author": "Flocci Nivis",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20250708_Mirador_de_Chirche_04.jpg",
+    "alt": {
+      "es": "Pino canario en el Mirador de Chirche, con el mar al fondo",
+      "en": "Canary pine at the Mirador de Chirche, with the sea beyond",
+      "fr": "Pin des Canaries au Mirador de Chirche, la mer au loin",
+      "de": "Kanarische Kiefer am Mirador de Chirche, dahinter das Meer",
+      "it": "Pino canario al Mirador de Chirche, con il mare sullo sfondo",
+      "ru": "Канарская сосна на смотровой площадке Чирче, вдали море"
+    }
+  },
+  "guia-de-isora-costa-tf47": {
+    "file": "/places/guia-de-isora/costa-oeste-la-gomera.webp",
+    "w": 1200,
+    "h": 663,
+    "author": "Wouter Hagens",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A0200_Tenerife,_Playa_San_Juan_aerial_view.jpg",
+    "alt": {
+      "es": "Costa de Guía de Isora con plataneras y pueblos, y La Gomera en el horizonte",
+      "en": "Guía de Isora coast with banana plantations and towns, La Gomera on the horizon",
+      "fr": "Côte de Guía de Isora, bananeraies et villages, La Gomera à l'horizon",
+      "de": "Küste von Guía de Isora mit Bananenfeldern und Orten, am Horizont La Gomera",
+      "it": "Costa di Guía de Isora con bananeti e paesi, La Gomera all'orizzonte",
+      "ru": "Побережье Гия-де-Исоры с банановыми плантациями, на горизонте Ла-Гомера"
+    }
+  },
   "guia-de-isora-cover": {
     "file": "/places/guia-de-isora/mirador-de-chio.webp",
     "w": 1600,
@@ -252,6 +1289,40 @@
       "de": "Kanarische Kiefer am Mirador de Chío über einem Wolkenmeer, Guía de Isora",
       "it": "Pino canario al Mirador de Chío sopra un mare di nuvole, Guía de Isora",
       "ru": "Канарская сосна на смотровой площадке Чио над морем облаков, Гия-де-Исора"
+    }
+  },
+  "guia-de-isora-iglesia-nuestra-senora-de-la-luz": {
+    "file": "/places/guia-de-isora/iglesia-de-guia.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "RHaworth",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Gu%C3%ADa_Casco_552.jpg",
+    "alt": {
+      "es": "Iglesia de Guía de Isora, de torre neogótica, en la calle de Arriba",
+      "en": "The neo-Gothic church tower of Guía de Isora on Calle de Arriba",
+      "fr": "Le clocher néogothique de l'église de Guía de Isora, calle de Arriba",
+      "de": "Neugotischer Kirchturm von Guía de Isora an der Calle de Arriba",
+      "it": "Il campanile neogotico della chiesa di Guía de Isora in calle de Arriba",
+      "ru": "Неоготическая колокольня церкви в Гия-де-Исоре"
+    }
+  },
+  "guia-de-isora-playa-san-juan": {
+    "file": "/places/guia-de-isora/playa-san-juan-aerea.webp",
+    "w": 1200,
+    "h": 756,
+    "author": "Wouter Hagens",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A0194_Tenerife,_Playa_San_Juan_aerial_view.jpg",
+    "alt": {
+      "es": "Vista aérea de Playa San Juan, su puerto y las plataneras de alrededor",
+      "en": "Aerial view of Playa San Juan, its harbour and the surrounding banana plantations",
+      "fr": "Vue aérienne de Playa San Juan, de son port et des bananeraies alentour",
+      "de": "Luftbild von Playa San Juan mit Hafen und umliegenden Bananenplantagen",
+      "it": "Veduta aerea di Playa San Juan, del porto e dei bananeti intorno",
+      "ru": "Плайя-Сан-Хуан с высоты: городок, гавань и банановые плантации"
     }
   },
   "guimar-cover": {
@@ -288,6 +1359,125 @@
       "ru": "Тысячелетнее драконово дерево в Икод-де-лос-Винос рядом с пальмой"
     }
   },
+  "icod-de-los-vinos-cueva-del-viento": {
+    "file": "/places/icod-de-los-vinos/cueva-del-viento.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Mike Peel (www.mikepeel.net)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:At_Cueva_del_Viento_2023_050.jpg",
+    "alt": {
+      "es": "Interior del tubo volcánico de la Cueva del Viento, en Icod de los Vinos",
+      "en": "Inside the Cueva del Viento lava tube in Icod de los Vinos",
+      "fr": "À l'intérieur du tube de lave de la Cueva del Viento, à Icod de los Vinos",
+      "de": "Im Lavatunnel der Cueva del Viento in Icod de los Vinos",
+      "it": "All'interno del tubo di lava della Cueva del Viento, a Icod de los Vinos",
+      "ru": "Внутри лавовой трубы Куэва-дель-Вьенто в Икод-де-лос-Винос"
+    }
+  },
+  "icod-de-los-vinos-drago-milenario": {
+    "file": "/places/icod-de-los-vinos/drago-y-san-marcos.webp",
+    "w": 1200,
+    "h": 801,
+    "author": "Flocci Nivis",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20250706_Drago_de_Icod_de_los_Vinos_04.jpg",
+    "alt": {
+      "es": "El Drago Milenario entre palmeras, con el campanario de San Marcos al lado",
+      "en": "The Drago Milenario among palms, with the San Marcos bell tower beside it",
+      "fr": "Le Drago Milenario parmi les palmiers, à côté du clocher de San Marcos",
+      "de": "Der Drago Milenario zwischen Palmen, daneben der Glockenturm von San Marcos",
+      "it": "Il Drago Milenario tra le palme, accanto al campanile di San Marcos",
+      "ru": "Тысячелетнее драконово дерево среди пальм рядом с колокольней Сан-Маркос"
+    }
+  },
+  "icod-de-los-vinos-iglesia-de-san-marcos": {
+    "file": "/places/icod-de-los-vinos/iglesia-san-marcos.webp",
+    "w": 1200,
+    "h": 756,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Marcos,_Icod_de_los_Vinos,_Tenerife,_Espa%C3%B1a,_2012-12-13,_DD_01.jpg",
+    "alt": {
+      "es": "Portada de piedra de la iglesia de San Marcos en Icod de los Vinos",
+      "en": "Stone doorway of the San Marcos church in Icod de los Vinos",
+      "fr": "Portail de pierre de l'église San Marcos à Icod de los Vinos",
+      "de": "Steinportal der Kirche San Marcos in Icod de los Vinos",
+      "it": "Portale in pietra della chiesa di San Marcos a Icod de los Vinos",
+      "ru": "Каменный портал церкви Сан-Маркос в Икод-де-лос-Винос"
+    }
+  },
+  "icod-de-los-vinos-parque-del-drago": {
+    "file": "/places/icod-de-los-vinos/parque-del-drago.webp",
+    "w": 1200,
+    "h": 799,
+    "author": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Parque_del_Drago_-_Drago_de_Icod_de_los_Vinos_01.jpg",
+    "alt": {
+      "es": "El Drago Milenario sobre dragos jóvenes y palmeras en el Parque del Drago",
+      "en": "The Drago Milenario above young dragon trees and palms in the Parque del Drago",
+      "fr": "Le Drago Milenario au-dessus de jeunes dragonniers et de palmiers au Parque del Drago",
+      "de": "Der Drago Milenario über jungen Drachenbäumen und Palmen im Parque del Drago",
+      "it": "Il Drago Milenario sopra giovani draghi e palme nel Parque del Drago",
+      "ru": "Тысячелетний драцена над молодыми деревьями и пальмами в парке Драго"
+    }
+  },
+  "icod-de-los-vinos-playa-de-san-marcos": {
+    "file": "/places/icod-de-los-vinos/playa-de-san-marcos.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Eduardo Martín Pérez",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Playa_de_San_Marcos.JPG",
+    "alt": {
+      "es": "Playa de San Marcos, cala de arena negra bajo Icod, con el Teide al fondo",
+      "en": "Playa de San Marcos, a black-sand cove below Icod, with Teide in the distance",
+      "fr": "La Playa de San Marcos, crique de sable noir sous Icod, le Teide au loin",
+      "de": "Playa de San Marcos, schwarze Sandbucht unterhalb von Icod, in der Ferne der Teide",
+      "it": "Playa de San Marcos, caletta di sabbia nera sotto Icod, con il Teide in lontananza",
+      "ru": "Бухта Плайя-де-Сан-Маркос с чёрным песком под Икодом, вдали Тейде"
+    }
+  },
+  "icod-de-los-vinos-plaza-de-la-pila": {
+    "file": "/places/icod-de-los-vinos/plaza-de-la-pila.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Oliver Abels",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Icod_de_los_Vinos_-_Plaza_de_la_Constitution_(1_03.2015).jpg",
+    "alt": {
+      "es": "Fuente de piedra entre palmeras en la plaza de la Pila de Icod de los Vinos",
+      "en": "Stone fountain among palms on the Plaza de la Pila, Icod de los Vinos",
+      "fr": "Fontaine de pierre parmi les palmiers sur la Plaza de la Pila, Icod de los Vinos",
+      "de": "Steinbrunnen zwischen Palmen auf der Plaza de la Pila in Icod de los Vinos",
+      "it": "Fontana in pietra tra le palme in Plaza de la Pila, Icod de los Vinos",
+      "ru": "Каменный фонтан среди пальм на площади Пила в Икод-де-лос-Винос"
+    }
+  },
+  "icod-de-los-vinos-plaza-lorenzo-caceres": {
+    "file": "/places/icod-de-los-vinos/plaza-lorenzo-caceres.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ESP_Tenerife,_Icod_de_los_Vinos,_Plaza_de_Andr%C3%A9s_de_Lorenzo_C%C3%A1ceres_0004.jpg",
+    "alt": {
+      "es": "Plaza de Lorenzo Cáceres en Icod de los Vinos, con balaustradas blancas y palmeras",
+      "en": "Plaza de Lorenzo Cáceres in Icod de los Vinos with white balustrades and palms",
+      "fr": "La Plaza de Lorenzo Cáceres à Icod de los Vinos, balustrades blanches et palmiers",
+      "de": "Plaza de Lorenzo Cáceres in Icod de los Vinos mit weißen Balustraden und Palmen",
+      "it": "Plaza de Lorenzo Cáceres a Icod de los Vinos, con balaustre bianche e palme",
+      "ru": "Площадь Лоренсо-Касерес в Икод-де-лос-Винос с белыми балюстрадами и пальмами"
+    }
+  },
   "la-guancha-cover": {
     "file": "/places/la-guancha/iglesia-dulce-nombre.webp",
     "w": 1600,
@@ -303,6 +1493,23 @@
       "de": "Platz in La Guancha mit der Kirche Dulce Nombre de Jesús und ihrem Steinturm",
       "it": "Piazza di La Guancha con la chiesa del Dulce Nombre de Jesús e la torre in pietra",
       "ru": "Площадь Ла-Гуанчи с церковью Дульсе-Номбре-де-Хесус и каменной башней"
+    }
+  },
+  "la-laguna-chinamada": {
+    "file": "/places/la-laguna/chinamada.webp",
+    "w": 1200,
+    "h": 769,
+    "author": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chinamada_-_Tenerife_02.jpg",
+    "alt": {
+      "es": "Chinamada sobre su loma verde, con casas de tejado rojo y chumberas",
+      "en": "Chinamada on its green ridge, with red-roofed houses and prickly pears",
+      "fr": "Chinamada sur sa crête verdoyante, maisons aux toits rouges et figuiers de Barbarie",
+      "de": "Chinamada auf seinem grünen Rücken mit rot gedeckten Häusern und Feigenkakteen",
+      "it": "Chinamada sul suo crinale verde, con case dal tetto rosso e fichi d'India",
+      "ru": "Чинамада на зелёном хребте: дома с красными крышами и опунции"
     }
   },
   "la-laguna-cover": {
@@ -322,6 +1529,23 @@
       "ru": "Панорама Сан-Кристобаль-де-Ла-Лагуны на плато, на горизонте Тейде"
     }
   },
+  "la-laguna-cruz-del-carmen": {
+    "file": "/places/la-laguna/cruz-del-carmen.webp",
+    "w": 1200,
+    "h": 675,
+    "author": "Mentxuwiki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cruz_del_Carmen_2.jpg",
+    "alt": {
+      "es": "Vista desde Cruz del Carmen hacia las cumbres, entre árboles de laurisilva",
+      "en": "View from Cruz del Carmen towards the summits, framed by laurel trees",
+      "fr": "Vue depuis Cruz del Carmen vers les sommets, entre les lauriers",
+      "de": "Blick von Cruz del Carmen zu den Gipfeln, umrahmt von Lorbeerbäumen",
+      "it": "Vista da Cruz del Carmen verso le cime, tra gli alberi di alloro",
+      "ru": "Вид с Крус-дель-Кармен на вершины в обрамлении лавровых деревьев"
+    }
+  },
   "la-matanza-de-acentejo-cover": {
     "file": "/places/la-matanza-de-acentejo/la-matanza-san-salvador.webp",
     "w": 1600,
@@ -339,6 +1563,57 @@
       "ru": "Ла-Матанса-де-Асентехо над виноградниками, башни церкви Сан-Сальвадор"
     }
   },
+  "la-orotava-aguamansa-la-caldera": {
+    "file": "/places/la-orotava/la-caldera-aguamansa.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:J00_868_la_Caldera.jpg",
+    "alt": {
+      "es": "Área recreativa de La Caldera, sobre Aguamansa, rodeada de pinos canarios",
+      "en": "La Caldera recreation area above Aguamansa, ringed by Canary pines",
+      "fr": "L'aire de loisirs de La Caldera, au-dessus d'Aguamansa, entourée de pins des Canaries",
+      "de": "Rastplatz La Caldera oberhalb von Aguamansa, umgeben von Kanarischen Kiefern",
+      "it": "L'area ricreativa di La Caldera sopra Aguamansa, circondata da pini canari",
+      "ru": "Зона отдыха Ла-Кальдера над Агуамансой среди канарских сосен"
+    }
+  },
+  "la-orotava-alfombras-corpus": {
+    "file": "/places/la-orotava/alfombra-corpus.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Mike Peel (www.mikepeel.net)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:At_La_Orotava_2022_135.jpg",
+    "alt": {
+      "es": "Tapiz de arenas volcánicas de colores ante la escalinata del Ayuntamiento de La Orotava",
+      "en": "Coloured volcanic-sand carpet before the town hall steps of La Orotava, Corpus Christi",
+      "fr": "Tapis de sables volcaniques colorés devant l'escalier de l'hôtel de ville de La Orotava",
+      "de": "Teppich aus farbigem Vulkansand vor der Rathaustreppe von La Orotava zu Fronleichnam",
+      "it": "Tappeto di sabbie vulcaniche colorate davanti alla scalinata del municipio de La Orotava",
+      "ru": "Ковёр из цветного вулканического песка у лестницы ратуши Ла-Оротавы"
+    }
+  },
+  "la-orotava-casa-de-los-balcones": {
+    "file": "/places/la-orotava/casa-de-los-balcones.webp",
+    "w": 1200,
+    "h": 674,
+    "author": "Axel Cotón Gutiérrez",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Casa_de_los_Balcones_(La_Orotava)_(Tenerife)_02.jpg",
+    "alt": {
+      "es": "Fachada de la Casa de los Balcones en La Orotava, con balcones de madera tallada",
+      "en": "Facade of the Casa de los Balcones in La Orotava with carved wooden balconies",
+      "fr": "Façade de la Casa de los Balcones à La Orotava et ses balcons de bois sculpté",
+      "de": "Fassade der Casa de los Balcones in La Orotava mit geschnitzten Holzbalkonen",
+      "it": "Facciata della Casa de los Balcones a La Orotava con balconi in legno intagliato",
+      "ru": "Фасад Каса-де-лос-Балконес в Ла-Оротаве с резными деревянными балконами"
+    }
+  },
   "la-orotava-cover": {
     "file": "/places/la-orotava/alfombra-plaza-ayuntamiento.webp",
     "w": 1600,
@@ -354,6 +1629,159 @@
       "de": "Sandteppich zu Fronleichnam auf dem Rathausplatz von La Orotava",
       "it": "Tappeto di sabbia del Corpus Domini sulla piazza del municipio di La Orotava",
       "ru": "Песчаный ковёр на праздник Тела Христова у ратуши Ла-Оротавы"
+    }
+  },
+  "la-orotava-guachinche": {
+    "file": "/places/la-orotava/placa-guachinche.webp",
+    "w": 1200,
+    "h": 1200,
+    "author": "Koppchen",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Placa_distintivo_Guachinche.jpg",
+    "alt": {
+      "es": "Placa roja oficial de guachinche con la V blanca y el texto «Vino de cosecha propia»",
+      "en": "Official red guachinche plaque with a white V and 'Vino de cosecha propia'",
+      "fr": "Plaque rouge officielle de guachinche avec un V blanc et « Vino de cosecha propia »",
+      "de": "Offizielles rotes Guachinche-Schild mit weißem V und „Vino de cosecha propia“",
+      "it": "Targa rossa ufficiale di guachinche con la V bianca e «Vino de cosecha propia»",
+      "ru": "Красная табличка гуачинче с белой буквой V и надписью «Vino de cosecha propia»"
+    }
+  },
+  "la-orotava-iglesia-de-la-concepcion": {
+    "file": "/places/la-orotava/iglesia-concepcion-interior.webp",
+    "w": 1200,
+    "h": 761,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Inmaculada_Concepci%C3%B3n,_La_Orotava,_Tenerife,_Espa%C3%B1a,_2012-12-13,_DD_10.jpg",
+    "alt": {
+      "es": "Nave de la iglesia barroca de Nuestra Señora de la Concepción, en La Orotava",
+      "en": "Nave of the baroque Nuestra Señora de la Concepción church in La Orotava",
+      "fr": "La nef de l'église baroque Nuestra Señora de la Concepción à La Orotava",
+      "de": "Kirchenschiff der barocken Kirche Nuestra Señora de la Concepción in La Orotava",
+      "it": "La navata della chiesa barocca di Nuestra Señora de la Concepción a La Orotava",
+      "ru": "Неф барочной церкви Нуэстра-Сеньора-де-ла-Консепсьон в Ла-Оротаве"
+    }
+  },
+  "la-orotava-jardin-victoria": {
+    "file": "/places/la-orotava/jardin-victoria.webp",
+    "w": 1200,
+    "h": 796,
+    "author": "Cayambe",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Orotava_2021_%E2%80%93_Jard%C3%ADn_Victoria_03.jpg",
+    "alt": {
+      "es": "Parterres de flores y setos recortados en el Jardín Victoria de La Orotava",
+      "en": "Flower beds and clipped hedges in the Jardín Victoria, La Orotava",
+      "fr": "Parterres fleuris et haies taillées du Jardín Victoria à La Orotava",
+      "de": "Blumenbeete und geschnittene Hecken im Jardín Victoria in La Orotava",
+      "it": "Aiuole fiorite e siepi potate nel Jardín Victoria de La Orotava",
+      "ru": "Клумбы и подстриженные изгороди в саду Хардин-Виктория, Ла-Оротава"
+    }
+  },
+  "la-orotava-liceo-de-taoro": {
+    "file": "/places/la-orotava/liceo-de-taoro.webp",
+    "w": 1200,
+    "h": 797,
+    "author": "Defisch",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Liceo_de_Taoro.jpg",
+    "alt": {
+      "es": "La mansión roja del Liceo de Taoro, en La Orotava, tras su verja y su jardín",
+      "en": "The red mansion of the Liceo de Taoro in La Orotava behind its gate and garden",
+      "fr": "La demeure rouge du Liceo de Taoro à La Orotava, derrière sa grille et son jardin",
+      "de": "Das rote Herrenhaus des Liceo de Taoro in La Orotava hinter Tor und Garten",
+      "it": "La villa rossa del Liceo de Taoro a La Orotava, dietro il cancello e il giardino",
+      "ru": "Красный особняк Лисео-де-Таоро в Ла-Оротаве за оградой и садом"
+    }
+  },
+  "la-orotava-molinos-de-gofio": {
+    "file": "/places/la-orotava/acueducto-molinos.webp",
+    "w": 1200,
+    "h": 811,
+    "author": "Carlos López-Echeto Marrero",
+    "license": "CC BY-SA 3.0 es",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es",
+    "source": "https://commons.wikimedia.org/wiki/File:Acueducto_de_los_Molinos_cerca_de_la_Casa_de_Los_Balcones.jpg",
+    "alt": {
+      "es": "Acueducto de los Molinos de La Orotava, que movía los molinos de gofio",
+      "en": "The Acueducto de los Molinos that once powered La Orotava's gofio mills",
+      "fr": "L'Acueducto de los Molinos qui actionnait les moulins à gofio de La Orotava",
+      "de": "Der Acueducto de los Molinos, der einst die Gofio-Mühlen von La Orotava antrieb",
+      "it": "L'Acueducto de los Molinos che muoveva i mulini del gofio de La Orotava",
+      "ru": "Акведук Лос-Молинос, приводивший в движение мельницы гофио в Ла-Оротаве"
+    }
+  },
+  "la-orotava-museo-artesania-iberoamericana": {
+    "file": "/places/la-orotava/convento-santo-domingo.webp",
+    "w": 1200,
+    "h": 870,
+    "author": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tf1.22e_monasterio_de_Santo_Domingo.jpg",
+    "alt": {
+      "es": "Antiguo convento de Santo Domingo, sede del Museo de Artesanía Iberoamericana, La Orotava",
+      "en": "Former Santo Domingo convent, home of the Ibero-American Crafts Museum, La Orotava",
+      "fr": "L'ancien couvent de Santo Domingo, siège du musée d'artisanat ibéro-américain, La Orotava",
+      "de": "Ehemaliges Kloster Santo Domingo, Sitz des Iberoamerikanischen Kunsthandwerksmuseums",
+      "it": "L'ex convento di Santo Domingo, sede del Museo dell'Artigianato Iberoamericano",
+      "ru": "Бывший монастырь Санто-Доминго — Музей ибероамериканских ремёсел, Ла-Оротава"
+    }
+  },
+  "la-orotava-pinolere": {
+    "file": "/places/la-orotava/pinolere-teide.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:J00_863_Valle_de_la_Orotava,_Pico_de_Teide.jpg",
+    "alt": {
+      "es": "Bancales y casas sobre Pinolere, en el alto valle de La Orotava, con el Teide nevado",
+      "en": "Terraced fields and houses above Pinolere in the upper Orotava Valley, snowy Teide behind",
+      "fr": "Terrasses et maisons au-dessus de Pinolere, haute vallée de La Orotava, Teide enneigé",
+      "de": "Terrassenfelder und Häuser oberhalb von Pinolere im oberen Orotava-Tal, verschneiter Teide",
+      "it": "Terrazzamenti e case sopra Pinolere, nell'alta valle de La Orotava, con il Teide innevato",
+      "ru": "Террасы и дома над Пинолере в верхней части долины Оротава, заснеженный Тейде"
+    }
+  },
+  "la-orotava-playa-del-bollullo": {
+    "file": "/places/la-orotava/playa-del-bollullo.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Ivan Curra",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Playa_%22_El_Bollullo_%22_Tenerife,_Islas_Canarias._-_panoramio.jpg",
+    "alt": {
+      "es": "Roque de piedra oscura sobre la arena negra de la playa del Bollullo",
+      "en": "Dark rock stack on the black sand of Playa del Bollullo",
+      "fr": "Rocher sombre sur le sable noir de la plage del Bollullo",
+      "de": "Dunkler Felsen am schwarzen Sandstrand Playa del Bollullo",
+      "it": "Scoglio scuro sulla sabbia nera della spiaggia del Bollullo",
+      "ru": "Тёмная скала на чёрном песке пляжа Больюльо"
+    }
+  },
+  "la-orotava-subida-teide-tf21": {
+    "file": "/places/la-orotava/tf21-teide.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:J00_864_Pico_de_Teide.jpg",
+    "alt": {
+      "es": "El Teide nevado visto desde la TF-21 entre Pinolere y Aguamansa",
+      "en": "Snow-capped Teide seen from the TF-21 road between Pinolere and Aguamansa",
+      "fr": "Le Teide enneigé vu de la route TF-21 entre Pinolere et Aguamansa",
+      "de": "Der verschneite Teide von der TF-21 zwischen Pinolere und Aguamansa",
+      "it": "Il Teide innevato visto dalla strada TF-21 tra Pinolere e Aguamansa",
+      "ru": "Заснеженный Тейде с дороги TF-21 между Пинолере и Агуамансой"
     }
   },
   "la-victoria-de-acentejo-cover": {
@@ -390,6 +1818,159 @@
       "ru": "Зелёные скалы побережья Лос-Реалехоса со смотровой площадки Сан-Педро"
     }
   },
+  "los-realejos-fuegos-de-mayo": {
+    "file": "/places/los-realejos/fuegos-de-mayo.webp",
+    "w": 1200,
+    "h": 675,
+    "author": "Jose Mesa from island of Tenerife, Canary Islands, Spain",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fiesta_de_la_Cruz._Los_Realejos._2010._219P1510700_(4577318805).jpg",
+    "alt": {
+      "es": "Fuegos artificiales sobre los tejados en la Fiesta de la Cruz de Los Realejos",
+      "en": "Fireworks over the rooftops at the Fiesta de la Cruz in Los Realejos",
+      "fr": "Feux d'artifice au-dessus des toits pendant la Fiesta de la Cruz à Los Realejos",
+      "de": "Feuerwerk über den Dächern bei der Fiesta de la Cruz in Los Realejos",
+      "it": "Fuochi d'artificio sopra i tetti durante la Fiesta de la Cruz a Los Realejos",
+      "ru": "Фейерверк над крышами на празднике Креста в Лос-Реалехосе"
+    }
+  },
+  "los-realejos-iglesia-santiago-apostol": {
+    "file": "/places/los-realejos/iglesia-santiago-apostol.webp",
+    "w": 1200,
+    "h": 801,
+    "author": "Oliver Abels",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Realejos_-_Iglesia_de_Santiago_Ap%C3%B3stol_(RI-51-0004798_1_03.2015).jpg",
+    "alt": {
+      "es": "Iglesia de Santiago Apóstol en Los Realejos, blanca y con esbelto campanario",
+      "en": "The white Santiago Apóstol church in Los Realejos with its slender bell tower",
+      "fr": "L'église blanche Santiago Apóstol à Los Realejos et son clocher élancé",
+      "de": "Die weiße Kirche Santiago Apóstol in Los Realejos mit schlankem Glockenturm",
+      "it": "La chiesa bianca di Santiago Apóstol a Los Realejos con il campanile slanciato",
+      "ru": "Белая церковь Сантьяго-Апостол в Лос-Реалехосе со стройной колокольней"
+    }
+  },
+  "los-realejos-mirador-de-san-pedro": {
+    "file": "/places/los-realejos/mirador-de-san-pedro.webp",
+    "w": 1200,
+    "h": 725,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vista_desde_el_Mirador_de_San_Pedro,_Los_Realejos,_Tenerife,_Espa%C3%B1a,_2012-12-13,_DD_04.jpg",
+    "alt": {
+      "es": "Plataneras y un drago bajo el Mirador de San Pedro, con el mar y la costa del Puerto",
+      "en": "Banana groves and a dragon tree below the Mirador de San Pedro, sea and coast beyond",
+      "fr": "Bananeraies et dragonnier sous le Mirador de San Pedro, la mer et la côte au loin",
+      "de": "Bananenfelder und ein Drachenbaum unter dem Mirador de San Pedro, dahinter Meer und Küste",
+      "it": "Bananeti e un drago sotto il Mirador de San Pedro, con il mare e la costa",
+      "ru": "Банановые плантации и драконово дерево под смотровой Сан-Педро, море и берег"
+    }
+  },
+  "los-realejos-mirador-el-lance-bentor": {
+    "file": "/places/los-realejos/vista-desde-el-lance.webp",
+    "w": 1200,
+    "h": 573,
+    "author": "Cayambe",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tenerife,_Valle_de_la_Orotava_from_El_Lance_2023a.jpg",
+    "alt": {
+      "es": "El valle de La Orotava y Puerto de la Cruz desde el Mirador de El Lance",
+      "en": "The Orotava Valley and Puerto de la Cruz seen from the Mirador de El Lance",
+      "fr": "La vallée de La Orotava et Puerto de la Cruz depuis le Mirador de El Lance",
+      "de": "Das Orotava-Tal und Puerto de la Cruz vom Mirador de El Lance aus",
+      "it": "La valle de La Orotava e Puerto de la Cruz dal Mirador de El Lance",
+      "ru": "Долина Оротава и Пуэрто-де-ла-Крус со смотровой площадки Эль-Ланс"
+    }
+  },
+  "los-realejos-mirador-la-corona-parapente": {
+    "file": "/places/los-realejos/parapente-la-corona.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Jonas Wagner",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paragliding_In_Tenerife_(65885149).jpeg",
+    "alt": {
+      "es": "Parapentes sobre la costa norte tras despegar del Mirador de La Corona, Los Realejos",
+      "en": "Paragliders over the north coast after taking off from La Corona, Los Realejos",
+      "fr": "Parapentes au-dessus de la côte nord après le décollage de La Corona, Los Realejos",
+      "de": "Gleitschirmflieger über der Nordküste nach dem Start an La Corona, Los Realejos",
+      "it": "Parapendii sopra la costa nord dopo il decollo da La Corona, Los Realejos",
+      "ru": "Парапланы над северным побережьем после старта с Ла-Короны, Лос-Реалехос"
+    }
+  },
+  "los-realejos-playa-del-socorro": {
+    "file": "/places/los-realejos/playa-del-socorro.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Javier1989canario",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Playa_de_El_Socorro.JPG",
+    "alt": {
+      "es": "Playa de El Socorro, en Los Realejos, con la arena negra mojada reflejando el cielo",
+      "en": "Playa de El Socorro in Los Realejos, its wet black sand reflecting the sky",
+      "fr": "La plage d'El Socorro à Los Realejos, son sable noir mouillé reflétant le ciel",
+      "de": "Playa de El Socorro in Los Realejos, nasser schwarzer Sand spiegelt den Himmel",
+      "it": "La spiaggia di El Socorro a Los Realejos, la sabbia nera bagnata riflette il cielo",
+      "ru": "Пляж Эль-Сокорро в Лос-Реалехосе: мокрый чёрный песок отражает небо"
+    }
+  },
+  "los-realejos-rambla-de-castro": {
+    "file": "/places/los-realejos/rambla-de-castro-palmeral.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "DayL6",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rambla_de_Castro-Palmeral.JPG",
+    "alt": {
+      "es": "Palmeral de la Rambla de Castro sobre los acantilados, con la casona de los Castro",
+      "en": "Palm grove of the Rambla de Castro above the cliffs, with the old Castro manor",
+      "fr": "La palmeraie de la Rambla de Castro au-dessus des falaises et le manoir des Castro",
+      "de": "Palmenhain der Rambla de Castro über den Klippen mit dem alten Herrenhaus der Castro",
+      "it": "Il palmeto della Rambla de Castro sulle scogliere, con la dimora dei Castro",
+      "ru": "Пальмовая роща Рамбла-де-Кастро над скалами и старая усадьба Кастро"
+    }
+  },
+  "los-realejos-realejo-bajo-concepcion": {
+    "file": "/places/los-realejos/realejo-bajo-concepcion.webp",
+    "w": 1200,
+    "h": 675,
+    "author": "Chuma23m",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_de_La_Concepci%C3%B3n.jpg",
+    "alt": {
+      "es": "Plaza de Realejo Bajo con jardines y la torre de la iglesia de la Concepción",
+      "en": "Square in Realejo Bajo with gardens and the tower of the Concepción church",
+      "fr": "Place de Realejo Bajo avec jardins et le clocher de l'église de la Concepción",
+      "de": "Platz in Realejo Bajo mit Gärten und dem Turm der Kirche La Concepción",
+      "it": "Piazza di Realejo Bajo con giardini e la torre della chiesa della Concepción",
+      "ru": "Площадь Реалехо-Бахо с садом и башней церкви Консепсьон"
+    }
+  },
+  "los-silos-caleta-de-interian": {
+    "file": "/places/los-silos/interian.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Noemi M. M",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Interi%C3%A1n_Sitio_de_inter%C3%A9s_cient%C3%ADfico.jpg",
+    "alt": {
+      "es": "Acantilado de Interián sobre palmeras y matorral verde en la costa de Los Silos",
+      "en": "The Interián cliffs above palms and green scrub on the Los Silos coast",
+      "fr": "Les falaises d'Interián au-dessus des palmiers, sur la côte de Los Silos",
+      "de": "Die Steilwände von Interián über Palmen an der Küste von Los Silos",
+      "it": "Le scogliere di Interián sopra palme e macchia verde sulla costa di Los Silos",
+      "ru": "Скалы Интериан над пальмами на побережье Лос-Силоса"
+    }
+  },
   "los-silos-cover": {
     "file": "/places/los-silos/los-silos-village.webp",
     "w": 1600,
@@ -405,6 +1986,108 @@
       "de": "Los Silos, weißes Dorf zwischen Bananenfeldern unter den Teno-Bergen",
       "it": "Los Silos, paese bianco tra i bananeti ai piedi dei monti di Teno",
       "ru": "Лос-Силос: белая деревня среди банановых плантаций у гор Тено"
+    }
+  },
+  "los-silos-cuevas-negras": {
+    "file": "/places/los-silos/sendero-cuevas-negras.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Martely|Noemi M. M",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Monte_del_Agua_4.JPG",
+    "alt": {
+      "es": "Barranco verde en el camino de Cuevas Negras entre Erjos y Los Silos",
+      "en": "Green ravine on the Cuevas Negras path between Erjos and Los Silos",
+      "fr": "Ravin verdoyant sur le chemin de Cuevas Negras, entre Erjos et Los Silos",
+      "de": "Grüne Schlucht am Weg Cuevas Negras zwischen Erjos und Los Silos",
+      "it": "Burrone verde sul sentiero di Cuevas Negras tra Erjos e Los Silos",
+      "ru": "Зелёное ущелье на тропе Куэвас-Неграс между Эрхосом и Лос-Силосом"
+    }
+  },
+  "los-silos-monte-del-agua": {
+    "file": "/places/los-silos/monte-del-agua.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Martely|Noemi M. M",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Monte_del_Agua_2.JPG",
+    "alt": {
+      "es": "Sendero por la laurisilva del Monte del Agua, con troncos cubiertos de musgo",
+      "en": "Footpath through the Monte del Agua laurel forest, mossy trunks overhead",
+      "fr": "Sentier dans la laurisylve du Monte del Agua, troncs moussus au-dessus",
+      "de": "Pfad durch den Lorbeerwald Monte del Agua unter bemoosten Stämmen",
+      "it": "Sentiero nella laurisilva del Monte del Agua, tronchi coperti di muschio",
+      "ru": "Тропа через лавровый лес Монте-дель-Агуа под замшелыми стволами"
+    }
+  },
+  "los-silos-plataneras": {
+    "file": "/places/los-silos/plataneras-los-silos.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Evdpnl",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Silos_from_snake_path.jpg",
+    "alt": {
+      "es": "Los Silos y sus plataneras en la llanura costera, vistos desde un sendero de montaña",
+      "en": "Los Silos and its banana plantations on the coastal plain, seen from a mountain path",
+      "fr": "Los Silos et ses bananeraies sur la plaine côtière, vus d'un sentier de montagne",
+      "de": "Los Silos mit Bananenplantagen in der Küstenebene, vom Bergpfad aus gesehen",
+      "it": "Los Silos e i suoi bananeti sulla piana costiera, visti da un sentiero di montagna",
+      "ru": "Лос-Силос и банановые плантации на прибрежной равнине с горной тропы"
+    }
+  },
+  "los-silos-plaza-iglesia": {
+    "file": "/places/los-silos/iglesia-de-la-luz.webp",
+    "w": 1200,
+    "h": 901,
+    "author": "Mentxuwiki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_de_La_Luz,_Los_Silos_(84935).jpg",
+    "alt": {
+      "es": "Iglesia de Nuestra Señora de la Luz, blanca y con torre en punta, en Los Silos",
+      "en": "The white church of Nuestra Señora de la Luz with its pointed tower, Los Silos",
+      "fr": "L'église blanche de Nuestra Señora de la Luz et son clocher pointu, Los Silos",
+      "de": "Die weiße Kirche Nuestra Señora de la Luz mit spitzem Turm in Los Silos",
+      "it": "La chiesa bianca di Nuestra Señora de la Luz con il campanile a punta, Los Silos",
+      "ru": "Белая церковь Нуэстра-Сеньора-де-ла-Лус с островерхой башней в Лос-Силосе"
+    }
+  },
+  "norte-alfombras-corpus-la-orotava": {
+    "file": "/places/la-orotava/alfombra-corpus.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Mike Peel (www.mikepeel.net)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:At_La_Orotava_2022_135.jpg",
+    "alt": {
+      "es": "Tapiz de arenas volcánicas de colores ante la escalinata del Ayuntamiento de La Orotava",
+      "en": "Coloured volcanic-sand carpet before the town hall steps of La Orotava, Corpus Christi",
+      "fr": "Tapis de sables volcaniques colorés devant l'escalier de l'hôtel de ville de La Orotava",
+      "de": "Teppich aus farbigem Vulkansand vor der Rathaustreppe von La Orotava zu Fronleichnam",
+      "it": "Tappeto di sabbie vulcaniche colorate davanti alla scalinata del municipio de La Orotava",
+      "ru": "Ковёр из цветного вулканического песка у лестницы ратуши Ла-Оротавы"
+    }
+  },
+  "norte-carretera-tf21-teide": {
+    "file": "/places/la-orotava/tf21-teide.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:J00_864_Pico_de_Teide.jpg",
+    "alt": {
+      "es": "El Teide nevado visto desde la TF-21 entre Pinolere y Aguamansa",
+      "en": "Snow-capped Teide seen from the TF-21 road between Pinolere and Aguamansa",
+      "fr": "Le Teide enneigé vu de la route TF-21 entre Pinolere et Aguamansa",
+      "de": "Der verschneite Teide von der TF-21 zwischen Pinolere und Aguamansa",
+      "it": "Il Teide innevato visto dalla strada TF-21 tra Pinolere e Aguamansa",
+      "ru": "Заснеженный Тейде с дороги TF-21 между Пинолере и Агуамансой"
     }
   },
   "norte-cover": {
@@ -424,6 +2107,108 @@
       "ru": "Тейде над сосновым лесом и долиной Оротава, внизу облака у моря"
     }
   },
+  "norte-drago-milenario": {
+    "file": "/places/norte/drago-milenario-icod.webp",
+    "w": 1200,
+    "h": 801,
+    "author": "Flocci Nivis",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20250706_Drago_de_Icod_de_los_Vinos_05.jpg",
+    "alt": {
+      "es": "El Drago Milenario de Icod de los Vinos, con su tronco macizo y copa en sombrilla",
+      "en": "The Drago Milenario in Icod de los Vinos, with its massive trunk and umbrella crown",
+      "fr": "Le Drago Milenario d'Icod de los Vinos, tronc massif et couronne en parasol",
+      "de": "Der Drago Milenario in Icod de los Vinos mit mächtigem Stamm und Schirmkrone",
+      "it": "Il Drago Milenario di Icod de los Vinos, tronco massiccio e chioma a ombrello",
+      "ru": "Тысячелетнее драконово дерево в Икод-де-лос-Винос: массивный ствол и крона-зонтик"
+    }
+  },
+  "norte-la-orotava-casco-historico": {
+    "file": "/places/norte/la-orotava-old-town.webp",
+    "w": 1200,
+    "h": 1201,
+    "author": "Николай Максимович",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Casa_de_Los_Balcones,_La_Orotava._Tenerife,_Canary_Islands,_Spain._%D0%9B%D0%B0-%D0%9E%D1%80%D0%BE%D1%82%D0%B0%D0%B2%D0%B0_-_panoramio.jpg",
+    "alt": {
+      "es": "Calle peatonal del casco de La Orotava con casas históricas de balcones de madera",
+      "en": "Pedestrian street in La Orotava old town with historic houses and wooden balconies",
+      "fr": "Rue piétonne du centre historique de La Orotava, maisons anciennes à balcons de bois",
+      "de": "Fußgängergasse in der Altstadt von La Orotava mit historischen Holzbalkonen",
+      "it": "Via pedonale del centro storico de La Orotava con case storiche e balconi in legno",
+      "ru": "Пешеходная улица старого центра Ла-Оротавы с деревянными балконами"
+    }
+  },
+  "norte-lago-martianez": {
+    "file": "/places/norte/lago-martianez-aerial.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Clemenspool",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lago_Marti%C3%A1nez_2024.jpg",
+    "alt": {
+      "es": "Vista aérea de las piscinas del Lago Martiánez y el frente marítimo de Puerto de la Cruz",
+      "en": "Aerial view of the Lago Martiánez pools and the Puerto de la Cruz seafront",
+      "fr": "Vue aérienne des piscines du Lago Martiánez et du front de mer de Puerto de la Cruz",
+      "de": "Luftbild der Becken des Lago Martiánez und der Uferfront von Puerto de la Cruz",
+      "it": "Veduta aerea delle piscine del Lago Martiánez e del lungomare di Puerto de la Cruz",
+      "ru": "Бассейны Лаго-Мартианес и набережная Пуэрто-де-ла-Крус с высоты"
+    }
+  },
+  "norte-rambla-de-castro": {
+    "file": "/places/norte/rambla-de-castro-costa.webp",
+    "w": 1200,
+    "h": 794,
+    "author": "Echeyde777",
+    "license": "CC BY-SA 3.0 es",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es",
+    "source": "https://commons.wikimedia.org/wiki/File:Rambla_de_Castro_-_vista1.jpg",
+    "alt": {
+      "es": "Costa verde y escarpada de la Rambla de Castro, en Los Realejos, con olas en la lava",
+      "en": "The rugged green coast of the Rambla de Castro, Los Realejos, waves on the lava rocks",
+      "fr": "La côte verte et escarpée de la Rambla de Castro, à Los Realejos, vagues sur la lave",
+      "de": "Die grüne Steilküste der Rambla de Castro in Los Realejos, Wellen an Lavafelsen",
+      "it": "La costa verde e frastagliata della Rambla de Castro, a Los Realejos, con onde sulla lava",
+      "ru": "Зелёное скалистое побережье Рамбла-де-Кастро в Лос-Реалехосе, волны у лавовых камней"
+    }
+  },
+  "oeste-acantilados-los-gigantes": {
+    "file": "/places/oeste/acantilados-los-gigantes-costa.webp",
+    "w": 1200,
+    "h": 665,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Gigantes,_Tenerife,_Espa%C3%B1a,_2012-12-16,_DD_10.jpg",
+    "alt": {
+      "es": "Los acantilados de Los Gigantes caen al Atlántico azul, con un cardón en primer plano",
+      "en": "The Los Gigantes cliffs plunging into the blue Atlantic, a cardón spurge in front",
+      "fr": "Les falaises de Los Gigantes plongent dans l'Atlantique, un cardón au premier plan",
+      "de": "Die Klippen von Los Gigantes stürzen in den Atlantik, vorn eine Kanaren-Wolfsmilch",
+      "it": "Le scogliere di Los Gigantes a picco sull'Atlantico, un cardón in primo piano",
+      "ru": "Скалы Лос-Гигантес обрываются в Атлантику, впереди канарский молочай"
+    }
+  },
+  "oeste-chinyero": {
+    "file": "/places/santiago-del-teide/chinyero-pinar.webp",
+    "w": 1200,
+    "h": 742,
+    "author": "El Grafo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chinyero_and_pines.jpg",
+    "alt": {
+      "es": "El cono rojizo del Chinyero enmarcado por pinos canarios",
+      "en": "The reddish cone of Chinyero framed by Canary pines",
+      "fr": "Le cône rougeâtre du Chinyero encadré de pins canariens",
+      "de": "Der rötliche Kegel des Chinyero zwischen Kanarischen Kiefern",
+      "it": "Il cono rossastro del Chinyero incorniciato da pini canari",
+      "ru": "Красноватый конус Чиньеро в обрамлении канарских сосен"
+    }
+  },
   "oeste-cover": {
     "file": "/places/oeste/punta-de-teno-aerial.webp",
     "w": 1600,
@@ -441,6 +2226,159 @@
       "ru": "Мыс Тено с маяком и скалы массива Тено, вид с высоты"
     }
   },
+  "oeste-el-caleton": {
+    "file": "/places/garachico/el-caleton.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Txo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Garachico_vista_parcial.jpg",
+    "alt": {
+      "es": "Piscinas naturales de El Caletón entre rocas volcánicas en Garachico",
+      "en": "El Caletón natural rock pools among volcanic rocks in Garachico",
+      "fr": "Piscines naturelles d'El Caletón dans la roche volcanique, à Garachico",
+      "de": "Naturbecken von El Caletón im Lavagestein von Garachico",
+      "it": "Piscine naturali di El Caletón tra le rocce vulcaniche di Garachico",
+      "ru": "Природные бассейны Эль-Калетон среди вулканических скал в Гарачико"
+    }
+  },
+  "oeste-garachico-casco": {
+    "file": "/places/garachico/calle-casco.webp",
+    "w": 1200,
+    "h": 1098,
+    "author": "Ronny Siegel",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Garachico_-_03.jpg",
+    "alt": {
+      "es": "Calle del casco de Garachico con casas de colores y la ladera verde al fondo",
+      "en": "Street in Garachico old town with colourful houses and the green cliff behind",
+      "fr": "Rue du centre ancien de Garachico, maisons colorées et falaise verte derrière",
+      "de": "Gasse in der Altstadt von Garachico mit bunten Häusern vor grünem Steilhang",
+      "it": "Via del centro storico di Garachico con case colorate e il pendio verde dietro",
+      "ru": "Улица старого Гарачико с цветными домами на фоне зелёного склона"
+    }
+  },
+  "oeste-masca": {
+    "file": "/places/oeste/masca-ladera.webp",
+    "w": 1200,
+    "h": 787,
+    "author": "Marc Ryckaert",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tenerife_Masca_R03.jpg",
+    "alt": {
+      "es": "Casas de Masca en una ladera verde con palmeras y la carretera de curvas arriba",
+      "en": "Houses of Masca on a green slope with palms, the winding road above",
+      "fr": "Maisons de Masca sur un versant vert planté de palmiers, la route en lacets au-dessus",
+      "de": "Häuser von Masca an einem grünen Hang mit Palmen, oben die Serpentinenstraße",
+      "it": "Case di Masca su un pendio verde con palme, la strada a tornanti sopra",
+      "ru": "Дома Маски на зелёном склоне с пальмами, выше серпантин"
+    }
+  },
+  "oeste-monte-del-agua": {
+    "file": "/places/los-silos/monte-del-agua.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Martely|Noemi M. M",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Monte_del_Agua_2.JPG",
+    "alt": {
+      "es": "Sendero por la laurisilva del Monte del Agua, con troncos cubiertos de musgo",
+      "en": "Footpath through the Monte del Agua laurel forest, mossy trunks overhead",
+      "fr": "Sentier dans la laurisylve du Monte del Agua, troncs moussus au-dessus",
+      "de": "Pfad durch den Lorbeerwald Monte del Agua unter bemoosten Stämmen",
+      "it": "Sentiero nella laurisilva del Monte del Agua, tronchi coperti di muschio",
+      "ru": "Тропа через лавровый лес Монте-дель-Агуа под замшелыми стволами"
+    }
+  },
+  "oeste-playa-de-la-arena": {
+    "file": "/places/santiago-del-teide/playa-de-la-arena.webp",
+    "w": 1200,
+    "h": 658,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Puerto_de_Santiago,_Tenerife,_Espa%C3%B1a,_2012-12-16,_DD_01.jpg",
+    "alt": {
+      "es": "Playa de la Arena, de arena negra, con los acantilados de Los Gigantes al fondo",
+      "en": "Black-sand Playa de la Arena with the Los Gigantes cliffs in the distance",
+      "fr": "La plage de sable noir de La Arena, les falaises de Los Gigantes au loin",
+      "de": "Schwarzer Sandstrand Playa de la Arena, in der Ferne die Klippen von Los Gigantes",
+      "it": "Playa de la Arena, sabbia nera, con le scogliere di Los Gigantes in lontananza",
+      "ru": "Пляж Плайя-де-ла-Арена с чёрным песком, вдали скалы Лос-Гигантес"
+    }
+  },
+  "oeste-playa-san-juan": {
+    "file": "/places/guia-de-isora/playa-san-juan-aerea.webp",
+    "w": 1200,
+    "h": 756,
+    "author": "Wouter Hagens",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A0194_Tenerife,_Playa_San_Juan_aerial_view.jpg",
+    "alt": {
+      "es": "Vista aérea de Playa San Juan, su puerto y las plataneras de alrededor",
+      "en": "Aerial view of Playa San Juan, its harbour and the surrounding banana plantations",
+      "fr": "Vue aérienne de Playa San Juan, de son port et des bananeraies alentour",
+      "de": "Luftbild von Playa San Juan mit Hafen und umliegenden Bananenplantagen",
+      "it": "Veduta aerea di Playa San Juan, del porto e dei bananeti intorno",
+      "ru": "Плайя-Сан-Хуан с высоты: городок, гавань и банановые плантации"
+    }
+  },
+  "oeste-punta-de-teno": {
+    "file": "/places/oeste/punta-de-teno-costa.webp",
+    "w": 1200,
+    "h": 786,
+    "author": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Punta_de_Teno_02.jpg",
+    "alt": {
+      "es": "Costa rocosa de la Punta de Teno con el faro en el cabo",
+      "en": "Rocky coast of Punta de Teno with the lighthouse on the headland",
+      "fr": "Côte rocheuse de la Punta de Teno, le phare sur le cap",
+      "de": "Felsküste der Punta de Teno mit dem Leuchtturm auf der Landspitze",
+      "it": "Costa rocciosa di Punta de Teno con il faro sul promontorio",
+      "ru": "Скалистый берег мыса Тено с маяком на оконечности"
+    }
+  },
+  "oeste-teno-alto": {
+    "file": "/places/buenavista-del-norte/teno-alto.webp",
+    "w": 1200,
+    "h": 904,
+    "author": "3berp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Teno_Alto.jpg",
+    "alt": {
+      "es": "Meseta verde de Teno Alto con campos y muros de piedra, el mar al fondo",
+      "en": "Green plateau of Teno Alto with fields and stone walls, the sea beyond",
+      "fr": "Le plateau verdoyant de Teno Alto, champs et murets, la mer au loin",
+      "de": "Grüne Hochebene von Teno Alto mit Feldern und Steinmauern, dahinter das Meer",
+      "it": "Altopiano verde di Teno Alto con campi e muretti, il mare sullo sfondo",
+      "ru": "Зелёное плато Тено-Альто с полями и каменными оградами, вдали море"
+    }
+  },
+  "puerto-de-la-cruz-castillo-san-felipe": {
+    "file": "/places/puerto-de-la-cruz/castillo-san-felipe.webp",
+    "w": 1200,
+    "h": 769,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Castillo_San_Felipe,_Puerto_de_la_Cruz,_Tenerife,_Espa%C3%B1a,_2012-12-13,_DD_02.jpg",
+    "alt": {
+      "es": "Castillo de San Felipe en Puerto de la Cruz, con un cañón antiguo en la explanada",
+      "en": "Castillo de San Felipe in Puerto de la Cruz, with an old cannon on the esplanade",
+      "fr": "Le Castillo de San Felipe à Puerto de la Cruz, un vieux canon sur l'esplanade",
+      "de": "Castillo de San Felipe in Puerto de la Cruz mit alter Kanone auf dem Vorplatz",
+      "it": "Il Castillo de San Felipe a Puerto de la Cruz, con un vecchio cannone sulla spianata",
+      "ru": "Крепость Сан-Фелипе в Пуэрто-де-ла-Крус и старинная пушка на площадке"
+    }
+  },
   "puerto-de-la-cruz-cover": {
     "file": "/places/puerto-de-la-cruz/playa-jardin-aerial.webp",
     "w": 1600,
@@ -456,6 +2394,159 @@
       "de": "Luftbild von Playa Jardín und Puerto de la Cruz unterhalb des Orotava-Tals",
       "it": "Veduta aerea di Playa Jardín e Puerto de la Cruz sotto la valle de La Orotava",
       "ru": "Пляж Плайя-Хардин и Пуэрто-де-ла-Крус с высоты, за ними долина Оротава"
+    }
+  },
+  "puerto-de-la-cruz-iglesia-pena-de-francia": {
+    "file": "/places/puerto-de-la-cruz/iglesia-pena-de-francia.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Maesi64",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Pe%C3%B1a_de_Francia_-_Puerto_de_la_Cruz_-_02.jpg",
+    "alt": {
+      "es": "Torre de la iglesia de Nuestra Señora de la Peña de Francia entre palmeras, Puerto de la Cruz",
+      "en": "Bell tower of the Peña de Francia church among palms in Puerto de la Cruz",
+      "fr": "Clocher de l'église Nuestra Señora de la Peña de Francia entre les palmiers, Puerto de la Cruz",
+      "de": "Glockenturm der Kirche Peña de Francia zwischen Palmen in Puerto de la Cruz",
+      "it": "Campanile della chiesa della Peña de Francia tra le palme a Puerto de la Cruz",
+      "ru": "Колокольня церкви Пенья-де-Франсия среди пальм в Пуэрто-де-ла-Крус"
+    }
+  },
+  "puerto-de-la-cruz-jardin-botanico": {
+    "file": "/places/puerto-de-la-cruz/jardin-botanico.webp",
+    "w": 1200,
+    "h": 1011,
+    "author": "Cayambe",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_Bot%C3%A1nico_de_Puerto_de_la_Cruz_%E2%80%93_Encephalartos_laurentianus.jpg",
+    "alt": {
+      "es": "Senderos, palmeras y cícadas en el Jardín Botánico del Puerto de la Cruz",
+      "en": "Paths, palms and cycads in the Botanical Garden of Puerto de la Cruz",
+      "fr": "Allées, palmiers et cycas au Jardin botanique de Puerto de la Cruz",
+      "de": "Wege, Palmen und Palmfarne im Botanischen Garten von Puerto de la Cruz",
+      "it": "Vialetti, palme e cicadi nel Giardino Botanico di Puerto de la Cruz",
+      "ru": "Дорожки, пальмы и саговники в Ботаническом саду Пуэрто-де-ла-Крус"
+    }
+  },
+  "puerto-de-la-cruz-lago-martianez": {
+    "file": "/places/puerto-de-la-cruz/lago-martianez.webp",
+    "w": 1200,
+    "h": 523,
+    "author": "Quartl",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lago_Marti%C3%A1nez_qtl1.jpg",
+    "alt": {
+      "es": "Lago Martiánez, de César Manrique: piscinas de agua de mar y palmeras junto al océano",
+      "en": "Lago Martiánez by César Manrique: seawater pools and palms beside the ocean",
+      "fr": "Le Lago Martiánez de César Manrique : piscines d'eau de mer et palmiers face à l'océan",
+      "de": "Lago Martiánez von César Manrique: Meerwasserbecken und Palmen am Ozean",
+      "it": "Il Lago Martiánez di César Manrique: piscine d'acqua di mare e palme sull'oceano",
+      "ru": "Комплекс Лаго-Мартианес Сесара Манрике: бассейны с морской водой и пальмы"
+    }
+  },
+  "puerto-de-la-cruz-loro-parque": {
+    "file": "/places/puerto-de-la-cruz/loro-parque-pinguinos.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "AnatolyPm",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:King_penguins_at_Loro_Parque_2.jpg",
+    "alt": {
+      "es": "Pingüinos rey sobre la nieve del pingüinario de Loro Parque, Puerto de la Cruz",
+      "en": "King penguins on the snow of the penguin house at Loro Parque, Puerto de la Cruz",
+      "fr": "Manchots royaux sur la neige du pavillon des manchots du Loro Parque",
+      "de": "Königspinguine im Schnee des Pinguinhauses im Loro Parque, Puerto de la Cruz",
+      "it": "Pinguini reali sulla neve del pinguinario del Loro Parque, Puerto de la Cruz",
+      "ru": "Королевские пингвины на снегу в пингвинарии Лоро-Парка"
+    }
+  },
+  "puerto-de-la-cruz-muelle-pesquero": {
+    "file": "/places/puerto-de-la-cruz/muelle-pesquero.webp",
+    "w": 1200,
+    "h": 685,
+    "author": "Cayambe",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Harbour_of_Puerto_de_la_Cruz,_Tenerife_2021.jpg",
+    "alt": {
+      "es": "El muelle pesquero de Puerto de la Cruz con su pequeña playa de arena negra",
+      "en": "The fishing harbour of Puerto de la Cruz with its small black-sand beach",
+      "fr": "Le port de pêche de Puerto de la Cruz et sa petite plage de sable noir",
+      "de": "Der Fischerhafen von Puerto de la Cruz mit kleinem schwarzem Sandstrand",
+      "it": "Il porticciolo dei pescatori di Puerto de la Cruz con la spiaggetta di sabbia nera",
+      "ru": "Рыбацкая гавань Пуэрто-де-ла-Крус с маленьким пляжем чёрного песка"
+    }
+  },
+  "puerto-de-la-cruz-paseo-san-telmo": {
+    "file": "/places/puerto-de-la-cruz/ermita-san-telmo.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Lmbuga (Luis Miguel Bugallo Sánchez)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ermita_de_San_Telmo._Puerto_de_la_Cruz._Tenerife._Illas_Canarias._eue-3.jpg",
+    "alt": {
+      "es": "La ermita blanca de San Telmo entre palmeras, en el paseo de San Telmo",
+      "en": "The white San Telmo chapel among palms on the San Telmo promenade",
+      "fr": "La chapelle blanche de San Telmo entre les palmiers, sur la promenade de San Telmo",
+      "de": "Die weiße Kapelle San Telmo zwischen Palmen an der Promenade San Telmo",
+      "it": "La cappella bianca di San Telmo tra le palme, sul lungomare di San Telmo",
+      "ru": "Белая часовня Сан-Тельмо среди пальм на одноимённой набережной"
+    }
+  },
+  "puerto-de-la-cruz-playa-jardin": {
+    "file": "/places/puerto-de-la-cruz/playa-jardin.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Kawon Kez Sel",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Playa_Jard%C3%ADn_and_Castillo_de_San_Felipe,_Puerto_de_la_Cruz,_Tenerife,_December_2025.jpg",
+    "alt": {
+      "es": "Playa Jardín, de arena negra, y el Castillo de San Felipe en Puerto de la Cruz",
+      "en": "Black-sand Playa Jardín and the Castillo de San Felipe in Puerto de la Cruz",
+      "fr": "La plage de sable noir de Playa Jardín et le Castillo de San Felipe",
+      "de": "Der schwarze Sandstrand Playa Jardín und das Castillo de San Felipe",
+      "it": "La spiaggia di sabbia nera di Playa Jardín e il Castillo de San Felipe",
+      "ru": "Пляж чёрного песка Плайя-Хардин и крепость Сан-Фелипе"
+    }
+  },
+  "puerto-de-la-cruz-playa-martianez-surf": {
+    "file": "/places/puerto-de-la-cruz/playa-martianez.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "El fosilmaníaco",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Playa_Marti%C3%A1nez_Puerto_de_la_Cruz.JPG",
+    "alt": {
+      "es": "Olas en la arena oscura de la playa de Martiánez, Puerto de la Cruz",
+      "en": "Waves breaking on the dark sand of Playa Martiánez, Puerto de la Cruz",
+      "fr": "Vagues sur le sable sombre de la plage de Martiánez, Puerto de la Cruz",
+      "de": "Wellen am dunklen Sandstrand Playa Martiánez in Puerto de la Cruz",
+      "it": "Onde sulla sabbia scura della spiaggia di Martiánez, Puerto de la Cruz",
+      "ru": "Волны на тёмном песке пляжа Мартианес в Пуэрто-де-ла-Крус"
+    }
+  },
+  "puerto-de-la-cruz-plaza-del-charco": {
+    "file": "/places/puerto-de-la-cruz/plaza-del-charco.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "El fosilmaníaco",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Plaza_del_Charco_Puerto_de_la_Cruz.JPG",
+    "alt": {
+      "es": "Plaza del Charco en Puerto de la Cruz, con laureles de Indias y terrazas",
+      "en": "Plaza del Charco in Puerto de la Cruz, with Indian laurels and café terraces",
+      "fr": "La Plaza del Charco à Puerto de la Cruz, ses lauriers d'Inde et ses terrasses",
+      "de": "Plaza del Charco in Puerto de la Cruz mit Lorbeerbäumen und Café-Terrassen",
+      "it": "Plaza del Charco a Puerto de la Cruz, con allori indiani e tavolini all'aperto",
+      "ru": "Площадь Пласа-дель-Чарко в Пуэрто-де-ла-Крус с фикусами и террасами кафе"
     }
   },
   "san-juan-de-la-rambla-cover": {
@@ -492,6 +2583,57 @@
       "ru": "Церковь Сан-Мигель-Арканхель в старом центре Сан-Мигель-де-Абоны"
     }
   },
+  "santa-cruz-de-tenerife-auditorio": {
+    "file": "/places/santa-cruz-de-tenerife/auditorio-de-tenerife.webp",
+    "w": 1200,
+    "h": 669,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Auditorio_de_Tenerife,_Santa_Cruz_de_Tenerife,_Espa%C3%B1a,_2012-12-15,_DD_09.jpg",
+    "alt": {
+      "es": "El Auditorio de Tenerife de Calatrava, con sus cubiertas blancas curvas",
+      "en": "Calatrava's Auditorio de Tenerife with its curved white shells",
+      "fr": "L'Auditorio de Tenerife de Calatrava et ses coques blanches incurvées",
+      "de": "Das Auditorio de Tenerife von Calatrava mit seinen weißen, geschwungenen Schalen",
+      "it": "L'Auditorio de Tenerife di Calatrava con le sue curve bianche",
+      "ru": "Аудиторио-де-Тенерифе архитектора Калатравы с белыми изогнутыми оболочками"
+    }
+  },
+  "santa-cruz-de-tenerife-carnaval": {
+    "file": "/places/santa-cruz-de-tenerife/carnaval-desfile.webp",
+    "w": 1200,
+    "h": 675,
+    "author": "Joergsam",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carnaval_Santa_Cruz_de_Tenerife_17Feb2023.jpg",
+    "alt": {
+      "es": "Comparsa con trajes de plumas rosas desfilando de noche en el Carnaval de Santa Cruz",
+      "en": "Carnival troupe in pink feathered costumes parading at night in Santa Cruz",
+      "fr": "Troupe en costumes à plumes roses défilant la nuit au carnaval de Santa Cruz",
+      "de": "Karnevalsgruppe in rosa Federkostümen beim nächtlichen Umzug in Santa Cruz",
+      "it": "Gruppo in costumi di piume rosa sfila di notte al Carnevale di Santa Cruz",
+      "ru": "Труппа в розовых костюмах с перьями на ночном шествии карнавала в Санта-Крусе"
+    }
+  },
+  "santa-cruz-de-tenerife-castillo-negro": {
+    "file": "/places/santa-cruz-de-tenerife/castillo-negro.webp",
+    "w": 1200,
+    "h": 571,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Castillo_de_San_Juan,_Santa_Cruz_de_Tenerife,_Espa%C3%B1a,_2012-12-15,_DD_01.jpg",
+    "alt": {
+      "es": "Castillo de San Juan Bautista, el Castillo Negro, en el litoral de Santa Cruz",
+      "en": "Castillo de San Juan Bautista, the 'Black Castle', on the Santa Cruz waterfront",
+      "fr": "Le Castillo de San Juan Bautista, ou Château noir, sur le front de mer de Santa Cruz",
+      "de": "Castillo de San Juan Bautista, das „Schwarze Kastell“, an der Küste von Santa Cruz",
+      "it": "Il Castillo de San Juan Bautista, il Castello Nero, sul lungomare di Santa Cruz",
+      "ru": "Крепость Сан-Хуан-Баутиста, «Чёрный замок», на набережной Санта-Круса"
+    }
+  },
   "santa-cruz-de-tenerife-cover": {
     "file": "/places/santa-cruz-de-tenerife/plaza-de-espana.webp",
     "w": 1600,
@@ -507,6 +2649,142 @@
       "de": "Plaza de España in Santa Cruz de Tenerife mit großem Wasserbecken und Cabildo-Palast",
       "it": "Plaza de España a Santa Cruz de Tenerife con la grande vasca e il palazzo del Cabildo",
       "ru": "Площадь Испании в Санта-Крус-де-Тенерифе с большим бассейном и дворцом Кабильдо"
+    }
+  },
+  "santa-cruz-de-tenerife-iglesia-de-la-concepcion": {
+    "file": "/places/santa-cruz-de-tenerife/iglesia-de-la-concepcion.webp",
+    "w": 1200,
+    "h": 1013,
+    "author": "CARLOS TEIXIDOR CADENAS",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Concepci%C3%B3n_(Santa_Cruz_de_Tenerife)._Canarias._Espa%C3%B1a._Spain.jpg",
+    "alt": {
+      "es": "Iglesia de la Concepción de Santa Cruz, blanca y con alta torre de piedra",
+      "en": "Iglesia de la Concepción in Santa Cruz, white with a tall stone tower",
+      "fr": "L'Iglesia de la Concepción de Santa Cruz, blanche, et sa haute tour de pierre",
+      "de": "Iglesia de la Concepción in Santa Cruz, weiß mit hohem Steinturm",
+      "it": "La Iglesia de la Concepción di Santa Cruz, bianca con alta torre in pietra",
+      "ru": "Церковь Консепсьон в Санта-Крусе: белые стены и высокая каменная башня"
+    }
+  },
+  "santa-cruz-de-tenerife-igueste-de-san-andres": {
+    "file": "/places/santa-cruz-de-tenerife/igueste-valle.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "crosathorian",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Igueste_de_San_Andres_2008_2.jpg",
+    "alt": {
+      "es": "Igueste de San Andrés en el fondo de su valle verde, entre laderas escarpadas",
+      "en": "Igueste de San Andrés along its green valley floor between steep slopes",
+      "fr": "Igueste de San Andrés au fond de sa vallée verte, entre des pentes abruptes",
+      "de": "Igueste de San Andrés im grünen Talgrund zwischen steilen Hängen",
+      "it": "Igueste de San Andrés sul fondo della valle verde, tra pendii ripidi",
+      "ru": "Игесте-де-Сан-Андрес на дне зелёной долины между крутыми склонами"
+    }
+  },
+  "santa-cruz-de-tenerife-las-teresitas": {
+    "file": "/places/santa-cruz-de-tenerife/las-teresitas-mirador.webp",
+    "w": 1200,
+    "h": 1800,
+    "author": "Mike Peel (www.mikepeel.net)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:At_Tenerife_2019_116.jpg",
+    "alt": {
+      "es": "Playa de Las Teresitas desde el mirador: arena dorada y agua turquesa tras el espigón",
+      "en": "Las Teresitas from the viewpoint: golden sand and turquoise water behind the breakwater",
+      "fr": "Las Teresitas depuis le belvédère : sable doré et eau turquoise derrière la digue",
+      "de": "Las Teresitas vom Aussichtspunkt: goldener Sand und türkises Wasser hinter der Mole",
+      "it": "Las Teresitas dal belvedere: sabbia dorata e acqua turchese dietro il frangiflutti",
+      "ru": "Пляж Лас-Тереситас со смотровой: золотой песок и бирюзовая вода за волнорезом"
+    }
+  },
+  "santa-cruz-de-tenerife-mercado-de-africa": {
+    "file": "/places/santa-cruz-de-tenerife/mercado-de-africa.webp",
+    "w": 1200,
+    "h": 864,
+    "author": "Tuxyso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercado-de-Nuestra-Se%C3%B1ora-de-Africa-Rueckfront.jpg",
+    "alt": {
+      "es": "Torre del reloj y entrada del Mercado de Nuestra Señora de África",
+      "en": "Clock tower and entrance of the Mercado de Nuestra Señora de África",
+      "fr": "Tour de l'horloge et entrée du Mercado de Nuestra Señora de África",
+      "de": "Uhrturm und Eingang des Mercado de Nuestra Señora de África",
+      "it": "Torre dell'orologio e ingresso del Mercado de Nuestra Señora de África",
+      "ru": "Часовая башня и вход рынка Нуэстра-Сеньора-де-Африка в Санта-Крусе"
+    }
+  },
+  "santa-cruz-de-tenerife-muna": {
+    "file": "/places/santa-cruz-de-tenerife/muna-sala.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Mike Peel (www.mikepeel.net)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:At_Museo_de_la_Naturaleza_y_el_Hombre_2023_017.jpg",
+    "alt": {
+      "es": "Sala del Museo de la Naturaleza y Arqueología con vitrinas iluminadas",
+      "en": "Gallery of the Museum of Nature and Archaeology with lit display cases",
+      "fr": "Salle du Musée de la Nature et d'Archéologie et ses vitrines éclairées",
+      "de": "Ausstellungssaal des Museums für Natur und Archäologie mit Vitrinen",
+      "it": "Sala del Museo della Natura e Archeologia con vetrine illuminate",
+      "ru": "Зал Музея природы и археологии в Санта-Крусе с витринами"
+    }
+  },
+  "santa-cruz-de-tenerife-palmetum": {
+    "file": "/places/santa-cruz-de-tenerife/palmetum.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Mike Peel (www.mikepeel.net)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:At_Palmetum_de_Santa_Cruz_de_Tenerife_2022_012.jpg",
+    "alt": {
+      "es": "Palmeras en el Palmetum de Santa Cruz, con el mar al fondo",
+      "en": "Palm trees in the Palmetum of Santa Cruz, with the sea behind",
+      "fr": "Palmiers au Palmetum de Santa Cruz, la mer en arrière-plan",
+      "de": "Palmen im Palmetum von Santa Cruz, dahinter das Meer",
+      "it": "Palme nel Palmetum di Santa Cruz, con il mare sullo sfondo",
+      "ru": "Пальмы в ботаническом парке Пальметум в Санта-Крусе, на фоне море"
+    }
+  },
+  "santa-cruz-de-tenerife-parque-garcia-sanabria": {
+    "file": "/places/santa-cruz-de-tenerife/parque-garcia-sanabria.webp",
+    "w": 1200,
+    "h": 801,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Parque_Garc%C3%ADa_Sanabria,_Santa_Cruz_de_Tenerife,_Espa%C3%B1a,_2012-12-15,_DD_05.jpg",
+    "alt": {
+      "es": "Fuente entre palmeras y césped en el Parque García Sanabria de Santa Cruz",
+      "en": "Fountain among palms and lawns in the Parque García Sanabria, Santa Cruz",
+      "fr": "Fontaine entre palmiers et pelouses au parc García Sanabria, Santa Cruz",
+      "de": "Brunnen zwischen Palmen und Rasen im Parque García Sanabria, Santa Cruz",
+      "it": "Fontana tra palme e prati nel Parque García Sanabria, Santa Cruz",
+      "ru": "Фонтан среди пальм и газонов в парке Гарсиа-Санабрия, Санта-Крус"
+    }
+  },
+  "santa-cruz-de-tenerife-tea": {
+    "file": "/places/santa-cruz-de-tenerife/tea-espacio-de-las-artes.webp",
+    "w": 1200,
+    "h": 923,
+    "author": "Mataparda",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:TEA.Tenerife.jpg",
+    "alt": {
+      "es": "Fachada de hormigón y entrada del TEA Tenerife Espacio de las Artes",
+      "en": "Concrete facade and entrance of TEA Tenerife Espacio de las Artes",
+      "fr": "Façade en béton et entrée du TEA Tenerife Espacio de las Artes",
+      "de": "Betonfassade und Eingang des TEA Tenerife Espacio de las Artes",
+      "it": "Facciata in cemento e ingresso del TEA Tenerife Espacio de las Artes",
+      "ru": "Бетонный фасад и вход в центр искусств TEA в Санта-Крусе"
     }
   },
   "santa-ursula-cover": {
@@ -526,6 +2804,91 @@
       "ru": "Заснеженный Тейде за пальмами и домами в Санта-Урсуле"
     }
   },
+  "santiago-del-teide-acantilados-los-gigantes": {
+    "file": "/places/santiago-del-teide/los-gigantes-tejados.webp",
+    "w": 1200,
+    "h": 798,
+    "author": "Tuxyso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Acantilados_de_Los_Gigantes_2024-03.jpg",
+    "alt": {
+      "es": "Tejados y palmeras de Los Gigantes con los acantilados al fondo",
+      "en": "Rooftops and palms of Los Gigantes with the towering cliffs behind",
+      "fr": "Toits et palmiers de Los Gigantes devant les hautes falaises",
+      "de": "Dächer und Palmen von Los Gigantes vor den hohen Klippen",
+      "it": "Tetti e palme di Los Gigantes con le alte scogliere sullo sfondo",
+      "ru": "Крыши и пальмы Лос-Гигантеса на фоне высоких скал"
+    }
+  },
+  "santiago-del-teide-arguayo-alfareria": {
+    "file": "/places/santiago-del-teide/monumento-alfarera-arguayo.webp",
+    "w": 1200,
+    "h": 1588,
+    "author": "Cb22hh",
+    "license": "CC BY-SA 3.0 es",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es",
+    "source": "https://commons.wikimedia.org/wiki/File:Arguayo_potter_monument.jpg",
+    "alt": {
+      "es": "Monumento a las alfareras de Arguayo, figura de bronce con vasijas",
+      "en": "Monument to the women potters of Arguayo, a bronze figure with clay pots",
+      "fr": "Monument aux potières d'Arguayo, figure de bronze portant des jarres",
+      "de": "Denkmal für die Töpferinnen von Arguayo, Bronzefigur mit Tongefäßen",
+      "it": "Monumento alle vasaie di Arguayo, figura in bronzo con vasi di terracotta",
+      "ru": "Памятник гончарам Аргуайо: бронзовая фигура с глиняными сосудами"
+    }
+  },
+  "santiago-del-teide-avistamiento-calderones": {
+    "file": "/places/santiago-del-teide/calderones.webp",
+    "w": 1200,
+    "h": 764,
+    "author": "ahisgett",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ballenas_Tenerife.jpg",
+    "alt": {
+      "es": "Dos calderones salen a la superficie junto a un catamarán frente a la costa oeste",
+      "en": "Two pilot whales surfacing beside a catamaran off the west coast",
+      "fr": "Deux globicéphales font surface près d'un catamaran au large de la côte ouest",
+      "de": "Zwei Grindwale tauchen neben einem Katamaran vor der Westküste auf",
+      "it": "Due globicefali affiorano accanto a un catamarano al largo della costa ovest",
+      "ru": "Две гринды выныривают рядом с катамараном у западного побережья"
+    }
+  },
+  "santiago-del-teide-carretera-masca": {
+    "file": "/places/santiago-del-teide/carretera-tf436.webp",
+    "w": 1200,
+    "h": 674,
+    "author": "Benjamín Núñez González",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carretera_de_acceso,_Valle_del_Masca,_Tenerife,_España,_2015.JPG",
+    "alt": {
+      "es": "La carretera TF-436 baja en curvas cerradas hacia Masca",
+      "en": "The TF-436 road snaking down in hairpin bends towards Masca",
+      "fr": "La route TF-436 descend en lacets serrés vers Masca",
+      "de": "Die Straße TF-436 windet sich in Haarnadelkurven hinab nach Masca",
+      "it": "La strada TF-436 scende a tornanti stretti verso Masca",
+      "ru": "Дорога TF-436 серпантином спускается к Маске"
+    }
+  },
+  "santiago-del-teide-chinyero": {
+    "file": "/places/santiago-del-teide/chinyero-pinar.webp",
+    "w": 1200,
+    "h": 742,
+    "author": "El Grafo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chinyero_and_pines.jpg",
+    "alt": {
+      "es": "El cono rojizo del Chinyero enmarcado por pinos canarios",
+      "en": "The reddish cone of Chinyero framed by Canary pines",
+      "fr": "Le cône rougeâtre du Chinyero encadré de pins canariens",
+      "de": "Der rötliche Kegel des Chinyero zwischen Kanarischen Kiefern",
+      "it": "Il cono rossastro del Chinyero incorniciato da pini canari",
+      "ru": "Красноватый конус Чиньеро в обрамлении канарских сосен"
+    }
+  },
   "santiago-del-teide-cover": {
     "file": "/places/santiago-del-teide/acantilados-los-gigantes.webp",
     "w": 1600,
@@ -541,6 +2904,57 @@
       "de": "Die Klippen von Los Gigantes über dem Atlantik, davor Ort und Jachthafen",
       "it": "Le scogliere di Los Gigantes sull'Atlantico, con il paese e il porticciolo",
       "ru": "Скалы Лос-Гигантес над Атлантикой, внизу городок и марина"
+    }
+  },
+  "santiago-del-teide-iglesia-san-fernando": {
+    "file": "/places/santiago-del-teide/iglesia-san-fernando.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Maesi64",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Santiago_del_Teide_-_01.jpg",
+    "alt": {
+      "es": "Iglesia de San Fernando Rey en Santiago del Teide, blanca y con cúpulas",
+      "en": "The white San Fernando Rey church with its domes in Santiago del Teide",
+      "fr": "L'église blanche de San Fernando Rey et ses coupoles à Santiago del Teide",
+      "de": "Die weiße Kirche San Fernando Rey mit Kuppeln in Santiago del Teide",
+      "it": "La chiesa bianca di San Fernando Rey con le cupole a Santiago del Teide",
+      "ru": "Белая церковь Сан-Фернандо-Рей с куполами в Сантьяго-дель-Тейде"
+    }
+  },
+  "santiago-del-teide-mirador-de-cherfe": {
+    "file": "/places/santiago-del-teide/mirador-de-cherfe.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:J00_750_Lomo_de_Guergues.jpg",
+    "alt": {
+      "es": "Vista desde el Mirador de Cherfe sobre las crestas y barrancos de Teno",
+      "en": "View from the Mirador de Cherfe over the ridges and ravines of Teno",
+      "fr": "Vue du Mirador de Cherfe sur les crêtes et ravins de Teno",
+      "de": "Blick vom Mirador de Cherfe über Grate und Schluchten des Teno-Gebirges",
+      "it": "Vista dal Mirador de Cherfe su creste e burroni di Teno",
+      "ru": "Вид со смотровой площадки Черфе на хребты и ущелья Тено"
+    }
+  },
+  "santiago-del-teide-playa-de-la-arena": {
+    "file": "/places/santiago-del-teide/playa-de-la-arena.webp",
+    "w": 1200,
+    "h": 658,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Puerto_de_Santiago,_Tenerife,_Espa%C3%B1a,_2012-12-16,_DD_01.jpg",
+    "alt": {
+      "es": "Playa de la Arena, de arena negra, con los acantilados de Los Gigantes al fondo",
+      "en": "Black-sand Playa de la Arena with the Los Gigantes cliffs in the distance",
+      "fr": "La plage de sable noir de La Arena, les falaises de Los Gigantes au loin",
+      "de": "Schwarzer Sandstrand Playa de la Arena, in der Ferne die Klippen von Los Gigantes",
+      "it": "Playa de la Arena, sabbia nera, con le scogliere di Los Gigantes in lontananza",
+      "ru": "Пляж Плайя-де-ла-Арена с чёрным песком, вдали скалы Лос-Гигантес"
     }
   },
   "sur-cover": {
@@ -611,6 +3025,244 @@
       "ru": "Скала Роке-Синчадо у Рокес-де-Гарсия на фоне вулкана Тейде, национальный парк Тейде"
     }
   },
+  "teide-cumbre": {
+    "file": "/places/teide/crater-cumbre-fumarolas.webp",
+    "w": 1200,
+    "h": 569,
+    "author": "Ingo Mehling",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Teide_Peak_Fumes.jpg",
+    "alt": {
+      "es": "Cráter de la cumbre del Teide con fumarolas de azufre entre las rocas",
+      "en": "Teide summit crater with sulphur fumes rising between the rocks",
+      "fr": "Cratère sommital du Teide, fumerolles de soufre entre les roches",
+      "de": "Gipfelkrater des Teide mit Schwefelfumarolen zwischen den Felsen",
+      "it": "Cratere sommitale del Teide con fumarole di zolfo tra le rocce",
+      "ru": "Кратер на вершине Тейде с серными фумаролами среди камней"
+    }
+  },
+  "teide-el-portillo": {
+    "file": "/places/teide/jardin-el-portillo.webp",
+    "w": 1200,
+    "h": 801,
+    "author": "Flocci Nivis",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20250704_Echium_wildpretii.jpg",
+    "alt": {
+      "es": "Jardín botánico del centro de visitantes de El Portillo, con el Teide al fondo",
+      "en": "Botanical garden of the El Portillo visitor centre, with Mount Teide behind",
+      "fr": "Jardin botanique du centre des visiteurs d'El Portillo, le Teide au fond",
+      "de": "Botanischer Garten am Besucherzentrum El Portillo, dahinter der Teide",
+      "it": "Giardino botanico del centro visitatori di El Portillo, con il Teide sullo sfondo",
+      "ru": "Ботанический сад визит-центра Эль-Портильо на фоне Тейде"
+    }
+  },
+  "teide-estrellas": {
+    "file": "/places/teide/observatorio-via-lactea.webp",
+    "w": 1200,
+    "h": 600,
+    "author": "Curd-Christian Tengeler/IAU OAE",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Teide_Observatory_(ann22042z).jpg",
+    "alt": {
+      "es": "La Vía Láctea sobre las cúpulas del Observatorio del Teide de noche",
+      "en": "The Milky Way over the domes of the Teide Observatory at night",
+      "fr": "La Voie lactée au-dessus des coupoles de l'observatoire du Teide, la nuit",
+      "de": "Die Milchstraße über den Kuppeln des Teide-Observatoriums bei Nacht",
+      "it": "La Via Lattea sopra le cupole dell'Osservatorio del Teide di notte",
+      "ru": "Млечный Путь над куполами обсерватории Тейде ночью"
+    }
+  },
+  "teide-llano-de-ucanca": {
+    "file": "/places/teide/llano-de-ucanca.webp",
+    "w": 1200,
+    "h": 618,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Llano_de_Ucanca,_Parque_Nacional_del_Teide,_Tenerife,_Espa%C3%B1a,_2012-12-16,_DD_06.jpg",
+    "alt": {
+      "es": "El Teide sobre el Llano de Ucanca, con coladas de lava y retamas en primer plano",
+      "en": "Mount Teide above the Llano de Ucanca plain, lava flows and broom in front",
+      "fr": "Le Teide au-dessus du Llano de Ucanca, coulées de lave et genêts au premier plan",
+      "de": "Der Teide über der Ebene Llano de Ucanca, vorn Lavaströme und Ginster",
+      "it": "Il Teide sopra il Llano de Ucanca, con colate di lava e ginestre in primo piano",
+      "ru": "Тейде над равниной Льяно-де-Уканка, впереди лава и кусты ракитника"
+    }
+  },
+  "teide-minas-de-san-jose": {
+    "file": "/places/teide/minas-de-san-jose.webp",
+    "w": 1200,
+    "h": 801,
+    "author": "Flocci Nivis",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20250708_Minas_de_San_Jos%C3%A9_01.jpg",
+    "alt": {
+      "es": "Minas de San José: llanura de pómez clara salpicada de rocas volcánicas oscuras",
+      "en": "Minas de San José: a pale pumice plain dotted with dark volcanic boulders",
+      "fr": "Minas de San José : plaine de pierre ponce claire parsemée de blocs volcaniques",
+      "de": "Minas de San José: helle Bimssteinebene mit dunklen Vulkanbrocken",
+      "it": "Minas de San José: piana di pomice chiara punteggiata di massi vulcanici scuri",
+      "ru": "Минас-де-Сан-Хосе: светлая пемзовая равнина с тёмными вулканическими глыбами"
+    }
+  },
+  "teide-montana-blanca": {
+    "file": "/places/teide/montana-blanca.webp",
+    "w": 1200,
+    "h": 794,
+    "author": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tf3.12_Monta%C3%B1a_Blanca,_los_Huevos_del_Teide.jpg",
+    "alt": {
+      "es": "Sendero de Montaña Blanca hacia el Teide, junto a los Huevos del Teide",
+      "en": "Montaña Blanca trail towards Teide, past the boulders called Huevos del Teide",
+      "fr": "Sentier de Montaña Blanca vers le Teide, près des blocs des Huevos del Teide",
+      "de": "Weg über die Montaña Blanca zum Teide, vorbei an den Huevos del Teide",
+      "it": "Sentiero di Montaña Blanca verso il Teide, accanto ai massi Huevos del Teide",
+      "ru": "Тропа по Монтанья-Бланка к Тейде мимо глыб «Яйца Тейде»"
+    }
+  },
+  "teide-narices-del-teide": {
+    "file": "/places/teide/narices-del-teide.webp",
+    "w": 1200,
+    "h": 761,
+    "author": "Ingo Mehling",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Narices_del_Teide_Crater.jpg",
+    "alt": {
+      "es": "Cráter de las Narices del Teide, de la erupción de 1798, en la ladera de Pico Viejo",
+      "en": "Crater of the Narices del Teide, from the 1798 eruption, on the slope of Pico Viejo",
+      "fr": "Cratère des Narices del Teide, éruption de 1798, sur le flanc du Pico Viejo",
+      "de": "Krater der Narices del Teide vom Ausbruch 1798 am Hang des Pico Viejo",
+      "it": "Cratere delle Narices del Teide, eruzione del 1798, sul fianco del Pico Viejo",
+      "ru": "Кратер Нарисес-дель-Тейде (извержение 1798 года) на склоне Пико-Вьехо"
+    }
+  },
+  "teide-nieve": {
+    "file": "/places/teide/teide-nevado.webp",
+    "w": 1200,
+    "h": 675,
+    "author": "Puusterke",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Teide_y_el_Pico_Viejo_03.jpg",
+    "alt": {
+      "es": "El Teide y Pico Viejo nevados sobre coladas de lava con manchas de nieve",
+      "en": "Snow-covered Teide and Pico Viejo above lava fields patched with snow",
+      "fr": "Le Teide et le Pico Viejo enneigés au-dessus de coulées de lave tachées de neige",
+      "de": "Verschneiter Teide und Pico Viejo über Lavafeldern mit Schneeflecken",
+      "it": "Il Teide e il Pico Viejo innevati sopra colate di lava chiazzate di neve",
+      "ru": "Заснеженные Тейде и Пико-Вьехо над лавовыми полями со снегом"
+    }
+  },
+  "teide-roques-de-garcia": {
+    "file": "/places/teide/roques-de-garcia.webp",
+    "w": 1200,
+    "h": 579,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roques_de_Garc%C3%ADa,_Parque_Nacional_del_Teide,_Santa_Cruz_de_Tenerife,_Espa%C3%B1a,_2012-12-16,_DD_15.jpg",
+    "alt": {
+      "es": "Torres de roca de los Roques de García con el pico del Teide detrás",
+      "en": "Rock towers of the Roques de García with the peak of Teide behind",
+      "fr": "Tours rocheuses des Roques de García, le sommet du Teide derrière",
+      "de": "Felstürme der Roques de García, dahinter der Gipfel des Teide",
+      "it": "Torri di roccia dei Roques de García con la vetta del Teide dietro",
+      "ru": "Скалы Рокес-де-Гарсия, за ними вершина Тейде"
+    }
+  },
+  "teide-ruta-moto": {
+    "file": "/places/teide/carretera-tf21.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Mike Peel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tenerife_2018_26.jpg",
+    "alt": {
+      "es": "La carretera TF-21 atraviesa el Parque Nacional del Teide hacia el volcán",
+      "en": "The TF-21 road crossing Teide National Park towards the volcano",
+      "fr": "La route TF-21 traverse le parc national du Teide vers le volcan",
+      "de": "Die Straße TF-21 quer durch den Teide-Nationalpark zum Vulkan",
+      "it": "La strada TF-21 attraversa il Parco Nazionale del Teide verso il vulcano",
+      "ru": "Дорога TF-21 через национальный парк Тейде к вулкану"
+    }
+  },
+  "teide-tajinaste-rojo": {
+    "file": "/places/teide/tajinaste-rojo.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caldera_de_las_Ca%C3%B1adas_-_Echium_wildpretii_-_04.jpg",
+    "alt": {
+      "es": "Tajinaste rojo en flor en Las Cañadas del Teide",
+      "en": "Red tajinaste (Teide bugloss) in bloom in Las Cañadas del Teide",
+      "fr": "Tajinaste rouge en fleur dans Las Cañadas du Teide",
+      "de": "Blühender Roter Natternkopf (Tajinaste rojo) in den Cañadas des Teide",
+      "it": "Tajinaste rosso in fiore nelle Cañadas del Teide",
+      "ru": "Цветущий красный тахинасте в кальдере Лас-Каньядас"
+    }
+  },
+  "teide-teleferico": {
+    "file": "/places/teide/teleferico-del-teide.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Carlos Teixidor Cadenas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cabina_del_Teleférico_del_Teide,_isla_de_Tenerife,_Canarias,_España.jpg",
+    "alt": {
+      "es": "Cabina del teleférico del Teide sobre las coladas de Las Cañadas",
+      "en": "Teide cable car cabin above the lava fields of Las Cañadas",
+      "fr": "Cabine du téléphérique du Teide au-dessus des coulées de Las Cañadas",
+      "de": "Kabine der Teide-Seilbahn über den Lavafeldern der Cañadas",
+      "it": "Cabina della funivia del Teide sopra le colate di Las Cañadas",
+      "ru": "Кабина канатной дороги Тейде над лавовыми полями Лас-Каньядас"
+    }
+  },
+  "tenerife-anaga": {
+    "file": "/places/tenerife/bosque-de-niebla.webp",
+    "w": 1200,
+    "h": 675,
+    "author": "Christoph Strässler",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mist_Forest_in_the_Anaga_Massif,_Tenerife,_Spain.jpg",
+    "alt": {
+      "es": "Laurisilva del macizo de Anaga, con helechos y árboles cubiertos de musgo",
+      "en": "Laurel forest in the Anaga massif, with ferns and moss-covered trees",
+      "fr": "Laurisylve du massif d'Anaga, fougères et arbres couverts de mousse",
+      "de": "Lorbeerwald im Anaga-Gebirge mit Farnen und moosbedeckten Bäumen",
+      "it": "Laurisilva del massiccio di Anaga, con felci e alberi coperti di muschio",
+      "ru": "Лавровый лес массива Анага: папоротники и деревья во мху"
+    }
+  },
+  "tenerife-carnaval": {
+    "file": "/places/tenerife/carnaval-comparsa.webp",
+    "w": 1600,
+    "h": 900,
+    "author": "Carlos Teixidor Cadenas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Desfile_del_S%C3%A1bado_de_Carnaval,_en_Santa_Cruz_de_Tenerife.JPG",
+    "alt": {
+      "es": "Comparsa con trajes de plumas en el desfile del sábado del Carnaval de Santa Cruz",
+      "en": "Comparsa dancers in feathered costumes at the Santa Cruz carnival parade",
+      "fr": "Danseurs de comparsa en costumes à plumes au défilé du carnaval de Santa Cruz",
+      "de": "Comparsa-Tänzer in Federkostümen beim Karnevalsumzug in Santa Cruz",
+      "it": "Ballerini di comparsa in costumi di piume alla sfilata del Carnevale di Santa Cruz",
+      "ru": "Танцоры компарсы в костюмах с перьями на карнавальном шествии в Санта-Крусе"
+    }
+  },
   "tenerife-cover": {
     "file": "/places/tenerife/teide-pine-forest.webp",
     "w": 1600,
@@ -626,6 +3278,23 @@
       "de": "Der Teide von Nordosten, sein Gipfelkegel über Hängen mit Kiefernwald",
       "it": "Il Teide visto da nord-est, con il cono che sovrasta pendii coperti di pini",
       "ru": "Вулкан Тейде с северо-востока: конус над склонами, поросшими сосновым лесом"
+    }
+  },
+  "tenerife-las-teresitas": {
+    "file": "/places/tenerife/las-teresitas-aerea.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Carlos Teixidor Cadenas",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:La_playa_de_Las_Teresitas,_en_la_isla_de_Tenerife._Espa%C3%B1a._Spain.jpg",
+    "alt": {
+      "es": "Playa de Las Teresitas desde lo alto, con su espigón, San Andrés y Anaga",
+      "en": "Las Teresitas beach from above, with its breakwater, San Andrés and Anaga",
+      "fr": "La plage de Las Teresitas vue d'en haut, sa digue, San Andrés et Anaga",
+      "de": "Las Teresitas von oben mit Wellenbrecher, San Andrés und Anaga",
+      "it": "La spiaggia di Las Teresitas dall'alto, con frangiflutti, San Andrés e Anaga",
+      "ru": "Пляж Лас-Тереситас сверху: волнорез, Сан-Андрес и горы Анага"
     }
   },
   "vilaflor-de-chasna-cover": {
