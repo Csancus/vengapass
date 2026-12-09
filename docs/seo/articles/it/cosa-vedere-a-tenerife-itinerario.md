@@ -2,10 +2,10 @@
 group: g-b-sights
 lang: it
 slug: cosa-vedere-a-tenerife-itinerario
-title: "Cosa vedere a Tenerife: itinerario di 7 giorni tra Teide, Anaga e il sud"
-metaTitle: "Cosa vedere a Tenerife: itinerario di 7 giorni"
-metaDescription: "Cosa vedere a Tenerife in 7 giorni: Teide, Anaga, La Laguna, La Orotava, Garachico, Masca e il sud. Itinerario giorno per giorno con consigli locali."
-excerpt: "Un itinerario di una settimana per vedere il meglio di Tenerife: il vulcano, i boschi di Anaga, i paesi del nord e il mare del sud, con consigli pratici su tempi e spostamenti."
+title: "Itinerario di 7 giorni a Tenerife: cosa vedere tra Teide, Anaga e il sud"
+metaTitle: "Itinerario di 7 giorni a Tenerife: cosa vedere"
+metaDescription: "Itinerario di 7 giorni a Tenerife giorno per giorno: Teide, Anaga, La Laguna, La Orotava, Garachico, Masca e il sud, con tempi e consigli locali."
+excerpt: "Un itinerario di 7 giorni a Tenerife per vedere il meglio dell'isola: il vulcano, i boschi di Anaga, i paesi del nord e il mare del sud, con consigli pratici su tempi e spostamenti."
 coverKey: teide
 cover: /blog/g-b-sights/teide-roque-cinchado.webp
 coverAlt: "Il Teide dietro il Roque Cinchado ai Roques de García, nel Parco Nazionale del Teide, sotto un cielo limpido"
@@ -16,13 +16,13 @@ relatedOffers:
   - tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife
   - tour-guiado-en-moto-por-anaga-bosques-miradores-y-carreteras-unicas
   - tour-guiado-en-moto-a-icod-de-los-vinos-y-garachico-la-ruta-mas-autentica-de-tenerife
-primaryKeyword: cosa vedere a tenerife
-secondaryKeywords: [cosa fare a tenerife, tenerife cosa vedere, cosa fare tenerife, tenerife cosa vedere in 7 giorni, cosa vedere a santa cruz de tenerife, tenerife sud, tenerife nord o sud]
+primaryKeyword: itinerario tenerife 7 giorni
+secondaryKeywords: [cosa vedere a tenerife, cosa fare a tenerife, tenerife cosa vedere, cosa fare tenerife, tenerife cosa vedere in 7 giorni, cosa vedere a santa cruz de tenerife, tenerife sud, tenerife nord o sud]
 ---
 
-Chi arriva per la prima volta si chiede subito **cosa vedere a Tenerife**, spiaggia a parte. La risposta: molto più di quanto lasci immaginare l'aeroporto del sud. In poco più di 2.000 km² l'isola concentra un vulcano di 3.715 metri, un bosco subtropicale umido, città coloniali patrimonio UNESCO, scogliere alte 600 metri e un mare dove delfini e globicefali vivono tutto l'anno. Questo itinerario di 7 giorni è pensato per chi ha un'auto a noleggio (o una moto) e vuole vedere l'essenziale senza correre. L'abbiamo messo insieme come lo consiglieremmo a un amico: un giorno intenso, uno più rilassato e il mare sempre a portata di mano.
+Questo **itinerario di 7 giorni a Tenerife** risponde alla domanda che si fa chiunque arrivi per la prima volta: cosa vedere, spiaggia a parte? Molto più di quanto lasci immaginare l'aeroporto del sud. In poco più di 2.000 km² l'isola concentra un vulcano di 3.715 metri, un bosco subtropicale umido, una città coloniale patrimonio UNESCO, scogliere alte 600 metri e un mare dove delfini e globicefali vivono tutto l'anno. Il percorso è pensato per chi ha un'auto a noleggio (o una moto) e vuole vedere l'essenziale senza correre. L'abbiamo messo insieme come lo consiglieremmo a un amico: un giorno intenso, uno più rilassato e il mare sempre a portata di mano.
 
-## Cosa vedere a Tenerife: meglio dormire al nord o al sud?
+## Itinerario di 7 giorni a Tenerife: meglio dormire al nord o al sud?
 
 La domanda di rito è: «Tenerife nord o sud?». Il **sud** (Costa Adeje, Los Cristianos, Playa de las Américas) ha più sole, spiagge attrezzate e la maggior parte degli alberghi. Il **nord** (Puerto de la Cruz, La Orotava) è più verde, più fresco e dall'atmosfera più spagnola, ma il cielo è spesso coperto dalle nuvole degli alisei, soprattutto d'estate.
 
