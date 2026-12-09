@@ -24,11 +24,11 @@ const T = {
     stars: (n: number) => `${n} out of 5 stars`,
   },
   fr: {
-    vendor: "Établissement", pick: "Choisissez l'établissement", rating: "Votre note", comment: "Votre avis", commentPh: "Qu'avez-vous aimé ? Qu'est-ce qui pourrait être amélioré ?",
+    vendor: "Établissement", pick: "Choisissez l’établissement", rating: "Votre note", comment: "Votre avis", commentPh: "Qu’avez-vous aimé ? Que pourrait-on améliorer ?",
     order: "Numéro de commande (facultatif)", name: "Votre nom", email: "Votre e-mail (non publié)",
     orderPh: "VP48213", namePh: "Marie Dupont", emailPh: "marie@exemple.fr", submit: "Envoyer mon avis", sending: "Envoi…",
-    ok: "Merci pour votre avis !", okP: "Nous le vérifions et le publions sur la page de l'établissement d'ici quelques jours.",
-    err: { vendor: "Choisissez l'établissement.", rating: "Choisissez entre 1 et 5 étoiles.", comment: "Écrivez au moins 10 caractères.", email: "Vérifiez votre nom et votre e-mail.", rate: "Trop d'envois. Réessayez plus tard." } as Record<string, string>,
+    ok: "Merci pour votre avis !", okP: "Nous le relisons et le publions sur la page de l’établissement d’ici quelques jours.",
+    err: { vendor: "Choisissez l’établissement.", rating: "Attribuez entre 1 et 5 étoiles.", comment: "Écrivez au moins 10 caractères.", email: "Vérifiez votre nom et votre e-mail.", rate: "Trop d’envois. Réessayez un peu plus tard." } as Record<string, string>,
     stars: (n: number) => `${n} étoile${n > 1 ? "s" : ""} sur 5`,
   },
   de: {
@@ -44,7 +44,7 @@ const T = {
     order: "ID ordine (facoltativo)", name: "Il tuo nome", email: "La tua email (non verrà pubblicata)",
     orderPh: "VP48213", namePh: "Giulia Rossi", emailPh: "giulia@esempio.it", submit: "Invia recensione", sending: "Invio in corso…",
     ok: "Grazie per la tua recensione!", okP: "La controlliamo e la pubblichiamo sulla pagina del locale entro pochi giorni.",
-    err: { vendor: "Scegli il locale.", rating: "Scegli da 1 a 5 stelle.", comment: "Scrivi almeno 10 caratteri.", email: "Controlla il tuo nome e la tua email.", rate: "Troppi invii. Riprova più tardi." } as Record<string, string>,
+    err: { vendor: "Scegli il locale.", rating: "Dai un voto da 1 a 5 stelle.", comment: "Scrivi almeno 10 caratteri.", email: "Controlla il tuo nome e la tua email.", rate: "Troppi invii. Riprova più tardi." } as Record<string, string>,
     stars: (n: number) => `${n} ${n === 1 ? "stella" : "stelle"} su 5`,
   },
   ru: {

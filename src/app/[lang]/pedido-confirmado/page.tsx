@@ -25,11 +25,11 @@ const T = {
     failed: "The payment was not completed", failedText: "You have not been charged. You can try again from your cart.", cart: "Back to cart",
   },
   fr: {
-    thanks: "Merci pour votre achat !", order: "Commande", sent: (n: number) => (n > 1 ? "Nous avons envoyé vos bons à" : "Nous avons envoyé votre bon à"),
-    next: "Prochaine étape", nextText: "Réservez auprès de l'établissement en indiquant votre numéro de commande. Le jour J, présentez le code ou le QR. Ne communiquez pas le code avant.",
+    thanks: "Merci pour votre achat !", order: "Commande", sent: (n: number) => (n > 1 ? "Nous avons envoyé vos bons à" : "Nous avons envoyé votre bon à"),
+    next: "Prochaine étape", nextText: "Réservez auprès de l’établissement en indiquant votre numéro de commande. Le jour J, présentez le code ou le QR. Ne communiquez pas le code avant.",
     mine: "Voir mes bons", keep: "Continuer à explorer",
-    waiting: "Confirmation du paiement…", waitingText: "Cela prend quelques secondes. Ne fermez pas cette page.",
-    failed: "Le paiement n'a pas abouti", failedText: "Aucun montant n'a été débité. Vous pouvez réessayer depuis votre panier.", cart: "Retour au panier",
+    waiting: "Paiement en cours de confirmation…", waitingText: "Cela ne prend que quelques secondes. Ne fermez pas cette page.",
+    failed: "Le paiement n’a pas abouti", failedText: "Aucun montant n’a été débité. Vous pouvez réessayer depuis votre panier.", cart: "Retour au panier",
   },
   de: {
     thanks: "Vielen Dank für Ihren Einkauf!", order: "Bestellung", sent: (n: number) => (n > 1 ? "Wir haben Ihre Gutscheine gesendet an" : "Wir haben Ihren Gutschein gesendet an"),
@@ -40,9 +40,9 @@ const T = {
   },
   it: {
     thanks: "Grazie per il tuo acquisto!", order: "Ordine", sent: (n: number) => (n > 1 ? "Abbiamo inviato i tuoi buoni a" : "Abbiamo inviato il tuo buono a"),
-    next: "Prossimo passo", nextText: "Prenota con il locale indicando il tuo ID ordine. Il giorno del servizio mostra il codice o il QR. Non condividere il codice prima.",
+    next: "Prossimo passo", nextText: "Prenota con il locale indicando il numero d'ordine. Il giorno del servizio mostra il codice o il QR. Non comunicare il codice prima.",
     mine: "Vedi i miei buoni", keep: "Continua a esplorare",
-    waiting: "Stiamo confermando il pagamento…", waitingText: "Ci vorrà qualche secondo. Non chiudere questa pagina.",
+    waiting: "Stiamo confermando il pagamento…", waitingText: "Ci vuole qualche secondo. Non chiudere questa pagina.",
     failed: "Il pagamento non è andato a buon fine", failedText: "Non ti è stato addebitato nulla. Puoi riprovare dal carrello.", cart: "Torna al carrello",
   },
   ru: {

@@ -2,15 +2,15 @@
 
 La presente è una traduzione in italiano fornita per comodità. In caso di discrepanza, prevale la versione spagnola.
 
-Da una parte, il Fornitore, VENGAPASS, nome commerciale registrato e titolare del sito web www.vengapass.com, con domicilio fiscale a Santa Cruz de Tenerife e indirizzo e-mail info@vengapass.com (di seguito "il Fornitore" o "la Piattaforma"), stabilisce il presente documento contrattuale, che disciplina l'acquisto di servizi e buoni digitali ("VENGAPASS") tramite il sito web.
+Da una parte, il Fornitore, VENGAPASS, nome commerciale registrato e titolare del sito web www.vengapass.com, con domicilio fiscale a Santa Cruz de Tenerife e indirizzo e-mail info@vengapass.com (di seguito «il Fornitore» o «la Piattaforma»), stabilisce il presente documento contrattuale, che disciplina l'acquisto di servizi e buoni digitali («VENGAPASS») tramite il sito web.
 
 Titolare: **[In attesa: ragione sociale o nome e cognome del titolare]**. Codice fiscale: **[In attesa: codice fiscale]**.
 
-Dall'altra parte, l'Utente-Cliente (di seguito "l'Utente"), che si registra sulla Piattaforma o effettua un acquisto, accettando le presenti Condizioni generali di contratto (le "Condizioni") al momento dell'acquisto o della registrazione.
+Dall'altra parte, l'Utente-Cliente (di seguito «l'Utente»), che si registra sulla Piattaforma o effettua un acquisto, accettando le presenti Condizioni generali di contratto (le «Condizioni») al momento dell'acquisto o della registrazione.
 
 Accettando il presente documento, l'Utente:
 
-- Ha letto e compreso il suo contenuto.
+- Dichiara di aver letto e compreso il suo contenuto.
 - Dichiara di essere maggiorenne e di avere la capacità giuridica sufficiente per contrarre.
 - Assume e accetta tutti gli obblighi previsti dalle presenti Condizioni dal momento in cui acquista qualsiasi prodotto o servizio pubblicato.
 
@@ -20,7 +20,7 @@ Per qualsiasi domanda, l'Utente può scrivere a info@vengapass.com. Non è previ
 
 ## 1. Oggetto delle condizioni generali
 
-Tramite la propria piattaforma digitale, VENGAPASS offre uno spazio in cui attività locali (di seguito "Partner") pubblicano e vendono buoni digitali ("VENGAPASS") con sconti o promozioni specifiche.
+Tramite la propria piattaforma digitale, VENGAPASS offre uno spazio in cui attività locali (di seguito «Partner») pubblicano e vendono buoni digitali («VENGAPASS») con sconti o promozioni specifiche.
 
 La Piattaforma agisce esclusivamente come intermediario tecnologico che facilita la transazione tra l'Utente e il Partner. Il contratto di prestazione del servizio è pertanto concluso direttamente tra l'Utente e il Partner.
 
@@ -62,7 +62,7 @@ Tutti i prezzi sono indicati in euro (€) e sono validi salvo errori tipografic
 
 ## 2.2 Validità dei buoni
 
-Ogni offerta indica il proprio periodo di validità. I buoni sono validi per un massimo di novanta (90) giorni dalla data di acquisto. Una volta scaduti, l'Utente perde il diritto di utilizzarli e a qualsiasi tipo di rimborso.
+Ogni offerta indica il proprio periodo di validità. I buoni sono validi per un massimo di novanta (90) giorni dalla data di acquisto. Una volta scaduti i buoni, l'Utente perde il diritto di utilizzarli e di ottenere qualsiasi tipo di rimborso.
 
 ## 2.3 Orari per gli ordini
 
@@ -72,7 +72,7 @@ Le segnalazioni o le domande ricevute fuori dall'orario lavorativo o nel fine se
 
 ## 2.4 Età minima e capacità di contrarre
 
-L'Utente dichiara di avere più di 18 anni e di avere la capacità giuridica di contrarre. I minori necessitano dell'autorizzazione espressa dei genitori o dei tutori.
+L'Utente dichiara di avere più di 18 anni e la capacità giuridica di contrarre. I minori necessitano dell'autorizzazione espressa dei genitori o dei tutori.
 
 ## 3. Account dell'Utente
 
@@ -87,14 +87,14 @@ Dalla propria area personale, l'Utente può consultare i propri ordini e buoni. 
 L'Utente può consultare liberamente le offerte pubblicate sul sito web. Per acquistare un VENGAPASS, l'Utente deve:
 
 - Selezionare l'offerta desiderata e aggiungerla al carrello.
-- Fornire i propri dati (almeno l'indirizzo e-mail) e, se lo desidera, il nome della persona a cui regala il buono e un messaggio per lei.
+- Fornire i propri dati (almeno l'indirizzo e-mail) e, se lo desidera, il nome della persona a cui regala il buono e un messaggio a lui o a lei destinato.
 - Accettare le presenti Condizioni e l'Informativa sulla privacy.
 - Pagare in modo sicuro tramite il gateway di pagamento Stripe.
 - Ricevere un'e-mail di conferma con il numero d'ordine e il buono digitale con un codice univoco e un codice QR.
 
 Il buono è disponibile anche nell'area personale dell'Utente sul sito web.
 
-I pagamenti si effettuano con carta di credito o di debito o con gli altri metodi offerti dal gateway di pagamento Stripe, che cripta le informazioni trasmesse. I dati della carta vengono inseriti direttamente in Stripe e VENGAPASS non vi ha accesso. I pagamenti possono richiedere l'autenticazione del titolare della carta (autenticazione forte del cliente o 3D Secure).
+I pagamenti si effettuano con carta di credito o di debito o con gli altri metodi offerti dal gateway di pagamento Stripe, che cifra le informazioni trasmesse. I dati della carta vengono inseriti direttamente in Stripe e VENGAPASS non vi ha accesso. I pagamenti possono richiedere l'autenticazione del titolare della carta (autenticazione forte del cliente o 3D Secure).
 
 Dopo la transazione viene emessa una ricevuta digitale o una fattura elettronica.
 
@@ -139,7 +139,7 @@ VENGAPASS agisce esclusivamente come intermediario tra l'Utente e il Partner. Il
 
 Qualsiasi reclamo relativo al servizio sarà inizialmente gestito tramite VENGAPASS, ma la responsabilità finale ricade interamente sul Partner.
 
-VENGAPASS non è responsabile per:
+VENGAPASS non è responsabile di:
 
 - Ritardi, cancellazioni o inadempimenti da parte del Partner.
 - Danni o perdite derivanti dal servizio acquistato o da carenze del locale.

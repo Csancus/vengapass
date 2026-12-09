@@ -29,7 +29,7 @@ const META: Record<Lang, { title: string; description: string }> = {
       "Discount vouchers for restaurants, cocktails, spas, activities and nightlife in Tenerife. Buy online, get your code instantly and pay less.",
   },
   fr: {
-    title: "Vengapass · Bons plans et bons de réduction à Tenerife",
+    title: "Vengapass · Bons plans et réductions à Tenerife",
     description:
       "Bons de réduction pour restaurants, cocktails, spa, activités et soirées à Tenerife. Achetez en ligne, recevez votre code aussitôt et payez moins.",
   },

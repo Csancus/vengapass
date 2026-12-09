@@ -6,7 +6,7 @@ La presente è una traduzione in italiano fornita per comodità. In caso di disc
 
 La presente policy spiega quali cookie e tecnologie simili utilizza www.vengapass.com, a cosa servono e come puoi gestirli. Si applica ai sensi dell'articolo 22.2 della Ley spagnola 34/2002 (LSSI-CE) e del GDPR.
 
-## 1. Cosa sono i cookie
+## 1. Cosa sono i cookie?
 
 Un cookie è un piccolo file che il sito web memorizza nel tuo browser per ricordare informazioni da una pagina all'altra o tra una visita e l'altra. Il local storage (archiviazione locale) è una tecnologia simile: memorizza dati nel tuo browser, ma non li invia ai nostri server a ogni visita.
 
@@ -16,7 +16,7 @@ Questi cookie sono indispensabili per il funzionamento del sito web. Non richied
 
 - vp_session: mantiene attivo il tuo accesso. È un cookie httpOnly (non accessibile da JavaScript). Durata: 30 giorni.
 - vp_who: ci consente di mostrare il tuo nome nell'intestazione del sito web quando hai effettuato l'accesso. Durata: 30 giorni.
-- sb-*-auth-token: cookie di autenticazione di Supabase, il nostro fornitore di accesso. Mantengono attivo il tuo accesso. Durata: per tutta la durata della sessione.
+- sb-*-auth-token: cookie di autenticazione di Supabase, il nostro fornitore di accesso. Mantengono attivo il tuo accesso. Durata: fino alla fine della sessione.
 - vp_consent: memorizza la tua scelta sui cookie facoltativi, così non te lo chiediamo di nuovo a ogni visita. Durata: 12 mesi.
 
 ## 3. Local storage
@@ -40,7 +40,7 @@ Questi cookie vengono installati solo se li accetti nel banner dei cookie. Utili
 
 ## 5.1 Analisi
 
-- Google Analytics 4 (_ga, _ga_*): ci aiuta a capire, in forma aggregata, quante persone visitano il sito web e quali pagine utilizzano. Durata: fino a 2 anni. Fornitore: Google.
+- Google Analytics 4 (_ga, _ga_*): ci aiuta a capire, in forma aggregata, quante persone visitano il sito web e quali pagine consultano. Durata: fino a 2 anni. Fornitore: Google.
 
 ## 5.2 Pubblicità
 
@@ -51,7 +51,7 @@ Questi fornitori possono trattare dati al di fuori dello Spazio economico europe
 
 ## 6. Come modificare il tuo consenso
 
-Puoi modificare o revocare il tuo consenso in qualsiasi momento facendo clic su "Impostazioni cookie" nel piè di pagina del sito web.
+Puoi modificare o revocare il tuo consenso in qualsiasi momento facendo clic su «Impostazioni cookie» nel piè di pagina del sito web.
 
 Puoi anche bloccare o eliminare i cookie dalle impostazioni del tuo browser. Se blocchi i cookie strettamente necessari, potresti non riuscire ad accedere o a effettuare acquisti.
 

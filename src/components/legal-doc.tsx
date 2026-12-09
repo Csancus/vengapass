@@ -37,15 +37,15 @@ const DESC: Record<LegalFile, Record<Lang, string>> = {
   "aviso-legal": {
     es: "Aviso legal de Vengapass: datos del titular del sitio web, condiciones de uso, propiedad intelectual y legislación aplicable.",
     en: "Vengapass legal notice: details of the website owner, terms of use, intellectual property and applicable law.",
-    fr: "Mentions légales de Vengapass : informations sur l’éditeur du site, conditions d’utilisation, propriété intellectuelle et droit applicable.",
+    fr: "Mentions légales de Vengapass : informations sur l’éditeur du site, conditions d’utilisation, propriété intellectuelle et droit applicable.",
     de: "Impressum von Vengapass: Angaben zum Betreiber der Website, Nutzungsbedingungen, geistiges Eigentum und anwendbares Recht.",
-    it: "Note legali di Vengapass: dati del titolare del sito, condizioni d’uso, proprietà intellettuale e legge applicabile.",
+    it: "Note legali di Vengapass: dati del titolare del sito, condizioni d'uso, proprietà intellettuale e legge applicabile.",
     ru: "Правовая информация Vengapass: сведения о владельце сайта, условия использования, интеллектуальная собственность и применимое право.",
   },
   "condiciones-generales": {
     es: "Condiciones generales de compra de Vengapass: cómo funcionan los bonos, validez, cancelaciones, reembolsos y responsabilidades.",
     en: "Vengapass general terms and conditions: how vouchers work, validity, cancellations, refunds and responsibilities.",
-    fr: "Conditions générales de Vengapass : fonctionnement des bons, validité, annulations, remboursements et responsabilités.",
+    fr: "Conditions générales de Vengapass : fonctionnement des bons, validité, annulations, remboursements et responsabilités.",
     de: "Allgemeine Geschäftsbedingungen von Vengapass: wie Gutscheine funktionieren, Gültigkeit, Stornierung, Erstattung und Haftung.",
     it: "Condizioni generali di Vengapass: come funzionano i buoni, validità, cancellazioni, rimborsi e responsabilità.",
     ru: "Общие условия Vengapass: как работают купоны, срок действия, отмена, возврат денег и ответственность сторон.",
@@ -53,7 +53,7 @@ const DESC: Record<LegalFile, Record<Lang, string>> = {
   "politica-de-privacidad": {
     es: "Política de privacidad de Vengapass: qué datos personales tratamos, para qué, durante cuánto tiempo y cómo ejercer tus derechos.",
     en: "Vengapass privacy policy: which personal data we process, why, for how long and how to exercise your rights.",
-    fr: "Politique de confidentialité de Vengapass : données personnelles traitées, finalités, durée de conservation et exercice de vos droits.",
+    fr: "Politique de confidentialité de Vengapass : données personnelles traitées, finalités, durée de conservation et exercice de vos droits.",
     de: "Datenschutzerklärung von Vengapass: welche personenbezogenen Daten wir verarbeiten, wozu, wie lange und wie Sie Ihre Rechte ausüben.",
     it: "Informativa sulla privacy di Vengapass: quali dati personali trattiamo, perché, per quanto tempo e come esercitare i tuoi diritti.",
     ru: "Политика конфиденциальности Vengapass: какие персональные данные мы обрабатываем, зачем, как долго и как реализовать свои права.",
@@ -61,7 +61,7 @@ const DESC: Record<LegalFile, Record<Lang, string>> = {
   "politica-de-cookies-ue": {
     es: "Política de cookies de Vengapass: qué cookies usamos, para qué sirven y cómo aceptarlas, rechazarlas o cambiar tu elección.",
     en: "Vengapass cookie policy: which cookies we use, what they are for and how to accept, reject or change your choice.",
-    fr: "Politique de cookies de Vengapass : cookies utilisés, à quoi ils servent et comment les accepter, les refuser ou modifier votre choix.",
+    fr: "Politique de cookies de Vengapass : cookies utilisés, à quoi ils servent et comment les accepter, les refuser ou modifier votre choix.",
     de: "Cookie-Richtlinie von Vengapass: welche Cookies wir verwenden, wozu sie dienen und wie Sie sie annehmen, ablehnen oder ändern.",
     it: "Cookie policy di Vengapass: quali cookie usiamo, a cosa servono e come accettarli, rifiutarli o modificare la tua scelta.",
     ru: "Политика cookie Vengapass: какие файлы cookie мы используем, зачем они нужны и как принять, отклонить их или изменить выбор.",

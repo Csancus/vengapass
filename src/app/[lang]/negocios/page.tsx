@@ -29,12 +29,12 @@ const T = {
   },
   fr: {
     title: "Établissements partenaires à Tenerife",
-    description: "Restaurants, spas, bars et prestataires d'activités à Tenerife qui proposent des bons de réduction sur Vengapass.",
+    description: "Restaurants, spas, bars et prestataires d’activités à Tenerife qui proposent des bons de réduction sur Vengapass.",
     home: "Accueil",
     crumb: "Établissements",
     h1: "Établissements partenaires à Tenerife",
-    listH2: "Restaurants, spas et activités : tous nos établissements partenaires",
-    intro: "Des établissements locaux de Tenerife qui publient leurs offres sur Vengapass.",
+    listH2: "Restaurants, spas et activités : tous nos établissements partenaires",
+    intro: "Des adresses locales, partout à Tenerife, qui publient leurs offres sur Vengapass.",
     offers: (n: number) => (n <= 1 ? `${n} offre` : `${n} offres`),
   },
   de: {
@@ -49,12 +49,12 @@ const T = {
   },
   it: {
     title: "Attività partner a Tenerife",
-    description: "Ristoranti, spa, bar e operatori di attività a Tenerife che offrono buoni sconto su Vengapass.",
+    description: "Ristoranti, spa, bar e organizzatori di esperienze a Tenerife che offrono buoni sconto su Vengapass.",
     home: "Home",
     crumb: "Attività",
     h1: "Attività partner a Tenerife",
     listH2: "Ristoranti, spa ed esperienze: tutte le nostre attività partner",
-    intro: "Attività locali di Tenerife che pubblicano le loro offerte su Vengapass.",
+    intro: "Locali e attività di tutta Tenerife che pubblicano le loro offerte su Vengapass.",
     offers: (n: number) => (n === 1 ? "1 offerta" : `${n} offerte`),
   },
   ru: {

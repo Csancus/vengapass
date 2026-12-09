@@ -40,11 +40,11 @@ const T = {
     home: "Accueil",
     crumb: "Établissements",
     metaTitle: (n: string, z?: string) => `${n} (${z}) · Bons de réduction`,
-    metaDesc: (d: string, n: string) => `${d} Achetez des bons ${n} à prix réduit sur Vengapass.`,
-    web: "Site de l'établissement",
+    metaDesc: (d: string, n: string) => `${d} Vos bons de réduction chez ${n}, sur Vengapass.`,
+    web: "Site de l’établissement",
     offersOf: (n: string) => `Offres de ${n}`,
     reviewsH: "Avis clients", writeReview: "Laisser un avis",
-    none: "Cet établissement n'a aucune offre active pour le moment",
+    none: "Cet établissement n’a pas d’offre en cours pour le moment",
   },
   de: {
     home: "Startseite",
@@ -64,7 +64,7 @@ const T = {
     web: "Sito del locale",
     offersOf: (n: string) => `Offerte di ${n}`,
     reviewsH: "Recensioni dei clienti", writeReview: "Scrivi una recensione",
-    none: "Questo locale non ha offerte attive al momento",
+    none: "Al momento questo locale non ha offerte attive",
   },
   ru: {
     home: "Главная",

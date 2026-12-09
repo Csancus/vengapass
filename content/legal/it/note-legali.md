@@ -19,7 +19,7 @@ VENGAPASS è un marchio nazionale registrato e concesso dall'Ufficio spagnolo de
 
 ## 2. Oggetto
 
-Le presenti Note legali disciplinano l'accesso, la navigazione e l'utilizzo del sito web www.vengapass.com (di seguito "la Piattaforma" o "il Sito web"), nonché le responsabilità derivanti dall'utilizzo dei suoi contenuti e servizi.
+Le presenti Note legali disciplinano l'accesso, la navigazione e l'utilizzo del sito web www.vengapass.com (di seguito «la Piattaforma» o «il Sito web»), nonché le responsabilità derivanti dall'utilizzo dei suoi contenuti e servizi.
 
 VENGAPASS fornisce un servizio di intermediazione digitale: consente agli utenti di accedere a informazioni, promozioni, buoni ed esperienze offerti da attività partner, agendo esclusivamente come intermediario tra l'utente e tali attività, che prestano il servizio finale.
 
@@ -55,7 +55,7 @@ L'utente si impegna a utilizzare il sito web, i suoi contenuti e servizi in conf
 
 - Utilizzare i contenuti per fini illeciti o contrari alle presenti Note legali.
 - Introdurre o diffondere virus, malware o software dannosi.
-- Accedere, interferire, alterare o modificare dati di terzi senza autorizzazione.
+- Accedere senza autorizzazione a dati di terzi, alterarli, modificarli o interferire con essi.
 - Spacciarsi per altri utenti, partner o per VENGAPASS.
 - Utilizzare il sito web per fini commerciali senza l'autorizzazione espressa di VENGAPASS.
 
@@ -65,7 +65,7 @@ La violazione può comportare il blocco immediato dell'accesso al sito web e, se
 
 VENGAPASS non garantisce la disponibilità permanente del sito web né l'assenza di errori tecnici, pur impegnandosi a fare quanto ragionevolmente possibile per assicurarne il corretto funzionamento.
 
-VENGAPASS non è responsabile per danni o perdite derivanti da:
+VENGAPASS non risponde di danni o perdite derivanti da:
 
 - Indisponibilità, manutenzione o malfunzionamento del sito web.
 - Virus, software dannosi o attacchi informatici.
@@ -85,7 +85,7 @@ I link sono inseriti a solo scopo informativo e non implicano alcun rapporto, co
 
 VENGAPASS può disporre di profili ufficiali sui social network (Instagram, Facebook, TikTok, ecc.) per condividere informazioni sui propri servizi, promozioni e novità.
 
-I dati che gli utenti pubblicano su tali piattaforme sono disciplinati dalla nostra Informativa sulla privacy e dalle condizioni d'uso di ciascun social network. VENGAPASS non è responsabile dei contenuti o delle opinioni di terzi pubblicati sui propri profili.
+I dati che gli utenti pubblicano su tali piattaforme sono disciplinati dalla nostra Informativa sulla privacy e dalle condizioni d'uso di ciascun social network. VENGAPASS non è responsabile dei contenuti o delle opinioni di terzi pubblicati sui suoi profili.
 
 ## 7. Proprietà intellettuale e industriale
 

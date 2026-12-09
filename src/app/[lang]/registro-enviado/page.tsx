@@ -33,14 +33,14 @@ const T = {
   fr: {
     title: "Demande envoyée",
     h1: "Votre demande a bien été envoyée",
-    p: "Sous 24 à 48 heures maximum, nous examinerons les informations de votre établissement. Si tout est en ordre, nous vous enverrons un e-mail avec les prochaines étapes pour activer votre compte.",
+    p: "Nous examinons les informations de votre établissement sous 24 à 48 heures maximum. Si tout est en ordre, vous recevrez un e-mail avec les prochaines étapes pour activer votre compte.",
     steps: [
       ["Nous examinons votre établissement", "Nous vérifions vos informations sous 24 à 48 heures."],
       ["Nous vous envoyons un e-mail", "Avec un lien personnel pour finaliser votre inscription."],
-      ["Vous signez le contrat en ligne", "Vous complétez vos données de facturation et signez depuis votre mobile ou votre ordinateur."],
+      ["Vous signez le contrat en ligne", "Vous complétez vos coordonnées de facturation et signez depuis votre mobile ou votre ordinateur."],
     ],
-    thanks: "Merci de votre confiance ! VENGA!PASS : créé par des locaux, pensé pour les visiteurs.",
-    home: "Retour à l'accueil",
+    thanks: "Merci de votre confiance ! VENGA!PASS : créé par des locaux, pensé pour les visiteurs.",
+    home: "Retour à l’accueil",
   },
   de: {
     title: "Anfrage gesendet",
@@ -57,13 +57,13 @@ const T = {
   it: {
     title: "Richiesta inviata",
     h1: "La tua richiesta è stata inviata",
-    p: "Entro 24–48 ore al massimo esamineremo i dati della tua attività. Se è tutto in ordine, ti invieremo un'email con i prossimi passi per attivare il tuo account.",
+    p: "Esaminiamo i dati della tua attività entro 24–48 ore al massimo. Se è tutto in ordine, riceverai un'email con i prossimi passi per attivare l'account.",
     steps: [
       ["Esaminiamo la tua attività", "Controlliamo i dati entro 24–48 ore."],
       ["Ti inviamo un'email", "Con un link personale per completare la registrazione."],
       ["Firmi il contratto online", "Completi i dati di fatturazione e firmi da smartphone o computer."],
     ],
-    thanks: "Grazie per la fiducia! VENGA!PASS: fatto da gente del posto, pensato per chi viene in visita.",
+    thanks: "Grazie per la fiducia! VENGA!PASS: fatto da gente del posto, pensato per chi viene a trovarci.",
     home: "Torna alla home",
   },
   ru: {

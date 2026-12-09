@@ -47,8 +47,8 @@ const T = {
   fr: {
     status: { activo: "Actif", canjeado: "Utilisé", caducado: "Expiré", reembolsado: "Remboursé" } as Record<string, string>,
     gift: "Cadeau",
-    info: (h: string, o: string, d: string) => `Au nom de ${h} · Commande ${o} · Valable jusqu'au ${d}`,
-    qr: (c: string) => `QR code du bon ${c}`,
+    info: (h: string, o: string, d: string) => `Au nom de ${h} · Commande ${o} · Valable jusqu’au ${d}`,
+    qr: (c: string) => `Code QR du bon ${c}`,
     pdf: "Télécharger le PDF",
   },
   de: {
@@ -59,11 +59,11 @@ const T = {
     pdf: "PDF herunterladen",
   },
   it: {
-    status: { activo: "Attivo", canjeado: "Riscattato", caducado: "Scaduto", reembolsado: "Rimborsato" } as Record<string, string>,
+    status: { activo: "Attivo", canjeado: "Utilizzato", caducado: "Scaduto", reembolsado: "Rimborsato" } as Record<string, string>,
     gift: "Regalo",
     info: (h: string, o: string, d: string) => `Intestato a ${h} · Ordine ${o} · Valido fino al ${d}`,
     qr: (c: string) => `Codice QR del buono ${c}`,
-    pdf: "Scarica PDF",
+    pdf: "Scarica il PDF",
   },
   ru: {
     status: { activo: "Активен", canjeado: "Использован", caducado: "Истёк", reembolsado: "Возвращён" } as Record<string, string>,

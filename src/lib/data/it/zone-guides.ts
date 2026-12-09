@@ -78,7 +78,7 @@ export const guides: ZoneGuidesT = {
         {
           h: "Ristoranti a Los Cristianos",
           p: [
-            "Qui la specialità è il pesce e i frutti di mare vicino al porto. Nelle vie dietro il lungomare trovi bar di tapas, pizzerie e cucina internazionale a prezzi più bassi.",
+            "Vicino al porto la specialità sono pesce e frutti di mare. Nelle vie dietro il lungomare trovi bar di tapas, pizzerie e cucina internazionale a prezzi più bassi.",
             "Un gelato sul lungomare dopo pranzo è quasi d'obbligo.",
           ],
           links: [
@@ -105,7 +105,7 @@ export const guides: ZoneGuidesT = {
     },
     "playa-de-las-americas": {
       metaTitle: "Cosa fare a Playa de las Américas: vita notturna e cibo",
-      metaDesc: "Cosa fare a Playa de las Américas: spiagge da surf, Las Verónicas, vita notturna, ristoranti e piani di giorno. Come arrivare e consigli per uscire la sera.",
+      metaDesc: "Cosa fare a Playa de las Américas: spiagge da surf, Las Verónicas, movida, ristoranti e idee per il giorno. Come arrivare e consigli per uscire la sera.",
       lead: "Playa de las Américas è la zona più animata del sud. Di giorno spiaggia e surf, di sera terrazze, cocktail bar e discoteche a pochi passi dal mare.",
       sections: [
         {
@@ -121,7 +121,7 @@ export const guides: ZoneGuidesT = {
         {
           h: "Vita notturna",
           p: [
-            "Las Verónicas è la fila di discoteche e bar affacciati sulla spiaggia. La Golden Mile ha terrazze e musica dal vivo.",
+            "Las Verónicas è la striscia di discoteche e bar affacciati sulla spiaggia. La Golden Mile ha terrazze e musica dal vivo.",
             "Qui si esce tardi. Molti locali non si riempiono prima dell'una.",
           ],
           links: [
@@ -174,7 +174,7 @@ export const guides: ZoneGuidesT = {
         {
           h: "Dove mangiare",
           p: [
-            "Intorno al porto trovi ristoranti di pesce e terrazze per il tramonto. È molto più tranquilla del resto del sud.",
+            "Intorno al porto trovi ristoranti di pesce e terrazze per il tramonto. L'atmosfera è molto più tranquilla che nel resto del sud.",
           ],
           links: [{ href: "/tenerife/los-gigantes/restaurantes", label: "Ristoranti a Los Gigantes" }],
         },
@@ -277,7 +277,7 @@ export const guides: ZoneGuidesT = {
     "puerto-de-la-cruz": {
       metaTitle: "Cosa fare a Puerto de la Cruz: Lago Martiánez e altro",
       metaDesc: "Cosa fare a Puerto de la Cruz: Lago Martiánez, Playa Jardín, centro storico, Loro Parque e cucina canaria. Idee per la pioggia, la sera e come arrivare.",
-      lead: "Puerto de la Cruz è la meta classica del nord. Un centro storico, piscine di acqua di mare e un clima più fresco e verde rispetto al sud.",
+      lead: "Puerto de la Cruz è la meta classica del nord. Centro storico, piscine di acqua di mare e un paesaggio più fresco e verde rispetto al sud.",
       sections: [
         {
           h: "Cosa fare a Puerto de la Cruz",
@@ -381,7 +381,7 @@ export const guides: ZoneGuidesT = {
         {
           h: "Nei dintorni",
           p: [
-            "Icod de los Vinos, con il millenario albero del drago (Drago Milenario), è a 10 minuti. La strada che passa per El Tanque sale verso Masca e Los Gigantes.",
+            "Icod de los Vinos, con il suo drago millenario (il Drago Milenario), è a 10 minuti. La strada che passa per El Tanque sale verso Masca e Los Gigantes.",
           ],
           links: [
             { href: "/tenerife/los-gigantes", label: "Los Gigantes" },
@@ -421,7 +421,7 @@ export const guides: ZoneGuidesT = {
         {
           h: "Mangiare e uscire",
           p: [
-            "Calle La Noria e le vie intorno al mercato hanno gastrobar e locali di tapas. È una buona città per andare per tapas e per il menù del giorno a pranzo nei giorni feriali.",
+            "Calle La Noria e le vie intorno al mercato hanno gastrobar e locali di tapas. È la città ideale per un giro di tapas o, nei giorni feriali, per il menù del giorno a pranzo.",
             "A febbraio arriva il Carnevale, uno dei più grandi del mondo. In quei giorni la città si riempie, quindi prenota in anticipo.",
           ],
           links: [
@@ -547,24 +547,24 @@ export const guides: ZoneGuidesT = {
         {
           h: "Mangiare a La Caleta",
           p: [
-            "È la parte di Costa Adeje con più ristoranti di pesce e frutti di mare in riva al mare. Al tramonto le terrazze si riempiono, quindi prenota.",
+            "È la parte di Costa Adeje con più ristoranti di pesce e frutti di mare affacciati sull'acqua. Al tramonto le terrazze si riempiono, quindi prenota.",
           ],
           links: [
             { href: "/tenerife/costa-adeje/restaurantes", label: "Offerte ristoranti a Costa Adeje" },
-            { href: "/planes-en-pareja-tenerife", label: "Idee per coppie" },
+            { href: "/planes-en-pareja-tenerife", label: "Tenerife in coppia" },
           ],
         },
         {
           h: "Come arrivare",
           p: [
-            "È a circa 25 minuti dall'aeroporto di Tenerife Sud sulla TF-1. Gli autobus TITSA fermano nella parte alta del paese. Dal resto di Costa Adeje ci arrivi comodamente a piedi lungo il lungomare.",
+            "È a circa 25 minuti dall'aeroporto di Tenerife Sud sulla TF-1. Gli autobus TITSA fermano nella parte alta del paese. Dal resto di Costa Adeje ci arrivi comodamente a piedi, percorrendo il lungomare.",
           ],
-          links: [{ href: "/tenerife/costa-adeje", label: "Tutta Costa Adeje" }],
+          links: [{ href: "/tenerife/costa-adeje", label: "Guida di Costa Adeje" }],
         },
       ],
       faq: [
         { q: "Cosa fare a La Caleta?", a: "Fare il bagno nella caletta, camminare lungo la costa e cenare a base di pesce in riva al mare al tramonto." },
-        { q: "Si può andare a piedi da La Caleta a Playa del Duque?", a: "Sì, lungo il lungomare in circa 15 minuti." },
+        { q: "Si può andare a piedi da La Caleta a Playa del Duque?", a: "Sì, percorrendo il lungomare, in circa 15 minuti." },
         { q: "La Caleta è adatta alle coppie?", a: "Sì. È tranquilla e una cena sulle sue terrazze fronte mare è un classico per una serata romantica." },
       ],
     },
@@ -639,7 +639,7 @@ export const guides: ZoneGuidesT = {
         {
           h: "Come arrivare",
           p: [
-            "È a circa 20 minuti dall'aeroporto di Tenerife Sud. Gli autobus TITSA fermano sulla strada principale. Lungo il lungomare arrivi a piedi a Playa del Duque oppure a Torviscas e Puerto Colón.",
+            "È a circa 20 minuti dall'aeroporto di Tenerife Sud. Gli autobus TITSA fermano sulla strada principale. Dal lungomare arrivi a piedi a Playa del Duque oppure a Torviscas e Puerto Colón.",
           ],
           links: [
             { href: "/tenerife/costa-adeje/playa-del-duque", label: "Playa del Duque" },

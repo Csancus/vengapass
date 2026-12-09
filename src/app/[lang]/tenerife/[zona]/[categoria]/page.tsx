@@ -41,15 +41,15 @@ const T = {
   },
   fr: {
     home: "Accueil",
-    listH2: (c: string, z: string) => `${c} à ${z} à prix réduit`,
-    title: (c: string, z: string) => `${c} à ${z} : offres et réductions`,
-    desc: (c: string, z: string) => `${c} à ${z}, Tenerife : les bons plans du moment. Achetez votre bon en ligne et payez moins cher.`,
+    listH2: (c: string, z: string) => `${c} à prix réduit à ${z}`,
+    title: (c: string, z: string) => `${c} à ${z} : offres et réductions`,
+    desc: (c: string, z: string) => `${c} à ${z}, Tenerife : les bons plans du moment. Achetez votre bon en ligne et payez moins cher.`,
     h1: (c: string, z: string) => `${c} à ${z}`,
-    intro: (intro: string, z: string) => `${intro} Une sélection d'offres à ${z}.`,
-    empty: (c: string, z: string) => `Pas encore d'offres dans la catégorie « ${c} » à ${z}.`,
-    otherZones: (c: string) => `${c} dans d'autres zones`,
+    intro: (intro: string, z: string) => `${intro} Notre sélection d’offres à ${z}.`,
+    empty: (c: string, z: string) => `Pas encore d’offre dans la catégorie « ${c} » à ${z}.`,
+    otherZones: (c: string) => `${c} dans d’autres zones`,
     more: "Plus",
-    allIn: (z: string) => `Tout à ${z}`,
+    allIn: (z: string) => `Toutes les offres à ${z}`,
     inTenerife: (c: string) => `${c} à Tenerife`,
   },
   de: {
@@ -75,7 +75,7 @@ const T = {
     empty: (c: string, z: string) => `Ancora nessuna offerta nella categoria «${c}» a ${z}.`,
     otherZones: (c: string) => `${c} in altre zone`,
     more: "Altro",
-    allIn: (z: string) => `Tutto a ${z}`,
+    allIn: (z: string) => `Tutte le offerte a ${z}`,
     inTenerife: (c: string) => `${c} a Tenerife`,
   },
   ru: {
@@ -161,9 +161,9 @@ export default async function ZoneCategoryPage({ params }: PageProps<"/[lang]/te
 const DT = {
   es: { home: "Inicio", guide: (d: string) => `Guía de ${d}`, nearby: (z: string) => `Ofertas en ${z}`, others: (z: string) => `Otras zonas de ${z}`, more: "Más", allIn: (z: string) => `Todo en ${z}`, empty: (z: string) => `Estamos sumando negocios en ${z}.` },
   en: { home: "Home", guide: (d: string) => `${d} guide`, nearby: (z: string) => `Deals in ${z}`, others: (z: string) => `Other areas of ${z}`, more: "More", allIn: (z: string) => `Everything in ${z}`, empty: (z: string) => `We are adding businesses in ${z}.` },
-  fr: { home: "Accueil", guide: (d: string) => `Guide de ${d}`, nearby: (z: string) => `Offres à ${z}`, others: (z: string) => `Autres secteurs de ${z}`, more: "Plus", allIn: (z: string) => `Tout à ${z}`, empty: (z: string) => `Nous ajoutons de nouveaux établissements à ${z}.` },
+  fr: { home: "Accueil", guide: (d: string) => `Guide de ${d}`, nearby: (z: string) => `Offres à ${z}`, others: (z: string) => `Autres secteurs de ${z}`, more: "Plus", allIn: (z: string) => `Toutes les offres à ${z}`, empty: (z: string) => `De nouveaux établissements arrivent bientôt à ${z}.` },
   de: { home: "Startseite", guide: (d: string) => `Reiseführer für ${d}`, nearby: (z: string) => `Angebote in ${z}`, others: (z: string) => `Weitere Ortsteile von ${z}`, more: "Mehr", allIn: (z: string) => `Alles in ${z}`, empty: (z: string) => `Wir nehmen gerade weitere Anbieter in ${z} auf.` },
-  it: { home: "Home", guide: (d: string) => `Guida a ${d}`, nearby: (z: string) => `Offerte a ${z}`, others: (z: string) => `Altre zone di ${z}`, more: "Altro", allIn: (z: string) => `Tutto a ${z}`, empty: (z: string) => `Stiamo aggiungendo nuovi locali a ${z}.` },
+  it: { home: "Home", guide: (d: string) => `Guida a ${d}`, nearby: (z: string) => `Offerte a ${z}`, others: (z: string) => `Altre zone di ${z}`, more: "Altro", allIn: (z: string) => `Tutte le offerte a ${z}`, empty: (z: string) => `Presto nuovi locali anche a ${z}.` },
   ru: { home: "Главная", guide: (d: string) => `Путеводитель: ${d}`, nearby: (z: string) => `Предложения в ${z}`, others: (z: string) => `Другие районы: ${z}`, more: "Ещё", allIn: (z: string) => `Всё в ${z}`, empty: (z: string) => `Мы добавляем новые заведения в ${z}.` },
 };
 

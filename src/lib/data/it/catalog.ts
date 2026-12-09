@@ -53,10 +53,10 @@ export const catalog: CatalogT = {
     restaurantes: {
       label: "Cibo",
       name: "Ristoranti",
-      seoTitle: "Offerte ristoranti a Tenerife, fino al 40% di sconto",
+      seoTitle: "Offerte ristoranti a Tenerife: fino al 40% di sconto",
       h1: "Offerte ristoranti a Tenerife",
       intro:
-        "Menù degustazione, cene vista mare, tapas e brunch scontati. Compra il buono, prenota il tavolo e paghi meno quando mangi.",
+        "Menù degustazione, cene vista mare, tapas e brunch scontati. Compri il buono, prenoti il tavolo e a tavola spendi meno.",
     },
     bebidas: {
       label: "Drink",
@@ -69,15 +69,15 @@ export const catalog: CatalogT = {
     dulces: {
       label: "Dolci",
       name: "Dolci e caffè",
-      seoTitle: "Pasticcerie, gelaterie e caffè a Tenerife: offerte",
+      seoTitle: "Pasticcerie, gelaterie e caffè a Tenerife in offerta",
       h1: "Dolci, caffè e merende a Tenerife",
       intro:
-        "Torte, gelato artigianale, colazioni e merende nelle migliori pasticcerie e caffetterie della zona.",
+        "Torte, gelato artigianale, colazioni e merende nelle migliori pasticcerie e caffetterie dell'isola.",
     },
     experiencias: {
       label: "Esperienze",
       name: "Esperienze e attività",
-      seoTitle: "Cosa fare a Tenerife con lo sconto: tour, moto e mare",
+      seoTitle: "Cosa fare a Tenerife in offerta: tour, moto e mare",
       h1: "Cosa fare a Tenerife",
       intro:
         "Tour sul Teide, giri in moto, immersioni, gite in barca e avvistamento di balene e delfini. Prenota con guide locali e risparmia.",
@@ -107,12 +107,12 @@ export const catalog: CatalogT = {
     },
     "los-cristianos": {
       intro:
-        "Un paese di pescatori con lungomare, traghetti per La Gomera e terrazze vivaci. Una buona base per pesce fresco e gite in barca.",
+        "Un ex villaggio di pescatori con lungomare, traghetti per La Gomera e locali all'aperto sempre animati. Ideale per il pesce fresco e le gite in barca.",
       highlights: ["Lungomare", "Spiaggia di Las Vistas", "Traghetto per La Gomera"],
     },
     "playa-de-las-americas": {
       intro:
-        "La zona della movida più animata dell'isola. Terrazze, cocktail bar e discoteche a pochi passi dalla spiaggia.",
+        "Il cuore della movida dell'isola. Terrazze, cocktail bar e discoteche a pochi passi dalla spiaggia.",
       highlights: ["Las Verónicas", "Golden Mile", "Playa de Troya"],
     },
     "los-gigantes": {
@@ -142,7 +142,7 @@ export const catalog: CatalogT = {
     },
     garachico: {
       intro:
-        "Un paese storico ricostruito sulla lava, con piscine naturali e un itinerario che si collega a Icod de los Vinos.",
+        "Un paese storico ricostruito sulla lava, con piscine naturali e un percorso che lo collega a Icod de los Vinos.",
       highlights: ["El Caletón", "Drago di Icod", "Centro storico"],
     },
     "santa-cruz-de-tenerife": {
@@ -152,7 +152,7 @@ export const catalog: CatalogT = {
     },
     "la-laguna": {
       intro:
-        "Città universitaria e Patrimonio dell'Umanità UNESCO. Tapas, bar e vita notturna tra vie pedonali.",
+        "Città universitaria e Patrimonio dell'Umanità UNESCO. Tapas, bar e vita notturna lungo le vie pedonali.",
       highlights: ["Centro storico UNESCO", "Zona dei locali", "Porta d'accesso ad Anaga"],
     },
     anaga: {
@@ -169,7 +169,7 @@ export const catalog: CatalogT = {
     },
     "la-terraza-del-duque": {
       description:
-        "Cucina canaria di mercato con vista su Playa del Duque. Pesce del giorno e risi.",
+        "Cucina canaria di mercato con vista su Playa del Duque. Pesce del giorno e piatti di riso.",
       hours: "12:30–23:00",
     },
     "guachinche-el-lagar": {
@@ -380,7 +380,7 @@ export const catalog: CatalogT = {
       title: "Pranzo canario in un guachinche per 4 con vino della casa",
       shortTitle: "Guachinche per 4",
       summary:
-        "Carne di capra, costine di maiale con ananas, papas arrugadas con mojo e una caraffa di vino di produzione propria.",
+        "Carne di capra, costine di maiale con pannocchia, papas arrugadas con mojo e una caraffa di vino di produzione propria.",
       sections: [
         {
           title: "Cosa include",
@@ -410,7 +410,7 @@ export const catalog: CatalogT = {
       sections: [
         {
           title: "Cosa include",
-          list: ["2 cocktail della carta d'autore", "Nachos da condividere", "Musica con DJ dalle 19:00"],
+          list: ["2 cocktail d'autore a scelta dalla carta", "Nachos da condividere", "Musica con DJ dalle 19:00"],
         },
       ],
       conditions: stdIt(["Valido tutti i giorni dalle 17:00 alle 20:00."]),
@@ -419,7 +419,7 @@ export const catalog: CatalogT = {
       title: "Visita in cantina e degustazione di 5 vini canari nella Valle de La Orotava",
       shortTitle: "Degustazione di 5 vini canari",
       summary:
-        "Una passeggiata tra i vigneti terrazzati, la sala delle botti e una degustazione con formaggi locali dell'isola.",
+        "Una passeggiata tra i vigneti terrazzati, la sala delle botti e una degustazione accompagnata da formaggi dell'isola.",
       duration: "1 ora e mezza",
       sections: [
         {
@@ -504,7 +504,7 @@ export const catalog: CatalogT = {
       title: "Avvistamento di delfini e globicefali a Los Gigantes (3 h)",
       shortTitle: "Avvistamento di balene e delfini",
       summary:
-        "Barca con fondo di vetro, bagno in una caletta davanti alle scogliere e cibo a bordo.",
+        "Barca con fondo di vetro, bagno in una caletta ai piedi delle scogliere e qualcosa da mangiare a bordo.",
       duration: "3 ore",
       sections: [
         {
@@ -529,7 +529,7 @@ export const catalog: CatalogT = {
     9013: {
       title: "Tavolo VIP per un compleanno (8 persone) con bottiglia e torta",
       shortTitle: "Tavolo VIP compleanno",
-      summary: "Tavolo riservato, bottiglia premium con mixer, torta e candele scintillanti.",
+      summary: "Tavolo riservato, bottiglia premium con mixer, torta e candeline scintillanti.",
       sections: [
         {
           title: "Cosa include",
@@ -542,7 +542,7 @@ export const catalog: CatalogT = {
       title: "Giro guidato di tapas a La Laguna (4 bar)",
       shortTitle: "Giro di tapas a La Laguna",
       summary:
-        "Quattro bar del centro storico con una guida locale, una tapa e un drink in ognuno.",
+        "Quattro bar del centro storico con una guida locale: in ognuno, una tapa e un drink.",
       duration: "3 ore",
       sections: [{ title: "Cosa include", list: ["Guida locale", "4 tapas", "4 drink"] }],
       conditions: stdIt(),

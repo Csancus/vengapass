@@ -10,7 +10,7 @@ import { Empty } from "@/components/ui";
 const T = {
   es: { empty: "Todavía no tienes bonos", discover: "Descubre las ofertas →" },
   en: { empty: "You have no vouchers yet", discover: "Discover the deals →" },
-  fr: { empty: "Vous n'avez pas encore de bons", discover: "Découvrir les offres →" },
+  fr: { empty: "Vous n’avez encore aucun bon", discover: "Découvrir les offres →" },
   de: { empty: "Sie haben noch keine Gutscheine", discover: "Angebote entdecken →" },
   it: { empty: "Non hai ancora buoni", discover: "Scopri le offerte →" },
   ru: { empty: "У вас пока нет купонов", discover: "Смотреть предложения →" },

@@ -44,11 +44,11 @@ const T = {
   },
   fr: {
     home: "Accueil",
-    bizHub: "Vendre sur Vengapass : guide pour les pros",
+    bizHub: "Vendre sur Vengapass : guide pour les pros",
     forBiz: "Pour les pros",
     register: "Inscrivez votre établissement gratuitement",
     seeHow: "Voir comment ça marche",
-    perks: ["Inscription gratuite", "Sans abonnement mensuel", "0 % de commission au lancement", "Paiement chaque mois"],
+    perks: ["Inscription gratuite", "Sans abonnement mensuel", "0 % de commission au lancement", "Versements mensuels"],
     startToday: "Commencez dès aujourd’hui, gratuitement",
     review: "Nous examinons votre demande sous 24 à 48 h et vous aidons à créer votre première offre.",
     apply: "Demander l’inscription",

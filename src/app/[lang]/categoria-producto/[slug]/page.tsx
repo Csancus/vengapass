@@ -32,10 +32,10 @@ const T = {
   },
   fr: {
     home: "Accueil",
-    listH2: (c: string) => `${c} à Tenerife à prix réduit`,
+    listH2: (c: string) => `${c} à prix réduit à Tenerife`,
     inZone: (c: string, z: string) => `${c} à ${z}`,
     byZone: (c: string) => `${c} par zone`,
-    moreIdeas: "Plus d'idées",
+    moreIdeas: "Plus d’idées",
     gifts: "Cadeaux",
     couples: "En couple",
     thingsToDo: "Que faire à Tenerife",

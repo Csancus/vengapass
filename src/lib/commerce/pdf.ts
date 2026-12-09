@@ -171,14 +171,14 @@ const VT: Record<PdfLang, {
   fr: {
     title: "Votre bon VENGA!PASS",
     offer: "Offre", business: "Établissement", address: "Adresse", phone: "Téléphone", holder: "Au nom de",
-    order: "N° DE COMMANDE", date: "DATE D'ACHAT", code: "CODE D'UTILISATION", valid: "Valable jusqu'au",
+    order: "N° DE COMMANDE", date: "DATE D’ACHAT", code: "CODE D’UTILISATION", valid: "Valable jusqu’au",
     gift: "Bon cadeau", conditions: "Conditions",
-    how: "MODE D'EMPLOI",
+    how: "MODE D’EMPLOI",
     howText: [
-      "Pour réserver auprès de l'établissement, indiquez seulement le numéro et la date de commande.",
+      "Pour réserver, il vous suffit d’indiquer à l’établissement le numéro et la date de votre commande.",
       "Sur place, présentez ce bon, imprimé ou sur votre téléphone.",
-      "Ne donnez le code d'utilisation qu'à l'établissement, au moment d'utiliser votre Vengapass.",
-      "Si vous réservez et ne venez pas sans annuler au moins 24 heures à l'avance, le bon est considéré comme utilisé.",
+      "Ne communiquez le code d’utilisation qu’à l’établissement, au moment d’utiliser votre Vengapass.",
+      "En cas de réservation non honorée et non annulée au moins 24 heures à l’avance, le bon est considéré comme utilisé.",
     ],
     status: { canjeado: "UTILISÉ", caducado: "EXPIRÉ", reembolsado: "REMBOURSÉ" },
     foot: "Bon non remboursable, sauf dans les cas prévus par les conditions générales.",
@@ -205,10 +205,10 @@ const VT: Record<PdfLang, {
     gift: "Buono regalo", conditions: "Condizioni",
     how: "COME USARLO",
     howText: [
-      "Per prenotare con il locale, indica solo l'ID e la data dell'ordine.",
-      "Quando arrivi, mostra questo buono, stampato o sul telefono.",
-      "Comunica il codice di riscatto solo al locale, nel momento in cui usi il tuo Vengapass.",
-      "Se prenoti e non ti presenti senza disdire almeno 24 ore prima, il buono si considera utilizzato.",
+      "Per prenotare, ti basta comunicare al locale l'ID e la data dell'ordine.",
+      "Sul posto, mostra questo buono, stampato o sul telefono.",
+      "Comunica il codice di riscatto solo al locale, al momento di usare il tuo Vengapass.",
+      "Se prenoti e non ti presenti senza aver disdetto almeno 24 ore prima, il buono si considera utilizzato.",
     ],
     status: { canjeado: "UTILIZZATO", caducado: "SCADUTO", reembolsado: "RIMBORSATO" },
     foot: "Buono non rimborsabile, salvo nei casi previsti dalle condizioni generali.",
@@ -300,9 +300,9 @@ const IT: Record<PdfLang, {
   fr: {
     title: "FACTURE SIMPLIFIÉE", number: "Numéro", date: "Date", order: "Commande", seller: "Émetteur", buyer: "Client",
     nif: "N° fiscal", cols: ["Description", "Qté", "Prix", "Montant"], subtotal: "Sous-total", discount: "Remise", total: "TOTAL",
-    igic: (r: string) => `Prix finaux, IGIC (taxe des Canaries) inclus (taux : ${r ? `${r} %` : "[En attente]"}).`,
+    igic: (r: string) => `Prix finaux, IGIC (taxe des Canaries) inclus (taux : ${r ? `${r} %` : "[En attente]"}).`,
     refunded: "Commande remboursée.",
-    note: "Les bons s'utilisent directement auprès de l'établissement partenaire indiqué sur chaque bon.",
+    note: "Chaque bon s’utilise directement auprès de l’établissement partenaire qui y est indiqué.",
   },
   de: {
     title: "VEREINFACHTE RECHNUNG", number: "Nummer", date: "Datum", order: "Bestellung", seller: "Aussteller", buyer: "Kunde",
@@ -316,7 +316,7 @@ const IT: Record<PdfLang, {
     nif: "Cod. fiscale", cols: ["Descrizione", "Qtà", "Prezzo", "Importo"], subtotal: "Subtotale", discount: "Sconto", total: "TOTALE",
     igic: (r: string) => `Prezzi finali, IGIC (imposta delle Canarie) inclusa (aliquota: ${r ? `${r} %` : "[In attesa]"}).`,
     refunded: "Ordine rimborsato.",
-    note: "I buoni si riscattano direttamente presso il locale partner indicato su ciascun buono.",
+    note: "Ogni buono si usa direttamente presso il locale partner indicato sul buono stesso.",
   },
 };
 

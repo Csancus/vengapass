@@ -39,8 +39,8 @@ const T = {
     orders: "Commandes",
     ordersN: (n: number) => `${n} ${n <= 1 ? "commande passée" : "commandes passées"}`,
     seeOrders: "Voir les commandes",
-    gift: "Un cadeau ?",
-    giftText: "Offrez des expériences à Tenerife avec un bon cadeau sans prix affiché.",
+    gift: "Un cadeau ?",
+    giftText: "Offrez une expérience à Tenerife avec un bon cadeau sur lequel le prix n’apparaît pas.",
     giftIdeas: "Idées cadeaux",
   },
   de: {
@@ -62,9 +62,9 @@ const T = {
     withN: (n: number) => `con ${n} ${n === 1 ? "buono" : "buoni"} Vengapass`,
     orders: "Ordini",
     ordersN: (n: number) => `${n} ${n === 1 ? "ordine effettuato" : "ordini effettuati"}`,
-    seeOrders: "Vedi ordini",
-    gift: "Un regalo?",
-    giftText: "Regala esperienze a Tenerife con un buono senza prezzo indicato.",
+    seeOrders: "Vedi i tuoi ordini",
+    gift: "Cerchi un regalo?",
+    giftText: "Regala un'esperienza a Tenerife con un buono che non mostra il prezzo.",
     giftIdeas: "Idee regalo",
   },
   ru: {

@@ -34,7 +34,7 @@ const T = {
     reject: "Reject",
   },
   fr: {
-    text: "Nous utilisons nos propres cookies, nécessaires au fonctionnement du site. Avec votre accord, nous utilisons aussi des cookies de Google et Meta pour mesurer les visites et les publicités.",
+    text: "Nous utilisons nos propres cookies, nécessaires au fonctionnement du site. Avec votre accord, nous utilisons aussi des cookies de Google et de Meta pour mesurer l’audience et l’efficacité de nos publicités.",
     more: "En savoir plus",
     accept: "Accepter",
     reject: "Refuser",
@@ -46,7 +46,7 @@ const T = {
     reject: "Ablehnen",
   },
   it: {
-    text: "Usiamo cookie tecnici nostri, necessari al funzionamento del sito. Con il tuo consenso, usiamo anche cookie di Google e Meta per misurare visite e annunci.",
+    text: "Usiamo cookie tecnici nostri, necessari al funzionamento del sito. Con il tuo consenso, usiamo anche cookie di Google e Meta per misurare le visite e l'efficacia degli annunci.",
     more: "Maggiori informazioni",
     accept: "Accetta",
     reject: "Rifiuta",

@@ -12,7 +12,7 @@ const ruPl = (n: number, one: string, few: string, many: string) =>
 const LABEL = {
   es: (n: number) => (n > 1 ? `Ver ${n} ofertas →` : "Ver oferta →"),
   en: (n: number) => (n > 1 ? `See ${n} deals →` : "See deal →"),
-  fr: (n: number) => (n > 1 ? `Voir les ${n} offres →` : "Voir l'offre →"),
+  fr: (n: number) => (n > 1 ? `Voir les ${n} offres →` : "Voir l’offre →"),
   de: (n: number) => (n > 1 ? `${n} Angebote ansehen →` : "Angebot ansehen →"),
   it: (n: number) => (n > 1 ? `Vedi ${n} offerte →` : "Vedi l'offerta →"),
   ru: (n: number) => (n > 1 ? `Смотреть ${n} ${ruPl(n, "предложение", "предложения", "предложений")} →` : "Смотреть предложение →"),

@@ -31,7 +31,7 @@ const T = {
   it: {
     empty: "Il tuo carrello è vuoto", discover: "Scopri le migliori offerte di Tenerife.", back: "Torna al negozio",
     title: "Il tuo carrello", less: "Meno", more: "Più", remove: "Rimuovi", subtotal: "Subtotale", igic: "IGIC (imposta delle Canarie)", included: "Inclusa",
-    total: "Totale", checkout: "Vai alla cassa", keep: "Continua a fare acquisti",
+    total: "Totale", checkout: "Vai alla cassa", keep: "Continua lo shopping",
   },
   ru: {
     empty: "Ваша корзина пуста", discover: "Откройте для себя лучшие предложения на Тенерифе.", back: "Вернуться в магазин",

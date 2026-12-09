@@ -12,7 +12,7 @@ const motoConditionsFr = [
 ];
 const motoReqFr = [
   "Permis de conduire valide (A2 ou A selon la moto).",
-  "Âge minimum : 21 ans.",
+  "Âge minimum : 21 ans.",
   "Au moins 2 ans d’expérience de conduite à moto.",
   "Carte d’identité ou passeport.",
 ];
@@ -33,17 +33,17 @@ const rentalIncludesFr = [
   "Moto révisée",
   "Service personnalisé",
 ];
-const rentalExtrasFr = ["Blouson : 5 €/jour", "Gants : 3 €/jour"];
+const rentalExtrasFr = ["Blouson : 5 €/jour", "Gants : 3 €/jour"];
 const rentalConditionsFr = [
   "Présentez-vous 15 minutes avant l’heure convenue.",
-  "Le permis de conduire original et une pièce d’identité doivent être présentés.",
-  "La moto est remise avec le plein et doit être rendue de la même façon.",
+  "Munissez-vous de votre permis de conduire original et d’une pièce d’identité.",
+  "La moto est remise avec le plein et doit être rendue avec le plein.",
   "La conduite hors route est interdite.",
 ];
 
 const stdFr = (extra: string[] = []) => [
-  "Réservation préalable obligatoire en indiquant votre numéro de commande.",
-  "Présentez le code ou le QR du bon au moment de la prestation.",
+  "Réservation obligatoire à l’avance, en indiquant votre numéro de commande.",
+  "Présentez le code ou le QR code du bon sur place.",
   "Valable 90 jours à compter de l’achat.",
   ...extra,
 ];
@@ -53,10 +53,10 @@ export const catalog: CatalogT = {
     restaurantes: {
       label: "Restos",
       name: "Restaurants",
-      seoTitle: "Bons plans restaurants à Tenerife, jusqu’à -40 %",
+      seoTitle: "Restaurants à Tenerife : bons plans jusqu’à -40 %",
       h1: "Offres restaurants à Tenerife",
       intro:
-        "Menus dégustation, dîners face à la mer, tapas et brunchs à prix réduit. Achetez le bon, réservez votre table et payez moins sur place.",
+        "Menus dégustation, dîners face à la mer, tapas et brunchs à prix doux. Achetez le bon, réservez votre table et payez moins sur place.",
     },
     bebidas: {
       label: "Boissons",
@@ -64,23 +64,23 @@ export const catalog: CatalogT = {
       seoTitle: "Cocktails et dégustations de vin à Tenerife en promo",
       h1: "Cocktails, vins et dégustations à Tenerife",
       intro:
-        "Rooftops, caves et bars à cocktails dans toute l’île. Des bons pour l’apéro au coucher du soleil, des dégustations de vins canariens et des happy hours.",
+        "Rooftops, caves et bars à cocktails aux quatre coins de l’île. Des bons pour l’apéro au coucher du soleil, des dégustations de vins canariens et des happy hours.",
     },
     dulces: {
       label: "Douceurs",
       name: "Douceurs et cafés",
-      seoTitle: "Pâtisseries, glaciers et cafés à Tenerife : bons plans",
-      h1: "Douceurs, café et goûters à Tenerife",
+      seoTitle: "Pâtisseries, glaciers et cafés à Tenerife : bons plans",
+      h1: "Douceurs, cafés et goûters à Tenerife",
       intro:
-        "Gâteaux, glaces artisanales, petits-déjeuners et goûters dans les meilleures pâtisseries et cafés du coin.",
+        "Gâteaux, glaces artisanales, petits-déjeuners et goûters dans les meilleures pâtisseries et les cafés les plus sympas de l’île.",
     },
     experiencias: {
       label: "Expériences",
       name: "Expériences et activités",
-      seoTitle: "Que faire à Tenerife en promo : excursions, moto et mer",
+      seoTitle: "Que faire à Tenerife en promo : excursions, moto et mer",
       h1: "Que faire à Tenerife",
       intro:
-        "Excursions au Teide, balades à moto, plongée, sorties en bateau et observation des baleines et dauphins. Réservez avec des guides locaux et économisez.",
+        "Excursions au Teide, balades à moto, plongée, sorties en bateau et observation des baleines et des dauphins. Partez avec des guides locaux, à prix réduit.",
     },
     bienestar: {
       label: "Bien-être",
@@ -88,15 +88,15 @@ export const catalog: CatalogT = {
       seoTitle: "Offres spa et massages à Tenerife",
       h1: "Spa, massages et bien-être à Tenerife",
       intro:
-        "Circuits spa, massages en duo et soins de beauté dans des hôtels et centres de bien-être locaux, à prix réduit.",
+        "Circuits spa, massages en duo et soins de beauté dans les spas d’hôtel et les centres de bien-être de l’île, à prix réduit.",
     },
     fiesta: {
       label: "Sorties",
       name: "Vie nocturne et fête",
-      seoTitle: "Sortir à Tenerife : entrées en club et tables VIP en promo",
+      seoTitle: "Sortir à Tenerife : clubs et tables VIP en promo",
       h1: "Vie nocturne à Tenerife",
       intro:
-        "Entrées, tables VIP et verres à Las Américas, Santa Cruz et La Laguna. De quoi faire la fête sans payer le prix fort.",
+        "Entrées en club, tables VIP et verres à Las Américas, Santa Cruz et La Laguna. De quoi faire la fête sans payer le prix fort.",
     },
   },
   zones: {
@@ -107,7 +107,7 @@ export const catalog: CatalogT = {
     },
     "los-cristianos": {
       intro:
-        "Un village de pêcheurs avec sa promenade en bord de mer, ses ferries pour La Gomera et ses terrasses animées. Idéal pour le poisson frais et les sorties en mer.",
+        "Un ancien village de pêcheurs avec sa promenade en bord de mer, ses ferries pour La Gomera et ses terrasses animées. Parfait pour le poisson frais et les sorties en mer.",
       highlights: ["Promenade du front de mer", "Plage de Las Vistas", "Ferry pour La Gomera"],
     },
     "playa-de-las-americas": {
@@ -117,12 +117,12 @@ export const catalog: CatalogT = {
     },
     "los-gigantes": {
       intro:
-        "Des falaises de 600 mètres qui plongent directement dans la mer. Le meilleur endroit pour voir dauphins et globicéphales en bateau.",
+        "Des falaises de 600 mètres qui tombent à pic dans l’océan. L’endroit rêvé pour observer dauphins et globicéphales en bateau.",
       highlights: ["Falaises", "Observation des baleines et dauphins", "Puerto Santiago"],
     },
     "el-medano": {
       intro:
-        "Un vent régulier, du kitesurf et de la planche à voile. Une ambiance jeune et décontractée au pied de la Montaña Roja.",
+        "Un vent régulier qui fait le bonheur des kitesurfeurs et des véliplanchistes. Une ambiance jeune et décontractée au pied de la Montaña Roja.",
       highlights: ["Kitesurf", "Montaña Roja", "Plage de La Tejita"],
     },
     teide: {
@@ -142,29 +142,29 @@ export const catalog: CatalogT = {
     },
     garachico: {
       intro:
-        "Une ville historique reconstruite sur la lave, avec des piscines naturelles et un itinéraire qui la relie à Icod de los Vinos.",
+        "Une petite ville historique rebâtie sur la lave, avec ses piscines naturelles et une jolie route jusqu’à Icod de los Vinos.",
       highlights: ["El Caletón", "Drago d’Icod", "Vieille ville"],
     },
     "santa-cruz-de-tenerife": {
       intro:
-        "La capitale : shopping, marché couvert, gastrobars et la plage de Las Teresitas à dix minutes.",
+        "La capitale : shopping, marché couvert, gastrobars et la plage de Las Teresitas à dix minutes.",
       highlights: ["Marché Nuestra Señora de África", "Las Teresitas", "Auditorio"],
     },
     "la-laguna": {
       intro:
-        "Ville universitaire classée au patrimoine mondial de l’UNESCO. Tapas, bars et vie nocturne dans des rues piétonnes.",
+        "Ville universitaire classée au patrimoine mondial de l’UNESCO. Tapas, bars et sorties dans ses rues piétonnes.",
       highlights: ["Vieille ville UNESCO", "Quartier des bars", "Porte d’entrée de l’Anaga"],
     },
     anaga: {
       intro:
-        "Forêt de lauriers, belvédères et routes sinueuses. Une réserve de biosphère et un paradis pour les randonneurs et les motards.",
+        "Forêt de lauriers, belvédères et routes en lacets. Une réserve de biosphère, paradis des randonneurs et des motards.",
       highlights: ["Cruz del Carmen", "Taganana", "Roque de las Bodegas"],
     },
   },
   vendors: {
     "teide-moto-experience": {
       description:
-        "Location de motos Voge et balades guidées sur les plus belles routes de Tenerife : Teide, Anaga, côte sud et route d’Icod et Garachico. Petits groupes et guides locaux.",
+        "Location de motos Voge et balades guidées sur les plus belles routes de Tenerife : Teide, Anaga, côte sud et route d’Icod et Garachico. Petits groupes et guides locaux.",
       hours: "Du lundi au dimanche, 9 h–19 h",
     },
     "la-terraza-del-duque": {
@@ -174,22 +174,22 @@ export const catalog: CatalogT = {
     },
     "guachinche-el-lagar": {
       description:
-        "Guachinche familial avec vin de sa propre récolte, viande de chèvre et papas arrugadas (pommes de terre ridées).",
+        "Guachinche familial : vin de la propriété, viande de chèvre et papas arrugadas (pommes de terre ridées).",
       hours: "mer.–dim., 12 h–22 h",
     },
     "sabor-santa-cruz": {
       description:
-        "Tapas créatives dans la rue La Noria. Produits canariens avec une touche fusion.",
+        "Tapas créatives dans la rue La Noria : produits canariens et touche fusion.",
       hours: "13 h–minuit",
     },
     "sunset-rooftop-americas": {
       description:
-        "Bar à cocktails sur le toit avec DJ au coucher du soleil et vue sur La Gomera.",
+        "Bar à cocktails sur les toits, DJ au coucher du soleil et vue sur La Gomera.",
       hours: "17 h–2 h",
     },
     "bodega-valle-norte": {
       description:
-        "Cave familiale aux vignes en terrasses. Visites guidées et dégustations de vins canariens.",
+        "Domaine familial aux vignes en terrasses. Visites guidées et dégustations de vins canariens.",
       hours: "mar.–sam., 10 h–18 h",
     },
     "dulce-laguna": {
@@ -199,7 +199,7 @@ export const catalog: CatalogT = {
     },
     "helados-la-playa": {
       description:
-        "Glaces artisanales aux fruits canariens : banane, gofio, mangue et amande.",
+        "Glaces artisanales aux fruits canariens : banane, gofio, mangue et amande.",
       hours: "11 h–23 h",
     },
     "oceano-spa": {
@@ -214,12 +214,12 @@ export const catalog: CatalogT = {
     },
     "azul-buceo": {
       description:
-        "Centre de plongée PADI. Baptêmes, plongées avec les tortues et formations.",
+        "Centre de plongée PADI : baptêmes, plongées avec les tortues et formations.",
       hours: "8 h 30–18 h",
     },
     "gigantes-sea-tours": {
       description:
-        "Bateau à fond de verre : dauphins, globicéphales et baignade face aux falaises.",
+        "Bateau à fond de verre : dauphins, globicéphales et baignade face aux falaises.",
       hours: "Départs à 10 h, 13 h et 16 h",
     },
     "noche-americas": {
@@ -229,13 +229,13 @@ export const catalog: CatalogT = {
     },
     "la-laguna-tapas-tour": {
       description:
-        "Tournée guidée des bars à tapas dans la vieille ville de La Laguna.",
+        "Tournée des bars à tapas avec guide dans la vieille ville de La Laguna.",
       hours: "ven.–sam., 20 h",
     },
   },
   offers: {
     7795: {
-      title: "Balade guidée à moto jusqu’au Teide | L’expérience ultime à Tenerife",
+      title: "Balade guidée à moto jusqu’au Teide : l’incontournable de Tenerife",
       shortTitle: "Balade à moto au Teide",
       summary:
         "De la côte jusqu’au parc national du Teide avec un guide local, à travers la pinède canarienne, les belvédères et les paysages volcaniques.",
@@ -243,7 +243,7 @@ export const catalog: CatalogT = {
       sections: [
         {
           title: "Le Teide sur deux roues",
-          body: "Parcourez quelques-unes des routes les plus spectaculaires de Tenerife avec un guide local. Nous montons de la côte au parc national du Teide, à travers la pinède canarienne et de belvédère en belvédère, avec des arrêts pour les photos et pour découvrir l’histoire de ce paysage classé au patrimoine mondial.",
+          body: "Parcourez quelques-unes des routes les plus spectaculaires de Tenerife avec un guide local. On monte de la côte jusqu’au parc national du Teide, à travers la pinède canarienne et de belvédère en belvédère, avec des pauses photo et l’histoire de ce paysage classé au patrimoine mondial racontée en chemin.",
         },
         { title: "La balade comprend", list: tourIncludesFr },
         {
@@ -255,7 +255,7 @@ export const catalog: CatalogT = {
       conditions: motoConditionsFr,
     },
     7802: {
-      title: "Balade guidée à moto dans l’Anaga | Forêts, belvédères et routes uniques",
+      title: "Balade guidée à moto dans l’Anaga : forêts, belvédères et lacets",
       shortTitle: "Balade à moto dans l’Anaga",
       summary:
         "Forêt de lauriers, virages et belvédères sur l’Atlantique dans le massif d’Anaga, réserve de biosphère.",
@@ -263,7 +263,7 @@ export const catalog: CatalogT = {
       sections: [
         {
           title: "L’Anaga à moto",
-          body: "Une journée sur les routes de montagne du massif d’Anaga : forêt de lauriers, Cruz del Carmen, Pico del Inglés et descente vers la côte nord. L’une des plus belles routes à moto d’Europe.",
+          body: "Une journée sur les routes de montagne du massif d’Anaga : forêt de lauriers, Cruz del Carmen, Pico del Inglés, puis descente vers la côte nord. L’un des plus beaux parcours à moto d’Europe.",
         },
         { title: "La balade comprend", list: tourIncludesFr },
         { title: "Conditions requises", list: motoReqFr },
@@ -271,7 +271,7 @@ export const catalog: CatalogT = {
       conditions: motoConditionsFr,
     },
     7805: {
-      title: "Balade guidée à moto sur la côte sud | Falaises de Los Gigantes et routes panoramiques",
+      title: "Balade guidée à moto sur la côte sud : falaises de Los Gigantes et routes panoramiques",
       shortTitle: "Balade à moto sur la côte sud",
       summary:
         "Des routes panoramiques à travers le sud-ouest jusqu’aux falaises de Los Gigantes, avec des arrêts aux belvédères.",
@@ -279,7 +279,7 @@ export const catalog: CatalogT = {
       sections: [
         {
           title: "La côte sud à moto",
-          body: "Un itinéraire court et très panoramique : départ de Costa Adeje vers Guía de Isora et Santiago del Teide, pour finir face aux falaises de Los Gigantes.",
+          body: "Un parcours court et très panoramique : départ de Costa Adeje, cap sur Guía de Isora et Santiago del Teide, pour finir face aux falaises de Los Gigantes.",
         },
         { title: "La balade comprend", list: tourIncludesFr },
         { title: "Conditions requises", list: motoReqFr },
@@ -287,15 +287,15 @@ export const catalog: CatalogT = {
       conditions: motoConditionsFr,
     },
     7813: {
-      title: "Balade guidée à moto à Icod de los Vinos et Garachico | La route la plus authentique de Tenerife",
+      title: "Balade guidée à moto à Icod de los Vinos et Garachico : le Tenerife authentique",
       shortTitle: "Balade à moto à Icod et Garachico",
       summary:
         "Le dragonnier millénaire d’Icod, la ville historique de Garachico et les piscines d’El Caletón, en traversant l’île à moto.",
       duration: "5 heures",
       sections: [
         {
-          title: "La route la plus authentique",
-          body: "Nous traversons Santiago del Teide vers le nord pour découvrir Icod de los Vinos et son dragonnier millénaire, puis nous descendons à Garachico, la ville renée sur la lave.",
+          title: "Le Tenerife authentique",
+          body: "Cap au nord par Santiago del Teide pour découvrir Icod de los Vinos et son dragonnier millénaire, puis descente vers Garachico, la ville qui a su renaître de la lave.",
         },
         { title: "La balade comprend", list: tourIncludesFr },
         { title: "Conditions requises", list: motoReqFr },
@@ -311,7 +311,7 @@ export const catalog: CatalogT = {
       sections: [
         {
           title: "Tenerife à votre rythme",
-          body: "La moto vous est remise contrôlée, propre et prête pour le Teide, l’Anaga, Los Gigantes ou Garachico.",
+          body: "La moto vous est remise révisée, propre et prête à partir pour le Teide, l’Anaga, Los Gigantes ou Garachico.",
         },
         { title: "La location comprend", list: rentalIncludesFr },
         { title: "Options", list: rentalExtrasFr },
@@ -319,7 +319,7 @@ export const catalog: CatalogT = {
           title: "Conditions requises",
           list: [
             "Permis de conduire catégorie A",
-            "Âge minimum : 21 ans",
+            "Âge minimum : 21 ans",
             "Au moins 2 ans d’expérience",
             "Carte d’identité ou passeport",
           ],
@@ -335,7 +335,7 @@ export const catalog: CatalogT = {
       title: "Location de moto Voge 525 DSX à Tenerife",
       shortTitle: "Location Voge 525 DSX (1 jour)",
       summary:
-        "Le trail le plus polyvalent pour les titulaires du permis A2. Idéal pour explorer l’île en toute liberté.",
+        "Le trail polyvalent par excellence pour les titulaires du permis A2. Idéal pour explorer l’île en toute liberté.",
       duration: "24 heures",
       sections: [
         {
@@ -348,7 +348,7 @@ export const catalog: CatalogT = {
           title: "Conditions requises",
           list: [
             "Permis de conduire catégorie A2",
-            "Âge minimum : 21 ans",
+            "Âge minimum : 21 ans",
             "Au moins 2 ans d’expérience",
             "Carte d’identité ou passeport",
           ],
@@ -380,7 +380,7 @@ export const catalog: CatalogT = {
       title: "Repas canarien dans un guachinche pour 4 avec vin maison",
       shortTitle: "Guachinche pour 4",
       summary:
-        "Viande de chèvre, travers de porc à l’ananas, papas arrugadas au mojo et une carafe de vin de la propriété.",
+        "Viande de chèvre, travers de porc et épi de maïs, papas arrugadas au mojo et une carafe du vin de la maison.",
       sections: [
         {
           title: "Ce qui est inclus",
@@ -406,7 +406,7 @@ export const catalog: CatalogT = {
       title: "2 cocktails au coucher du soleil sur un rooftop de Las Américas",
       shortTitle: "2 cocktails en rooftop",
       summary:
-        "Deux cocktails signature et des nachos à partager pendant que le soleil se couche derrière La Gomera.",
+        "Deux cocktails signature et des nachos à partager, pendant que le soleil se couche derrière La Gomera.",
       sections: [
         {
           title: "Ce qui est inclus",
@@ -445,7 +445,7 @@ export const catalog: CatalogT = {
       title: "2 coupes de glace artisanale aux fruits canariens à Los Cristianos",
       shortTitle: "2 coupes de glace artisanale",
       summary:
-        "Banane, gofio, mangue ou amande : des glaces préparées chaque matin au bord de la promenade.",
+        "Banane, gofio, mangue ou amande : des glaces préparées chaque matin, juste à côté de la promenade.",
       sections: [
         {
           title: "Ce qui est inclus",
@@ -485,7 +485,7 @@ export const catalog: CatalogT = {
       title: "Baptême de plongée avec les tortues à Los Cristianos",
       shortTitle: "Baptême de plongée",
       summary:
-        "Votre première plongée avec un moniteur PADI, sans expérience, dans une zone où vivent des tortues.",
+        "Votre première plongée, sans aucune expérience requise, avec un moniteur PADI et dans une zone fréquentée par les tortues.",
       duration: "3 heures",
       sections: [
         {
@@ -498,7 +498,7 @@ export const catalog: CatalogT = {
           ],
         },
       ],
-      conditions: stdFr(["Âge minimum : 10 ans.", "Savoir nager est obligatoire."]),
+      conditions: stdFr(["Âge minimum : 10 ans.", "Il est obligatoire de savoir nager."]),
     },
     9011: {
       title: "Observation des dauphins et globicéphales à Los Gigantes (3 h)",
@@ -512,12 +512,12 @@ export const catalog: CatalogT = {
           list: ["Sortie en bateau de 3 heures", "Repas et boissons à bord", "Arrêt baignade et snorkeling"],
         },
       ],
-      conditions: stdFr(["Enfants de 2 à 11 ans : même bon."]),
+      conditions: stdFr(["Enfants de 2 à 11 ans : même bon que les adultes."]),
     },
     9012: {
       title: "Entrée + 2 consommations dans une discothèque de Las Américas",
       shortTitle: "Entrée + 2 consommations",
-      summary: "Entrée sans faire la queue et deux consommations. Du jeudi au samedi.",
+      summary: "Coupe-file à l’entrée et deux consommations, du jeudi au samedi.",
       sections: [
         {
           title: "Ce qui est inclus",
@@ -529,7 +529,7 @@ export const catalog: CatalogT = {
     9013: {
       title: "Table VIP d’anniversaire (8 personnes) avec bouteille et gâteau",
       shortTitle: "Table VIP anniversaire",
-      summary: "Une table réservée, une bouteille premium avec softs, un gâteau et des bougies étincelles.",
+      summary: "Une table réservée, une bouteille premium avec softs, un gâteau et des bougies feux de Bengale.",
       sections: [
         {
           title: "Ce qui est inclus",

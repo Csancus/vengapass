@@ -33,7 +33,7 @@ Trattiamo solo i dati necessari per ciascuna finalità. A seconda di come utiliz
 
 ## 3. Per quali finalità utilizziamo i tuoi dati e su quale base giuridica
 
-- Gestire il tuo account, i tuoi ordini, il pagamento, l'emissione e il riscatto dei buoni, il credito interno e la gestione dei problemi. Base giuridica: esecuzione del contratto che stipuli con noi (art. 6.1.b GDPR).
+- Gestire il tuo account, i tuoi ordini, il pagamento, l'emissione e il riscatto dei buoni, il credito interno ed eventuali problemi. Base giuridica: esecuzione del contratto che stipuli con noi (art. 6.1.b GDPR).
 - Inviare e-mail di servizio: il link di accesso, la conferma dell'ordine, il buono, l'avviso di regalo e, se del caso, promemoria sulla scadenza dei tuoi buoni. Base giuridica: esecuzione del contratto e nostro legittimo interesse a garantire che tu possa utilizzare i tuoi buoni (art. 6.1.b e 6.1.f GDPR).
 - Emettere fatture e adempiere agli obblighi fiscali e contabili. Base giuridica: obbligo legale (art. 6.1.c GDPR).
 - Prevenire frodi e usi impropri dei buoni e proteggere la sicurezza della Piattaforma. Base giuridica: legittimo interesse (art. 6.1.f GDPR).
