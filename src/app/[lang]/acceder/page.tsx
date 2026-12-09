@@ -57,8 +57,8 @@ export default async function Login({ params, searchParams }: PageProps<"/[lang]
   const t = T[lang];
   const sp = await searchParams;
   const next = typeof sp.next === "string" ? sp.next : "";
-  // Demo accounts are shown on previews (and always while the database is not connected).
-  const showDemo = !supabaseEnabled || process.env.SITE_INDEXABLE !== "1";
+  // Demo accounts only while the database is not connected (with Supabase the demo cookie is ignored by getUser).
+  const showDemo = !supabaseEnabled;
   return (
     <section className="bg-grain">
       <div className="container-x grid gap-10 py-12 lg:grid-cols-2 lg:py-20">

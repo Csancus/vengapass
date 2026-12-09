@@ -23,7 +23,7 @@ async function startDemoSession(userId: string, next?: string) {
 
 /** Demo only: one-click login per role on the preview. */
 export async function demoLogin(formData: FormData) {
-  if (supabaseEnabled && process.env.SITE_INDEXABLE === "1") return;
+  if (supabaseEnabled) return; // real accounts only once the database is connected
   await startDemoSession(String(formData.get("userId")), String(formData.get("next") ?? ""));
 }
 
