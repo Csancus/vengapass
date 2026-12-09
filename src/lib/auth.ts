@@ -16,7 +16,7 @@ export async function getUser(): Promise<User | null> {
     const supabase = await createClient();
     const { data } = await supabase.auth.getUser();
     if (!data.user) return null;
-    const { data: p } = await supabase.from("profiles").select("name, role, city, created_at, vendors(slug)").eq("id", data.user.id).maybeSingle();
+    const { data: p } = await supabase.from("profiles").select("name, role, city, marketing_opt_in, created_at, vendors(slug)").eq("id", data.user.id).maybeSingle();
     return {
       id: data.user.id,
       email: data.user.email ?? "",
@@ -24,6 +24,7 @@ export async function getUser(): Promise<User | null> {
       role: (p?.role as Role) ?? "cliente",
       vendor: (p?.vendors as { slug?: string } | null)?.slug ?? undefined,
       city: p?.city ?? undefined,
+      marketing: !!p?.marketing_opt_in,
       createdAt: p?.created_at ?? data.user.created_at,
     };
   }

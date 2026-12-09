@@ -49,7 +49,7 @@ function demoAudience(): Contact[] {
       };
     });
   const clients: Contact[] = [
-    ...users.filter((u) => u.role === "cliente").map((u) => ({ email: u.email, name: u.name, kind: "cliente" as const, marketing: true, lang: "es" as const, demo: true })),
+    ...users.filter((u) => u.role === "cliente").map((u) => ({ email: u.email, name: u.name, kind: "cliente" as const, marketing: u.marketing ?? true, lang: "es" as const, demo: true })),
     ...DEMO_CUSTOMERS.map(([name, email, marketing, lang]) => ({ email, name, kind: "cliente" as const, marketing, lang, demo: true })),
   ];
   return [...biz, ...clients];
