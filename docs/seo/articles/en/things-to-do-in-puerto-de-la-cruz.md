@@ -2,26 +2,26 @@
 group: g-g-north
 lang: en
 slug: things-to-do-in-puerto-de-la-cruz
-title: "Things to do in Puerto de la Cruz (and where to eat)"
-metaTitle: "Things to do in Puerto de la Cruz and where to eat"
-metaDescription: "The best things to do in Puerto de la Cruz: the old town and harbour, Lago Martiánez, black-sand beaches, the botanical garden, day trips and where to eat."
-excerpt: "Tenerife's original resort is still its most characterful. A guide to the old town, the pools and beaches, day trips around the north and where to eat."
+title: "Where to eat in Puerto de la Cruz: a local's guide"
+metaTitle: "Where to eat in Puerto de la Cruz: a local's guide"
+metaDescription: "Where to eat in Puerto de la Cruz: fish by the harbour, tapas in the old town, guachinches up the valley, plus what to see between meals. A local's guide."
+excerpt: "Tenerife's original resort is still its most characterful, and it eats better than the south. Where to find fish, tapas and guachinches, and what to see between meals."
 coverKey: streetCafe
 cover: /blog/g-g-north/puerto-de-la-cruz-aerial.webp
 coverAlt: "Aerial view over the black sand of Playa Jardín towards Puerto de la Cruz and the green Orotava valley"
 category: "Areas"
-tags: ["Puerto de la Cruz", "north Tenerife", "things to do", "Lago Martiánez"]
+tags: ["Puerto de la Cruz", "north Tenerife", "restaurants", "Canarian food"]
 publishedAt: 2026-12-09
 relatedOffers: ["tour-guiado-en-moto-a-icod-de-los-vinos-y-garachico-la-ruta-mas-autentica-de-tenerife"]
-primaryKeyword: "things to do in puerto de la cruz"
-secondaryKeywords: ["puerto de la cruz restaurants", "best restaurants in puerto de la cruz", "things to do in tenerife north", "loro parque", "lago martianez"]
+primaryKeyword: "where to eat in puerto de la cruz"
+secondaryKeywords: ["puerto de la cruz restaurants", "best restaurants in puerto de la cruz", "puerto de la cruz food", "loro parque", "lago martianez"]
 ---
 
-Travellers were coming to Puerto de la Cruz long before anyone had heard of Costa Adeje. The town on Tenerife's north coast was the island's first proper resort, and it still feels nothing like the south: a real Canarian town with cobbled streets, a fishing harbour and plazas full of locals, backed by the green slopes of the Orotava valley with Teide on the skyline. There are plenty of things to do in Puerto de la Cruz, and it's the best base for exploring the north.
+Travellers were coming to Puerto de la Cruz long before anyone had heard of Costa Adeje. The town on Tenerife's north coast was the island's first proper resort, and it still feels nothing like the south: a real Canarian town with cobbled streets, a fishing harbour and plazas full of locals, backed by the green slopes of the Orotava valley with Teide on the skyline. It also eats better than the resorts down south, and knowing where to eat in Puerto de la Cruz is half the fun of a stay: fresh fish by the harbour, tapas in the old streets and home-made wine in the hills above.
 
-This guide covers the old town, the beaches and pools, the main attractions, day trips and where to eat, whether you're popping up from the south for the day or staying a while.
+This guide takes you through the town quarter by quarter, with the eating areas first and the pools, beaches and day trips you can fit in between meals, whether you're popping up from the south for the day or staying a while. If you just want a list of sights, see our [things to do in Puerto de la Cruz](/tenerife/puerto-de-la-cruz/que-hacer).
 
-## Things to do in Puerto de la Cruz: the old town and harbour
+## The old town and harbour: where to start eating
 
 The centre of Puerto de la Cruz is compact and easy to explore on foot.
 

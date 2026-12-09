@@ -2,10 +2,10 @@
 group: g-h-south
 lang: en
 slug: los-cristianos-restaurants-bars-things-to-do
-title: "Los Cristianos: restaurants, bars and things to do"
-metaTitle: "Los Cristianos restaurants, bars and things to do"
-metaDescription: "A local's guide to Los Cristianos restaurants, seafront bars and things to do: beaches, boat trips, the La Gomera ferry, diving and Playa de las Américas."
-excerpt: "Los Cristianos is a working harbour town turned holiday favourite. Where to eat, where to drink and what to do between the beach and the ferry port."
+title: "Los Cristianos restaurants and bars: a local's guide"
+metaTitle: "Los Cristianos restaurants and bars: a local's guide"
+metaDescription: "A local's guide to Los Cristianos restaurants and bars: fresh fish by the harbour, Italian and Canarian kitchens, seafront terraces and evening drinks."
+excerpt: "Los Cristianos is a working harbour town turned holiday favourite. Where to eat and where to drink, from seafront fish to Italian kitchens and late bars."
 coverKey: beach
 cover: /blog/g-h-south/las-vistas-los-cristianos.webp
 coverAlt: "Blue sunbeds and parasols on the wide sands of Playa de Las Vistas, with Los Cristianos behind"
@@ -19,7 +19,7 @@ secondaryKeywords: ["best restaurants in los cristianos", "los cristianos bars",
 
 Los Cristianos started out as a small fishing village and grew into one of the south's main resorts, but it has never lost its harbour-town feel. Ferries sail for La Gomera, fishing boats still tie up in the port and the promenade buzzes from breakfast until late. Los Cristianos restaurants reflect that mix: fresh fish on the seafront, a sizeable Italian community, British and Irish bars, and no-frills Canarian places a street or two back.
 
-Here's a practical guide to eating, drinking and filling your days in Los Cristianos, plus what to expect next door in Playa de las Américas.
+Here's a practical guide to eating and drinking in Los Cristianos, with a few ideas for between meals and what to expect next door in Playa de las Américas.
 
 ## Los Cristianos at a glance: harbour, beaches and restaurants
 
