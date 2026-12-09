@@ -5,7 +5,7 @@
     "metaDescription": "La Victoria de Acentejo, Tenerife: storia della conquista, chiesa dell'Encarnación, vigne e guachinches. Come arrivare e quando andare.",
     "h1": "La Victoria de Acentejo (Tenerife): guida al comune",
     "h2": "Cosa vedere a La Victoria de Acentejo e perché andarci",
-    "intro": "La Victoria de Acentejo, a Tenerife, è un paese di media collina del nord che deve il suo nome alla seconda battaglia di Acentejo, nel 1495, quando le truppe castigliane sconfissero i guanci un anno dopo la loro disfatta nella vicina La Matanza. Oggi è un comune tranquillo di vigne a terrazze, patate e guachinches, con una chiesa antica nel centro e ampie vedute sull'Atlantico. Non è una meta di grandi monumenti, ma una sosta autentica per chi percorre la comarca di Acentejo e vuole conoscere il nord rurale.",
+    "intro": "La Victoria de Acentejo, a Tenerife, è un paese di media collina del nord che deve il suo nome alla seconda battaglia di Acentejo, il 25 dicembre 1494, quando le truppe castigliane sconfissero i guanci pochi mesi dopo la loro disfatta nella vicina La Matanza. Oggi è un comune tranquillo di vigne a terrazze, patate e guachinches, con una chiesa antica nel centro e ampie vedute sull'Atlantico. Non è una meta di grandi monumenti, ma una sosta autentica per chi percorre la comarca di Acentejo e vuole conoscere il nord rurale.",
     "sections": [
       {
         "h2": "Dove si trova e come arrivare",
@@ -13,7 +13,7 @@
       },
       {
         "h2": "Storia: la seconda battaglia di Acentejo",
-        "md": "Dopo la sconfitta del 1494 a La Matanza, Alonso Fernández de Lugo tornò a Tenerife con un esercito rinforzato e, alla fine del 1495, sconfisse i guanci su queste terre. La vittoria aprì la strada alla conquista definitiva dell'isola l'anno seguente e diede il nome al comune. Oggi, tra vigne e case coloniche, è difficile immaginare che questo paesaggio tranquillo sia stato teatro di uno degli episodi decisivi della storia delle Canarie."
+        "md": "Dopo la sconfitta del 1494 a La Matanza, Alonso Fernández de Lugo tornò a Tenerife con un esercito rinforzato e, il 25 dicembre 1494, sconfisse i guanci su queste terre. La vittoria aprì la strada alla conquista definitiva dell'isola, completata nel 1496, e diede il nome al comune. Oggi, tra vigne e case coloniche, è difficile immaginare che questo paesaggio tranquillo sia stato teatro di uno degli episodi decisivi della storia delle Canarie."
       },
       {
         "h2": "Il paese e il suo paesaggio",
@@ -36,11 +36,11 @@
       { "label": "Regione", "value": "Nord di Tenerife (comarca di Acentejo)" },
       { "label": "Come arrivare", "value": "Autostrada TF-5; autobus TITSA" },
       { "label": "Da non perdere", "value": "Chiesa dell'Encarnación, guachinches, vigneti" },
-      { "label": "Storia", "value": "Seconda battaglia di Acentejo (1495)" },
+      { "label": "Storia", "value": "Seconda battaglia di Acentejo (1494)" },
       { "label": "Ideale per", "value": "Turismo rurale, vino e gastronomia" }
     ],
     "faq": [
-      { "q": "Perché si chiama La Victoria de Acentejo?", "a": "Per la seconda battaglia di Acentejo, nel 1495, in cui le truppe castigliane sconfissero i guanci dopo la disfatta subita un anno prima a La Matanza." },
+      { "q": "Perché si chiama La Victoria de Acentejo?", "a": "Per la seconda battaglia di Acentejo, nel dicembre 1494, in cui le truppe castigliane sconfissero i guanci dopo la disfatta subita pochi mesi prima a La Matanza." },
       { "q": "La Victoria ha una spiaggia?", "a": "La sua costa è fatta di scogliere, con pochissimi accessi. Le spiagge attrezzate più vicine sono a Puerto de la Cruz." },
       { "q": "Cosa vedere a La Victoria in una mattinata?", "a": "La chiesa dell'Encarnación e la sua piazza, una passeggiata lungo la strada principale e, se è stagione, un pranzo in un guachinche." }
     ]
@@ -59,7 +59,7 @@
       },
       {
         "title": "Scoprire la storia della seconda battaglia di Acentejo",
-        "md": "Alla fine del 1495, le truppe di Alonso Fernández de Lugo sconfissero qui i guanci, un anno dopo il disastro di La Matanza. Questa vittoria aprì la strada alla conquista definitiva di Tenerife e diede il nome al paese. Per capire bene la storia, visita anche il comune vicino e il suo burrone: guarda [cosa fare a La Matanza de Acentejo](/tenerife/la-matanza-de-acentejo/que-hacer). Le due battaglie sono l'episodio più famoso della conquista dell'isola.",
+        "md": "Il 25 dicembre 1494, le truppe di Alonso Fernández de Lugo sconfissero qui i guanci, pochi mesi dopo il disastro di La Matanza. Questa vittoria aprì la strada alla conquista definitiva di Tenerife e diede il nome al paese. Per capire bene la storia, visita anche il comune vicino e il suo burrone: guarda [cosa fare a La Matanza de Acentejo](/tenerife/la-matanza-de-acentejo/que-hacer). Le due battaglie sono l'episodio più famoso della conquista dell'isola.",
         "image": "la-victoria-de-acentejo-paisaje-acentejo"
       },
       {

@@ -42,7 +42,7 @@
     "faq": [
       { "q": "Hat Guía de Isora Strände?", "a": "Ja, wenn auch kleine: den Ortsstrand von Playa San Juan, Kieselbuchten und das Naturschwimmbecken von Alcalá. Die Küste besteht aus Vulkangestein und ist weniger verbaut als die von Adeje." },
       { "q": "Kann man von Guía de Isora aus zum Teide fahren?", "a": "Ja. Die TF-38 beginnt in Chío und führt hinauf nach Boca Tauce im Teide-Nationalpark. Es ist eine der schönsten Auffahrten, zwischen schwarzen Lavaströmen und Kiefernwald." },
-      { "q": "Ist der Ort eine gute Basis für den Westen Teneriffas?", "a": "Eine sehr gute: Los Gigantes und Masca liegen im Norden, Costa Adeje im Süden und der Teide darüber – alles in weniger als einer Stunde erreichbar." }
+      { "q": "Ist der Ort eine gute Basis für den Westen Teneriffas?", "a": "Eine sehr gute: Los Gigantes und Masca liegen im Nordwesten, Costa Adeje im Süden und der Teide darüber – alles in weniger als einer Stunde erreichbar." }
     ]
   },
   "todo": {
@@ -94,7 +94,7 @@
       },
       {
         "title": "Der Küste nach Westen folgen",
-        "md": "Von Guía de Isora führt die TF-47 an der Küste entlang nach Puerto Santiago und zu den Klippen von Los Gigantes, nur wenige Minuten entfernt. Unterwegs liegen kleine Kieselbuchten und spontane Aussichtspunkte über den Bananenplantagen, das Meer immer zur Linken. Wenn du mehrere Ziele verbinden möchtest, schau dir die [Unternehmungen in Santiago del Teide](/tenerife/santiago-del-teide/que-hacer) und Richtung Süden die [Unternehmungen in Adeje](/tenerife/adeje/que-hacer) an. Die ganze Region ist unter [Westen und Isla Baja](/tenerife/oeste) zusammengefasst.",
+        "md": "Von Guía de Isora führt die TF-47 an der Küste entlang nach Nordwesten bis Puerto Santiago und zu den Klippen von Los Gigantes, nur wenige Minuten entfernt. Unterwegs liegen kleine Kieselbuchten und spontane Aussichtspunkte über den Bananenplantagen, das Meer immer zur Linken. Wenn du mehrere Ziele verbinden möchtest, schau dir die [Unternehmungen in Santiago del Teide](/tenerife/santiago-del-teide/que-hacer) und Richtung Süden die [Unternehmungen in Adeje](/tenerife/adeje/que-hacer) an. Die ganze Region ist unter [Westen und Isla Baja](/tenerife/oeste) zusammengefasst.",
         "image": "guia-de-isora-costa-tf47"
       }
     ],

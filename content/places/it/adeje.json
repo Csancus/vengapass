@@ -17,7 +17,7 @@
       },
       {
         "h2": "Spiagge e natura",
-        "md": "Le spiagge di Adeje compaiono in ogni lista delle [spiagge più belle di Tenerife](/tenerife/top-10/mejores-playas-de-tenerife): Playa del Duque, Fañabé e Torviscas, con sabbia dorata e servizi, e La Caleta, dall'atmosfera più marinara. Camminando da La Caleta si arriva a Diego Hernández, una caletta semiselvaggia senza costruzioni. Il grande spazio naturale è il **Barranco del Infierno**, un burrone protetto come riserva naturale speciale con un sentiero fino a una cascata, ad accesso limitato e su prenotazione. In mare, la fascia protetta tra Teno e Rasca permette di vedere delfini e globicefali quasi ogni giorno."
+        "md": "Le spiagge di Adeje compaiono in ogni lista delle [spiagge più belle di Tenerife](/tenerife/top-10/mejores-playas-de-tenerife): Playa del Duque, Fañabé e Torviscas, con sabbia dorata e servizi, e La Caleta, dall'atmosfera più marinara. Camminando da La Caleta si arriva a Diego Hernández, una caletta semiselvaggia senza costruzioni. Il grande spazio naturale è il **Barranco del Infierno**, un burrone protetto come riserva naturale speciale con un sentiero fino a una cascata; l'accesso è regolamentato e ha avuto chiusure temporanee, quindi controlla lo stato e la prenotazione sul sito ufficiale prima di andare. In mare, la fascia protetta tra Teno e Rasca permette di vedere delfini e globicefali quasi ogni giorno."
       },
       {
         "h2": "Gastronomia e prodotti locali",
@@ -41,7 +41,7 @@
     ],
     "faq": [
       { "q": "Costa Adeje e Adeje sono la stessa cosa?", "a": "Costa Adeje è la zona turistica del comune di Adeje, sul mare. Il centro storico di Adeje si trova qualche chilometro più in alto, sul pendio." },
-      { "q": "Bisogna prenotare il Barranco del Infierno?", "a": "Sì. L'accesso al sentiero è limitato e si prenota in anticipo sui canali ufficiali. Porta scarpe chiuse e acqua." },
+      { "q": "Bisogna prenotare il Barranco del Infierno?", "a": "L'accesso al sentiero è regolamentato, con numero chiuso e prenotazione, ma negli ultimi anni ha avuto chiusure temporanee. Prima di andare controlla lo stato attuale e la prenotazione sul sito ufficiale, e porta scarpe chiuse e acqua." },
       { "q": "Siam Park si trova ad Adeje?", "a": "Sì, il parco acquatico Siam Park è a Costa Adeje, a pochi minuti dalle spiagge e ben collegato in autobus." }
     ]
   },
@@ -54,7 +54,7 @@
     "items": [
       {
         "title": "Percorrere il Barranco del Infierno",
-        "md": "Il sentiero del Barranco del Infierno parte dalla parte alta del centro di Adeje e si addentra in una gola protetta fino a una cascata, cosa rarissima nel sud dell'isola. Lungo il percorso ci sono ginepri (sabinas), euforbie candelabro (cardones) e pareti di roccia altissime. L'accesso è limitato e richiede la prenotazione sui canali ufficiali, quindi organizzati per tempo e porta scarpe chiuse, acqua e qualcosa di caldo per i tratti all'ombra.",
+        "md": "Il sentiero del Barranco del Infierno parte dalla parte alta del centro di Adeje e si addentra in una gola protetta fino a una cascata, cosa rarissima nel sud dell'isola. Lungo il percorso ci sono euforbie candelabro (cardones), salici lungo il ruscello e pareti di roccia altissime. L'accesso è regolamentato, con numero chiuso e prenotazione, e negli ultimi anni il sentiero ha avuto chiusure temporanee: prima di andare controlla lo stato attuale e la prenotazione sul sito ufficiale. Porta scarpe chiuse, acqua e qualcosa di caldo per i tratti all'ombra.",
         "image": "adeje-barranco-del-infierno"
       },
       {
@@ -94,7 +94,7 @@
       },
       {
         "title": "Vedere la Casa Fuerte",
-        "md": "La Casa Fuerte di Adeje è una casa fortificata del XVI secolo, legata all'antica signoria di Adeje e alla storia della canna da zucchero nel sud. Si trova nella parte bassa del centro e, anche se l'interno non è sempre visitabile, merita uno sguardo da fuori per capire il passato del comune prima del turismo. Abbinala alla visita della chiesa di Santa Úrsula.",
+        "md": "La Casa Fuerte di Adeje è una casa fortificata del XVI secolo, legata all'antica signoria di Adeje e alla storia della canna da zucchero nel sud. Si trova nella parte alta del centro, vicino alla chiesa di Santa Úrsula e all'inizio del sentiero del Barranco del Infierno, e, anche se l'interno non è sempre visitabile, merita uno sguardo da fuori per capire il passato del comune prima del turismo. Abbinala alla visita della chiesa di Santa Úrsula.",
         "image": "adeje-casa-fuerte"
       },
       {

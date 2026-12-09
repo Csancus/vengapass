@@ -42,7 +42,7 @@
     "faq": [
       { "q": "Guía de Isora ha delle spiagge?", "a": "Sì, anche se piccole: la spiaggia urbana di Playa San Juan, calette di ciottoli e la piscina naturale di Alcalá. È una costa di roccia vulcanica, meno urbanizzata di quella di Adeje." },
       { "q": "Si può salire al Teide da Guía de Isora?", "a": "Sì. La TF-38 parte da Chío e sale fino a Boca Tauce, nel Parco Nazionale del Teide. È una delle salite più belle, tra colate nere e pineta." },
-      { "q": "È una buona base per l'ovest di Tenerife?", "a": "Ottima: Los Gigantes e Masca sono a nord, Costa Adeje a sud e il Teide sopra, tutto a meno di un'ora." }
+      { "q": "È una buona base per l'ovest di Tenerife?", "a": "Ottima: Los Gigantes e Masca sono a nord-ovest, Costa Adeje a sud e il Teide sopra, tutto a meno di un'ora." }
     ]
   },
   "todo": {
@@ -94,7 +94,7 @@
       },
       {
         "title": "Seguire la costa verso ovest",
-        "md": "Da Guía de Isora, la TF-47 costeggia il mare verso Puerto Santiago e le scogliere di Los Gigantes, a pochi minuti. Lungo la strada ci sono piccole calette di ciottoli e belvedere improvvisati sopra i bananeti, con il mare sempre a sinistra. Se vuoi concatenare più tappe, guarda [cosa fare a Santiago del Teide](/tenerife/santiago-del-teide/que-hacer) e, verso sud, [cosa fare ad Adeje](/tenerife/adeje/que-hacer). Tutta la regione è riassunta in [Ovest e Isla Baja](/tenerife/oeste).",
+        "md": "Da Guía de Isora, la TF-47 costeggia il mare verso nord-ovest fino a Puerto Santiago e le scogliere di Los Gigantes, a pochi minuti. Lungo la strada ci sono piccole calette di ciottoli e belvedere improvvisati sopra i bananeti, con il mare sempre a sinistra. Se vuoi concatenare più tappe, guarda [cosa fare a Santiago del Teide](/tenerife/santiago-del-teide/que-hacer) e, verso sud, [cosa fare ad Adeje](/tenerife/adeje/que-hacer). Tutta la regione è riassunta in [Ovest e Isla Baja](/tenerife/oeste).",
         "image": "guia-de-isora-costa-tf47"
       }
     ],

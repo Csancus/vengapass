@@ -17,7 +17,7 @@
       },
       {
         "h2": "Beaches and nature",
-        "md": "Adeje's beaches feature on any list of [Tenerife's best beaches](/tenerife/top-10/mejores-playas-de-tenerife): Playa del Duque, Fañabé and Torviscas, with golden sand and full facilities, and La Caleta, with more of a fishing-village feel. A walk from La Caleta brings you to Diego Hernández, an undeveloped, semi-wild cove. The big natural draw is the **Barranco del Infierno**, a special nature reserve with a trail up to a waterfall; numbers are limited and you must book ahead. Offshore, the protected strip between Teno and Rasca means dolphins and pilot whales are seen almost daily."
+        "md": "Adeje's beaches feature on any list of [Tenerife's best beaches](/tenerife/top-10/mejores-playas-de-tenerife): Playa del Duque, Fañabé and Torviscas, with golden sand and full facilities, and La Caleta, with more of a fishing-village feel. A walk from La Caleta brings you to Diego Hernández, an undeveloped, semi-wild cove. The big natural draw is the **Barranco del Infierno**, a special nature reserve with a trail up to a waterfall; access is regulated and has seen temporary closures, so check its status and booking on the official website before you go. Offshore, the protected strip between Teno and Rasca means dolphins and pilot whales are seen almost daily."
       },
       {
         "h2": "Food and local produce",
@@ -41,7 +41,7 @@
     ],
     "faq": [
       { "q": "Are Costa Adeje and Adeje the same place?", "a": "Costa Adeje is the resort area of the municipality of Adeje, by the sea. Adeje's historic old town sits a few kilometres further up the hillside." },
-      { "q": "Do I need to book the Barranco del Infierno?", "a": "Yes. Access to the trail is limited and must be booked in advance through the official channels. Wear closed shoes and bring water." },
+      { "q": "Do I need to book the Barranco del Infierno?", "a": "Access to the trail is regulated, with capped numbers and advance booking, but it has had temporary closures in recent years. Check its current status and book on the official website before you go, and wear closed shoes and bring water." },
       { "q": "Is Siam Park in Adeje?", "a": "Yes, the Siam Park water park is in Costa Adeje, a few minutes from the beaches and well served by bus." }
     ]
   },
@@ -54,7 +54,7 @@
     "items": [
       {
         "title": "Walk the Barranco del Infierno",
-        "md": "The Barranco del Infierno trail starts at the top of Adeje old town and heads into a protected gorge up to a waterfall, something of a rarity in the dry south. Along the way you'll pass Canary junipers, spurges and towering rock walls. Access is limited and must be booked in advance through the official channels, so plan ahead and bring closed shoes, water and a light layer for the shady stretches.",
+        "md": "The Barranco del Infierno trail starts at the top of Adeje old town and heads into a protected gorge up to a waterfall, something of a rarity in the dry south. Along the way you'll pass cardón spurges, willows by the stream and towering rock walls. Access is regulated, with capped numbers and advance booking, and the trail has had temporary closures in recent years, so check its current status and book on the official website before you go. Bring closed shoes, water and a light layer for the shady stretches.",
         "image": "adeje-barranco-del-infierno"
       },
       {
@@ -94,7 +94,7 @@
       },
       {
         "title": "See the Casa Fuerte",
-        "md": "The Casa Fuerte of Adeje is a 16th-century fortified house linked to the old lordship of Adeje and to the history of sugar cane in the south. It stands in the lower part of the old town and, although the interior isn't always open, it's well worth a look from outside to understand the municipality's past before tourism. Pair it with a visit to the church of Santa Úrsula.",
+        "md": "The Casa Fuerte of Adeje is a 16th-century fortified house linked to the old lordship of Adeje and to the history of sugar cane in the south. It stands at the top of the old town, by the church of Santa Úrsula and close to the start of the Barranco del Infierno path, and, although the interior isn't always open, it's well worth a look from outside to understand the municipality's past before tourism. Pair it with a visit to the church of Santa Úrsula.",
         "image": "adeje-casa-fuerte"
       },
       {

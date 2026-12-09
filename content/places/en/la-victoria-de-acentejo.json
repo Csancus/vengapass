@@ -5,7 +5,7 @@
     "metaDescription": "A guide to La Victoria de Acentejo, Tenerife: conquest history, the Encarnación church, vineyards and guachinches. Getting there and when to go.",
     "h1": "La Victoria de Acentejo, Tenerife: a guide to the municipality",
     "h2": "What La Victoria de Acentejo is like and why go",
-    "intro": "La Victoria de Acentejo, Tenerife, is a hillside town in the north named after the second battle of Acentejo in 1495, when the Castilian army defeated the Guanches a year after its rout in neighbouring La Matanza. Today it's a quiet farming municipality of terraced vineyards, potato fields and guachinches, with an old parish church at its heart and wide views over the Atlantic. It isn't a place of grand monuments, but it's a genuine stop for anyone touring the Acentejo district and keen to see the rural north.",
+    "intro": "La Victoria de Acentejo, Tenerife, is a hillside town in the north named after the second battle of Acentejo on 25 December 1494, when the Castilian army defeated the Guanches just months after its rout in neighbouring La Matanza. Today it's a quiet farming municipality of terraced vineyards, potato fields and guachinches, with an old parish church at its heart and wide views over the Atlantic. It isn't a place of grand monuments, but it's a genuine stop for anyone touring the Acentejo district and keen to see the rural north.",
     "sections": [
       {
         "h2": "Where it is and how to get there",
@@ -13,7 +13,7 @@
       },
       {
         "h2": "History: the second battle of Acentejo",
-        "md": "After the 1494 defeat at La Matanza, Alonso Fernández de Lugo returned to Tenerife with a reinforced army and, towards the end of 1495, beat the Guanches on this ground. The victory paved the way for the final conquest of the island the following year and gave the town its name. Among today's vineyards and farmhouses, it's hard to imagine this peaceful landscape as the scene of one of the turning points in Canarian history."
+        "md": "After the 1494 defeat at La Matanza, Alonso Fernández de Lugo returned to Tenerife with a reinforced army and, on 25 December 1494, beat the Guanches on this ground. The victory paved the way for the final conquest of the island, completed in 1496, and gave the town its name. Among today's vineyards and farmhouses, it's hard to imagine this peaceful landscape as the scene of one of the turning points in Canarian history."
       },
       {
         "h2": "The town and its landscape",
@@ -36,11 +36,11 @@
       { "label": "Region", "value": "North Tenerife (Acentejo district)" },
       { "label": "Getting there", "value": "TF-5 motorway; TITSA buses" },
       { "label": "Don't miss", "value": "Encarnación church, guachinches, vineyards" },
-      { "label": "History", "value": "Second battle of Acentejo (1495)" },
+      { "label": "History", "value": "Second battle of Acentejo (1494)" },
       { "label": "Good for", "value": "Rural breaks, wine and food" }
     ],
     "faq": [
-      { "q": "Why is it called La Victoria de Acentejo?", "a": "After the second battle of Acentejo in 1495, when the Castilian troops defeated the Guanches following their own defeat at La Matanza a year earlier." },
+      { "q": "Why is it called La Victoria de Acentejo?", "a": "After the second battle of Acentejo in December 1494, when the Castilian troops defeated the Guanches following their own defeat at La Matanza earlier that year." },
       { "q": "Does La Victoria have a beach?", "a": "Its coast is mostly cliffs with hardly any access. The nearest beaches with facilities are in Puerto de la Cruz." },
       { "q": "What can I see in La Victoria in a morning?", "a": "The Encarnación church and its square, a stroll along the old main road and, in season, lunch at a guachinche." }
     ]
@@ -59,7 +59,7 @@
       },
       {
         "title": "Discover the second battle of Acentejo",
-        "md": "Towards the end of 1495, Alonso Fernández de Lugo's troops defeated the Guanches here, a year after their disaster at La Matanza. The victory opened the way to the final conquest of Tenerife and gave the town its name. To get the full story, visit the neighbouring town and its ravine too: see [things to do in La Matanza de Acentejo](/tenerife/la-matanza-de-acentejo/que-hacer). The two battles are the most famous episode of the island's conquest.",
+        "md": "On 25 December 1494, Alonso Fernández de Lugo's troops defeated the Guanches here, just months after their disaster at La Matanza. The victory opened the way to the final conquest of Tenerife and gave the town its name. To get the full story, visit the neighbouring town and its ravine too: see [things to do in La Matanza de Acentejo](/tenerife/la-matanza-de-acentejo/que-hacer). The two battles are the most famous episode of the island's conquest.",
         "image": "la-victoria-de-acentejo-paisaje-acentejo"
       },
       {

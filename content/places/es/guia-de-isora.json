@@ -42,7 +42,7 @@
     "faq": [
       { "q": "¿Guía de Isora tiene playas?", "a": "Sí, aunque pequeñas: la playa urbana de Playa San Juan, calas de callao y la piscina natural de Alcalá. Es costa de roca volcánica, menos urbanizada que la de Adeje." },
       { "q": "¿Se puede subir al Teide desde Guía de Isora?", "a": "Sí. La TF-38 sale de Chío y sube hasta Boca Tauce, en el Parque Nacional del Teide. Es una de las subidas más bonitas, entre coladas negras y pinar." },
-      { "q": "¿Es buena base para el oeste de Tenerife?", "a": "Muy buena: Los Gigantes y Masca quedan al norte, Costa Adeje al sur y el Teide arriba, todo a menos de una hora." }
+      { "q": "¿Es buena base para el oeste de Tenerife?", "a": "Muy buena: Los Gigantes y Masca quedan al noroeste, Costa Adeje al sur y el Teide arriba, todo a menos de una hora." }
     ]
   },
   "todo": {
@@ -94,7 +94,7 @@
       },
       {
         "title": "Seguir la costa hacia el oeste",
-        "md": "Desde Guía de Isora, la TF-47 bordea la costa hacia Puerto Santiago y los acantilados de Los Gigantes, a pocos minutos. Por el camino hay pequeñas calas de callao y miradores improvisados sobre las plataneras, con el mar siempre a la izquierda. Si te apetece encadenar planes, consulta [qué hacer en Santiago del Teide](/tenerife/santiago-del-teide/que-hacer) y, hacia el sur, [qué hacer en Adeje](/tenerife/adeje/que-hacer). Toda la región está resumida en [Oeste e Isla Baja](/tenerife/oeste).",
+        "md": "Desde Guía de Isora, la TF-47 bordea la costa hacia el noroeste, hasta Puerto Santiago y los acantilados de Los Gigantes, a pocos minutos. Por el camino hay pequeñas calas de callao y miradores improvisados sobre las plataneras, con el mar siempre a la izquierda. Si te apetece encadenar planes, consulta [qué hacer en Santiago del Teide](/tenerife/santiago-del-teide/que-hacer) y, hacia el sur, [qué hacer en Adeje](/tenerife/adeje/que-hacer). Toda la región está resumida en [Oeste e Isla Baja](/tenerife/oeste).",
         "image": "guia-de-isora-costa-tf47"
       }
     ],
