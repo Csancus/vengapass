@@ -390,3 +390,71 @@ export async function invoicePdf(d: InvoicePdfData, language: Lang): Promise<Uin
   w.text(t.note, { size: 9, color: MUTED });
   return doc.save();
 }
+
+// ---------------------------------------------------------------- signed partner contract
+
+export interface ContractPdfData {
+  company: string;
+  text: string; // the signed text (markdown), exactly as shown and signed
+  legalName: string;
+  taxId: string;
+  signerName: string;
+  signerId: string;
+  signature: string; // PNG data URL
+  signedAt: string;
+  ip: string;
+  version: string;
+  textHash: string;
+  iban?: string;
+}
+
+/** The signed contract as a PDF (admin download and attachment of the "contract signed" email). */
+export async function contractPdf(d: ContractPdfData): Promise<Uint8Array> {
+  const { doc, w } = await setup(`Contrato de colaboración – ${d.company}`);
+  header(w, "CONTRATO FIRMADO");
+  const inline = (s: string) => s.replace(/\*\*(.+?)\*\*/g, "$1").replace(/__(.+?)__/g, "$1").replace(/`([^`]+)`/g, "$1");
+  for (const raw of d.text.split("\n")) {
+    const line = raw.trimEnd();
+    if (!line.trim()) {
+      w.y -= 4;
+      continue;
+    }
+    const h = /^(#{1,6})\s+(.*)$/.exec(line);
+    if (h) {
+      w.y -= 4;
+      w.text(inline(h[2]), { size: h[1].length === 1 ? 14 : 11, bold: true, color: h[1].length === 1 ? BRAND : INK, gap: 2 });
+      continue;
+    }
+    const li = /^\s*[-*]\s+(.*)$/.exec(line);
+    if (li) {
+      w.text(`•  ${inline(li[1])}`, { size: 9, x: M + 10 });
+      continue;
+    }
+    const bold = /^\*\*(.+)\*\*$/.test(line.trim());
+    w.text(inline(line), { size: 9, bold, color: INK });
+  }
+  w.rule(14);
+  w.text("Firma electrónica", { size: 11, bold: true, gap: 4 });
+  const when = new Date(d.signedAt).toLocaleString("es-ES", { timeZone: "Atlantic/Canary" });
+  for (const l of [
+    `Firmado por ${d.signerName} (DNI/NIE ${d.signerId}) en nombre de ${d.legalName} (${d.taxId})`,
+    `Fecha: ${when} (hora de Canarias) · IP: ${d.ip} · Versión ${d.version}`,
+    `IBAN: ${d.iban || "no indicado al firmar"}`,
+    `Huella SHA-256 del texto firmado: ${d.textHash}`,
+  ])
+    w.text(l, { size: 8.5, color: MUTED });
+  const m = /^data:image\/png;base64,(.+)$/.exec(d.signature);
+  if (m) {
+    try {
+      const png = await doc.embedPng(Buffer.from(m[1], "base64"));
+      const hgt = 90;
+      const wid = Math.min(260, (png.width / png.height) * hgt);
+      w.ensure(hgt + 16);
+      w.y -= hgt + 8;
+      w.page.drawImage(png, { x: M, y: w.y, width: wid, height: hgt });
+    } catch {
+      w.text("[firma no disponible]", { size: 8.5, color: MUTED });
+    }
+  }
+  return doc.save();
+}

@@ -12,6 +12,7 @@ import { findApplicationByToken, get, insert, list, newId, newToken, update, typ
 import { MAX_OFFER_IMAGES, applyOfferFields, findOffer, findVendor, linkExpired, offerFields, offerImages, offerSections, partnerContact, setOfferLiveStatus, vendorCanSell } from "@/lib/partners/lifecycle";
 import { fmtDate, todayCanary } from "@/lib/format";
 import { logActivity } from "@/lib/activity";
+import { contractFileName, signedContractPdf } from "@/lib/partners/contract-pdf";
 import { isLang, pickLang, type Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
 import { SITE, onSale } from "@/lib/queries";
@@ -292,11 +293,19 @@ export async function signContract(_p: FormState, fd: FormData): Promise<FormSta
     ctaLabel: t.welcomeCta,
     ctaUrl: `${SITE.url}${lp(appLang(a), "/acceder")}?next=%2Fpanel`,
   }, a.firstName);
+  // The signed contract goes to the admin inbox as a PDF attachment (also downloadable in Admin › Solicitudes).
+  let attachments: { filename: string; content: string }[] | undefined;
+  try {
+    attachments = [{ filename: contractFileName(a, contract), content: Buffer.from(await signedContractPdf(a, contract)).toString("base64") }];
+  } catch (e) {
+    console.error("[contract] PDF for the admin email failed:", e);
+  }
   await notifyAdmin(
     `Contrato firmado: ${a.company}`,
-    `${f.representante} (DNI ${f.dni}) ha firmado el contrato ${CONTRACT_VERSION} en nombre de ${f.empresa} (${f.cif}).\n\nLa cuenta del colaborador está activa.`,
+    `${f.representante} (DNI ${f.dni}) ha firmado el contrato ${CONTRACT_VERSION} en nombre de ${f.empresa} (${f.cif}).\n\nLa cuenta del colaborador está activa.${attachments ? "\n\nTe adjuntamos el contrato firmado en PDF." : ""}`,
     "Ver el contrato",
     `${SITE.url}/admin/solicitudes/${a.id}`,
+    attachments,
   );
   return { status: "ok" };
 }

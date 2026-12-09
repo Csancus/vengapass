@@ -30,6 +30,8 @@ await step("approve", async () => {
   admin = await login("admin@vengapass.com");
   await admin.goto(base + "/admin/emails");
   ok((await admin.locator("[data-testid=outbox]").textContent()).includes(`Nueva solicitud de negocio: ${COMPANY}`), "admin notified of new application");
+  const appMail = await admin.locator("[data-testid=outbox] li").filter({ hasText: `Nueva solicitud de negocio: ${COMPANY}` }).first().textContent();
+  ok(appMail.includes("Para contact@vengapass.com"), "new application notice goes to contact@vengapass.com");
   await admin.goto(base + "/admin/solicitudes");
   const card = admin.locator("div.flex-wrap").filter({ hasText: COMPANY }).filter({ has: admin.getByRole("button", { name: "Aprobar y enviar contrato" }) }).last();
   await card.getByRole("button", { name: "Aprobar y enviar contrato" }).click();
@@ -68,11 +70,30 @@ await step("sign", async () => {
   ok((await p.locator("text=Acceso restringido").count()) === 1, "link cannot be reused");
 });
 
+await step("owner admin contact@vengapass.com: signed-contract email with PDF, admin access", async () => {
+  const owner = await login("contact@vengapass.com");
+  ok(new URL(owner.url()).pathname.startsWith("/admin"), "contact@vengapass.com signs in to /admin (" + new URL(owner.url()).pathname + ")");
+  await owner.goto(base + "/admin/emails");
+  const mail = await owner.locator("[data-testid=outbox] li").filter({ hasText: `Contrato firmado: ${COMPANY}` }).first().textContent();
+  ok(mail.includes("Para contact@vengapass.com"), "signed-contract notice goes to contact@vengapass.com");
+  ok(/adjunto: contrato-vengapass-bar-prueba-flujo-\d{4}-\d{2}-\d{2}\.pdf/.test(mail), "signed contract attached as PDF");
+  await owner.goto(base + "/admin/solicitudes");
+  ok((await owner.locator("text=" + COMPANY).count()) > 0, "owner admin sees the application in Admin › Solicitudes");
+  await owner.context().close();
+});
+
 await step("admin sees contract", async () => {
   await admin.goto(base + "/admin/solicitudes");
   await admin.locator("a", { hasText: "Ver contrato firmado" }).first().click();
   await admin.waitForSelector("img[alt^='Firma de']");
   ok((await admin.locator("text=SHA-256").count()) >= 1, "signed contract with signature + hash");
+  const href = await admin.getByTestId("contract-pdf").getAttribute("href");
+  const r = await admin.request.get(base + href);
+  const body = await r.body();
+  ok(r.status() === 200 && (r.headers()["content-type"] ?? "").includes("application/pdf") && body.subarray(0, 4).toString() === "%PDF" && body.length > 5000, `contract PDF download (${body.length} bytes)`);
+  const anon = await (await b.newContext()).newPage();
+  ok((await anon.request.get(base + href)).status() === 403, "contract PDF: forbidden without admin session");
+  await anon.context().close();
   await admin.screenshot({ path: out + "/flow-contract.png", fullPage: true });
 });
 

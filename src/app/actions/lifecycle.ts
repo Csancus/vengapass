@@ -14,6 +14,7 @@ import { createAdminClient, supabaseEnabled } from "@/lib/supabase/server";
 import type { Role, User } from "@/lib/types";
 import type { FormState } from "./partners";
 import { pickLang } from "@/lib/i18n/config";
+import { isOwnerAdmin } from "@/lib/admins";
 
 async function requireRoleIn(roles: string[]) {
   const u = await getUser();
@@ -236,9 +237,12 @@ export async function setUserRole(userId: string, role: string): Promise<FormSta
     if (!p && !u) return { status: "error", message: "Usuario no encontrado." };
     from = p?.role ?? from;
     label = p?.name ?? label;
+    const { data: au } = await db.auth.admin.getUserById(userId);
+    if (role !== "admin" && isOwnerAdmin(au?.user?.email)) return { status: "error", message: "Es una cuenta de administración principal (ADMIN_EMAILS): siempre es administrador." };
     const { error } = await db.from("profiles").update({ role }).eq("id", userId);
     if (error) return { status: "error", message: error.message };
   } else if (!u) return { status: "error", message: "Usuario no encontrado." };
+  else if (role !== "admin" && isOwnerAdmin(u.email)) return { status: "error", message: "Es una cuenta de administración principal (ADMIN_EMAILS): siempre es administrador." };
   if (u) u.role = role as Role;
   if (from === role) return { status: "ok", message: "Sin cambios." };
   await logActivity(me, "usuario.rol", `Usuario ${label}`, `${from ?? "?"} → ${role}`);

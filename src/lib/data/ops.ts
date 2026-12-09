@@ -4,6 +4,7 @@ import { offers, vendors } from "./catalog";
 // Demo users – one per role. Password for all: "demo".
 const G = globalThis as unknown as { __vpUsers?: User[] };
 export const users: User[] = (G.__vpUsers ??= [
+  { id: "u-owner", name: "Vengapass", email: "contact@vengapass.com", role: "admin", createdAt: "2025-09-01" }, // owner admin (src/lib/admins.ts)
   { id: "u-admin", name: "Laura Admin", email: "admin@vengapass.com", role: "admin", createdAt: "2025-09-01" },
   { id: "u-editor", name: "Marcos Editor", email: "contenido@vengapass.com", role: "editor", createdAt: "2026-01-15" },
   { id: "u-vendor", name: "Emiliano", email: "info@teidemotoexperience.com", role: "colaborador", vendor: "teide-moto-experience", createdAt: "2026-08-11" },

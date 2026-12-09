@@ -1,6 +1,6 @@
 import type { EmailOtpType } from "@supabase/supabase-js";
 import { NextResponse, type NextRequest } from "next/server";
-import { homeFor } from "@/lib/auth";
+import { homeFor, ownerAdminRole } from "@/lib/auth";
 import { isLang, langOfPath } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
 import { createClient, supabaseEnabled } from "@/lib/supabase/server";
@@ -39,7 +39,7 @@ export async function GET(req: NextRequest) {
   if (!data.user) return NextResponse.redirect(loginUrl);
 
   const { data: p } = await supabase.from("profiles").select("name, role").eq("id", data.user.id).maybeSingle();
-  const role = ((p?.role as Role) ?? "cliente") satisfies Role;
+  const role = await ownerAdminRole(data.user.id, data.user.email, (p?.role as Role) ?? "cliente");
   const name = (p?.name as string) || (data.user.email ?? "").split("@")[0];
   // Staff roles go to their dashboard unless a specific page was requested.
   const target = validNext ? next : homeFor(role, lang);
