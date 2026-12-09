@@ -77,8 +77,8 @@ export const catalog: CatalogT = {
     experiencias: {
       label: "Expériences",
       name: "Expériences et activités",
-      seoTitle: "Que faire à Tenerife en promo : excursions, moto et mer",
-      h1: "Que faire à Tenerife",
+      seoTitle: "Activités à Tenerife en promo : excursions, moto et mer",
+      h1: "Activités et expériences à Tenerife en promo",
       intro:
         "Excursions au Teide, balades à moto, plongée, sorties en bateau et observation des baleines et des dauphins. Partez avec des guides locaux, à prix réduit.",
     },

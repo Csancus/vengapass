@@ -77,8 +77,8 @@ export const catalog: CatalogT = {
     experiencias: {
       label: "Erlebnisse",
       name: "Erlebnisse und Aktivitäten",
-      seoTitle: "Unternehmungen auf Teneriffa mit Rabatt: Touren, Motorrad, Meer",
-      h1: "Erlebnisse und Aktivitäten auf Teneriffa",
+      seoTitle: "Aktivitäten auf Teneriffa mit Rabatt: Touren, Motorrad, Meer",
+      h1: "Rabatte auf Erlebnisse und Aktivitäten auf Teneriffa",
       intro:
         "Teide-Touren, Motorradrouten, Tauchen, Bootsausflüge sowie Wal- und Delfinbeobachtung. Mit einheimischen Guides buchen und sparen.",
     },

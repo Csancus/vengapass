@@ -78,7 +78,7 @@ export const categories: Category[] = [
     label: "Experiencias",
     name: "Experiencias y actividades",
     seoTitle: "Actividades en Tenerife con descuento: tours, motos y mar",
-    h1: "Experiencias y actividades en Tenerife",
+    h1: "Ofertas en experiencias y actividades en Tenerife",
     intro: "Tours por el Teide, rutas en moto, buceo, barcos y avistamiento de cetáceos. Reserva con guías locales y ahorra.",
     emoji: "🏍️",
     color: "from-violet-500 to-indigo-600",

@@ -206,7 +206,7 @@ if (anyCredit) ok(credits > 0, `photo credit lines rendered (${credits})`);
 // ---------- 2. markdown links in every content file resolve (Spanish canonical paths) ----------
 await step("content links", async () => {
   const files = [];
-  for (const dir of [`${C}/places`, `${C}/top10`]) for (const l of LANGS) if (existsSync(`${dir}/${l}`)) for (const f of readdirSync(`${dir}/${l}`)) if (f.endsWith(".json")) files.push(`${dir}/${l}/${f}`);
+  for (const dir of [`${C}/places`, `${C}/top10`, `${C}/categories`]) for (const l of LANGS) if (existsSync(`${dir}/${l}`)) for (const f of readdirSync(`${dir}/${l}`)) if (f.endsWith(".json")) files.push(`${dir}/${l}/${f}`);
   const links = new Map();
   for (const f of files) for (const m of readFileSync(f, "utf8").matchAll(/\]\((\/[^)\s]*)\)/g)) links.set(m[1], [...(links.get(m[1]) ?? []), f]);
   const bad = [];
@@ -233,6 +233,69 @@ await step("content links", async () => {
   for (const f of files) for (const m of readFileSync(f, "utf8").matchAll(/\]\((?!\/|https:\/\/)([^)]*)\)/g)) bare.push(`${m[1]} (${f})`);
   ok(bare.length === 0, `content markdown: links are Spanish paths or https${bare.length ? `: ${bare.slice(0, 5).join(", ")}` : ""}`);
 });
+
+// ---------- 2b. category guides (content/categories/<lang>/<slug>.json) on the category pages ----------
+// Per category and language: 200, one h1, the first h2 is still the offer listing heading, the guide is rendered
+// below the offers with at least 350 words, FAQPage JSON-LD with the file's questions, every guide link answers
+// 200 and is in the sitemap, and the "more ideas" block links the landing that fits the category.
+const CAT_SEG = { es: "categoria-producto", en: "category", fr: "categorie", de: "kategorie", it: "categoria", ru: "kategoriya" };
+const CATS = ["restaurantes", "bebidas", "dulces", "experiencias", "bienestar", "fiesta"];
+const LANDING = {
+  spa: { es: "/spa-tenerife", en: "/en/spa-deals-tenerife", fr: "/fr/offres-spa-tenerife", de: "/de/spa-teneriffa", it: "/it/offerte-spa-tenerife", ru: "/ru/spa-na-tenerife" },
+  night: { es: "/que-hacer-en-tenerife-de-noche", en: "/en/tenerife-nightlife", fr: "/fr/tenerife-la-nuit", de: "/de/teneriffa-nachtleben", it: "/it/tenerife-di-notte", ru: "/ru/nochnaya-zhizn-tenerife" },
+};
+const CAT_LANDING = { bienestar: LANDING.spa, fiesta: LANDING.night, bebidas: LANDING.night };
+const catH1s = new Map();
+for (const l of LANGS) for (const slug of CATS) {
+  const path = `${pre(l)}/${CAT_SEG[l]}/${slug}`;
+  const tag = `${l} category ${path}`;
+  await step(tag, async () => {
+    const f = read(`content/categories/${l}/${slug}.json`);
+    ok(!!f, `${tag}: content/categories/${l}/${slug}.json exists`);
+    if (!f) return;
+    const r = await p.goto(base + path);
+    ok(r.status() === 200 && new URL(p.url()).pathname === path, `${tag} → 200 without redirect`);
+    const d = await p.evaluate(() => {
+      const g = document.querySelector("[data-testid=category-guide]");
+      const ld = [...document.querySelectorAll('script[type="application/ld+json"]')].flatMap((s) => { try { const j = JSON.parse(s.textContent); return Array.isArray(j) ? j : [j]; } catch { return []; } });
+      return {
+        h1: [...document.querySelectorAll("h1")].map((h) => h.innerText.trim()),
+        h2: document.querySelector("h2")?.innerText.trim() ?? "",
+        guideH2s: g ? [...g.querySelectorAll("h2")].map((h) => h.innerText.trim()) : [],
+        guideText: g?.innerText ?? "",
+        guideAfterOffers: !!g && [...document.querySelectorAll("main a[href*='/']")].some((a) => /\/(producto|product|produit|produkt|prodotto)\//.test(a.getAttribute("href")) && (a.compareDocumentPosition(g) & Node.DOCUMENT_POSITION_FOLLOWING)),
+        guideLinks: g ? [...g.querySelectorAll("a[href^='/']")].map((a) => a.getAttribute("href")) : [],
+        links: [...document.querySelectorAll("main a[href^='/']")].map((a) => a.getAttribute("href")),
+        faq: ld.find((x) => x["@type"] === "FAQPage")?.mainEntity ?? null,
+      };
+    });
+    ok(d.h1.length === 1, `${tag}: exactly one h1 (${d.h1.join(" | ")})`);
+    catH1s.set(`${l}:${slug}`, d.h1[0]);
+    ok(!!d.h2 && d.h2 !== f.h2 && !d.guideH2s.includes(d.h2), `${tag}: first h2 is the listing heading ("${d.h2}")`);
+    ok(d.guideH2s[0] === f.h2 && f.sections.every((s) => d.guideH2s.includes(s.h2)), `${tag}: guide h2 + ${f.sections.length} section h2s rendered`);
+    ok(d.guideAfterOffers, `${tag}: guide rendered below the offer listing`);
+    const n = words(d.guideText).length;
+    ok(n >= 350, `${tag}: guide has ${n} words (min 350)`);
+    ok(Array.isArray(d.faq) && d.faq.length === (f.faq?.length ?? 0) && d.faq.length >= 3, `${tag}: FAQPage JSON-LD with ${d.faq?.length ?? 0} questions`);
+    const targets = [...new Set(d.guideLinks)];
+    ok(targets.length >= 4, `${tag}: ${targets.length} internal links in the guide`);
+    const bad = [];
+    for (const h of targets) if ((await status(h)) !== 200) bad.push(`${h} ${STATUS.get(h)}`);
+    ok(bad.length === 0, `${tag}: guide links answer 200${bad.length ? `: ${bad.join(", ")}` : ""}`);
+    const out = targets.filter((h) => !SITEMAP.has(h));
+    ok(out.length === 0, `${tag}: guide links only to sitemap pages${out.length ? `: ${out.join(", ")}` : ""}`);
+    if (CAT_LANDING[slug]) ok(d.links.includes(CAT_LANDING[slug][l]), `${tag}: links the landing ${CAT_LANDING[slug][l]}`);
+  });
+}
+// The experiences category no longer shares its h1 with the "things to do in Tenerife" landing.
+for (const l of LANGS) {
+  await step(`${l} experiencias h1`, async () => {
+    await p.goto(base + LANDING_TODO[l]);
+    const landingH1 = (await p.locator("h1").first().innerText()).trim();
+    const catH1 = catH1s.get(`${l}:experiencias`);
+    ok(!!catH1 && catH1 !== landingH1, `${l}: experiencias h1 "${catH1}" differs from the landing h1 "${landingH1}"`);
+  });
+}
 
 // ---------- 3. fallback languages, route precedence and the localized segment ----------
 await step("fallbacks and routing", async () => {

@@ -1,0 +1,27 @@
+{
+  "h2": "Guía de ofertas en experiencias y actividades en Tenerife",
+  "sections": [
+    {
+      "h2": "Cómo funcionan las ofertas en actividades y experiencias en Tenerife",
+      "md": "Las **ofertas en actividades y experiencias en Tenerife** de VengaPass te permiten reservar tours, salidas en barco, buceo o rutas en moto con empresas locales pagando menos. Compras el bono online con el precio final, IGIC incluido, y recibes al instante un código único con QR por email y en «Mis bonos».\n\nEn las actividades la **reserva previa es casi siempre obligatoria**, porque las plazas, los barcos y los guías son limitados. Contacta con la empresa, da tu número de pedido, elige fecha y hora y presenta el código el día de la actividad. Cada oferta detalla qué incluye, la duración, el punto de encuentro, la edad mínima y los requisitos (por ejemplo, el carnet de conducir en las motos), además de si se puede cambiar o cancelar la reserva y con cuánta antelación. La validez suele ser de 90 días desde la compra. Si el negocio no presta el servicio, te devolvemos el importe como saldo en VengaPass, válido 12 meses."
+    },
+    {
+      "h2": "Actividades con descuento en Tenerife: mar, montaña y motor",
+      "md": "- **Mar.** Avistamiento de delfines y calderones, salidas en barco, kayak y bautismos de buceo. Los calderones viven todo el año frente a la costa suroeste, en el canal entre Tenerife y La Gomera; te lo contamos en [ver delfines en Tenerife](/blog/ver-delfines-en-tenerife).\n- **Montaña.** El [Teide](/tenerife/teide) es el gran imprescindible: excursiones guiadas, paisajes volcánicos y cielos limpios para ver las estrellas. Para caminar por tu cuenta, consulta las [mejores rutas de senderismo de Tenerife](/tenerife/top-10/mejores-rutas-de-senderismo-en-tenerife).\n- **Motor.** Las rutas guiadas y el alquiler de moto son una forma distinta de recorrer la isla, del Teide a Anaga o a la costa oeste; tienes precios, carnet y rutas en [alquilar moto en Tenerife](/blog/alquilar-moto-en-tenerife)."
+    },
+    {
+      "h2": "Experiencias por zonas: sur, oeste, Teide y norte",
+      "md": "La mayoría de las actividades de mar salen del sur y del oeste: [Los Cristianos](/tenerife/los-cristianos) para buceo y barcos, y [Los Gigantes](/tenerife/los-gigantes) para ver cetáceos bajo los acantilados. El Teide queda a una hora aproximada en coche tanto desde la costa sur como desde el valle de La Orotava, y algunas excursiones incluyen la recogida; la oferta lo indica.\n\nEl norte y el macizo de [Anaga](/tenerife/anaga) son terreno de senderismo, laurisilva y carreteras de curvas, perfectos para una ruta en moto. Si buscas ideas para todo el viaje, no solo actividades, la página [qué hacer en Tenerife](/que-hacer-en-tenerife) reúne planes de todas las categorías."
+    },
+    {
+      "h2": "Consejos antes de reservar una experiencia con descuento",
+      "md": "- **Reserva pronto** en temporada alta y en vacaciones escolares; las salidas de barco de la mañana suelen llenarse antes.\n- **Mira el parte.** El viento y el mar pueden cambiar los planes, y en el Teide hace frío incluso en verano: lleva una capa de abrigo.\n- **Lleva lo que pide la oferta**: documento de identidad, carnet de conducir, calzado cerrado o bañador.\n- **Con niños**, revisa la edad mínima: los barcos suelen admitir niños desde 2 años y el buceo desde 10; tienes más ideas en [planes con niños en Tenerife](/planes-con-ninos-tenerife).\n- **Para regalar**, una experiencia se recuerda más que un objeto: mira los [regalos originales en Tenerife](/regalos-tenerife)."
+    }
+  ],
+  "faq": [
+    { "q": "¿Hay que reservar las actividades compradas con descuento?", "a": "Sí, casi siempre. Contacta con la empresa con tu número de pedido para elegir fecha y hora, y presenta el código del bono el día de la actividad." },
+    { "q": "¿Qué pasa si la actividad se suspende por mal tiempo?", "a": "Las salidas de mar y montaña dependen del tiempo. Habla con la empresa para cambiar la fecha: las condiciones de cada oferta indican la política de cambios y cancelación." },
+    { "q": "¿Pueden participar niños?", "a": "Depende de la actividad. Cada oferta indica la edad mínima y si los niños necesitan su propio bono. Los barcos suelen admitir niños desde 2 años y el buceo desde 10." },
+    { "q": "¿Cuánto tiempo es válido el bono?", "a": "Normalmente 90 días desde la compra; la validez exacta aparece en cada oferta. Reserva con margen, sobre todo en temporada alta." }
+  ]
+}

@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { clip, pageMeta } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { ChipLinks, ListingBody, ListingHero } from "@/components/listing";
+import { PlaceMd } from "@/components/places/place-md";
+import { categoryGuide } from "@/lib/category-guides";
 import { categories } from "@/lib/data/catalog";
 import type { Lang } from "@/lib/i18n/config";
 import { catalogLangs } from "@/lib/i18n/localize";
@@ -16,9 +18,6 @@ const T = {
     inZone: (c: string, z: string) => `${c} en ${z}`,
     byZone: (c: string) => `${c} por zona`,
     moreIdeas: "Más ideas",
-    gifts: "Regalos",
-    couples: "En pareja",
-    thingsToDo: "Qué hacer en Tenerife",
   },
   en: {
     home: "Home",
@@ -26,9 +25,6 @@ const T = {
     inZone: (c: string, z: string) => `${c} in ${z}`,
     byZone: (c: string) => `${c} by area`,
     moreIdeas: "More ideas",
-    gifts: "Gifts",
-    couples: "As a couple",
-    thingsToDo: "Things to do in Tenerife",
   },
   fr: {
     home: "Accueil",
@@ -36,9 +32,6 @@ const T = {
     inZone: (c: string, z: string) => `${c} à ${z}`,
     byZone: (c: string) => `${c} par zone`,
     moreIdeas: "Plus d’idées",
-    gifts: "Cadeaux",
-    couples: "En couple",
-    thingsToDo: "Que faire à Tenerife",
   },
   de: {
     home: "Startseite",
@@ -46,9 +39,6 @@ const T = {
     inZone: (c: string, z: string) => `${c} in ${z}`,
     byZone: (c: string) => `${c} nach Gegend`,
     moreIdeas: "Weitere Ideen",
-    gifts: "Geschenke",
-    couples: "Zu zweit",
-    thingsToDo: "Unternehmungen auf Teneriffa",
   },
   it: {
     home: "Home",
@@ -56,9 +46,6 @@ const T = {
     inZone: (c: string, z: string) => `${c} a ${z}`,
     byZone: (c: string) => `${c} per zona`,
     moreIdeas: "Altre idee",
-    gifts: "Regali",
-    couples: "In coppia",
-    thingsToDo: "Cosa fare a Tenerife",
   },
   ru: {
     home: "Главная",
@@ -66,11 +53,22 @@ const T = {
     inZone: (c: string, z: string) => `${c}: ${z}`,
     byZone: (c: string) => `${c} по районам`,
     moreIdeas: "Ещё идеи",
-    gifts: "Подарки",
-    couples: "Для двоих",
-    thingsToDo: "Чем заняться на Тенерифе",
   },
 };
+
+/**
+ * "More ideas": the intent, gift and residents landings that fit each category (Spanish slugs, first 4 indexable).
+ * Also the main internal inlinks of the spa, nightlife, residents and Christmas landings.
+ */
+const IDEAS: Record<string, string[]> = {
+  restaurantes: ["donde-comer-en-tenerife", "ofertas-residentes-canarias", "planes-en-pareja-tenerife", "regalos-tenerife"],
+  bebidas: ["que-hacer-en-tenerife-de-noche", "planes-en-pareja-tenerife", "ofertas-residentes-canarias", "regalo-navidad-tenerife"],
+  dulces: ["planes-con-ninos-tenerife", "que-hacer-en-tenerife-cuando-llueve", "regalo-navidad-tenerife", "ofertas-residentes-canarias"],
+  experiencias: ["que-hacer-en-tenerife", "planes-con-ninos-tenerife", "regalos-tenerife", "ofertas-tenerife"],
+  bienestar: ["spa-tenerife", "planes-en-pareja-tenerife", "regalo-navidad-tenerife", "ofertas-residentes-canarias"],
+  fiesta: ["que-hacer-en-tenerife-de-noche", "ofertas-residentes-canarias", "planes-en-pareja-tenerife", "regalos-tenerife"],
+};
+const IDEAS_DEFAULT = ["que-hacer-en-tenerife", "regalos-tenerife", "planes-en-pareja-tenerife"];
 
 export const dynamicParams = false;
 export const generateStaticParams = () => categories.map((c) => ({ slug: c.slug }));
@@ -92,6 +90,9 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/catego
   const list = filterOffers({ categoria: c.slug }, lang);
   // Top zones for this category (only zone × category pages with enough offers to be indexed).
   const zoneLinks = categoryZoneLinks(lang, c, 6);
+  // Category guide (content/categories): sections below the offers, then its FAQ (with FAQPage JSON-LD).
+  const guide = categoryGuide(c.slug, lang);
+  const ctx = `categoria-producto/${c.slug}`;
   return (
     <>
       <ListingHero lang={lang} crumbs={[{ href: lp(lang, "/"), label: t.home }, { label: c.name }]} title={c.h1} intro={c.intro} image={c.image} count={list.length}>
@@ -101,14 +102,27 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/catego
         lang={lang}
         heading={t.listH2(c.name)}
         offers={list}
+        faq={guide?.faq}
         related={[
           { title: t.byZone(c.name), links: zoneLinks },
           {
             title: t.moreIdeas,
-            links: landingLinks(lang, ["que-hacer-en-tenerife", "regalos-tenerife", "planes-en-pareja-tenerife"]),
+            links: landingLinks(lang, IDEAS[c.slug] ?? IDEAS_DEFAULT, 4),
           },
         ]}
-      />
+      >
+        {guide && (
+          <article className="container-x max-w-3xl py-10" data-testid="category-guide">
+            <h2 className="text-3xl font-extrabold">{guide.h2}</h2>
+            {guide.sections.map((s) => (
+              <section key={s.h2}>
+                <h2 className="mt-10 text-2xl font-extrabold">{s.h2}</h2>
+                <PlaceMd md={s.md} lang={lang} ctx={ctx} />
+              </section>
+            ))}
+          </article>
+        )}
+      </ListingBody>
     </>
   );
 }

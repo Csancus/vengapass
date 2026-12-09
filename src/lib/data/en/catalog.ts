@@ -31,8 +31,8 @@ export const categoriesEn: Record<
   experiencias: {
     label: "Experiences",
     name: "Experiences and activities",
-    seoTitle: "Tenerife activities for less: tours, motorbikes and boat trips",
-    h1: "Things to do in Tenerife",
+    seoTitle: "Tenerife activity deals: tours, motorbikes and boat trips",
+    h1: "Discounts on experiences and activities in Tenerife",
     intro:
       "Teide tours, motorbike routes, diving, boat trips and whale and dolphin watching. Book with local guides and save.",
   },
