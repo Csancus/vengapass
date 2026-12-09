@@ -2,10 +2,10 @@
 group: g-h-south
 lang: fr
 slug: que-faire-tenerife-sud
-title: "Que faire à Tenerife sud : Los Cristianos, Las Américas et Costa Adeje"
-metaTitle: "Que faire à Tenerife sud : Los Cristianos, Costa Adeje"
-metaDescription: "Que faire à Tenerife sud ? Plages, sorties en mer, falaises de Los Gigantes, restaurants et soirées : le guide station par station."
-excerpt: "Plages, sorties en mer, falaises de Los Gigantes, bonnes tables et soirées : notre guide pratique du sud de Tenerife, station par station."
+title: "Los Cristianos, Las Américas, Costa Adeje : le guide des stations du sud"
+metaTitle: "Los Cristianos, Las Américas, Costa Adeje : guide du sud"
+metaDescription: "Los Cristianos, Las Américas, Costa Adeje ou Los Gigantes ? Plages, ambiance, sorties en mer et tables : choisissez votre station du sud de Tenerife."
+excerpt: "Village de pêcheurs, quartier de la fête, station confort ou falaises au calme : notre guide des stations du sud de Tenerife pour choisir la vôtre."
 coverKey: costaSur
 cover: /blog/g-h-south/las-vistas-los-cristianos.webp
 coverAlt: "Playa de Las Vistas à Los Cristianos : sable clair, parasols bleus et immeubles blancs au pied des collines"
@@ -16,13 +16,13 @@ relatedOffers:
   - tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas
   - alquiler-de-moto-voge-525-dsx-en-tenerife
   - tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife
-primaryKeyword: "que faire tenerife sud"
-secondaryKeywords: ["tenerife sud", "activité tenerife sud", "restaurant tenerife sud", "jet ski tenerife sud", "randonnée tenerife sud", "los cristianos", "costa adeje", "playa de las americas"]
+primaryKeyword: "stations tenerife sud"
+secondaryKeywords: ["tenerife sud", "où loger tenerife sud", "restaurant tenerife sud", "jet ski tenerife sud", "randonnée tenerife sud", "los cristianos", "costa adeje", "playa de las americas"]
 ---
 
-Que faire à Tenerife sud quand on a fait le tour de la piscine de l'hôtel ? Bien plus qu'on ne le croit. Sec et ensoleillé presque toute l'année, le sud de l'île concentre l'essentiel des hébergements, des plages aménagées, des sorties en mer et de la vie nocturne. Chaque station y a pourtant son caractère, et bien la choisir change tout le séjour. Voici notre guide, station par station.
+Los Cristianos, Playa de las Américas, Costa Adeje : trois stations qui se touchent presque, mais qui ne se ressemblent pas. Sec et ensoleillé presque toute l'année, le sud de l'île concentre l'essentiel des hébergements, des plages aménagées, des sorties en mer et de la vie nocturne. Chaque station y a pourtant son caractère, et bien la choisir change tout le séjour. Voici notre guide, station par station, Los Gigantes compris.
 
-## Que faire à Tenerife sud : quelle station choisir ?
+## Stations du sud de Tenerife : laquelle choisir ?
 
 En résumé : Los Cristianos est le village de pêcheurs devenu petite ville, Playa de las Américas l'adresse de la fête, Costa Adeje celle du confort, et Los Gigantes celle des falaises et du calme. Les trois premières se touchent presque et se rejoignent à pied par le front de mer ; Los Gigantes est à une quarantaine de minutes plus à l'ouest.
 
@@ -110,7 +110,7 @@ Quelques précautions : surveillez votre verre, prenez les taxis officiels et i
 ### Quelle est la meilleure station de Tenerife sud ?
 Costa Adeje pour le confort et les belles plages, Los Cristianos pour les familles et l'ambiance de petite ville, Playa de las Américas pour la fête, Los Gigantes pour le calme et les paysages.
 
-### Que faire à Tenerife sud sans voiture ?
+### Peut-on profiter du sud de Tenerife sans voiture ?
 Plages, sorties en mer, plongée et vie nocturne sont accessibles à pied ou en bus entre Los Cristianos, Las Américas et Costa Adeje. Pour le Teide, optez pour une excursion organisée.
 
 ### Peut-on faire de la randonnée dans le sud de Tenerife ?

@@ -2,10 +2,10 @@
   "name": "San Cristóbal de La Laguna",
   "hub": {
     "metaTitle": "La Laguna Tenerife : guide de la ville classée UNESCO",
-    "metaDescription": "La Laguna à Tenerife : centre historique classé à l'UNESCO, accès, Anaga, piscines de Punta del Hidalgo, cuisine locale et fêtes. Notre guide.",
-    "h1": "San Cristóbal de La Laguna (Tenerife) : guide de la commune",
+    "metaDescription": "Flânez dans le centre UNESCO de La Laguna, entre tapas, laurisylve d'Anaga et piscines de Punta del Hidalgo. Notre guide pour bien préparer la visite.",
+    "h1": "San Cristóbal de La Laguna : la cité UNESCO qui a inspiré l'Amérique",
     "h2": "La Laguna, Tenerife : pourquoi la visiter",
-    "intro": "San Cristóbal de La Laguna, à Tenerife, est la ville la plus chargée d'histoire des Canaries : fondée à la fin du XVe siècle, son centre ancien est inscrit au patrimoine mondial de l'UNESCO depuis 1999 et a servi de modèle à de nombreuses villes coloniales d'Amérique. C'est aussi une ville universitaire, à l'ambiance jeune, avec ses bars à tapas et ses rues piétonnes où l'on aime se perdre. La commune, qui compte environ 160 000 habitants, descend jusqu'à la côte de Bajamar et de Punta del Hidalgo et monte jusqu'à la laurisylve d'Anaga : il y a de quoi faire bien plus qu'une simple balade.",
+    "intro": "San Cristóbal de La Laguna, à Tenerife, est l'une des villes au passé le plus riche des Canaries : fondée à la fin du XVe siècle, son centre ancien est inscrit au patrimoine mondial de l'UNESCO depuis 1999 et a servi de modèle à de nombreuses villes coloniales d'Amérique. C'est aussi une ville universitaire, à l'ambiance jeune, avec ses bars à tapas et ses rues piétonnes où l'on aime se perdre. La commune, qui compte environ 160 000 habitants, descend jusqu'à la côte de Bajamar et de Punta del Hidalgo et monte jusqu'à la laurisylve d'Anaga : il y a de quoi faire bien plus qu'une simple balade.",
     "sections": [
       {
         "h2": "Situation et accès",
@@ -57,7 +57,7 @@
     "faq": [
       {
         "q": "Pourquoi La Laguna est-elle classée au patrimoine mondial ?",
-        "a": "Son plan en damier, sans remparts, a été le premier exemple de ville coloniale planifiée et a été exporté en Amérique."
+        "a": "Son plan en damier, sans remparts, en fait la première ville coloniale non fortifiée, un modèle repris ensuite en Amérique."
       },
       {
         "q": "Fait-il froid à La Laguna ?",
@@ -73,8 +73,8 @@
     "metaTitle": "Que faire à La Laguna, Tenerife : 13 idées de visite",
     "metaDescription": "Que faire à La Laguna : centre UNESCO, cathédrale, musées, tapas, Cruz del Carmen, Chinamada et piscines de Punta del Hidalgo. 13 idées.",
     "h1": "Que faire à La Laguna (Tenerife) : 13 idées",
-    "h2": "Que faire à La Laguna selon votre type de voyage",
-    "intro": "Que faire à La Laguna, à Tenerife ? Trois mots suffisent : histoire, tapas et montagne. Le matin, le centre ancien inscrit au patrimoine mondial ; à midi, le marché et une tasca ; l'après-midi, la laurisylve d'Anaga ou une baignade dans les piscines de Punta del Hidalgo. Ces 13 idées rassemblent le meilleur de la commune, du centre à la côte, pour composer votre journée selon vos envies de culture, de nature ou d'ambiance. Avant de partir, consultez notre [guide de La Laguna](/tenerife/la-laguna) pour vous repérer.",
+    "h2": "Que faire à La Laguna entre patrimoine, tapas et laurisylve",
+    "intro": "Histoire, tapas et montagne : trois mots suffisent pour résumer que faire à La Laguna, à Tenerife. Le matin, le centre ancien inscrit au patrimoine mondial ; à midi, le marché et une tasca ; l'après-midi, la laurisylve d'Anaga ou une baignade dans les piscines de Punta del Hidalgo. Ces 13 idées rassemblent le meilleur de la commune, du centre à la côte, pour composer votre journée selon vos envies de culture, de nature ou d'ambiance. Avant de partir, consultez notre [guide de La Laguna](/tenerife/la-laguna) pour vous repérer.",
     "items": [
       {
         "title": "Flâner dans le centre historique",

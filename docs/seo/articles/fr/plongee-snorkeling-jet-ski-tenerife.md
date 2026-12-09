@@ -104,7 +104,7 @@ Fourchettes courantes, à titre indicatif : les prix varient selon la saison, l
 - **Amateurs de sensations** : safari en jet ski, kitesurf à El Médano avec une école.
 - **Plongeurs diplômés** : plongées autour de Las Galletas, d'Abades, de Radazul ou de Los Gigantes.
 
-Et pour garder un peu d'adrénaline sur la terre ferme, nos [tours guidés à moto](/fr/categorie/experiencias) parcourent la côte sud et Los Gigantes. Pour le reste du programme, voyez [que faire à Tenerife sud](/fr/blog/que-faire-tenerife-sud).
+Et pour garder un peu d'adrénaline sur la terre ferme, nos [tours guidés à moto](/fr/categorie/experiencias) parcourent la côte sud et Los Gigantes. Pour choisir votre base, voyez notre [guide des stations du sud de Tenerife](/fr/blog/que-faire-tenerife-sud).
 
 ## FAQ
 

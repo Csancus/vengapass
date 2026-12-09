@@ -2,10 +2,10 @@
 group: g-b-sights
 lang: fr
 slug: que-faire-a-tenerife
-title: "Que faire à Tenerife : 20 idées, du Teide aux plages du sud"
-metaTitle: "Que faire à Tenerife : 20 idées du Teide aux plages"
-metaDescription: "Que faire à Tenerife ? Teide, Anaga, Masca, villes coloniales, piscines naturelles et sorties en mer : 20 idées et un itinéraire de 4 ou 7 jours."
-excerpt: "Volcan, forêts de lauriers, villages coloniaux, piscines naturelles et océan : nos 20 idées pour visiter Tenerife, avec un itinéraire de 4 ou 7 jours."
+title: "Tenerife en 4 ou 7 jours : itinéraire et idées"
+metaTitle: "Tenerife en 4 ou 7 jours : itinéraire jour par jour et idées"
+metaDescription: "Tenerife en 4 ou 7 jours : où loger, un itinéraire jour par jour du Teide à Anaga et 20 idées classées par secteur pour composer votre séjour."
+excerpt: "Où loger, comment répartir les journées entre Teide, Anaga, villes coloniales et plages : notre itinéraire de 4 ou 7 jours à Tenerife, avec 20 idées pour l'adapter."
 coverKey: teide
 cover: /blog/g-b-sights/teide-roque-cinchado.webp
 coverAlt: "Le Teide derrière le Roque Cinchado, aux Roques de García, sous un ciel bleu"
@@ -16,13 +16,13 @@ relatedOffers:
   - tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife
   - tour-guiado-en-moto-por-anaga-bosques-miradores-y-carreteras-unicas
   - tour-guiado-en-moto-a-icod-de-los-vinos-y-garachico-la-ruta-mas-autentica-de-tenerife
-primaryKeyword: "que faire a tenerife"
-secondaryKeywords: ["que faire à tenerife", "tenerife que faire", "visiter tenerife", "tenerife que visiter", "visiter tenerife en une semaine", "que voir a tenerife", "tenerife nord"]
+primaryKeyword: "tenerife en 7 jours"
+secondaryKeywords: ["itinéraire tenerife", "tenerife en 4 jours", "visiter tenerife en une semaine", "visiter tenerife", "tenerife que visiter", "tenerife nord"]
 ---
 
-Que faire à Tenerife quand on n'a qu'une semaine, voire quatre jours ? La plus grande des Canaries surprend ceux qui ne la connaissent que par les plages du sud : on y trouve le plus haut sommet d'Espagne, une forêt de lauriers d'un autre âge, une ville coloniale classée par l'UNESCO, des falaises de six cents mètres et un océan où les dauphins vivent toute l'année. Voici 20 idées concrètes pour visiter Tenerife, classées par secteur, suivies d'un itinéraire de 4 et de 7 jours. Nous vivons sur l'île : ce sont des conseils pratiques, pas des cartes postales.
+Tenerife en 4 ou 7 jours, c'est assez pour voir l'essentiel, à condition de bien répartir les journées. La plus grande des Canaries surprend ceux qui ne la connaissent que par les plages du sud : on y trouve le plus haut sommet d'Espagne, une forêt de lauriers d'un autre âge, une ville coloniale classée par l'UNESCO, des falaises de six cents mètres et un océan où les dauphins vivent toute l'année. Voici d'abord où loger et un itinéraire de 4 et de 7 jours, puis 20 idées concrètes classées par secteur pour l'adapter à vos envies. Nous vivons sur l'île : ce sont des conseils pratiques, pas des cartes postales.
 
-## Que faire à Tenerife : d'abord, loger au nord ou au sud ?
+## Tenerife en 4 ou 7 jours : d'abord, loger au nord ou au sud ?
 
 C'est la première question à se poser, car elle conditionne tout le séjour.
 
@@ -30,6 +30,25 @@ C'est la première question à se poser, car elle conditionne tout le séjour.
 - **Le nord** (Puerto de la Cruz, La Orotava, La Laguna) est plus vert, plus frais et plus canarien. Les nuages poussés par les alizés s'y accrochent souvent le matin, mais c'est le meilleur camp de base pour la randonnée, la bonne cuisine et les villes historiques.
 
 Tenerife n'est pas si grande : l'autoroute fait le tour d'une bonne partie de l'île et l'on rejoint le nord depuis le sud en une heure environ. Beaucoup de voyageurs logent au sud et consacrent deux ou trois journées au nord. Si vous aimez marcher et manger local, l'inverse marche très bien aussi.
+
+## Itinéraire : visiter Tenerife en 4 ou 7 jours
+
+**En 4 jours**
+- Jour 1 : Teide (téléphérique ou Roques de García) et coucher de soleil.
+- Jour 2 : La Orotava et Puerto de la Cruz, dîner dans un guachinche.
+- Jour 3 : Anaga le matin, La Laguna l'après-midi.
+- Jour 4 : plage et sortie en mer dans le sud.
+
+**Visiter Tenerife en une semaine**
+- Jour 1 : arrivée, plage et coucher de soleil dans le sud.
+- Jour 2 : toute la journée dans le parc national du Teide.
+- Jour 3 : Anaga (randonnée) et Taganana.
+- Jour 4 : La Laguna et Santa Cruz, marché et Las Teresitas.
+- Jour 5 : La Orotava, Puerto de la Cruz.
+- Jour 6 : Icod, Garachico, Masca et Los Gigantes.
+- Jour 7 : dauphins, plongée ou simplement repos.
+
+Une voiture ou une moto change la vie : les bus TITSA couvrent bien l'île, mais ils sont lents dès qu'on monte en montagne.
 
 ## Le Teide, le géant de l'île
 
@@ -51,7 +70,7 @@ Tenerife n'est pas si grande : l'autoroute fait le tour d'une bonne partie de l
 
 **8. Découvrir le barranco de Masca.** Au nord-ouest, dans le massif de Teno, le hameau de Masca et son ravin spectaculaire attirent les randonneurs. Le sentier du barranco se fait sur réservation et les conditions d'accès changent régulièrement : renseignez-vous avant de partir. Le village, lui, se visite librement, au bout d'une route étroite et vertigineuse.
 
-**9. Rouler sur les crêtes d'Anaga.** Les lacets entre Cruz del Carmen et le Pico del Inglés font le bonheur des motards. Pour les sentiers, lisez notre guide de la [randonnée à Tenerife](/fr/blog/randonnee-tenerife-plus-beaux-sentiers).
+**9. Rouler sur les crêtes d'Anaga.** Les lacets entre Cruz del Carmen et le Pico del Inglés font le bonheur des motards. Pour marcher, lisez notre [guide pratique pour randonner à Tenerife](/fr/blog/randonnee-tenerife-plus-beaux-sentiers).
 
 <figure><img src="/blog/g-b-sights/anaga-roque-taborno.webp" alt="Montagnes verdoyantes d'Anaga et pointe du Roque de Taborno, avec l'Atlantique à l'horizon" width="1200" height="800"><figcaption>Le Roque de Taborno, dans le massif d'Anaga. Photo : <a href="https://commons.wikimedia.org/wiki/File:J00_722_Roque_de_Taborno.jpg">Falk2</a> · CC BY-SA 4.0</figcaption></figure>
 
@@ -61,7 +80,7 @@ Tenerife n'est pas si grande : l'autoroute fait le tour d'une bonne partie de l
 
 **11. Admirer les balcons de La Orotava.** Le centre historique, avec la Casa de los Balcones et l'église de la Concepción, domine une vallée de bananiers et de vignes. C'est aussi le pays des guachinches, ces tables familiales où l'on boit le vin de la maison.
 
-**12. Passer une matinée à Puerto de la Cruz.** Le petit port de pêche, la place du Charco, le Jardín Botánico et le Lago Martiánez. Tout est détaillé dans notre article [que faire à Puerto de la Cruz](/fr/blog/puerto-de-la-cruz-que-faire).
+**12. Passer une matinée à Puerto de la Cruz.** Le petit port de pêche, la place du Charco, le Jardín Botánico et le Lago Martiánez. Pour le déjeuner, suivez notre guide [où manger à Puerto de la Cruz](/fr/blog/puerto-de-la-cruz-que-faire).
 
 **13. Voir le Drago d'Icod et Garachico.** À Icod de los Vinos, le dragonnier millénaire est le symbole végétal de l'île. Quelques kilomètres plus bas, Garachico, partiellement détruit par une éruption en 1706, a été reconstruit sur la lave.
 
@@ -86,25 +105,6 @@ Tenerife n'est pas si grande : l'autoroute fait le tour d'une bonne partie de l
 **19. Plonger ou nager avec les tortues.** L'eau claire et la vie sous-marine se prêtent bien à un baptême de plongée, au départ des ports du sud.
 
 **20. Longer les falaises de Los Gigantes.** En bateau depuis le port ou à moto par les routes panoramiques de la côte ouest.
-
-## Itinéraire : visiter Tenerife en 4 ou 7 jours
-
-**En 4 jours**
-- Jour 1 : Teide (téléphérique ou Roques de García) et coucher de soleil.
-- Jour 2 : La Orotava et Puerto de la Cruz, dîner dans un guachinche.
-- Jour 3 : Anaga le matin, La Laguna l'après-midi.
-- Jour 4 : plage et sortie en mer dans le sud.
-
-**Visiter Tenerife en une semaine**
-- Jour 1 : arrivée, plage et coucher de soleil dans le sud.
-- Jour 2 : toute la journée dans le parc national du Teide.
-- Jour 3 : Anaga (randonnée) et Taganana.
-- Jour 4 : La Laguna et Santa Cruz, marché et Las Teresitas.
-- Jour 5 : La Orotava, Puerto de la Cruz.
-- Jour 6 : Icod, Garachico, Masca et Los Gigantes.
-- Jour 7 : dauphins, plongée ou simplement repos.
-
-Une voiture ou une moto change la vie : les bus TITSA couvrent bien l'île, mais ils sont lents dès qu'on monte en montagne.
 
 ## Bons plans activités à Tenerife
 

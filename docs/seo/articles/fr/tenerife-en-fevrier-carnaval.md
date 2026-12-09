@@ -60,12 +60,12 @@ Février se prête parfaitement à un séjour entre fête et nature :
 
 - **Le Teide sous la neige.** Un tableau saisissant : la lave noire et le sommet blanc. Vérifiez l'état des routes et du téléphérique avant de monter.
 - **Les amandiers en fleur.** De fin janvier à février, les amandiers fleurissent sur les hauteurs, notamment autour de Santiago del Teide, où un sentier est même consacré à cette floraison.
-- **La randonnée.** Février est l'un des meilleurs mois pour marcher : ni trop chaud ni trop froid. Voir notre guide de la [randonnée à Tenerife](/fr/blog/randonnee-tenerife-plus-beaux-sentiers).
+- **La randonnée.** Février est l'un des meilleurs mois pour marcher : ni trop chaud ni trop froid. Voir notre [guide pratique pour randonner à Tenerife](/fr/blog/randonnee-tenerife-plus-beaux-sentiers).
 - **Baleines et dauphins.** Les globicéphales vivent toute l'année entre Tenerife et La Gomera : l'excursion fonctionne aussi en hiver.
 - **En famille.** Loro Parque à Puerto de la Cruz, Siam Park à Costa Adeje, la plage de Las Teresitas, les piscines naturelles par mer calme. Plus d'idées pour des [vacances à Tenerife en famille](/fr/tenerife-en-famille).
 - **Les jours de pluie.** Musées de Santa Cruz et de La Laguna, marchés, spa : notre page [que faire à Tenerife quand il pleut](/fr/tenerife-quand-il-pleut) vous dépanne.
 
-Pour une vue d'ensemble, lisez aussi nos 20 idées [que faire à Tenerife](/fr/blog/que-faire-a-tenerife).
+Pour une vue d'ensemble, voyez aussi notre [itinéraire de 4 ou 7 jours à Tenerife](/fr/blog/que-faire-a-tenerife).
 
 ## Où dormir pour le carnaval de Tenerife
 

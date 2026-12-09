@@ -2,26 +2,39 @@
 group: g-g-north
 lang: fr
 slug: puerto-de-la-cruz-que-faire
-title: "Puerto de la Cruz (Tenerife) : que faire et où manger"
-metaTitle: "Puerto de la Cruz Tenerife : que faire, où manger"
-metaDescription: "Puerto de la Cruz à Tenerife : vieille ville, Lago Martiánez, plages, Jardin botanique, où manger et excursions vers La Orotava, le Teide et Garachico."
-excerpt: "Vieille ville, Lago Martiánez, Jardin botanique, plages de sable noir et bonnes tables : notre guide pour profiter de Puerto de la Cruz, au nord de Tenerife."
+title: "Où manger à Puerto de la Cruz : le guide d'un local"
+metaTitle: "Où manger à Puerto de la Cruz : le guide d'un local"
+metaDescription: "Où manger à Puerto de la Cruz : poisson du port, tapas à La Ranilla, guachinches des hauteurs et budget, plus la vieille ville et le Lago Martiánez."
+excerpt: "Poisson du jour au port, tapas à La Ranilla, guachinches sur les hauteurs : où manger à Puerto de la Cruz, et que voir entre deux repas."
 coverKey: streetCafe
 cover: /blog/g-g-north/puerto-de-la-cruz-aerial.webp
 coverAlt: "Vue aérienne de la Playa Jardín et de Puerto de la Cruz, avec la vallée de La Orotava en arrière-plan"
 category: "Zones"
-tags: ["Puerto de la Cruz", "nord de Tenerife", "Lago Martiánez", "Jardin botanique"]
+tags: ["Puerto de la Cruz", "restaurants", "nord de Tenerife", "Lago Martiánez", "Jardin botanique"]
 publishedAt: 2026-12-09
 relatedOffers:
   - tour-guiado-en-moto-a-icod-de-los-vinos-y-garachico-la-ruta-mas-autentica-de-tenerife
   - tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife
-primaryKeyword: "puerto de la cruz tenerife"
-secondaryKeywords: ["puerto de la cruz", "puerto de la cruz espagne", "restaurant puerto de la cruz", "jardin botanique puerto de la cruz", "location scooter puerto de la cruz"]
+primaryKeyword: "où manger puerto de la cruz"
+secondaryKeywords: ["restaurant puerto de la cruz", "manger puerto de la cruz", "la ranilla puerto de la cruz", "guachinche puerto de la cruz", "puerto de la cruz tenerife", "jardin botanique puerto de la cruz"]
 ---
 
-Puerto de la Cruz, à Tenerife, est la station balnéaire historique de l'île. Bien avant que le sud ne se couvre d'hôtels, les Britanniques venaient y passer l'hiver, séduits par la douceur du climat et la vue sur le Teide. La ville a gardé un vrai centre ancien, un port de pêche en activité, des jardins centenaires et une ambiance bien plus canarienne que les stations du sud. C'est un excellent point de chute pour découvrir le nord. Voici ce qu'il faut voir à Puerto de la Cruz, où manger et quelles excursions faire depuis la ville.
+Où manger à Puerto de la Cruz ? La question mérite d'être posée en premier, car la station historique de Tenerife est aussi l'une des meilleures tables du nord : poisson du jour au port, tapas dans l'ancien quartier des pêcheurs, guachinches à quelques minutes sur les hauteurs. Bien avant que le sud ne se couvre d'hôtels, les Britanniques venaient y passer l'hiver, et la ville a gardé un vrai centre ancien, un port de pêche en activité et une ambiance bien plus canarienne que les stations du sud. Voici nos repères pour bien manger à Puerto de la Cruz, puis ce qu'il faut voir entre deux repas et les excursions à faire depuis la ville.
 
-## Puerto de la Cruz, Tenerife : la vieille ville et le port
+## Où manger à Puerto de la Cruz
+
+Puerto de la Cruz est l'une des meilleures villes de l'île pour manger canarien sans se ruiner. Quelques repères pour choisir un restaurant à Puerto de la Cruz :
+
+- **Autour du port et à La Ranilla** : petites salles qui servent le poisson du jour grillé, les lapas (patelles), les calamars et les papas arrugadas au mojo. Regardez ce que mangent les habitants et demandez ce qui est arrivé le matin.
+- **Dans la vieille ville** : bars à tapas et cuisine canarienne traditionnelle (chèvre, lapin en salmorejo, potaje). Les terrasses de la Plaza del Charco sont parfaites pour un verre, souvent plus chères pour un repas.
+- **Sur les hauteurs** : la vallée de La Orotava et Los Realejos, à quelques minutes en voiture, regorgent de guachinches, ces tables familiales où l'on boit le vin de la maison.
+- **Pour le café** : demandez un barraquito, le café en couches typique de Tenerife.
+
+Côté budget, un repas simple dans une adresse canarienne revient souvent à 15–30 € par personne, davantage pour une table plus recherchée ; les prix varient d'un endroit à l'autre. Pour les spécialités à goûter, voir notre guide [que manger à Tenerife](/fr/blog/que-manger-a-tenerife-specialites), et pour les bons plans, nos offres de [restaurants à Puerto de la Cruz](/fr/tenerife/puerto-de-la-cruz/restaurantes).
+
+Après une journée de marche, les centres de massage et les spas ne manquent pas en ville : voir nos offres [massage et bien-être à Puerto de la Cruz](/fr/tenerife/puerto-de-la-cruz/bienestar).
+
+## Entre deux repas : la vieille ville et le port
 
 Commencez par la **Plaza del Charco**, le cœur de la ville. Plantée de lauriers d'Inde, bordée de terrasses et de kiosques, elle vit du matin au soir. De là, l'essentiel est à quelques rues :
 
@@ -58,19 +71,6 @@ Sans oublier **Loro Parque**, le grand parc animalier de la ville, qui attire de
 
 <figure><img src="/blog/g-g-north/botanical-garden.webp" alt="Allées, palmiers, cycas et arbres tropicaux du jardin botanique de Puerto de la Cruz" width="1200" height="1011"><figcaption>Dans les allées du Jardín Botánico. Photo : <a href="https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_Bot%C3%A1nico_de_Puerto_de_la_Cruz_%E2%80%93_Encephalartos_laurentianus.jpg">Cayambe</a> · CC BY-SA 4.0</figcaption></figure>
 
-## Où manger à Puerto de la Cruz
-
-Puerto de la Cruz est l'une des meilleures villes de l'île pour manger canarien sans se ruiner. Quelques repères pour choisir un restaurant à Puerto de la Cruz :
-
-- **Autour du port et à La Ranilla** : petites salles qui servent le poisson du jour grillé, les lapas (patelles), les calamars et les papas arrugadas au mojo. Regardez ce que mangent les habitants et demandez ce qui est arrivé le matin.
-- **Dans la vieille ville** : bars à tapas et cuisine canarienne traditionnelle (chèvre, lapin en salmorejo, potaje). Les terrasses de la Plaza del Charco sont parfaites pour un verre, souvent plus chères pour un repas.
-- **Sur les hauteurs** : la vallée de La Orotava et Los Realejos, à quelques minutes en voiture, regorgent de guachinches, ces tables familiales où l'on boit le vin de la maison.
-- **Pour le café** : demandez un barraquito, le café en couches typique de Tenerife.
-
-Côté budget, un repas simple dans une adresse canarienne revient souvent à 15–30 € par personne, davantage pour une table plus recherchée ; les prix varient d'un endroit à l'autre. Pour les spécialités à goûter, voir notre guide [que manger à Tenerife](/fr/blog/que-manger-a-tenerife-specialites), et pour les bons plans, nos offres de [restaurants à Puerto de la Cruz](/fr/tenerife/puerto-de-la-cruz/restaurantes).
-
-Après une journée de marche, les centres de massage et les spas ne manquent pas en ville : voir nos offres [massage et bien-être à Puerto de la Cruz](/fr/tenerife/puerto-de-la-cruz/bienestar).
-
 ## Excursions depuis Puerto de la Cruz
 
 Puerto est idéalement placé pour rayonner dans le nord :
@@ -83,7 +83,7 @@ Puerto est idéalement placé pour rayonner dans le nord :
 
 **Se déplacer.** Les bus TITSA relient Puerto à La Orotava, à Santa Cruz et à Icod. Pour plus de liberté, rien ne vaut une voiture ou une moto. La location de scooter à Puerto de la Cruz suffit pour les petits trajets en ville et jusqu'à La Orotava ; pour le Teide ou Anaga, une moto plus puissante sera bien plus confortable dans les côtes.
 
-Pour le reste de l'île, consultez nos idées [que faire à Tenerife](/fr/blog/que-faire-a-tenerife) ; toutes les offres de la ville sont sur notre page [Puerto de la Cruz](/fr/tenerife/puerto-de-la-cruz).
+Pour le reste de l'île, suivez notre [itinéraire de 4 ou 7 jours à Tenerife](/fr/blog/que-faire-a-tenerife) ; toutes les offres de la ville sont sur notre page [Puerto de la Cruz](/fr/tenerife/puerto-de-la-cruz).
 
 <figure><img src="/blog/g-g-north/drago-icod.webp" alt="Le Drago millénaire d'Icod de los Vinos, son tronc massif et sa couronne en parasol, à côté d'un palmier" width="1000" height="667"><figcaption>Le Drago d'Icod de los Vinos, à 40 minutes de Puerto. Photo : <a href="https://commons.wikimedia.org/wiki/File:20250706_Drago_de_Icod_de_los_Vinos_05.jpg">Flocci Nivis</a> · CC BY-SA 4.0</figcaption></figure>
 

@@ -102,7 +102,7 @@ Fourchettes couramment constatées, à titre indicatif : les prix varient selon
 - **Gardez une journée de battement** pour les activités qui dépendent de la météo (parapente, téléphérique, mer).
 - **Réservez auprès de pros de l'île** : vous échangez directement avec ceux qui vous guident.
 
-Pour bâtir le reste du séjour, piochez dans nos 20 idées [que faire à Tenerife](/fr/blog/que-faire-a-tenerife).
+Pour bâtir le reste du séjour, suivez notre [itinéraire de 4 ou 7 jours à Tenerife](/fr/blog/que-faire-a-tenerife).
 
 ## FAQ
 
