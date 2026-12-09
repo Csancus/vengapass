@@ -227,6 +227,8 @@ await step("db: cleanup test partner", async () => {
   const { data: list } = await db.auth.admin.listUsers({ perPage: 1000 });
   for (const u of list.users.filter((x) => x.email === EMAIL)) await db.auth.admin.deleteUser(u.id);
   await db.from("partner_records").delete().eq("data->>email", EMAIL);
+  if (vendorSlug) await db.from("partner_records").delete().eq("kind", "offer").eq("data->>vendorSlug", vendorSlug);
+  await db.from("partner_records").delete().eq("kind", "activity").ilike("data->>target", `%${N}%`);
   ok(true, "test partner removed");
 });
 
