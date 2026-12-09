@@ -1,7 +1,9 @@
 #!/bin/bash
 # Runs one Playwright suite against a fresh `next start` on :3311 from a clean build snapshot.
-# Usage (from repo root, after `npm run build`):  bash tests/e2e/run.sh <suite> [stripe]
-# Suites: e2e commerce partner-lifecycle partner comm iban email stripe (stripe needs the 2nd arg).
+# Usage (from repo root):  bash tests/e2e/build.sh && bash tests/e2e/run.sh <suite> [stripe]
+# Suites: e2e commerce partner-lifecycle partner comm iban email stripe (stripe needs the 2nd arg) run in
+# preview (memory) mode: the Supabase/Resend keys in .env.local are blanked so nothing real is touched.
+# Database mode: bash tests/e2e/build.sh db && bash tests/e2e/run.sh supabase
 # Why a snapshot: the on-disk ISR cache survives restarts (an archived offer would 404 in the next suite);
 # the per-IP rate limits of the server actions also need a fresh server per suite.
 set -e
@@ -13,6 +15,8 @@ cd "$ROOT"
 [ -d "$SNAP" ] || cp -r .next "$SNAP"
 rm -rf .next && cp -r "$SNAP" .next
 export CRON_SECRET=testcron
+# Real env vars win over .env.local in Next.js: blank the live services for the preview-mode suites.
+if [ "$1" != supabase ]; then export NEXT_PUBLIC_SUPABASE_URL= NEXT_PUBLIC_SUPABASE_ANON_KEY= SUPABASE_SERVICE_ROLE_KEY= RESEND_API_KEY= STRIPE_SECRET_KEY= STRIPE_WEBHOOK_SECRET=; fi
 if [ "$2" = stripe ]; then export STRIPE_SECRET_KEY=sk_test_invalid STRIPE_WEBHOOK_SECRET=whsec_test123; fi
 (npx next start -p 3311 > "$OUT/server.log" 2>&1 &)
 for i in $(seq 1 30); do curl -s -o /dev/null localhost:3311 && break; sleep 1; done

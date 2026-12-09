@@ -27,6 +27,10 @@ export async function GET(req: NextRequest) {
     const { error } = await supabase.auth.verifyOtp({ token_hash: tokenHash, type });
     // A second click on the same link ("otp_expired") is fine if the first one already logged this browser in.
     if (error && error.code !== "otp_expired") return NextResponse.redirect(loginUrl);
+  } else if (url.searchParams.get("code")) {
+    // Default Supabase email template (no custom SMTP yet): PKCE code, works in the browser that asked for the link.
+    const { error } = await supabase.auth.exchangeCodeForSession(url.searchParams.get("code")!);
+    if (error) return NextResponse.redirect(loginUrl);
   }
   const { data } = await supabase.auth.getUser();
   if (!data.user) return NextResponse.redirect(loginUrl);

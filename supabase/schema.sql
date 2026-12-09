@@ -322,3 +322,29 @@ create or replace function increment_coupon_use(p_id text) returns void language
 $$ update commerce_records set data = jsonb_set(data, '{uses}', to_jsonb(coalesce((data->>'uses')::int, 0) + 1)), updated_at = now()
    where kind = 'coupon' and id = p_id $$;
 revoke all on function increment_coupon_use(text) from public, anon, authenticated;
+
+-- ---------- catalogue from the database (src/lib/data/catalog-db.ts) — 2026-12-09 ----------
+-- The site keeps its synchronous catalogue arrays; in database mode they are filled from these tables
+-- (on server start and every 60 s). Seed / demo rows: node scripts/seed-catalog.mjs.
+alter table categories add column if not exists color text;
+alter table vendors add column if not exists lat double precision;
+alter table vendors add column if not exists lng double precision; -- written by scripts/migrate-wp
+alter table vendors add column if not exists rating numeric(3,2) not null default 0;
+alter table vendors add column if not exists reviews int not null default 0;
+alter table vendors add column if not exists demo boolean not null default false; -- delete before go-live
+alter table vendors alter column commission set default 30; -- contract: 30 % unless agreed otherwise
+alter table offers add column if not exists sold int not null default 0;
+alter table offers add column if not exists rating numeric(3,2) not null default 0;
+alter table offers add column if not exists reviews int not null default 0;
+alter table offers add column if not exists demo boolean not null default false;
+-- Taxonomy: public read, writes only with the service role.
+alter table categories enable row level security;
+alter table zones enable row level security;
+drop policy if exists "public categories" on categories;
+drop policy if exists "public zones" on zones;
+create policy "public categories" on categories for select using (true);
+create policy "public zones" on zones for select using (true);
+-- After seeding / migrating offers with explicit ids: move the identity past the highest id.
+create or replace function sync_offer_id_seq() returns void language sql security definer set search_path = public as
+$$ select setval(pg_get_serial_sequence('offers', 'id'), greatest((select max(id) from offers), 1)) $$;
+revoke all on function sync_offer_id_seq() from public, anon, authenticated;

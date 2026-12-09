@@ -9,6 +9,7 @@ import { WhatsAppButton } from "@/components/whatsapp";
 import { ConsentBanner } from "@/components/consent";
 import { LANGS, OG_LOCALE, isLang } from "@/lib/i18n/config";
 import { SITE } from "@/lib/queries";
+import { refreshCatalog } from "@/lib/data/catalog-db";
 import { bricolage, inter } from "../fonts";
 import "../globals.css";
 
@@ -48,6 +49,7 @@ export const viewport: Viewport = { themeColor: "#5d45ba" };
 export default async function SiteLayout({ children, params }: LayoutProps<"/[lang]">) {
   const { lang } = await params;
   if (!isLang(lang)) notFound();
+  await refreshCatalog(); // database mode: keep the catalogue at most 60 s old
   return (
     <html lang={lang} className={`${inter.variable} ${bricolage.variable} h-full`}>
       <body className="flex min-h-full flex-col">

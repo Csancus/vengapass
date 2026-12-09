@@ -4,6 +4,7 @@ import { headers } from "next/headers";
 import { revalidatePath } from "next/cache";
 import { getUser } from "@/lib/auth";
 import { categories, offers, vendors } from "@/lib/data/catalog";
+import { refreshCatalog } from "@/lib/data/catalog-db";
 import { users } from "@/lib/data/ops";
 import { notify, notifyAdmin } from "@/lib/email/notify";
 import { contractText, CONTRACT_VERSION, DEFAULT_COMMISSION, hashText, maskIban, normalizeIban, validIban, validTaxId } from "@/lib/partners/contract";
@@ -218,6 +219,7 @@ async function activatePartner(a: PartnerApplication, legalName: string): Promis
       uid = all?.users.find((u) => u.email?.toLowerCase() === a.email)?.id;
     }
     if (uid) await db.from("profiles").upsert({ id: uid, name: `${a.firstName} ${a.lastName}`.trim(), role: "colaborador", vendor_id: v.id, city: a.city });
+    await refreshCatalog(true); // the new business is in the catalogue (panel, partner page) right away
     return slug;
   }
   // Preview: add to the in-memory catalogue so the demo login and the dashboard work right away.
@@ -401,7 +403,10 @@ async function publishOffer(o: OfferSubmission): Promise<string> {
     // The slug may already be taken by an offer that only exists in the database: retry with a suffix.
     for (const candidate of [slug, `${slugify(o.title)}-${o.id.slice(-4)}`, `${slugify(o.title)}-${Date.now().toString(36)}`]) {
       const { error } = await db.from("offers").insert({ ...row, slug: candidate });
-      if (!error) return candidate;
+      if (!error) {
+        await refreshCatalog(true); // the shop and the offer page see it right away
+        return candidate;
+      }
       if (error.code !== "23505") throw new Error(error.message);
     }
     throw new Error("no hay un slug libre para la oferta");

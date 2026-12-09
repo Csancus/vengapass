@@ -50,15 +50,38 @@ export async function sendMany(mails: OutMail[]): Promise<{ sent: number; failed
           ? { headers: { "List-Unsubscribe": `<${m.unsubUrl}>` } }
           : {}),
     }));
-    const res = await fetch("https://api.resend.com/emails/batch", {
-      method: "POST",
-      headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, "Content-Type": "application/json" },
-      body: JSON.stringify(chunk),
-    });
-    if (res.ok) sent += chunk.length;
-    else {
+    // Permissive: one malformed address only drops that email, not the whole chunk of 100.
+    const post = () =>
+      fetch("https://api.resend.com/emails/batch", {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
+          "Content-Type": "application/json",
+          "x-batch-validation": "permissive",
+        },
+        body: JSON.stringify(chunk),
+      });
+    try {
+      let res = await post();
+      // Rate limited (a few requests per second per team): wait as told and retry once.
+      if (res.status === 429) {
+        const wait = Math.min(Number(res.headers.get("retry-after")) || 1, 10);
+        await new Promise((r) => setTimeout(r, wait * 1000));
+        res = await post();
+      }
+      if (res.ok) {
+        const body = (await res.json().catch(() => ({}))) as { errors?: { index: number; message: string }[] };
+        const errs = body.errors ?? [];
+        sent += chunk.length - errs.length;
+        failed += errs.length;
+        if (errs.length) error = `${chunk[errs[0].index]?.to[0]}: ${errs[0].message}`.slice(0, 200);
+      } else {
+        failed += chunk.length;
+        error = `${res.status} ${(await res.text()).slice(0, 200)}`;
+      }
+    } catch (e) {
       failed += chunk.length;
-      error = `${res.status} ${(await res.text()).slice(0, 200)}`;
+      error = e instanceof Error ? e.message : String(e);
     }
   }
   return { sent, failed, error };
