@@ -1,0 +1,102 @@
+{
+  "name": "El Sauzal",
+  "hub": {
+    "metaTitle": "El Sauzal, Tenerife: a guide to the town and Casa del Vino",
+    "metaDescription": "A guide to El Sauzal, Tenerife: the Casa del Vino, Los Lavaderos gardens, the Mirador de La Garañona and Ravelo. Getting there, food and when to go.",
+    "h1": "El Sauzal, Tenerife: a guide to the municipality",
+    "h2": "What El Sauzal is like and why go",
+    "intro": "El Sauzal, Tenerife, is a small, well-kept town in the Acentejo district, perched above the cliffs of the north coast with Teide as its backdrop. It's best known for the Casa del Vino, the island's showcase for local wine, but it also has the cascading gardens of Los Lavaderos, the white-domed church of San Pedro and clifftop lookouts such as La Garañona. Set among vineyards and vegetable plots, it's an ideal stop if you're touring the north at an easy pace and want to eat and drink well.",
+    "sections": [
+      {
+        "h2": "Where it is and how to get there",
+        "md": "El Sauzal lies on the north side of the island between [Tacoronte](/tenerife/tacoronte) and [La Matanza de Acentejo](/tenerife/la-matanza-de-acentejo), in the [North Tenerife](/tenerife/norte) region. The **TF-5 motorway** runs straight through it, with its own exits, one of them right beside the Casa del Vino. Santa Cruz is around half an hour away and Tenerife North airport about fifteen minutes. TITSA buses between La Laguna and Puerto de la Cruz stop in town; for the viewpoints and the hills, a car is more practical."
+      },
+      {
+        "h2": "The town and its districts",
+        "md": "The centre is built around the **church of San Pedro Apóstol**, with its white façade and a dome you can spot from the motorway, and its square. Close by, the **Parque de Los Lavaderos** turns the old public washhouses into a terraced garden of water, flowers and sea views. Lower down, beside the motorway, is the La Baranda area, home to the Casa del Vino. Uphill, the district of **Ravelo** spreads across the hillside among vineyards and potato fields, with a cool, rural feel."
+      },
+      {
+        "h2": "Landscape, coast and viewpoints",
+        "md": "El Sauzal's coastline is a wall of high cliffs with almost no accessible beaches, so it's best enjoyed from above. The **Mirador de La Garañona** looks out over those cliffs and offers one of the widest views of the Acentejo coast, with the Orotava Valley and Teide beyond on clear days. The Los Lavaderos gardens and the Casa del Vino terrace are fine natural balconies too, worthy of any list of the [best viewpoints in Tenerife](/tenerife/top-10/miradores-de-tenerife). For a swim, head to Mesa del Mar or El Pris in neighbouring Tacoronte."
+      },
+      {
+        "h2": "Wine, honey and food",
+        "md": "El Sauzal falls within the Tacoronte-Acentejo denomination of origin and its landscape is stitched together by vines. The **Casa del Vino de Tenerife**, run by the island council in an old estate house, explains the island's wine culture and offers tastings from its different denominations. The same grounds house the **Casa de la Miel**, devoted to Tenerife's honeys. In season, guachinches open their doors, serving the year's wine with goat stew, rabbit in salmorejo, chickpea stew or wrinkled potatoes with mojo."
+      },
+      {
+        "h2": "Fiestas and culture",
+        "md": "The town's patron saint is **San Pedro**, celebrated at the end of June with religious services, music and a festive atmosphere in the square. As elsewhere in Acentejo, autumn revolves around the harvest and the new wine, and in November roast chestnuts and a glass of red are the perfect excuse for a get-together. Throughout the year the Casa del Vino hosts tastings, launches and events that help make sense of the north's winemaking tradition."
+      },
+      {
+        "h2": "Best time to visit and where to stay",
+        "md": "The climate is mild year-round, with frequent cloud in winter and gentle summers. Spring is lovely, with gardens in bloom and vines in bud; autumn is perfect for wine lovers. El Sauzal has no big hotels: accommodation is mainly rural cottages and small guesthouses, many with sea views. Puerto de la Cruz and La Laguna are a short drive away if you want more choice. To plan your day, see [things to do in El Sauzal](/tenerife/el-sauzal/que-hacer)."
+      }
+    ],
+    "facts": [
+      { "label": "Region", "value": "North Tenerife (Acentejo district)" },
+      { "label": "Getting there", "value": "TF-5 motorway; TITSA buses" },
+      { "label": "Don't miss", "value": "Casa del Vino, Los Lavaderos, Mirador de La Garañona" },
+      { "label": "Best time", "value": "Spring and autumn" },
+      { "label": "Good for", "value": "Wine tourism, viewpoints and quiet breaks" }
+    ],
+    "faq": [
+      { "q": "What is the Casa del Vino in El Sauzal?", "a": "A centre run by Tenerife's island council in an old estate house, dedicated to the island's wine culture, with tastings and the Casa de la Miel honey museum on the same site." },
+      { "q": "Does El Sauzal have a beach?", "a": "Its coast is mostly cliffs with hardly any access to the sea. The nearest beaches are in Tacoronte: Mesa del Mar and El Pris." },
+      { "q": "How long do I need in El Sauzal?", "a": "Half a day covers the Casa del Vino, Los Lavaderos, the church and La Garañona. Add lunch at a guachinche and it becomes a full day." }
+    ]
+  },
+  "todo": {
+    "metaTitle": "Things to do in El Sauzal, Tenerife: 8 ideas",
+    "metaDescription": "Things to do in El Sauzal, Tenerife: wine tasting at the Casa del Vino, the honey museum, Los Lavaderos gardens, clifftop views and guachinches.",
+    "h1": "Things to do in El Sauzal, Tenerife: 8 ideas",
+    "h2": "Things to do in El Sauzal for every kind of trip",
+    "intro": "The top things to do in El Sauzal, Tenerife, are all about tasting wine with Teide in view, strolling through gardens that tumble towards the sea and peering over the Acentejo cliffs. It's a small place, so rather than promise forty attractions, here are eight that are genuinely worth your time and fit comfortably into a relaxed day. For transport, accommodation and fiestas, see our [El Sauzal guide](/tenerife/el-sauzal).",
+    "items": [
+      {
+        "title": "Taste wine at the Casa del Vino",
+        "md": "The Casa del Vino de Tenerife occupies an old Canarian estate house surrounded by gardens, right by the TF-5 exit. Its exhibition traces the story of the island's vineyards, from the wines shipped to Europe centuries ago to today's denominations of origin, and its tasting room pours wines from all over Tenerife. The terrace has a glorious view of the north coast and Teide. If wine's your thing, browse our [drinks and tasting deals in Tenerife](/categoria-producto/bebidas).",
+        "image": "el-sauzal-casa-del-vino"
+      },
+      {
+        "title": "Discover the Casa de la Miel",
+        "md": "On the same site as the Casa del Vino, the Casa de la Miel is devoted to beekeeping in Tenerife, a craft with deep roots on the island. It explains how bees work through the island's different vegetation zones, from the coast up to the high peaks, and why each honey tastes different. It's a short, intriguing visit that children tend to love, and it rounds off a stop at the Casa del Vino perfectly.",
+        "image": "el-sauzal-casa-de-la-miel"
+      },
+      {
+        "title": "Stroll through the Parque de Los Lavaderos",
+        "md": "The town's old public washhouses have been transformed into a terraced garden full of flowers, palms, fountains and little waterfalls, with the Atlantic filling the horizon. Wandering down its paths and steps is one of the most pleasant walks in the district, and the stone washing basins are a reminder of life before running water. It's right by the town centre, so it pairs easily with the church of San Pedro. Best late in the afternoon.",
+        "image": "el-sauzal-parque-los-lavaderos"
+      },
+      {
+        "title": "Look out from the Mirador de La Garañona",
+        "md": "This lookout sits on the edge of El Sauzal's cliffs and delivers one of the finest panoramas on the north coast: rock walls plunging into the sea, the Acentejo coastline stretching west and, on clear days, the Orotava Valley with Teide above it. It's a good spot for sunset or simply sitting for a while with the sound of the waves far below. For more places like this, see the [best viewpoints in Tenerife](/tenerife/top-10/miradores-de-tenerife).",
+        "image": "el-sauzal-mirador-la-garanona"
+      },
+      {
+        "title": "Visit the church of San Pedro Apóstol",
+        "md": "Its white façade and dome, easy to spot from the motorway, are El Sauzal's trademark. The church presides over a quiet square in the old centre, a natural starting point for walking down to Los Lavaderos. Step inside if it's open to see the simple, light-filled interior, then sit for a while in the square: it's the social heart of the town and the place where the patron saint's fiesta is celebrated most fervently.",
+        "image": "el-sauzal-iglesia-san-pedro"
+      },
+      {
+        "title": "Head up to the hills of Ravelo",
+        "md": "Above the town centre, the district of Ravelo spreads out among vineyards, potato plots and old farmhouses, with fresh hill air and wide views down to the coast. It's El Sauzal's most rural side, ideal for a slow drive or a walk along the farm tracks, especially at harvest time. Keep to the paths and stay out of private fields. When the mist comes down, take the road carefully.",
+        "image": "el-sauzal-ravelo-vinedos"
+      },
+      {
+        "title": "Eat at an Acentejo guachinche",
+        "md": "In season, El Sauzal's growers open their guachinches to sell the year's wine with home cooking: goat stew, rabbit in salmorejo, pork ribs with potatoes and corn on the cob or chickpea stew. They're simple places with shared tables and low prices, where you eat as if you were at a Canarian grandmother's house. Ask locals which ones are open. To continue the wine trail, see [things to do in Tacoronte](/tenerife/tacoronte/que-hacer) or [things to do in La Matanza de Acentejo](/tenerife/la-matanza-de-acentejo/que-hacer).",
+        "image": "el-sauzal-guachinche"
+      },
+      {
+        "title": "Join the San Pedro fiestas",
+        "md": "At the end of June, El Sauzal honours its patron, Saint Peter, with a procession, Mass, music and a party atmosphere in the church square. These are proper village fiestas, warm and family-oriented, where visitors are made welcome. They coincide with the start of summer, when evenings are long and the north is at its greenest. Check the town hall programme for each year's dates and events, then carry on exploring [North Tenerife](/tenerife/norte).",
+        "image": "el-sauzal-fiestas-san-pedro"
+      }
+    ],
+    "faq": [
+      { "q": "Can I get to El Sauzal by bus?", "a": "Yes, TITSA routes between La Laguna and Puerto de la Cruz stop in town, although a car is handier for Ravelo and the viewpoints." },
+      { "q": "Is El Sauzal good for children?", "a": "Yes: the Los Lavaderos gardens and the honey museum go down well with youngsters, and distances are short." },
+      { "q": "Where can I watch the sunset in El Sauzal?", "a": "At the Mirador de La Garañona or from the Los Lavaderos gardens, both looking out over the Atlantic." }
+    ]
+  }
+}

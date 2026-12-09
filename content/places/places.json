@@ -1,0 +1,20 @@
+[
+  {"slug":"anaga","type":"region","region":"anaga","parent":null,"zone":true,"lat":28.53,"lng":-16.21},
+  {"slug":"area-metropolitana","type":"region","region":"area-metropolitana","parent":null,"zone":false,"lat":28.47,"lng":-16.3},
+  {"slug":"el-rosario","type":"municipality","region":"area-metropolitana","parent":"area-metropolitana","zone":false,"lat":28.45,"lng":-16.37},
+  {"slug":"el-sauzal","type":"municipality","region":"norte","parent":"norte","zone":false,"lat":28.4786,"lng":-16.4339},
+  {"slug":"icod-de-los-vinos","type":"municipality","region":"norte","parent":"norte","zone":false,"lat":28.3672,"lng":-16.7201},
+  {"slug":"la-guancha","type":"municipality","region":"norte","parent":"norte","zone":false,"lat":28.3742,"lng":-16.6519},
+  {"slug":"la-laguna","type":"municipality","region":"area-metropolitana","parent":"area-metropolitana","zone":true,"lat":28.4874,"lng":-16.3159},
+  {"slug":"la-matanza-de-acentejo","type":"municipality","region":"norte","parent":"norte","zone":false,"lat":28.4529,"lng":-16.4472},
+  {"slug":"la-orotava","type":"municipality","region":"norte","parent":"norte","zone":true,"lat":28.3906,"lng":-16.5233},
+  {"slug":"la-victoria-de-acentejo","type":"municipality","region":"norte","parent":"norte","zone":false,"lat":28.4313,"lng":-16.4653},
+  {"slug":"los-realejos","type":"municipality","region":"norte","parent":"norte","zone":false,"lat":28.3842,"lng":-16.5822},
+  {"slug":"norte","type":"region","region":"norte","parent":null,"zone":false,"lat":28.4,"lng":-16.56},
+  {"slug":"puerto-de-la-cruz","type":"municipality","region":"norte","parent":"norte","zone":true,"lat":28.414,"lng":-16.5487},
+  {"slug":"san-juan-de-la-rambla","type":"municipality","region":"norte","parent":"norte","zone":false,"lat":28.3923,"lng":-16.6513},
+  {"slug":"santa-cruz-de-tenerife","type":"municipality","region":"area-metropolitana","parent":"area-metropolitana","zone":true,"lat":28.4636,"lng":-16.2518},
+  {"slug":"santa-ursula","type":"municipality","region":"norte","parent":"norte","zone":false,"lat":28.4255,"lng":-16.4895},
+  {"slug":"tacoronte","type":"municipality","region":"norte","parent":"norte","zone":false,"lat":28.4769,"lng":-16.41},
+  {"slug":"tegueste","type":"municipality","region":"area-metropolitana","parent":"area-metropolitana","zone":false,"lat":28.5225,"lng":-16.3375}
+]

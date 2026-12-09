@@ -1,0 +1,102 @@
+{
+  "name": "Tegueste",
+  "hub": {
+    "metaTitle": "Tegueste, Tenerife: a guide to the farming valley",
+    "metaDescription": "Tegueste, Tenerife: getting there, the romería with decorated ox carts and boats, local wine and guachinches, the farmers' market and Anaga walks.",
+    "h1": "Tegueste, Tenerife: a guide to the municipality",
+    "h2": "What Tegueste is like and why go",
+    "intro": "Tegueste, Tenerife, is a quiet green valley tucked between La Laguna and the Anaga hills, one of the few corners of the north-east that still feels properly rural. It is a small inland municipality of vineyards, vegetable plots and low farmhouses, where locals spend weekend mornings at the farmers' market and long lunches in guachinches. Its big day is the Romería de San Marcos, famous for its decorated ox carts and boats on wheels. If you want the Canarian countryside a quarter of an hour from the capital, this is the place.",
+    "sections": [
+      {
+        "h2": "Where it is and how to get there",
+        "md": "Tegueste lies just north of [La Laguna](/tenerife/la-laguna), in the [Santa Cruz, La Laguna and north-east](/tenerife/area-metropolitana) region, and borders Anaga Rural Park. From La Laguna it is around ten minutes on the TF-13, the road that continues to Tejina, Bajamar and Punta del Hidalgo. From Tenerife North airport or the TF-5 it is only a little further. TITSA buses run from La Laguna bus station. A car, or a motorbike, is the easiest way to get round the outlying districts and reach the trailheads."
+      },
+      {
+        "h2": "The village and its districts",
+        "md": "The centre is built around Plaza de San Marcos and the church of San Marcos Evangelista, with traditional tiled houses and balconies. Around it are districts such as El Portezuelo, El Socorro, Pedro Álvarez and Las Toscas, dotted with smallholdings, family wineries and vegetable gardens. Everything is close together and you can see it all fairly quickly, but the pleasure lies in pottering about slowly with the Anaga ridge always in view."
+      },
+      {
+        "h2": "Nature and landscapes",
+        "md": "Tegueste is part of the [Anaga massif](/tenerife/anaga), along with Santa Cruz and La Laguna, and paths lead from its upper districts into laurel forest and tree-heath woodland. To the west rises the Mesa de Tejina, a flat-topped mountain with views over the valley and the north coast. The valley itself, with dry-stone walls, trellised vines and meadows, is lovely walking country. For the seaside, Bajamar and Punta del Hidalgo are about fifteen minutes away."
+      },
+      {
+        "h2": "Food and local produce",
+        "md": "Tegueste falls within the Tacoronte-Acentejo appellation, the first wine denomination of origin in the Canaries, known for fruity reds and whites. When the new wine is ready, the guachinches open their doors: family homes and wineries serving home cooking such as pork, rabbit in salmorejo sauce, chickpea stew, potatoes with mojo and cheese. At weekends the farmers' market gathers local growers selling fruit, vegetables, cheese, honey, bread and homemade cakes."
+      },
+      {
+        "h2": "Culture and festivals",
+        "md": "The Romería de San Marcos, held in late April, is one of the most colourful pilgrim festivals on the island: ox-drawn carts decorated with seeds and farm produce, boats mounted on wheels, folk bands, traditional dress and plenty of food and wine shared in the street. Through the rest of the year, the parish church and the small chapels in each district set the festive calendar, with old-fashioned open-air dances and Masses."
+      },
+      {
+        "h2": "When to go and where to stay",
+        "md": "Spring, with the romería and the fields at their greenest, is the best time; autumn brings the grape harvest and the guachinches open. Being inland in the north-east, Tegueste is fresh and often cloudy. Accommodation is mostly rural cottages and holiday lets; for more choice, stay in La Laguna or [Santa Cruz de Tenerife](/tenerife/santa-cruz-de-tenerife). You will find specific plans in [things to do in Tegueste](/tenerife/tegueste/que-hacer)."
+      }
+    ],
+    "facts": [
+      { "label": "Region", "value": "Santa Cruz, La Laguna and the north-east" },
+      { "label": "Getting there", "value": "TF-13 from La Laguna" },
+      { "label": "Don't miss", "value": "Romería de San Marcos, farmers' market, guachinches" },
+      { "label": "Best time", "value": "Spring and autumn" },
+      { "label": "Good for", "value": "Rural escapes, wine and walking" }
+    ],
+    "faq": [
+      { "q": "When is the Tegueste romería?", "a": "It takes place in late April, around the feast of Saint Mark on 25 April." },
+      { "q": "Does Tegueste have a beach?", "a": "No, it is an inland municipality. The nearest beaches and rock pools are at Bajamar and Punta del Hidalgo." },
+      { "q": "What is a guachinche?", "a": "A family home or winery selling its own wine with simple home cooking, usually only for part of the year." }
+    ]
+  },
+  "todo": {
+    "metaTitle": "Things to do in Tegueste, Tenerife: 8 rural ideas",
+    "metaDescription": "Things to do in Tegueste: the San Marcos romería, farmers' market, guachinches, Mesa de Tejina and walks into Anaga. Eight countryside ideas.",
+    "h1": "Things to do in Tegueste, Tenerife: 8 ideas",
+    "h2": "Things to do in Tegueste for a slow country day",
+    "intro": "The things to do in Tegueste, Tenerife, are all about the countryside: a growers' market, local wine, lanes through the vineyards and the Anaga hills on the doorstep. Do not expect grand monuments; this is a genuine farming village for an unhurried morning that ends with lunch in a guachinche. These eight ideas are what we would do on a weekend, and most combine easily with La Laguna or the coast at Bajamar. Have a look at our [Tegueste guide](/tenerife/tegueste) first to get your bearings.",
+    "items": [
+      {
+        "title": "Plaza and church of San Marcos",
+        "md": "Tegueste's centre is small and friendly. The church of San Marcos Evangelista, with its bell tower and whitewashed walls, overlooks a tree-lined square with benches where neighbours stop for a chat. Around it are traditional Canarian houses with hipped tiled roofs, balconies and courtyards. Take a slow wander, have a barraquito coffee on the square and watch the rhythm of a village that still lives off the land.",
+        "image": "tegueste-iglesia-de-san-marcos"
+      },
+      {
+        "title": "Romería de San Marcos",
+        "md": "If you are around in late April, do not miss it. The Tegueste romería is famous for its carts dressed with seeds, fruit and flowers and pulled by teams of oxen, and for the boats on wheels that recall the village's ties with the sea. Folk bands with timples and guitars parade past, locals wear traditional dress and wine and food are handed round. It is one of the most photogenic village festivals on the island.",
+        "image": "tegueste-romeria-de-san-marcos"
+      },
+      {
+        "title": "Tegueste farmers' market",
+        "md": "At weekends the market brings together growers and craftspeople from the valley and the surrounding area. Expect heritage potatoes, seasonal fruit, freshly picked vegetables, fresh and cured cheeses, honey, mojo sauces, wood-fired bread and homemade sweets. It is the best place to buy straight from the producer and take a taste of Tegueste home. Go in the morning, as some stalls sell out by lunchtime.",
+        "image": "tegueste-mercadillo-del-agricultor"
+      },
+      {
+        "title": "Lunch at a guachinche",
+        "md": "Tegueste is guachinche country: family homes and wineries that open for a few months a year to sell their own wine alongside home cooking. The menu is short: pork, ribs with potatoes and corn on the cob, rabbit in salmorejo, chickpea stew, grilled cheese. Prices are modest and the atmosphere is pure Sunday family lunch. For more wine-related plans around the island, see our [drinks and wine tasting deals](/categoria-producto/bebidas).",
+        "image": "tegueste-guachinche"
+      },
+      {
+        "title": "A stroll through the vineyards",
+        "md": "One of Tegueste's simple pleasures is walking the farm tracks and country lanes that link its districts, past dry-stone walls, trellised vines, vegetable plots and meadows. In autumn, at harvest time, the whole valley smells of grape must. It is a flat, easy walk, ideal with children, with the outline of Anaga closing off the horizon. Respect private land and stick to the paths.",
+        "image": "tegueste-vinedos-del-valle"
+      },
+      {
+        "title": "Climb the Mesa de Tejina",
+        "md": "The Mesa de Tejina is the flat-topped mountain between Tegueste and Tejina. A path climbs to its summit plateau, which looks out over the valley, the north coast with Bajamar and Punta del Hidalgo and, on clear days, Teide. It is short but steep, so wear shoes with good grip and carry water. The evening light over the valley is gorgeous.",
+        "image": "tegueste-mesa-de-tejina"
+      },
+      {
+        "title": "Walks into Anaga from the upper districts",
+        "md": "From Tegueste's higher districts, such as Pedro Álvarez and El Portezuelo, paths head into Anaga Rural Park. You leave the farmland behind for tree heath and laurel forest, with natural viewpoints back over the valley. These are half-day routes that link up with the wider trail network of the [Anaga massif](/tenerife/anaga). Check path conditions before setting off and avoid days of heavy rain.",
+        "image": "tegueste-senderos-anaga"
+      },
+      {
+        "title": "Drive down to the coast on the TF-13",
+        "md": "From Tegueste, the TF-13 drops down in a quarter of an hour to Tejina, Bajamar and Punta del Hidalgo, which belong to La Laguna. It is a short, scenic run by car or motorbike, through banana plantations with the sea ahead. At the bottom await rock pools and fine sunsets. Find more ideas in [things to do in La Laguna](/tenerife/la-laguna/que-hacer) and [things to do in Tacoronte](/tenerife/tacoronte/que-hacer), the neighbouring municipality to the west.",
+        "image": "tegueste-tf-13-costa-norte"
+      }
+    ],
+    "faq": [
+      { "q": "How long do I need in Tegueste?", "a": "A morning is enough for the village and the market; add half a day if you want to walk in Anaga." },
+      { "q": "Can I get to Tegueste by bus?", "a": "Yes, TITSA buses run from La Laguna, though a car is handier for the trails. From the capital, see also [things to do in Santa Cruz de Tenerife](/tenerife/santa-cruz-de-tenerife/que-hacer)." },
+      { "q": "What else is there to see nearby?", "a": "The whole [Santa Cruz, La Laguna and north-east](/tenerife/area-metropolitana) region, from La Laguna's old town to the beaches of Anaga." }
+    ]
+  }
+}

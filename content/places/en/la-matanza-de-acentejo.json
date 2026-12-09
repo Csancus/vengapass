@@ -1,0 +1,102 @@
+{
+  "name": "La Matanza de Acentejo",
+  "hub": {
+    "metaTitle": "La Matanza de Acentejo, Tenerife: a local guide",
+    "metaDescription": "A guide to La Matanza de Acentejo, Tenerife: the battle of Acentejo, wine, guachinches, the farmers' market and hill walks. How to get there.",
+    "h1": "La Matanza de Acentejo, Tenerife: a guide to the municipality",
+    "h2": "What La Matanza de Acentejo is like and why go",
+    "intro": "La Matanza de Acentejo, Tenerife, is a hillside municipality whose name comes straight from the history books: it was here, in 1494, that the Guanches routed the Castilian army in the first battle of Acentejo. Today it's a peaceful farming town of vineyards, vegetable plots and guachinches in the heart of the north's wine country, with a modest centre, a busy farmers' market and tracks climbing into the woods. Come to see the island as it used to be and to eat the way rural Canarians do.",
+    "sections": [
+      {
+        "h2": "Where it is and how to get there",
+        "md": "La Matanza lies on the north side of the island, in the Acentejo district between [El Sauzal](/tenerife/el-sauzal) and [La Victoria de Acentejo](/tenerife/la-victoria-de-acentejo), part of the [North Tenerife](/tenerife/norte) region. The **TF-5 motorway** runs through it with its own exits; Santa Cruz is about half an hour away and Puerto de la Cruz around twenty minutes. TITSA buses serving the north stop on the motorway and along the old main road through the centre. You'll want a car for the higher hills."
+      },
+      {
+        "h2": "History: the battle of Acentejo",
+        "md": "In 1494, during the conquest of Tenerife, Alonso Fernández de Lugo's troops were marching towards the Taoro valley when the Guanches of the mencey Bencomo ambushed them in the Acentejo ravine. The Castilian defeat was so bloody that the place became known as La Matanza, the slaughter. The following year, in neighbouring La Victoria, the conquerors took their revenge. Knowing what happened here gives a whole new dimension to a landscape now covered in vines."
+      },
+      {
+        "h2": "The town and its landscape",
+        "md": "The centre is built around the **church of El Salvador** and the old main road, lined with low traditional houses, small squares and long-established shops. Below town, terraces step down to a cliff-bound coast with very little access to the sea. Above it, the hillsides fill with vines and potato fields, and higher still come the heather woodland and pine forest of the ridge, crossed by tracks and footpaths. It's a beautifully preserved farming landscape, typical of the north."
+      },
+      {
+        "h2": "Wine, guachinches and the farmers' market",
+        "md": "La Matanza is part of the Tacoronte-Acentejo denomination of origin and wine takes centre stage. From autumn to spring the **guachinches** open, growers serving their own wine with home cooking: goat stew, rabbit in salmorejo, pork ribs with potatoes and corn on the cob, chickpea stew or gofio escaldón. The weekend **farmers' market** brings together producers from the district with fruit, vegetables, cheese, honey, bread and wine. It's one of the best places in the north to fill your basket with local produce."
+      },
+      {
+        "h2": "Fiestas and traditions",
+        "md": "The patronal fiestas in honour of **El Salvador** are the main event of the year, with a procession, religious services, open-air dances and a village atmosphere in the church square. Autumn brings the grape harvest and the first taste of new wine, and in November roast chestnuts become the excuse to gather round a table. Check the town hall programme each year for dates."
+      },
+      {
+        "h2": "Best time to visit and where to stay",
+        "md": "The climate is typical of the northern hills: mild all year, with frequent cloud and some winter rain. Spring and autumn are the best seasons, for the green landscape and for the wine. Accommodation is limited and rural: country cottages and apartments among the vineyards, ideal if you want peace and quiet and have a car. Puerto de la Cruz is close by if you'd prefer a base with more facilities. To plan your day, see [things to do in La Matanza de Acentejo](/tenerife/la-matanza-de-acentejo/que-hacer)."
+      }
+    ],
+    "facts": [
+      { "label": "Region", "value": "North Tenerife (Acentejo district)" },
+      { "label": "Getting there", "value": "TF-5 motorway; TITSA buses" },
+      { "label": "Don't miss", "value": "El Salvador church, farmers' market, guachinches" },
+      { "label": "History", "value": "First battle of Acentejo (1494)" },
+      { "label": "Good for", "value": "Food, wine and rural breaks" }
+    ],
+    "faq": [
+      { "q": "Why is it called La Matanza de Acentejo?", "a": "After the first battle of Acentejo in 1494, when the Guanches defeated the Castilian troops with heavy losses among the conquerors. Matanza means slaughter." },
+      { "q": "Does La Matanza have a beach?", "a": "Its coast is mostly cliffs with very little access to the sea. For a swim, Puerto de la Cruz or Mesa del Mar in Tacoronte are your best bets." },
+      { "q": "Is it worth visiting for food?", "a": "Definitely. It has one of the highest concentrations of guachinches on the island and an excellent farmers' market." }
+    ]
+  },
+  "todo": {
+    "metaTitle": "Things to do in La Matanza de Acentejo: 8 ideas",
+    "metaDescription": "Things to do in La Matanza de Acentejo, Tenerife: Guanche history, guachinches, the farmers' market, local wine and hill walks. 8 local ideas.",
+    "h1": "Things to do in La Matanza de Acentejo, Tenerife: 8 ideas",
+    "h2": "Things to do in La Matanza de Acentejo for every kind of trip",
+    "intro": "The best things to do in La Matanza de Acentejo, Tenerife, aren't grand monuments but village life: lunch at a guachinche, a morning at the market, a walk among the vines and the story of the battle that gave the town its name. These eight simple, authentic ideas make a perfect unhurried day in the north. For practical information on getting there and where to stay, see our [La Matanza de Acentejo guide](/tenerife/la-matanza-de-acentejo).",
+    "items": [
+      {
+        "title": "Learn about the battle of Acentejo",
+        "md": "In 1494 the Guanches led by the mencey Bencomo ambushed Alonso Fernández de Lugo's army in the Acentejo ravine and dealt it a crushing defeat, which is where the town's name comes from. There are no grand monuments, but exploring the ravine area with the story in mind helps you picture the island as it was. Complete the tale in the next town, scene of the second battle a year later: see [things to do in La Victoria de Acentejo](/tenerife/la-victoria-de-acentejo/que-hacer).",
+        "image": "la-matanza-de-acentejo-barranco-de-acentejo"
+      },
+      {
+        "title": "Visit the church of El Salvador",
+        "md": "The parish church of El Salvador is the heart of the town centre and its social life. Its tree-shaded square, lined with benches, is where the patronal fiestas take place and where neighbours catch up after Mass. Look inside if it's open, then wander the nearby stretch of the old main road, with its low traditional houses and family-run shops that still carry the feel of the old north.",
+        "image": "la-matanza-de-acentejo-iglesia-el-salvador"
+      },
+      {
+        "title": "Shop at the farmers' market",
+        "md": "At weekends, La Matanza's mercadillo del agricultor gathers growers from across the Acentejo district selling seasonal fruit and veg, potatoes, cheese, honey, mojo sauces, bread, pastries and wine. It's a favourite with Tinerfeños themselves, which tells you all you need to know about the quality. Go early, browse the stalls and ask questions: stallholders are usually happy to tell you where everything comes from and how to cook it.",
+        "image": "la-matanza-de-acentejo-mercadillo"
+      },
+      {
+        "title": "Eat at a guachinche",
+        "md": "La Matanza has one of the highest concentrations of guachinches in Tenerife. From autumn to spring, growers open their cellars and garages to sell the year's wine with a few home-cooked dishes: goat stew, rabbit in salmorejo, pork ribs with potatoes and corn on the cob, chickpea stew or gofio escaldón. Don't expect frills, just shared tables, generous portions and low prices. Ask locals which ones are open that season, and arrive hungry.",
+        "image": "la-matanza-de-acentejo-guachinche"
+      },
+      {
+        "title": "Taste Tacoronte-Acentejo wines",
+        "md": "La Matanza's vineyards, many on stone terraces, produce mostly listán negro reds under the Tacoronte-Acentejo label. Several cellars in the district offer visits and tastings by appointment, and the Casa del Vino in El Sauzal is a good starting point for an overview of the whole island. Find more in [things to do in El Sauzal](/tenerife/el-sauzal/que-hacer) and our [drinks and tasting deals in Tenerife](/categoria-producto/bebidas). If you're driving, sip rather than drink.",
+        "image": "la-matanza-de-acentejo-vinedos"
+      },
+      {
+        "title": "Walk the hills and woods",
+        "md": "Above the town, farm and forest tracks climb through vineyards and vegetable plots to the heather woodland and pine forest along the ridge. It's good terrain for easy walks with views of the coast and, on clear days, Teide. Take water, an extra layer and a map or walking app, as mist can roll in quickly. Respect private land and leave gates as you find them.",
+        "image": "la-matanza-de-acentejo-medianias"
+      },
+      {
+        "title": "Join the El Salvador fiestas",
+        "md": "The patronal fiestas in honour of El Salvador fill the church square with processions, music, open-air dances and food stalls. They're proper village fiestas, intimate and family-friendly, and a great way to see how tradition is lived in the north. Check the town hall programme each year for dates. For the island's big celebrations, see our guide to [Tenerife festivals and fiestas](/tenerife/top-10/fiestas-de-tenerife).",
+        "image": "la-matanza-de-acentejo-fiestas"
+      },
+      {
+        "title": "Drive the Acentejo villages",
+        "md": "La Matanza is the perfect midpoint for a day exploring Acentejo along the old main road: Tacoronte, El Sauzal, La Matanza, La Victoria and Santa Úrsula, stopping at churches, viewpoints and perhaps a guachinche. It's a slow village road with views, and it shows you the rural north far better than the motorway does. To carry on towards the valley, see the rest of the region in our [North Tenerife guide](/tenerife/norte).",
+        "image": "la-matanza-de-acentejo-carretera-general"
+      }
+    ],
+    "faq": [
+      { "q": "What can I see in La Matanza in a few hours?", "a": "The church of El Salvador and its square, the farmers' market if it's the weekend, and lunch at a guachinche." },
+      { "q": "When are guachinches open?", "a": "Mainly from autumn to spring, while the harvest's wine lasts. Each one opens on different dates, so ask in town." },
+      { "q": "Can I get there by bus?", "a": "Yes, TITSA's northern routes stop in town, but a car is better for heading up into the hills." }
+    ]
+  }
+}
