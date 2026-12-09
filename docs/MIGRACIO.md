@@ -41,6 +41,21 @@ Az import **idempotens**: alapból csak a hiányzó sorokat szúrja be (slug / i
 
 További kapcsolók: `--bucket media`, `--no-media`, `--commission 30`, `--validity-days 90`, `--default-vendor <slug>`, `--include-admins`, `--no-guest-users`, `--all-applications`, `--approved-tag <regex>`, `--form5 <fájl>`, `--samples <n>`. A teljes lista az `import.mjs` fejlécében van.
 
+## Kézi exportból (REST nélkül)
+
+Ha az `export.mjs` nem futtatható, a WP-adminból kézzel letöltött fájlokból is előáll a `data/` mappa:
+
+- Eszközök › Exportálás › Minden tartalom (`.xml`)
+- Fluent Forms › Entries › Export JSON (Form 3 és Form 5; a `form_id` alapján válogatja szét)
+- WC Vendors › Commissions › Export (`.csv`, `;` elválasztó)
+
+```bash
+node scripts/migrate-wp/convert-manual.mjs --from <a letöltött fájlok mappája>
+node scripts/migrate-wp/import.mjs --dry-run
+```
+
+Korlátok: az XML nem tartalmazza a WC Vendors bolt-adatait (név/slug a Form 5/3-ból, a `shop_slug` tipp: ellenőrizd a `vendors.json`-ban), a rendelés-tételeket (a PDF-bónokból rakja össze), és a HPOS-rendeléseket. A szkript a végén kiírja, mi maradt ki.
+
 ## Mi hova kerül
 
 | WP forrás (fájl) | Supabase | Megjegyzés |
