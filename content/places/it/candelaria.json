@@ -1,0 +1,106 @@
+{
+  "name": "Candelaria",
+  "hub": {
+    "metaTitle": "Candelaria (Tenerife): basilica, spiagge e cosa vedere",
+    "metaDescription": "Guida di Candelaria, Tenerife: la Basilica della Patrona delle Canarie, i menceyes, spiagge di sabbia nera, feste di agosto e come arrivare.",
+    "h1": "Candelaria (Tenerife): guida al comune",
+    "h2": "Cosa vedere a Candelaria e perché visitarla",
+    "intro": "Candelaria, sulla costa est di Tenerife, è il centro religioso di tutto l'arcipelago: qui si trova la Basilica di Nuestra Señora de Candelaria, la Patrona delle Canarie, e ogni agosto migliaia di pellegrini arrivano a piedi da tutta l'isola. Ma Candelaria è anche un paese di mare con lungomare, spiagge di sabbia nera e quartieri tranquilli che salgono verso la montagna. A soli venti minuti da Santa Cruz in autostrada, è una delle visite più semplici e più cariche di storia del [sud di Tenerife](/tenerife/sur).",
+    "sections": [
+      {
+        "h2": "Dove si trova Candelaria e come arrivare",
+        "md": "Candelaria occupa il versante est dell'isola, tra El Rosario e Arafo, di fronte a Gran Canaria. La **TF-1** (Autopista del Sur) ha diverse uscite per il comune: quella del centro di Candelaria, quella di Las Caletillas e quelle delle frazioni nel nord del territorio. Da Santa Cruz ci vogliono circa 20 minuti in auto e dall'aeroporto del sud poco più di mezz'ora.\n\nCi sono autobus TITSA (le guaguas) frequenti tra Santa Cruz e Candelaria, e molte linee dirette al sud fermano in autostrada o in paese. Parcheggiare in centro è facile nei giorni feriali; la domenica e durante le feste conviene arrivare presto o lasciare l'auto nella parte alta."
+      },
+      {
+        "h2": "Centri e quartieri",
+        "md": "- **Centro di Candelaria**: la Basilica, la Plaza de la Patrona de Canarias, il lungomare e le vie pedonali con negozi di souvenir religiosi e artigianato.\n- **Las Caletillas e Punta Larga**: la parte più turistica e residenziale, con hotel, appartamenti e calette per il bagno.\n- **Barranco Hondo, Igueste de Candelaria, Araya e Cuevecitas**: quartieri collinari e agricoli, con case di pietra e vista sulla costa. Da qui passavano gli antichi cammini di pellegrinaggio."
+      },
+      {
+        "h2": "Spiagge e natura",
+        "md": "La costa di Candelaria è di sabbia nera e ciottoli, con un mare di solito più calmo che al nord. La **spiaggia di Candelaria**, accanto alla Basilica, è l'immagine classica del paese. A **Las Caletillas** c'è una spiaggia riparata con lungomare, e a **Punta Larga** piccole calette e zone di balneazione tra gli scogli.\n\nPiù in alto, il territorio arriva alle pinete della Corona Forestal, con sentieri e antichi caminos reales, le vecchie mulattiere che collegavano la costa alle vette."
+      },
+      {
+        "h2": "Gastronomia e prodotti locali",
+        "md": "Sulla costa regna il **pesce fresco**: vieja (pesce pappagallo), sama o cherne alla piastra, con papas arrugadas (patatine cotte con la buccia in acqua salata) e mojo, la salsa canaria. Nei quartieri alti si mangiano piatti più sostanziosi e di montagna: potaje, carne di capra, coniglio in salmorejo. I vini della zona rientrano nella **DO Valle de Güímar**. Se cerchi un tavolo, dai un'occhiata alle [offerte nei ristoranti di Tenerife](/categoria-producto/restaurantes) prima di uscire."
+      },
+      {
+        "h2": "Cultura, pellegrinaggio e feste",
+        "md": "La tradizione racconta che la statua della Vergine apparve ai guanci sulla costa di Güímar prima della conquista, e che fu venerata nella grotta di Achbinico prima di passare al suo santuario attuale. La Basilica, inaugurata nel 1959, domina una grande piazza aperta sul mare, custodita dalle statue di bronzo dei **nove menceyes**, i re guanci.\n\nLe due grandi date sono il **2 febbraio**, festa della Candelora (la Candelaria), e il **15 agosto**, l'Assunzione. Nei giorni che precedono quella di agosto, migliaia di persone camminano da La Laguna, Santa Cruz o dal sud di notte e all'alba per arrivare alla piazza. È il pellegrinaggio più importante delle Canarie e una delle grandi [feste di Tenerife](/tenerife/top-10/fiestas-de-tenerife)."
+      },
+      {
+        "h2": "Periodo migliore e dove dormire",
+        "md": "Il clima è mite tutto l'anno, con più sole che al nord. Per vivere l'atmosfera, vieni a metà agosto (con tanta gente) o a febbraio; per visitare con calma, qualsiasi mattina feriale. Per dormire, **Las Caletillas** e **Punta Larga** concentrano l'offerta sul mare. Candelaria è una buona base per abbinare la capitale a [cosa fare a Candelaria](/tenerife/candelaria/que-hacer), alle piramidi di [Güímar](/tenerife/guimar), al paese di [Arafo](/tenerife/arafo) o ai quartieri di [El Rosario](/tenerife/el-rosario)."
+      }
+    ],
+    "facts": [
+      { "label": "Regione", "value": "Sud di Tenerife (costa est)" },
+      { "label": "Come arrivare", "value": "TF-1, circa 20 min da Santa Cruz; autobus TITSA" },
+      { "label": "Da non perdere", "value": "Basilica di Candelaria e la piazza dei menceyes" },
+      { "label": "Festa principale", "value": "Pellegrinaggio del 15 agosto e la Candelaria (2 febbraio)" },
+      { "label": "Periodo migliore", "value": "Tutto l'anno; agosto per il pellegrinaggio" }
+    ],
+    "faq": [
+      { "q": "Si può visitare la Basilica di Candelaria?", "a": "Sì, è una chiesa aperta al pubblico. Ricorda che è un luogo di culto: vestiti in modo rispettoso ed evita le visite durante la messa." },
+      { "q": "Quanto ci vuole da Santa Cruz a Candelaria?", "a": "Circa 20 minuti in auto dalla TF-1, e qualcosa in più in autobus." },
+      { "q": "Quando si svolge il pellegrinaggio a Candelaria?", "a": "Il grande pellegrinaggio si svolge nei giorni che precedono il 15 agosto. Il 2 febbraio si celebra anche la festa della Candelaria." }
+    ]
+  },
+  "todo": {
+    "metaTitle": "Cosa fare a Candelaria (Tenerife): 9 idee",
+    "metaDescription": "Cosa fare a Candelaria, Tenerife: Basilica, menceyes, grotta di Achbinico, spiagge di sabbia nera e il pellegrinaggio di agosto. Idee da local.",
+    "h1": "Cosa fare a Candelaria: 9 idee",
+    "h2": "Cosa fare a Candelaria, dalla Basilica al mare",
+    "intro": "Se ti chiedi cosa fare a Candelaria, la risposta comincia nella piazza della Basilica, ma non finisce lì. Questo paese del [sud di Tenerife](/tenerife/sur) mescola devozione, storia guanche, lungomare e bagni sulla sabbia nera. Ecco cosa farebbe una persona del posto in una mattinata o in una giornata intera. Per il quadro generale, guarda la [guida di Candelaria](/tenerife/candelaria).",
+    "items": [
+      {
+        "title": "Basilica di Nuestra Señora de Candelaria",
+        "md": "La visita d'obbligo. La Basilica, inaugurata nel 1959, custodisce la statua della Patrona delle Canarie ed è il grande santuario mariano dell'arcipelago. All'interno l'atmosfera è di raccoglimento: candele, ex voto e fedeli arrivati da tutte le isole. All'esterno, la facciata bianca e il campanile di fronte al mare sono la cartolina di Candelaria. Entra con calma, rispetta gli orari delle funzioni e nota come cambia la piazza a seconda dell'ora: tranquilla al mattino, piena di famiglie la domenica.",
+        "image": "candelaria-basilica"
+      },
+      {
+        "title": "Le statue dei menceyes",
+        "md": "Sul bordo della piazza, con le spalle al mare, sono allineate le statue di bronzo dei nove menceyes, i re guanci che governavano i regni di Tenerife prima della conquista castigliana. Sono più grandi del naturale e formano una delle immagini più fotografate dell'isola. Fermati a leggere i nomi: Bencomo, Añaterve, Pelinor, Beneharo e gli altri. È un buon modo per capire che Tenerife aveva una cultura propria prima del XV secolo.",
+        "image": "candelaria-menceyes"
+      },
+      {
+        "title": "Grotta di Achbinico (grotta di San Blas)",
+        "md": "A pochi minuti a piedi dalla piazza, lungo la passeggiata, si trova la grotta di Achbinico, chiamata anche grotta di San Blas. Secondo la tradizione, qui i guanci custodirono la statua della Vergine prima che le venisse costruita una chiesa, per questo è considerata uno dei primi luoghi di culto cristiano delle Canarie. È un posto piccolo e semplice, ma molto carico di simboli. Abbinalo al lungomare per capire tutta la storia del santuario.",
+        "image": "candelaria-cueva-achbinico"
+      },
+      {
+        "title": "Lungomare e spiaggia di Candelaria",
+        "md": "Il lungomare collega la piazza al resto del centro, accanto a una spiaggia di sabbia nera e ciottoli. È il posto per camminare senza fretta, sederti su una panchina davanti al mare e, se la giornata lo permette, vedere Gran Canaria all'orizzonte. In estate la spiaggia si riempie di famiglie del posto; il resto dell'anno è una passeggiata tranquilla a qualsiasi ora. Al tramonto, la luce sulla facciata della Basilica merita una foto.",
+        "image": "candelaria-playa"
+      },
+      {
+        "title": "Bagno a Las Caletillas e Punta Larga",
+        "md": "Per fare il bagno con più spazio, scendi a Las Caletillas, il centro turistico del comune, con una spiaggia riparata e un lungomare tutto suo. Un po' più a sud, Punta Larga ha piccole calette e zone di balneazione tra gli scogli, frequentate soprattutto dalla gente del posto. L'acqua di questa costa di solito è più calma che al nord, ma conviene controllare lo stato del mare prima di entrare. Porta le scarpette da scoglio se vai nelle zone di ciottoli.",
+        "image": "candelaria-las-caletillas"
+      },
+      {
+        "title": "Vivere il pellegrinaggio di agosto",
+        "md": "Se sei a Tenerife a metà agosto, vedrai gruppi che camminano di notte lungo le banchine e gli antichi sentieri verso Candelaria. È il pellegrinaggio più importante delle Canarie, con il culmine il 14 e 15 agosto. La piazza si riempie, ci sono celebrazioni religiose e un'atmosfera che mescola fede, voti e festa. Se vuoi vederlo senza ressa, vai di primo mattino; se vuoi farlo a piedi, cammina in gruppo, con gilet catarifrangente, acqua e scarpe comode. Altri appuntamenti così tra le [feste di Tenerife](/tenerife/top-10/fiestas-de-tenerife).",
+        "image": "candelaria-peregrinacion"
+      },
+      {
+        "title": "La festa della Candelaria a febbraio",
+        "md": "Il 2 febbraio è il giorno della Candelaria, l'altro grande appuntamento del santuario. C'è la processione, ci sono le messe e molta meno folla che ad agosto, quindi è il momento giusto per vedere la piazza animata ma senza ressa. In quel periodo il tempo sulla costa est è di solito piacevole per passeggiare. Se cerchi un'esperienza più locale e tranquilla della devozione alla Patrona, questa è la data giusta.",
+        "image": "candelaria-fiesta-febrero"
+      },
+      {
+        "title": "Pesce fresco davanti al mare",
+        "md": "Candelaria è ancora un paese di mare, e mangiare pesce dopo la visita è quasi d'obbligo. Il classico è il pesce del giorno alla piastra, con papas arrugadas, mojo rosso e verde e un'insalata, oppure seppie o patelle (lapas) quando ci sono. La domenica a pranzo è il momento con più atmosfera. Se vuoi confrontare dove mangiare sull'isola, guarda dove mangiare a Tenerife con lo sconto nelle [offerte dei ristoranti](/categoria-producto/restaurantes).",
+        "image": null
+      },
+      {
+        "title": "Proseguire l'itinerario lungo la costa est",
+        "md": "Candelaria è il punto di partenza naturale di un itinerario lungo la costa est. A pochi minuti ci sono le Piramidi e il malpaís di Güímar, il paese di Arafo con la sua vista sulla valle e, verso la capitale, i quartieri di El Rosario. In un solo giorno puoi combinare santuario, storia e natura vulcanica. Dai un'occhiata a [cosa fare a Güímar](/tenerife/guimar/que-hacer), [cosa fare ad Arafo](/tenerife/arafo/que-hacer) e, per tutto il sud, [cosa vedere a Tenerife](/tenerife/top-10/que-ver-en-tenerife).",
+        "image": null
+      }
+    ],
+    "faq": [
+      { "q": "Quanto tempo serve per vedere Candelaria?", "a": "Una mattinata basta per la Basilica, i menceyes, la grotta e il lungomare. Se aggiungi bagno e pranzo, calcola una giornata tranquilla." },
+      { "q": "Cosa fare a Candelaria con i bambini?", "a": "Il lungomare e la piazza sono comodi con i bambini, e Las Caletillas ha una spiaggia riparata per fare il bagno." }
+    ]
+  }
+}
