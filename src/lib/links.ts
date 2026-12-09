@@ -6,6 +6,11 @@ import { catalogLangs, hasCatalogText, landingLangs, findLandingEs } from "./i18
 import { lp } from "./i18n/paths";
 import { zoneGuideLangs } from "./data/zone-guides";
 import { MIN_OFFERS_INDEX, allCategories, allZones, filterOffers } from "./queries";
+import { zones } from "./data/catalog";
+import {
+  ancestors, childrenOf, getPlace, hubPath, islandLangs, placeLangs, placeText, places, todoLangs, todoPath, top10IndexLangs, topText, topicLangs, topics,
+} from "./places/data";
+import { PT } from "./places/i18n";
 
 export type NavLink = { href: string; label: string };
 
@@ -90,5 +95,75 @@ export function exploreGroups(lang: Lang, opts: { categories?: string[]; zones?:
     { title: t.categories, links: categoryLinks(lang, opts.categories?.length ? opts.categories : undefined, 4) },
     { title: t.zonesTitle, links: zoneLinks(lang, opts.zones?.length ? opts.zones : topZones(lang, 4), 4) },
     { title: t.keepExploring, links: landingLinks(lang, ["que-hacer-en-tenerife", "donde-comer-en-tenerife", "regalos-tenerife"], 3) },
+    { title: PT[lang].explore, links: tenerifeLinks(lang, { regions: 3, top10: 2 }) },
   ];
+}
+
+// ---------- Places & Top 10 (docs/places-spec.md) ----------
+
+/** Place hub page /tenerife/<slug>: an existing zone keeps the zone rules, any other place needs its own text file. */
+export const placeIndexable = (slug: string, lang: Lang) => (isZone(slug) ? zoneIndexable(slug, lang) : placeLangs(slug).includes(lang));
+/** The place text itself is available in this language (for summaries merged into zone pages). */
+export const placeTextOwn = (slug: string, lang: Lang) => placeLangs(slug).includes(lang);
+export const todoIndexable = (slug: string, lang: Lang) => todoLangs(slug).includes(lang);
+export const topicIndexable = (key: string, lang: Lang) => topicLangs(key).includes(lang);
+export const islandIndexable = (lang: Lang) => islandLangs().includes(lang);
+export const top10IndexIndexable = (lang: Lang) => top10IndexLangs().includes(lang);
+
+const isZone = (slug: string) => zones.some((z) => z.slug === slug);
+
+/** Display name of a place: its own text, else the catalogue zone name, else the slug. */
+export function placeName(slug: string, lang: Lang) {
+  return placeText(slug, lang)?.text.name ?? allZones(lang).find((z) => z.slug === slug)?.name ?? slug;
+}
+
+/** "Guía de Adeje" links to place hubs (given order, indexable only). */
+export function placeLinks(lang: Lang, slugs: string[], max = 6): NavLink[] {
+  return [...new Set(slugs)]
+    .filter((s) => placeIndexable(s, lang))
+    .slice(0, max)
+    .map((s) => ({ href: lp(lang, hubPath(s)), label: PT[lang].guideOf(placeName(s, lang)) }));
+}
+
+/** "Qué hacer en Adeje" links to the things-to-do pages. */
+export function todoLinks(lang: Lang, slugs: string[], max = 6): NavLink[] {
+  return [...new Set(slugs)]
+    .filter((s) => todoIndexable(s, lang))
+    .slice(0, max)
+    .map((s) => ({ href: lp(lang, todoPath(s)), label: PT[lang].todoIn(placeName(s, lang)) }));
+}
+
+/** Top 10 pages anchored with their H1 (given keys or all, topics.json order). */
+export function top10Links(lang: Lang, keys?: string[], max = 6, except?: string): NavLink[] {
+  return topics()
+    .filter((t) => t.key !== except && (!keys || keys.includes(t.key)) && topicIndexable(t.key, lang))
+    .slice(0, max)
+    .map((t) => ({ href: lp(lang, `/tenerife/top-10/${t.slugs.es}`), label: topText(t.key, lang)!.text.h1 }));
+}
+
+/** Top 10 topics that list a place (or one of its children). */
+export function topicsAbout(slug: string): string[] {
+  const near = new Set([slug, ...childrenOf(slug).map((c) => c.slug)]);
+  return topics().filter((t) => topText(t.key, "es")?.text.items.some((i) => i.place && near.has(i.place))).map((t) => t.key);
+}
+
+/** Region hubs in places.json order. */
+export const regionSlugs = () => places().filter((p) => p.type === "region").map((p) => p.slug);
+
+/** Island hub, the region hubs and the top-10 index (footer "Tenerife" column, landings, blog). */
+export function tenerifeLinks(lang: Lang, opts: { regions?: number; top10?: number } = {}): NavLink[] {
+  const t = PT[lang];
+  return [
+    ...(islandIndexable(lang) ? [{ href: lp(lang, "/tenerife"), label: t.islandGuide }] : []),
+    ...placeLinks(lang, regionSlugs(), opts.regions ?? 6),
+    ...top10Links(lang, undefined, opts.top10 ?? 0),
+    ...(top10IndexIndexable(lang) ? [{ href: lp(lang, "/tenerife/top-10"), label: t.allTop10 }] : []),
+  ];
+}
+
+/** Parent municipality and region of a zone page, plus its things-to-do page (keyword links). */
+export function zonePlaceLinks(lang: Lang, zone: string): NavLink[] {
+  const p = getPlace(zone);
+  if (!p) return [];
+  return [...todoLinks(lang, [zone], 1), ...placeLinks(lang, ancestors(p).map((a) => a.slug).reverse(), 2), ...top10Links(lang, topicsAbout(zone), 2)];
 }

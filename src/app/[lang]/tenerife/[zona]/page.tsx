@@ -2,7 +2,12 @@ import type { Metadata } from "next";
 import { clip, pageMeta } from "@/lib/seo";
 import { hasCatalogText } from "@/lib/i18n/localize";
 import { districtGuideLangs, districtsOf, zoneGuide, zoneGuideLangs } from "@/lib/data/zone-guides";
-import { zoneCatIndexable, zoneCategoryLinks, zoneLinks } from "@/lib/links";
+import { placeTextOwn, zoneCatIndexable, zoneCategoryLinks, zoneLinks, zonePlaceLinks } from "@/lib/links";
+import { PlaceHubPage, PlaceSummary, placeFaq } from "@/components/places/place-pages";
+import { placeText, placesWithText } from "@/lib/places/data";
+import { PT } from "@/lib/places/i18n";
+import { placeHubMeta } from "@/lib/places/meta";
+import { ancestorCrumbs, baseCrumbs } from "@/lib/places/nav";
 import { GuideSections } from "@/components/zone-guide";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -104,17 +109,29 @@ const T = {
   },
 };
 
+/** Place-hub text of a zone in this language (own file only), or undefined. */
+const placeHub = (zone: string, lang: Lang) => (placeTextOwn(zone, lang) ? placeText(zone, lang)?.text.hub : undefined);
+
 export const dynamicParams = false;
-export const generateStaticParams = () => zones.map((z) => ({ zona: z.slug }));
+// Catalogue zones, plus the regions and municipalities of the Places section that are not zones (place hubs).
+// A slug that is both (la-orotava, anaga, teide…) stays the zone page with the place-hub summary merged in.
+export const generateStaticParams = () => [
+  ...zones.map((z) => ({ zona: z.slug })),
+  ...placesWithText().filter((p) => !zones.some((z) => z.slug === p.slug)).map((p) => ({ zona: p.slug })),
+];
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/tenerife/[zona]">): Promise<Metadata> {
   const { lang: l, zona } = await params;
   const lang = l as Lang;
   const z = getZone(zona, lang);
-  if (!z) return {};
+  if (!z) return placeHubMeta(lang, zona);
   const list = filterOffers({ zona: z.slug }, lang);
   const max = list.length ? Math.max(...list.map(discount)) : 0;
   const g = zoneGuide(z.slug, lang)?.guide;
+  // Zone that is also a place with its own text here: the page is the place hub (its title), and
+  // "Qué hacer en X" belongs to /tenerife/<zona>/que-hacer (no two pages on the same keyword).
+  const hub = placeHub(z.slug, lang);
+  if (hub) return pageMeta({ lang, esPath: `/tenerife/${z.slug}`, langs: zoneGuideLangs(z.slug).filter((x) => hasCatalogText("zones", z.slug, x)), title: hub.metaTitle, description: clip(hub.metaDescription), image: z.image });
   return pageMeta({
     lang,
     esPath: `/tenerife/${z.slug}`,
@@ -130,8 +147,13 @@ export default async function ZonePage({ params }: PageProps<"/[lang]/tenerife/[
   const lang = l as Lang;
   const t = T[lang];
   const z = getZone(zona, lang);
-  if (!z) notFound();
+  if (!z) {
+    if (!placeText(zona, lang)) notFound();
+    return <PlaceHubPage lang={lang} slug={zona} />;
+  }
   const list = filterOffers({ zona: z.slug }, lang);
+  // Zone FAQ plus the place-hub FAQ (same language only), without repeated questions.
+  const faq = [...(zoneGuide(z.slug, lang)?.guide.faq ?? []), ...placeFaq(z.slug, lang)].filter((f, i, a) => a.findIndex((x) => x.q === f.q) === i);
   // Links only to indexable pages: zone × category with enough offers, translated district guides.
   const cats = allCategories(lang).filter((c) => zoneCatIndexable(z.slug, c.slug, lang));
   const zs = allZones(lang);
@@ -142,8 +164,8 @@ export default async function ZonePage({ params }: PageProps<"/[lang]/tenerife/[
     <>
       <ListingHero
         lang={lang}
-        crumbs={[{ href: lp(lang, "/"), label: t.home }, { href: lp(lang, "/ofertas-tenerife"), label: "Tenerife" }, { label: z.name }]}
-        title={t.h1(z.name)}
+        crumbs={[...baseCrumbs(lang), ...ancestorCrumbs(lang, z.slug), { label: z.name }]}
+        title={placeHub(z.slug, lang)?.h1 ?? t.h1(z.name)}
         intro={g?.lead ?? z.intro}
         image={z.image}
         count={list.length}
@@ -173,16 +195,19 @@ export default async function ZonePage({ params }: PageProps<"/[lang]/tenerife/[
       )}
       <ListingBody
         lang={lang}
-        heading={t.listH2(z.name)}
+        // On a merged place hub, the place's own name (e.g. Cyrillic on ru) so the first h2 repeats the h1 keyword.
+        heading={t.listH2(placeHub(z.slug, lang) ? placeText(z.slug, lang)!.text.name : z.name)}
         offers={list}
         emptyText={t.empty(z.name)}
-        faq={g?.faq}
+        faq={faq}
         related={[
           { title: t.byCategory(z.name), links: zoneCategoryLinks(lang, z, 4) },
           { title: t.areaZones(z.area), links: zoneLinks(lang, byOffers(zs.filter((x) => x.area === z.area && x.slug !== z.slug).map((x) => x.slug)), 3) },
           { title: t.otherZones, links: zoneLinks(lang, byOffers(zs.filter((x) => x.area !== z.area).map((x) => x.slug)), 2) },
+          { title: PT[lang].explore, links: zonePlaceLinks(lang, z.slug) },
         ]}
       >
+        <PlaceSummary lang={lang} slug={z.slug} />
         {g && <GuideSections sections={g.sections} lang={lang} title={t.guide(z.name)} />}
       </ListingBody>
     </>
