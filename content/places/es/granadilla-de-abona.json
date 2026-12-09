@@ -1,0 +1,111 @@
+{
+  "name": "Granadilla de Abona",
+  "hub": {
+    "metaTitle": "Granadilla de Abona (Tenerife): guía del municipio",
+    "metaDescription": "Granadilla de Abona, Tenerife: El Médano, Montaña Roja, La Tejita, Los Abrigos, el casco histórico y cómo llegar. Guía local del municipio.",
+    "h1": "Granadilla de Abona (Tenerife): guía del municipio",
+    "h2": "Qué es Granadilla de Abona y por qué visitarlo",
+    "intro": "Granadilla de Abona es el municipio del sureste de Tenerife donde aterriza medio turismo de la isla: aquí está el aeropuerto Tenerife Sur. Pero es mucho más que una pista: tiene [El Médano](/tenerife/el-medano), capital del viento y del kitesurf, la playa salvaje de La Tejita bajo Montaña Roja, el pueblo pesquero de Los Abrigos y un casco histórico de medianías con convento e iglesia. Para ideas concretas, mira [qué hacer en Granadilla de Abona](/tenerife/granadilla-de-abona/que-hacer).",
+    "sections": [
+      {
+        "h2": "Dónde está Granadilla de Abona y cómo llegar",
+        "md": "Granadilla ocupa una amplia franja del [sur de Tenerife](/tenerife/sur) entre [San Miguel de Abona](/tenerife/san-miguel-de-abona), al oeste, y [Arico](/tenerife/arico), al este, y sube hasta las cumbres junto a [Vilaflor de Chasna](/tenerife/vilaflor-de-chasna). La autopista **TF-1** recorre la costa con salidas al aeropuerto, El Médano, Los Abrigos y San Isidro. El casco está en la antigua carretera general del sur, la **TF-28**, y desde allí arranca la **TF-21**, que sube por Vilaflor hasta el Teide.\n\nEl aeropuerto Tenerife Sur está a pocos minutos de El Médano. Las guaguas de TITSA unen San Isidro, El Médano y el casco con Santa Cruz, Los Cristianos y Costa Adeje."
+      },
+      {
+        "h2": "Pueblos y zonas del municipio",
+        "md": "- **Granadilla casco**: la capital municipal, en medianías, con calles tradicionales, la iglesia de San Antonio de Padua y el antiguo convento franciscano.\n- **San Isidro**: el núcleo más poblado, comercial y residencial, junto a la autopista.\n- **El Médano**: pueblo costero de ambiente joven y surfero, con playa urbana y paseo marítimo.\n- **Los Abrigos**: pequeño pueblo de pescadores junto al mar, famoso por el pescado fresco.\n- **Medianías** como Charco del Pino o Chimiche, con viñas, fincas de secano y vistas al mar."
+      },
+      {
+        "h2": "Playas y naturaleza",
+        "md": "Aquí están algunas de las [mejores playas de Tenerife](/tenerife/top-10/mejores-playas-de-tenerife) de arena natural, dorada y no negra. La **playa de El Médano**, larga y urbana, y la de **Leocadio Machado** a su lado; **La Tejita**, al otro lado de Montaña Roja, amplia, salvaje y muy expuesta al viento. La **Reserva Natural Especial de Montaña Roja** protege el cono volcánico rojizo que domina la bahía y las dunas de su base. El viento constante convierte la zona en uno de los mejores puntos de Europa para el windsurf y el kitesurf. Tierra adentro, el municipio sube por barrancos y pinares de la Corona Forestal."
+      },
+      {
+        "h2": "Gastronomía y productos locales",
+        "md": "En la costa manda el pescado: en Los Abrigos y El Médano es fácil encontrar vieja, cherne o sama recién llegados, con papas arrugadas y mojo. Las medianías forman parte de la Denominación de Origen **Abona**, con blancos frescos de listán blanco cultivados en suelos de jable. También son típicos el queso de cabra, el gofio y los potajes de la cocina del sur."
+      },
+      {
+        "h2": "Cultura y fiestas",
+        "md": "El casco celebra a su patrón, **San Antonio de Padua**, en junio. Cerca del aeropuerto, junto a la costa, está la **Cueva del Hermano Pedro**, donde según la tradición se refugiaba el santo de Vilaflor cuando pastoreaba; es lugar de peregrinación, sobre todo en torno a su festividad, en abril. En El Médano el ambiente gira en torno al mar y a los deportes de viento."
+      },
+      {
+        "h2": "Mejor época y dónde alojarse",
+        "md": "El clima es seco y soleado todo el año. El viento sopla más fuerte en verano, cuando llegan los kiters; en invierno, las temperaturas siguen siendo templadas y hay días de calma ideales para la playa. Para dormir, **El Médano** es la opción con más vida y servicios a pie de playa; **Los Abrigos** es más tranquilo, y el casco o las medianías ofrecen casas rurales. Si buscas más planes por la zona, mira [qué ver en el sur de Tenerife](/tenerife/top-10/que-ver-en-el-sur-de-tenerife)."
+      }
+    ],
+    "facts": [
+      { "label": "Región", "value": "Sur de Tenerife" },
+      { "label": "Cómo llegar", "value": "TF-1 (salidas a El Médano, aeropuerto y San Isidro); TF-28 y TF-21 al casco" },
+      { "label": "Imprescindible", "value": "El Médano, Montaña Roja, La Tejita, Los Abrigos" },
+      { "label": "Fiesta destacada", "value": "San Antonio de Padua (junio)" },
+      { "label": "Mejor época", "value": "Todo el año; verano para el viento" }
+    ],
+    "faq": [
+      { "q": "¿El aeropuerto Tenerife Sur está en Granadilla?", "a": "Sí, el aeropuerto Tenerife Sur está en el término municipal de Granadilla de Abona, a pocos minutos de El Médano y Los Abrigos." },
+      { "q": "¿Las playas de Granadilla son de arena negra?", "a": "No: El Médano y La Tejita son playas de arena natural dorada, algo poco habitual en Tenerife." },
+      { "q": "¿Hace mucho viento en El Médano?", "a": "Sí, el viento es casi constante, sobre todo en verano. Por eso es un paraíso del kitesurf y el windsurf; para tomar el sol, busca zonas resguardadas." }
+    ]
+  },
+  "todo": {
+    "metaTitle": "Qué hacer en Granadilla de Abona: 10 planes",
+    "metaDescription": "Qué hacer en Granadilla de Abona, Tenerife: El Médano, kitesurf, Montaña Roja, La Tejita, pescado en Los Abrigos y la Cueva del Hermano Pedro.",
+    "h1": "Qué hacer en Granadilla de Abona (Tenerife): 10 planes",
+    "h2": "Qué hacer en Granadilla de Abona: playa, viento y medianías",
+    "intro": "Si buscas qué hacer en Granadilla de Abona, tienes mar para rato: arena dorada, viento para volar y un volcán rojo junto a la playa. Y si subes, un casco tranquilo y caminos hacia el Teide. Estos diez planes en Granadilla de Abona (Tenerife) cubren lo mejor del municipio. Para el contexto, lee la [guía de Granadilla de Abona](/tenerife/granadilla-de-abona) o la del [sur de Tenerife](/tenerife/sur).",
+    "items": [
+      {
+        "title": "Pasar el día en la playa de El Médano",
+        "md": "La playa de El Médano es larga, de arena dorada y con un paseo marítimo lleno de terrazas, con Montaña Roja al fondo. Es el centro de la vida del pueblo: familias por la mañana, kiters y windsurfistas en cuanto sube el viento y gente viendo el atardecer desde la plaza junto al mar. Tiene servicios y está bien comunicada en guagua. Toda la información del pueblo, en la página de [El Médano](/tenerife/el-medano).",
+        "image": "granadilla-de-abona-playa-el-medano"
+      },
+      {
+        "title": "Probar el kitesurf o el windsurf",
+        "md": "El Médano es uno de los mejores spots de Europa para los deportes de viento, y ha acogido pruebas internacionales de windsurf y kitesurf. El alisio sopla casi todos los días, con más fuerza en verano. Hay escuelas para aprender desde cero y alquiler de material para quien ya navega. Aunque no te subas a una tabla, ver decenas de cometas de colores sobre el agua desde el paseo es un espectáculo. Mira también las [experiencias y actividades en Tenerife](/categoria-producto/experiencias).",
+        "image": "granadilla-de-abona-kitesurf"
+      },
+      {
+        "title": "Subir a Montaña Roja",
+        "md": "Montaña Roja es el cono volcánico rojizo que separa El Médano de La Tejita, protegido como Reserva Natural Especial. Un sendero sube hasta la cima en algo menos de una hora, con vistas a las dos playas, al aeropuerto y, en días claros, al Teide. Es una subida corta pero con mucho viento arriba y nada de sombra: lleva agua y gorra, y sigue el camino marcado para no dañar las dunas y la vegetación protegida.",
+        "image": "granadilla-de-abona-montana-roja"
+      },
+      {
+        "title": "Relajarse en la playa de La Tejita",
+        "md": "Al otro lado de Montaña Roja, La Tejita es una de las playas naturales más bonitas del sur: amplia, de arena dorada y sin edificios en primera línea en buena parte de su recorrido. Suele haber viento y oleaje, así que conviene mirar el estado del mar antes de bañarse. Al fondo, el volcán pone el decorado. Si te gustan las playas así, consulta nuestras [mejores playas de Tenerife](/tenerife/top-10/mejores-playas-de-tenerife).",
+        "image": "granadilla-de-abona-la-tejita"
+      },
+      {
+        "title": "Comer pescado en Los Abrigos",
+        "md": "Los Abrigos es un pequeño pueblo de pescadores junto al mar, a pocos minutos del aeropuerto, conocido en toda la isla por su pescado fresco. Lo típico es pedir pescado del día a la plancha o a la sal, con papas arrugadas, mojo y una ensalada, mirando el muelle. El paseo junto a las casas y los barcos de pesca tiene mucho encanto al atardecer. Es el plan perfecto para la primera o la última comida del viaje.",
+        "image": "granadilla-de-abona-los-abrigos"
+      },
+      {
+        "title": "Visitar la Cueva del Hermano Pedro",
+        "md": "Cerca del aeropuerto, en una zona costera de malpaís, se encuentra la Cueva del Hermano Pedro, donde según la tradición se refugiaba de joven Pedro de San José de Betancur, el primer santo canario, cuando cuidaba el ganado. Hoy es un pequeño santuario rupestre y lugar de peregrinación, con mucha afluencia en torno a su festividad, en abril. Es una visita breve y tranquila que dice mucho de la devoción del sur.",
+        "image": "granadilla-de-abona-cueva-hermano-pedro"
+      },
+      {
+        "title": "Pasear por el casco de Granadilla",
+        "md": "El casco de Granadilla, en las medianías, es el gran olvidado por los visitantes y merece una parada. Tiene calles tradicionales, la iglesia de San Antonio de Padua y el antiguo convento franciscano, testimonio de la importancia histórica de la villa en la comarca de Abona. Ve por la mañana, pasea sin prisa y date cuenta de lo distinto que es este sur agrícola del de la costa turística.",
+        "image": "granadilla-de-abona-casco"
+      },
+      {
+        "title": "Ver el atardecer desde El Médano",
+        "md": "Cuando cae la tarde, la plaza y el paseo de El Médano se llenan de gente que mira cómo el sol se esconde detrás de Montaña Roja y tiñe el mar de naranja. Es un plan gratis, sencillo y muy del pueblo, con ambiente relajado y música en alguna terraza. Si el viento da tregua, también es buen momento para un último baño en la orilla.",
+        "image": "granadilla-de-abona-atardecer"
+      },
+      {
+        "title": "Probar los vinos de Abona",
+        "md": "Las medianías de Granadilla forman parte de la Denominación de Origen Abona, con viñas plantadas en jable, una arena volcánica clara que retiene la humedad. Dan sobre todo blancos frescos de listán blanco. Pide vino de la zona cuando comas por el municipio, junto a queso de cabra y pescado del día. Es una manera de descubrir el sur que no sale en las postales de playa.",
+        "image": "granadilla-de-abona-vinedos"
+      },
+      {
+        "title": "Subir por la TF-21 hacia Vilaflor y el Teide",
+        "md": "Desde el casco de Granadilla arranca la TF-21, que sube por medianías y pinares hasta Vilaflor y el Parque Nacional del Teide. En una hora larga pasas de la playa a más de 2.000 metros. Para seguir con planes por el camino, mira [qué hacer en Vilaflor de Chasna](/tenerife/vilaflor-de-chasna/que-hacer), o si sigues por la costa, [qué hacer en San Miguel de Abona](/tenerife/san-miguel-de-abona/que-hacer) y [qué hacer en Arico](/tenerife/arico/que-hacer).",
+        "image": "granadilla-de-abona-tf21"
+      }
+    ],
+    "faq": [
+      { "q": "¿Qué hacer en Granadilla de Abona si no hago kitesurf?", "a": "Playa en El Médano o La Tejita, subida a Montaña Roja, pescado en Los Abrigos, la Cueva del Hermano Pedro y un paseo por el casco." },
+      { "q": "¿Qué playa es mejor, El Médano o La Tejita?", "a": "El Médano es urbana, con servicios y paseo; La Tejita es más natural y amplia, pero suele tener más viento y oleaje." }
+    ]
+  }
+}

@@ -375,3 +375,250 @@ One line per image key: what the photo should show, and the place slug. Agents a
 - `la-guancha-fiestas`: Village fiesta procession or dance on the square (place: `la-guancha`)
 - `la-guancha-vista-icod`: View west towards Icod (place: `la-guancha`)
 - `la-guancha-costa`: Lava coastline of La Guancha (place: `la-guancha`)
+
+## Places: island hub, sur, oeste, teide and their municipalities
+
+### tenerife
+
+- `tenerife-teide`: Mount Teide summit with the cable car or Las Cañadas in the foreground, clear sky (place: `tenerife`)
+- `tenerife-roques-de-garcia`: Roques de García and Roque Cinchado with Teide behind (place: `tenerife`)
+- `tenerife-cielo-estrellado`: Milky Way over the Teide National Park at night (place: `tenerife`)
+- `tenerife-masca`: Masca hamlet on its ridges above the gorge, palms and Teno peaks (place: `tenerife`)
+- `tenerife-los-gigantes`: Los Gigantes cliffs seen from the sea, ideally with a boat or whales (place: `tenerife`)
+- `tenerife-la-laguna`: La Laguna old town street with colonial facades or the Concepción tower (place: `tenerife`)
+- `tenerife-anaga`: Anaga laurel forest in mist or the ridges seen from Cruz del Carmen (place: `tenerife`)
+- `tenerife-la-orotava`: La Orotava old town, Casa de los Balcones or the valley with Teide behind (place: `tenerife`)
+- `tenerife-garachico`: Garachico and the El Caletón rock pools from above (place: `tenerife`)
+- `tenerife-drago-milenario`: Drago Milenario dragon tree in Icod de los Vinos (place: `tenerife`)
+- `tenerife-las-teresitas`: Las Teresitas beach with the breakwater and Anaga hills, from the Igueste road viewpoint (place: `tenerife`)
+- `tenerife-puerto-de-la-cruz`: Lago Martiánez seawater pools or Playa Jardín in Puerto de la Cruz (place: `tenerife`)
+- `tenerife-candelaria`: Basílica de Candelaria with the bronze menceyes statues on the square (place: `tenerife`)
+- `tenerife-costa-adeje`: Playa del Duque or the Costa Adeje promenade with La Gomera at sunset (place: `tenerife`)
+- `tenerife-carnaval`: Street carnival crowd or a comparsa parade in Santa Cruz (place: `tenerife`)
+
+### sur
+
+- `sur-playa-del-duque`: Playa del Duque beach and the Costa Adeje promenade (place: `sur`)
+- `sur-siam-park`: Siam Park wave pool or slides (place: `sur`)
+- `sur-barranco-del-infierno`: Barranco del Infierno trail between rock walls (place: `sur`)
+- `sur-avistamiento-cetaceos`: Pilot whales or dolphins off the south coast (place: `sur`)
+- `sur-ferry-la-gomera`: Ferry at Los Cristianos port with La Gomera behind (place: `sur`)
+- `sur-roque-del-conde`: Flat-topped Roque del Conde above Arona (place: `sur`)
+- `sur-montana-roja`: Montaña Roja red cone with El Médano or La Tejita beach (place: `sur`)
+- `sur-malpais-de-rasca`: Faro de Rasca lighthouse and the lava malpaís (place: `sur`)
+- `sur-paisaje-lunar`: Paisaje Lunar white pumice columns among pines (place: `sur`)
+- `sur-piramides-de-guimar`: Stepped stone Pirámides de Güímar (place: `sur`)
+- `sur-basilica-candelaria`: Basílica de Candelaria with the bronze menceyes statues (place: `sur`)
+- `sur-ruta-moto`: Motorbike on a winding southern road with sea views (place: `sur`)
+
+### oeste
+
+- `oeste-garachico-casco`: Garachico old town, a square or the Castillo de San Miguel (place: `oeste`)
+- `oeste-el-caleton`: El Caletón natural rock pools (place: `oeste`)
+- `oeste-masca`: Masca hamlet on ridges above the gorge (place: `oeste`)
+- `oeste-acantilados-los-gigantes`: Los Gigantes cliffs seen from the sea (place: `oeste`)
+- `oeste-punta-de-teno`: Punta de Teno lighthouse with the cliffs behind (place: `oeste`)
+- `oeste-teno-alto`: Teno Alto plateau with dry-stone walls and heath (place: `oeste`)
+- `oeste-monte-del-agua`: Mossy laurel forest of Monte del Agua (place: `oeste`)
+- `oeste-chinyero`: Chinyero volcano cone, pines and black lava (place: `oeste`)
+- `oeste-playa-de-la-arena`: Playa de la Arena black-sand beach (place: `oeste`)
+- `oeste-playa-san-juan`: Playa San Juan fishing harbour and beach (place: `oeste`)
+- `oeste-ruta-moto`: Motorbike on the TF-42 Isla Baja coast road (place: `oeste`)
+
+### teide
+
+- `teide-teleferico`: Teide cable car cabin with the peak behind (place: `teide`)
+- `teide-cumbre`: Teide summit crater, fumaroles and hikers (place: `teide`)
+- `teide-roques-de-garcia`: Roques de García and Roque Cinchado with Teide behind (place: `teide`)
+- `teide-llano-de-ucanca`: Llano de Ucanca plain from the La Ruleta viewpoint (place: `teide`)
+- `teide-montana-blanca`: Montaña Blanca pumice slopes with the "huevos del Teide" boulders (place: `teide`)
+- `teide-estrellas`: Night sky or Milky Way over Teide (place: `teide`)
+- `teide-minas-de-san-jose`: Minas de San José pale pumice with dark lava (place: `teide`)
+- `teide-el-portillo`: El Portillo visitor centre or its botanical garden (place: `teide`)
+- `teide-narices-del-teide`: Narices del Teide 1798 vents and lava, from the TF-38 viewpoint (place: `teide`)
+- `teide-tajinaste-rojo`: Red tajinaste flower spikes with Teide behind (place: `teide`)
+- `teide-nieve`: Snow-capped Teide in winter (place: `teide`)
+- `teide-ruta-moto`: Motorbike on the park roads (TF-21 / TF-38) (place: `teide`)
+
+### garachico
+
+- `garachico-el-caleton`: El Caletón lava rock pools with walkways (place: `garachico`)
+- `garachico-casco-historico`: Cobbled old-town street with wooden balconies (place: `garachico`)
+- `garachico-castillo-san-miguel`: 16th-century Castillo de San Miguel by the sea (place: `garachico`)
+- `garachico-roque`: Roque de Garachico islet, ideally at sunset (place: `garachico`)
+- `garachico-convento-san-francisco`: Former Convent of San Francisco / Plaza de la Libertad (place: `garachico`)
+- `garachico-puerta-de-tierra`: Old harbour gate in the Puerta de Tierra garden (place: `garachico`)
+- `garachico-san-juan-del-reparo`: View down over Garachico and its islet from San Juan del Reparo (place: `garachico`)
+- `garachico-romeria-san-roque`: Romería de San Roque: decorated carts, oxen, traditional dress (place: `garachico`)
+- `garachico-carretera-isla-baja`: Isla Baja coast road (cliffs, sea, banana groves) (place: `garachico`)
+
+### el-tanque
+
+- `el-tanque-chinyero`: Chinyero volcano: black 1909 lava among Canary pines (place: `el-tanque`)
+- `el-tanque-san-jose-de-los-llanos`: Canary pine forest around San José de los Llanos (place: `el-tanque`)
+- `el-tanque-charcas-de-erjos`: Erjos ponds with rushes and water (place: `el-tanque`)
+- `el-tanque-monte-del-agua`: Mossy laurel forest of Monte del Agua (place: `el-tanque`)
+- `el-tanque-puerto-de-erjos`: TF-82 at the Erjos pass, ideally with a sea of clouds (place: `el-tanque`)
+- `el-tanque-casco`: El Tanque village, church and terraced fields (place: `el-tanque`)
+- `el-tanque-vista-garachico`: View from the hills down to Garachico and the coast (place: `el-tanque`)
+
+### los-silos
+
+- `los-silos-cuevas-negras`: Abandoned stone hamlet of Cuevas Negras in a green ravine (place: `los-silos`)
+- `los-silos-monte-del-agua`: Laurel forest in mist, Monte del Agua (place: `los-silos`)
+- `los-silos-plaza-iglesia`: Main square and church of Nuestra Señora de la Luz (place: `los-silos`)
+- `los-silos-piscinas`: Seaside pools on the Los Silos coast (place: `los-silos`)
+- `los-silos-caleta-de-interian`: Fishing hamlet and cove of Caleta de Interián (place: `los-silos`)
+- `los-silos-plataneras`: Banana plantations with the Teno cliffs behind (place: `los-silos`)
+- `los-silos-festival-del-cuento`: Storytelling session at the Festival Internacional del Cuento (place: `los-silos`)
+
+### buenavista-del-norte
+
+- `buenavista-del-norte-punta-de-teno`: Punta de Teno lighthouse with the Los Gigantes cliffs behind (place: `buenavista-del-norte`)
+- `buenavista-del-norte-teno-alto`: Teno Alto hamlet: plateau, stone walls, goats (place: `buenavista-del-norte`)
+- `buenavista-del-norte-masca`: Masca hamlet: stone houses on ridges among palms, gorge and Teno peaks behind (place: `buenavista-del-norte`)
+- `buenavista-del-norte-queso-de-cabra`: Canarian goat's cheese (generic, no brand) (place: `buenavista-del-norte`)
+- `buenavista-del-norte-el-palmar`: El Palmar valley with the quarried Montaña de los Riscos (place: `buenavista-del-norte`)
+- `buenavista-del-norte-mirador-de-baracan`: View from the Baracán pass on the TF-436 (place: `buenavista-del-norte`)
+- `buenavista-del-norte-atardecer`: Sunset over the Atlantic from the Teno coast (place: `buenavista-del-norte`)
+- `buenavista-del-norte-iglesia-los-remedios`: Church of Nuestra Señora de los Remedios (place: `buenavista-del-norte`)
+- `buenavista-del-norte-playa-de-las-arenas`: Dark-sand Playa de Las Arenas with the Teno massif behind (place: `buenavista-del-norte`)
+
+### santiago-del-teide
+
+- `santiago-del-teide-carretera-masca`: Winding TF-436 above the Santiago del Teide valley, heading towards Masca (place: `santiago-del-teide`)
+- `santiago-del-teide-acantilados-los-gigantes`: Los Gigantes cliffs seen from the sea (place: `santiago-del-teide`)
+- `santiago-del-teide-avistamiento-calderones`: Pilot whales or dolphins off the west coast (place: `santiago-del-teide`)
+- `santiago-del-teide-playa-de-la-arena`: Black-sand Playa de la Arena with the promenade (place: `santiago-del-teide`)
+- `santiago-del-teide-chinyero`: Chinyero volcano cone, black lava and pine forest (place: `santiago-del-teide`)
+- `santiago-del-teide-mirador-de-cherfe`: View from Mirador de Cherfe over the ravine to La Gomera (place: `santiago-del-teide`)
+- `santiago-del-teide-arguayo-alfareria`: Hand-made pottery or the village of Arguayo (place: `santiago-del-teide`)
+- `santiago-del-teide-almendro-en-flor`: Almond trees in blossom in the valley (place: `santiago-del-teide`)
+- `santiago-del-teide-iglesia-san-fernando`: White church of San Fernando Rey with its domes (place: `santiago-del-teide`)
+- `santiago-del-teide-ruta-en-moto`: Motorbike on the west-coast roads (TF-82) (place: `santiago-del-teide`)
+
+### guia-de-isora
+
+- `guia-de-isora-playa-san-juan`: Playa San Juan beach, harbour and promenade (place: `guia-de-isora`)
+- `guia-de-isora-alcala`: Alcalá quay and natural pool (place: `guia-de-isora`)
+- `guia-de-isora-carretera-tf38`: TF-38 through lava fields and pines towards Teide (place: `guia-de-isora`)
+- `guia-de-isora-chirche`: Hamlet of Chirche with terraces and old houses (place: `guia-de-isora`)
+- `guia-de-isora-iglesia-nuestra-senora-de-la-luz`: Church of Nuestra Señora de la Luz and its square (place: `guia-de-isora`)
+- `guia-de-isora-atardecer-la-gomera`: Sunset behind La Gomera from the Isora coast (place: `guia-de-isora`)
+- `guia-de-isora-pescado-fresco`: Grilled fish with papas arrugadas and mojo (generic, no business) (place: `guia-de-isora`)
+- `guia-de-isora-vinedos`: Vineyards on the Guía de Isora hills (place: `guia-de-isora`)
+- `guia-de-isora-costa-tf47`: Coast road with banana plantations and sea (TF-47) (place: `guia-de-isora`)
+
+### adeje
+
+- `adeje-barranco-del-infierno`: Barranco del Infierno gorge or trail (place: `adeje`)
+- `adeje-siam-park`: Siam Park water park (place: `adeje`)
+- `adeje-playa-del-duque`: Playa del Duque beach (place: `adeje`)
+- `adeje-la-caleta`: La Caleta seafront, old fishing-village area (place: `adeje`)
+- `adeje-playa-diego-hernandez`: Undeveloped cove of Diego Hernández (place: `adeje`)
+- `adeje-paseo-maritimo-costa-adeje`: Costa Adeje seafront promenade (place: `adeje`)
+- `adeje-puerto-colon`: Puerto Colón marina with boats (place: `adeje`)
+- `adeje-calle-grande`: Calle Grande in Adeje old town (place: `adeje`)
+- `adeje-casa-fuerte`: Casa Fuerte de Adeje, exterior (place: `adeje`)
+- `adeje-la-pasion`: Good Friday Passion play in the streets of Adeje (place: `adeje`)
+- `adeje-ruta-en-moto`: Motorbike on a scenic south Tenerife road (place: `adeje`)
+- `adeje-vistas-costa-sur`: South coast panorama from above Adeje (place: `adeje`)
+
+### arona
+
+- `arona-playa-de-los-cristianos`: Los Cristianos beach and harbour (place: `arona`)
+- `arona-playa-de-las-vistas`: Playa de Las Vistas (place: `arona`)
+- `arona-puerto-los-cristianos-ferry`: Ferry at Los Cristianos harbour (place: `arona`)
+- `arona-roque-del-conde`: Flat-topped Roque del Conde (place: `arona`)
+- `arona-faro-de-rasca`: Rasca lighthouse in the Malpaís de Rasca reserve (place: `arona`)
+- `arona-montana-de-guaza`: Montaña de Guaza above the coast (place: `arona`)
+- `arona-casco-iglesia-san-antonio-abad`: Church of San Antonio Abad, Arona old town (place: `arona`)
+- `arona-las-galletas`: Las Galletas village, marina and beach (place: `arona`)
+- `arona-buceo-tortugas`: Sea turtle underwater (generic, south Tenerife) (place: `arona`)
+- `arona-playa-de-las-americas-noche`: Playa de las Américas at night (place: `arona`)
+- `arona-vista-costa-sur`: South coast panorama over Los Cristianos (place: `arona`)
+
+### san-miguel-de-abona
+
+- `san-miguel-de-abona-casco`: Old town of San Miguel with the church of San Miguel Arcángel (place: `san-miguel-de-abona`)
+- `san-miguel-de-abona-marina`: Marina and seafront promenade at Amarilla (place: `san-miguel-de-abona`)
+- `san-miguel-de-abona-golf`: Seaside golf course at Golf del Sur / Amarilla (place: `san-miguel-de-abona`)
+- `san-miguel-de-abona-roque-de-jama`: Roque de Jama peak above the south coast (place: `san-miguel-de-abona`)
+- `san-miguel-de-abona-vinedos`: Vineyards in the Abona hills (place: `san-miguel-de-abona`)
+- `san-miguel-de-abona-fiestas`: Village fiesta or procession in San Miguel old town (place: `san-miguel-de-abona`)
+- `san-miguel-de-abona-costa`: Black lava coast at sunset with Montaña Roja (place: `san-miguel-de-abona`)
+- `san-miguel-de-abona-carretera-teide`: Road climbing from the south towards Vilaflor and Teide (place: `san-miguel-de-abona`)
+
+### vilaflor-de-chasna
+
+- `vilaflor-de-chasna-paisaje-lunar`: White pumice formations of the Paisaje Lunar (place: `vilaflor-de-chasna`)
+- `vilaflor-de-chasna-pino-gordo`: The giant Canary pine Pino Gordo (place: `vilaflor-de-chasna`)
+- `vilaflor-de-chasna-iglesia-san-pedro`: Church of San Pedro Apóstol and the village square (place: `vilaflor-de-chasna`)
+- `vilaflor-de-chasna-las-lajas`: Las Lajas picnic area in the pine forest (place: `vilaflor-de-chasna`)
+- `vilaflor-de-chasna-vinedos`: High-altitude terraced vineyards around Vilaflor (place: `vilaflor-de-chasna`)
+- `vilaflor-de-chasna-rosetas`: Traditional rosetas handmade lace (place: `vilaflor-de-chasna`)
+- `vilaflor-de-chasna-tf21-teide`: TF-21 winding through pines towards Teide (place: `vilaflor-de-chasna`)
+- `vilaflor-de-chasna-estrellas`: Starry night sky or Milky Way over the pine forest (place: `vilaflor-de-chasna`)
+
+### granadilla-de-abona
+
+- `granadilla-de-abona-playa-el-medano`: El Médano beach and promenade with Montaña Roja (place: `granadilla-de-abona`)
+- `granadilla-de-abona-kitesurf`: Kitesurfers or windsurfers at El Médano (place: `granadilla-de-abona`)
+- `granadilla-de-abona-montana-roja`: Montaña Roja volcanic cone and dunes (place: `granadilla-de-abona`)
+- `granadilla-de-abona-la-tejita`: La Tejita beach below Montaña Roja (place: `granadilla-de-abona`)
+- `granadilla-de-abona-los-abrigos`: Los Abrigos fishing village and harbour (place: `granadilla-de-abona`)
+- `granadilla-de-abona-cueva-hermano-pedro`: Cueva del Hermano Pedro cave shrine (place: `granadilla-de-abona`)
+- `granadilla-de-abona-casco`: Granadilla old town, church of San Antonio de Padua or the former convent (place: `granadilla-de-abona`)
+- `granadilla-de-abona-atardecer`: Sunset at El Médano behind Montaña Roja (place: `granadilla-de-abona`)
+- `granadilla-de-abona-vinedos`: Vineyards in jable (pale volcanic sand) in the Abona hills (place: `granadilla-de-abona`)
+- `granadilla-de-abona-tf21`: TF-21 climbing from Granadilla towards Vilaflor (place: `granadilla-de-abona`)
+
+### arico
+
+- `arico-arico-nuevo`: Whitewashed houses and cobbled lanes of Arico Nuevo (place: `arico`)
+- `arico-faro-punta-de-abona`: Punta de Abona lighthouse at Poris (place: `arico`)
+- `arico-poris-de-abona`: Poris de Abona village and small harbour (place: `arico`)
+- `arico-tajao`: Tajao fishing village (place: `arico`)
+- `arico-playa-de-abades`: Abades beach (place: `arico`)
+- `arico-villa-de-arico`: Villa de Arico (El Lomo) church and square (place: `arico`)
+- `arico-vino-queso`: Abona white wine with local goat's cheese (generic, no brand) (place: `arico`)
+- `arico-carretera-tf28`: TF-28 old southern road through terraces and ravines (place: `arico`)
+
+### fasnia
+
+- `fasnia-los-roques`: Rock stacks and beach at Los Roques de Fasnia (place: `fasnia`)
+- `fasnia-tf28`: TF-28 road winding through stone terraces near Fasnia (place: `fasnia`)
+- `fasnia-barranco-de-herques`: Deep Barranco de Herques ravine (place: `fasnia`)
+- `fasnia-iglesia-san-joaquin`: Church of San Joaquín, Fasnia (place: `fasnia`)
+- `fasnia-volcan`: 1705 Fasnia volcano cones and lava fields on the hillside (place: `fasnia`)
+- `fasnia-pinar`: Canary pine forest above Fasnia (place: `fasnia`)
+
+### guimar
+
+- `guimar-piramides`: Stepped stone structures in the Pirámides de Güímar park (place: `guimar`)
+- `guimar-malpais`: Lava field and Montaña Grande cone, Malpaís de Güímar reserve (place: `guimar`)
+- `guimar-el-puertito`: Fishing boats and small beach at El Puertito de Güímar (place: `guimar`)
+- `guimar-playa-del-socorro`: Black-sand Socorro beach with the hermitage (place: `guimar`)
+- `guimar-romeria-socorro`: 7 September Socorro pilgrimage procession (place: `guimar`)
+- `guimar-mirador-don-martin`: Güímar valley panorama from Mirador de Don Martín (TF-28) (place: `guimar`)
+- `guimar-casco`: Güímar old town, church of San Pedro (place: `guimar`)
+- `guimar-barranco-de-badajoz`: Sheer walls of the Barranco de Badajoz gorge (place: `guimar`)
+- `guimar-vinedos`: Terraced vineyards on the Güímar valley slopes (place: `guimar`)
+
+### arafo
+
+- `arafo-casco`: Streets of Arafo with views over the valley to the sea (place: `arafo`)
+- `arafo-iglesia-san-juan-degollado`: Church of San Juan Degollado and its square (place: `arafo`)
+- `arafo-colada-1705`: Dark 1705 lava flow among the fields above Arafo (place: `arafo`)
+- `arafo-pinar`: Canary pine forest (Corona Forestal) above Arafo (place: `arafo`)
+- `arafo-vinedos`: Terraced vineyards around Arafo (place: `arafo`)
+
+### candelaria
+
+- `candelaria-basilica`: Façade and bell tower of the Basílica de Candelaria facing the sea (place: `candelaria`)
+- `candelaria-menceyes`: Bronze statues of the nine Guanche menceyes on the plaza (place: `candelaria`)
+- `candelaria-cueva-achbinico`: Entrance to the Achbinico (San Blas) cave (place: `candelaria`)
+- `candelaria-playa`: Promenade and black-sand beach below the basilica (place: `candelaria`)
+- `candelaria-las-caletillas`: Beach and promenade at Las Caletillas (place: `candelaria`)
+- `candelaria-peregrinacion`: Pilgrims walking or the crowded plaza in August (place: `candelaria`)
+- `candelaria-fiesta-febrero`: Procession on 2 February (Candelaria feast) (place: `candelaria`)

@@ -1,0 +1,101 @@
+{
+  "name": "Arico",
+  "hub": {
+    "metaTitle": "Arico, Tenerife: a local's guide",
+    "metaDescription": "Arico, Tenerife: the whitewashed hamlet of Arico Nuevo, Poris de Abona and its lighthouse, fish in Tajao, Abades beach and Abona wine. A local guide.",
+    "h1": "Arico, Tenerife: a local's guide",
+    "h2": "Arico at a glance: why it's worth a visit",
+    "intro": "Arico is the south of Tenerife in no hurry: a long, peaceful municipality on the south-east coast, with no big hotels, just hill villages, deep ravines and small seaside hamlets. It's home to Arico Nuevo, one of the best-preserved traditional hamlets on the island, the Punta de Abona lighthouse, the fish of Tajao and the beach at Abades. It's ideal if you want to see what the south was like before tourism. For specific ideas, see [things to do in Arico](/tenerife/arico/que-hacer).",
+    "sections": [
+      {
+        "h2": "Where Arico is and how to get there",
+        "md": "Arico stretches from the coast to the summits in [the south of Tenerife](/tenerife/sur), between [Granadilla de Abona](/tenerife/granadilla-de-abona) to the south-west and [Fasnia](/tenerife/fasnia) to the north-east. The **TF-1** motorway runs along the coast with exits for Tajao, Poris de Abona and Abades, and Tenerife South airport is around 20 minutes away. The hill villages sit on the old southern main road, the **TF-28**, a winding route through terraces and ravines.\n\nTITSA buses stop on the coast and along the old main road, but to explore at your own pace a car is by far the easiest option."
+      },
+      {
+        "h2": "Towns and areas",
+        "md": "- **Villa de Arico (El Lomo)**: the municipal capital, up in the hills, with its church and square.\n- **Arico Nuevo**: a hamlet of whitewashed houses, wooden doors and shutters and cobbled lanes, one of the most photogenic spots in the south.\n- **Arico el Viejo** and other hill hamlets, surrounded by vines, almond trees and dry-land farms.\n- **Poris de Abona**: a seaside village with a small harbour and the Punta de Abona lighthouse.\n- **Tajao**: a fishing village known for fresh fish.\n- **Abades**: a coastal settlement beside a sheltered beach."
+      },
+      {
+        "h2": "Coast and countryside",
+        "md": "Arico's coastline is low and volcanic, with coves, rock pools and small beaches. **Abades**, with sand and calm water, is the nicest for a swim; in **Poris** and **Tajao** the sea is enjoyed from the harbour wall. Inland, deep ravines run down from the summit, lined with stone terraces that tell of centuries of dry farming, and higher up the pine forest of the Corona Forestal begins. It's an arid landscape of intense light and wide horizons."
+      },
+      {
+        "h2": "Food and local produce",
+        "md": "Arico's hillsides fall within the **Abona** wine appellation, with vineyards in pale volcanic jable producing fresh whites. Goat's cheese, potatoes, gofio and hearty stews are the backbone of the inland cooking. On the coast, the thing to do is order the catch of the day in Tajao or Poris, with wrinkled potatoes and mojo. For more ideas on eating well around the island, see [restaurants in Tenerife](/categoria-producto/restaurantes)."
+      },
+      {
+        "h2": "Culture and fiestas",
+        "md": "Arico has kept some precious rural architecture: whitewashed houses with tiled roofs, old wine presses, threshing floors and water cisterns dotted around the hills. **Arico Nuevo** is the finest example and one of the lesser-known [charming villages in Tenerife](/tenerife/top-10/pueblos-con-encanto-de-tenerife). Each village holds its own patron saint's fiesta during the year, with Mass, a procession and an open-air dance; on the coast, celebrations revolve around the sea and the fishermen."
+      },
+      {
+        "h2": "When to go and where to stay",
+        "md": "The climate is dry and sunny, a little cooler and breezier than Los Cristianos. Spring and autumn are ideal for walking in the hills; summer calls you to the coast. There are no big resort areas: accommodation is split between apartments in **Poris de Abona** and **Abades** and rural cottages in the hills, perfect for switching off."
+      }
+    ],
+    "facts": [
+      { "label": "Region", "value": "South of Tenerife" },
+      { "label": "Getting there", "value": "TF-1 (exits for Tajao, Poris de Abona and Abades) and the TF-28 through the hills" },
+      { "label": "Don't miss", "value": "Arico Nuevo, Punta de Abona lighthouse, Tajao, Abades beach" },
+      { "label": "Main festival", "value": "Each village's patron saint fiesta" },
+      { "label": "Best time", "value": "Spring and autumn; summer on the coast" }
+    ],
+    "faq": [
+      { "q": "Is Arico a tourist area?", "a": "Not really. It's a quiet municipality with no big hotels, ideal if you're after authentic villages, fresh fish and an uncrowded coast." },
+      { "q": "Which beach in Arico is best for swimming?", "a": "Abades beach, with sand and sheltered water, is the most comfortable for a swim." },
+      { "q": "How far is it from Tenerife South airport?", "a": "Along the TF-1, Arico's coast is about 15 to 20 minutes away by car." }
+    ]
+  },
+  "todo": {
+    "metaTitle": "Things to do in Arico, Tenerife: 8 ideas",
+    "metaDescription": "Things to do in Arico, Tenerife: wander Arico Nuevo, see the Poris lighthouse, eat fish in Tajao, swim at Abades and taste Abona wine.",
+    "h1": "Things to do in Arico, Tenerife: 8 ideas",
+    "h2": "Things to do in Arico, Tenerife's quiet south",
+    "intro": "The best things to do in Arico all involve slowing down: whitewashed hamlets, a lighthouse facing the Atlantic, just-landed fish and roads winding between terraces. These eight ideas for Arico, Tenerife, are simple and authentic. To get your bearings, read our [Arico guide](/tenerife/arico) and the one for [the south of Tenerife](/tenerife/sur).",
+    "items": [
+      {
+        "title": "Wander through Arico Nuevo",
+        "md": "Arico Nuevo is one of the best-preserved traditional hamlets in Tenerife: whitewashed houses, painted wooden doors and shutters, tiled roofs and quiet cobbled lanes. You can walk round it in no time, but it's worth going slowly, taking in the details and the bright southern light. Be considerate, as people live here. If you like places like this, see our [charming villages in Tenerife](/tenerife/top-10/pueblos-con-encanto-de-tenerife).",
+        "image": "arico-arico-nuevo"
+      },
+      {
+        "title": "See the Punta de Abona lighthouse",
+        "md": "In Poris de Abona, on a lava headland facing the sea, stands the Punta de Abona lighthouse, one of the landmarks of the island's south-east coast. It's a good spot for a stroll, watching the waves break and taking photos, especially first thing or at sunset. When there's a big swell, keep well back from the edge of the rocks.",
+        "image": "arico-faro-punta-de-abona"
+      },
+      {
+        "title": "Swim at Poris de Abona",
+        "md": "Poris is a quiet seaside village with a small harbour and spots by the water where people from the south come to swim at weekends. It's a timeless routine: towel, swim, a walk along the harbour wall and a fish lunch. Outside summer it's almost empty, with a village feel far removed from the bustle of the resort coast. On calm days the water is clear and inviting.",
+        "image": "arico-poris-de-abona"
+      },
+      {
+        "title": "Eat fish in Tajao",
+        "md": "Tajao is a small fishing village that many Tinerfeños know for one reason: fresh fish. The thing to do is order the catch of the day, parrotfish, sama or whatever has come in at the harbour, with wrinkled potatoes, mojo and a salad. It's the kind of place people drive to specifically for lunch. For more ideas on Canarian food around the island, see [restaurants in Tenerife](/categoria-producto/restaurantes).",
+        "image": "arico-tajao"
+      },
+      {
+        "title": "Spend a day on Abades beach",
+        "md": "Abades beach, with sand and sheltered water, is the nicest place for a swim in Arico and one of the quietest on this stretch of coast. You'll often see people snorkelling near the rocks. A walk along the nearby shoreline rounds off the day. Bring a parasol and water, as the sun is strong here and shade is scarce. Weekdays are quietest.",
+        "image": "arico-playa-de-abades"
+      },
+      {
+        "title": "Visit Villa de Arico",
+        "md": "The municipal capital, in El Lomo, is a hill village with its church, square and traditional houses, surrounded by terraces and ravines. It's not about grand monuments but about atmosphere: neighbours chatting in the square, sea views and the stillness of the inland south. Pair it with Arico Nuevo and Arico el Viejo to get a feel for life in these hills.",
+        "image": "arico-villa-de-arico"
+      },
+      {
+        "title": "Taste Abona wine and goat's cheese",
+        "md": "Arico is a land of vines in volcanic sand and of goats: white wine from the Abona appellation and goat's cheese are the star products of its hillsides. Order both when you eat locally and you'll see how well they go with wrinkled potatoes and mojo. It's a delicious way to get to know the farming south, the one that existed long before the beaches and hotels.",
+        "image": "arico-vino-queso"
+      },
+      {
+        "title": "Drive the old southern road",
+        "md": "The TF-28, the old southern main road, crosses Arico's hills past ravines, stone terraces, threshing floors and old houses. It's slow and full of bends, but it reveals a landscape you never see from the motorway, and the views down to the sea are superb. Carry on north to discover [things to do in Fasnia](/tenerife/fasnia/que-hacer), or head south for [things to do in Granadilla de Abona](/tenerife/granadilla-de-abona/que-hacer).",
+        "image": "arico-carretera-tf28"
+      }
+    ],
+    "faq": [
+      { "q": "What can I do in Arico in a day?", "a": "A morning in Arico Nuevo and Villa de Arico, a fish lunch in Tajao and an afternoon on Abades beach or at the Poris lighthouse." },
+      { "q": "Is Arico worth it if I'm staying in Costa Adeje?", "a": "Yes, as a day trip along the TF-1: it's the authentic south, with villages, fresh fish and a peaceful coast." }
+    ]
+  }
+}
