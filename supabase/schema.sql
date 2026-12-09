@@ -348,3 +348,19 @@ create policy "public zones" on zones for select using (true);
 create or replace function sync_offer_id_seq() returns void language sql security definer set search_path = public as
 $$ select setval(pg_get_serial_sequence('offers', 'id'), greatest((select max(id) from offers), 1)) $$;
 revoke all on function sync_offer_id_seq() from public, anon, authenticated;
+
+-- ---------- sold counter, partner writes through the server only — 2026-12-09 ----------
+-- offers.sold += vouchers issued for a paid order (src/lib/commerce/orders.ts, simulated payment and Stripe webhook).
+create or replace function increment_offer_sold(p_id bigint, p_n int) returns int language sql security definer set search_path = public as
+$$ update offers set sold = sold + greatest(p_n, 0) where id = p_id returning sold $$;
+revoke all on function increment_offer_sold(bigint, int) from public, anon, authenticated;
+-- Partners change their business and offers only through server actions (service role): the business details
+-- they may edit (Panel › Mi negocio) and offers through moderation. With these policies a partner's own session
+-- could have changed vendors.commission / status or published an offer directly through the API.
+drop policy if exists "owner edits vendor" on vendors;
+drop policy if exists "owner writes offers" on offers;
+drop policy if exists "owner updates offers" on offers;
+-- Offer photos (Panel › Nueva oferta): public bucket, uploads only from the server action with the service role.
+insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+values ('media', 'media', true, 10485760, array['image/jpeg', 'image/png', 'image/webp', 'image/gif', 'image/avif'])
+on conflict (id) do nothing;

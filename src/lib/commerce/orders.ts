@@ -1,5 +1,7 @@
 import "server-only";
+import { offers } from "@/lib/data/catalog";
 import { makeCode } from "@/lib/data/ops";
+import { createAdminClient, supabaseEnabled } from "@/lib/supabase/server";
 import { getOfferById, getVendor } from "@/lib/queries";
 import type { Lang } from "@/lib/i18n/config";
 import type { Order, Voucher } from "@/lib/types";
@@ -143,11 +145,31 @@ async function issue(order: Order): Promise<{ order: Order; vouchers: Voucher[] 
   const paid: Order = { ...order, status: "pagado", paidAt: now.toISOString(), failedAt: undefined, invoiceNumber: order.invoiceNumber ?? (await nextInvoiceNumber(now)) };
   await save("order", paid);
   if (coupon) await incrementCouponUse(coupon.id);
+  for (const item of order.items) await countSold(item.offerId, item.qty);
   // Simulated payments never email real people: they only land in the preview outbox.
   const previewOnly = !stripeEnabled;
   await sendVoucherEmail(paid, issued, previewOnly);
   await sendSaleNotifications(paid, issued, previewOnly);
   return { order: paid, vouchers: issued };
+}
+
+/**
+ * offers.sold += n for issued vouchers: atomic in Postgres (increment_offer_sold) in database mode, plus the
+ * in-memory catalogue (the 60 s catalogue reload reads the same value). Never breaks the fulfilment.
+ */
+async function countSold(offerId: number, n: number) {
+  const o = offers.find((x) => x.id === offerId);
+  if (supabaseEnabled && process.env.SUPABASE_SERVICE_ROLE_KEY) {
+    try {
+      const { data, error } = await createAdminClient().rpc("increment_offer_sold", { p_id: offerId, p_n: n });
+      if (error) throw new Error(error.message);
+      if (o && data != null) o.sold = Number(data);
+      return;
+    } catch (e) {
+      console.error("[orders] sold counter not updated in the database:", e);
+    }
+  }
+  if (o) o.sold += n;
 }
 
 export async function failOrder(orderId: string) {
