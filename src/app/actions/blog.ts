@@ -1,6 +1,6 @@
 "use server";
 
-import { revalidatePath } from "next/cache";
+import { revalidatePath, revalidateTag } from "next/cache";
 import { requireRole } from "@/lib/auth";
 import { allPosts, getPostById, newPostId, patchPost, savePost, slugTaken } from "@/lib/blog/store";
 import { slugify, type BlogPost, type PostStatus } from "@/lib/blog/types";
@@ -15,6 +15,7 @@ function refresh() {
   revalidatePath("/[lang]/blog", "layout");
   revalidatePath("/[lang]", "page");
   revalidatePath("/sitemap.xml");
+  revalidateTag("blog", { expire: 0 }); // footer "latest guides" (src/lib/blog/footer.ts)
 }
 
 export interface PostInput {
@@ -47,7 +48,7 @@ export async function saveBlogPost(input: PostInput): Promise<BlogResult> {
   if (title.length < 5) errors.title = "Pon un título (mín. 5 caracteres)";
   const slug = slugify(input.slug || title);
   if (!slug) errors.slug = "Slug vacío";
-  if (input.coverUrl && !/^https:\/\//.test(input.coverUrl.trim())) errors.coverUrl = "La imagen debe ser una URL https://";
+  if (input.coverUrl && !/^(https:\/\/|\/blog\/[\w./-]+\.(webp|jpe?g|png|avif)$)/i.test(input.coverUrl.trim())) errors.coverUrl = "La imagen debe ser una URL https:// o una imagen del blog (/blog/…)";
   if (input.coverUrl && !input.coverAlt.trim()) errors.coverAlt = "Describe la imagen (texto alternativo)";
   if (!/^\d{4}-\d{2}-\d{2}$/.test(input.publishedAt)) errors.publishedAt = "Fecha no válida";
   if (input.metaTitle.length > 70) errors.metaTitle = "Máx. 70 caracteres";
