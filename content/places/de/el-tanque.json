@@ -1,0 +1,106 @@
+{
+  "name": "El Tanque",
+  "hub": {
+    "metaTitle": "El Tanque, Teneriffa: Reiseführer mit Vulkan Chinyero",
+    "metaDescription": "El Tanque auf Teneriffa: Bergdorf am Vulkan Chinyero mit Kiefernwäldern, Erjos und Wanderwegen. Anreise, Sehenswürdigkeiten und beste Reisezeit.",
+    "h1": "El Tanque, Teneriffa: Reiseführer für den Ort",
+    "h2": "El Tanque Sehenswürdigkeiten und was dich erwartet",
+    "intro": "El Tanque auf Teneriffa ist eine kleine Gemeinde in mittlerer Höhenlage, die hoch über der Isla Baja zwischen Garachico, Icod de los Vinos und Santiago del Teide liegt. Strand oder große Monumente gibt es nicht – und genau deshalb gefällt sie allen, die die ruhige Seite der Insel suchen: Kiefernwälder, Terrassenfelder, der Vulkan Chinyero, Schauplatz des letzten Ausbruchs auf dem Festland Teneriffas im Jahr 1909, und die Wanderwege von Erjos. Hier erfährst du, wie du hinkommst, was du sehen kannst und wann du am besten fährst; konkrete Ideen findest du bei den [Unternehmungen in El Tanque](/tenerife/el-tanque/que-hacer).",
+    "sections": [
+      {
+        "h2": "Wo El Tanque liegt und wie du hinkommst",
+        "md": "El Tanque liegt in den mittleren Lagen des Nordwestens, oberhalb von [Garachico](/tenerife/garachico), in der Region [Westen und Isla Baja](/tenerife/oeste). Die TF-82, die Icod de los Vinos über den Pass von Erjos mit Santiago del Teide verbindet, führt mitten durch die Gemeinde, und vom Ortskern winden sich Straßen hinunter nach Garachico und an die Küste.\n\nAus dem Süden bist du in knapp einer Stunde da, über die TF-82 hinauf von Guía de Isora und Santiago del Teide. Aus dem Norden fährst du am direktesten über die TF-5 bis Icod und dann über die TF-82. TITSA-Busse („Guaguas“) der Linie zwischen Icod und dem Südwesten halten im Ort, fahren aber selten: Um zwischen den Ortsteilen und zu den Startpunkten der Wanderwege zu kommen, ist ein Auto fast unverzichtbar."
+      },
+      {
+        "h2": "Der Ort und seine Ortsteile",
+        "md": "Die Gemeinde verteilt sich auf den Ortskern mitten in den mittleren Lagen und mehrere Ortsteile am Hang, etwa San José de los Llanos, umgeben von Kiefernwald, Ruigómez und die Gegend von Erjos am Gebirgspass, der den Norden vom Südwesten trennt. Eine Landschaft aus verstreuten Häusern, Trockensteinmauern, Gärten und Weinbergen auf Terrassen, in der das Leben noch eng mit der Landwirtschaft verbunden ist. Im Ortskern bilden Platz und Kirche die Mitte eines kleinen, gemächlichen Dorfes."
+      },
+      {
+        "h2": "Natur: Chinyero, Kiefernwälder und Erjos",
+        "md": "Das Beste an El Tanque liegt draußen. Oberhalb von San José de los Llanos beginnt der Kanarische Kiefernwald rund um den **Vulkan Chinyero**, dessen Ausbruch von 1909 ein Meer aus schwarzer, noch sehr junger Lava hinterließ. Das Gebiet ist als besonderes Naturschutzgebiet ausgewiesen und hat einen sehr beliebten Rundweg zwischen Lava und Kiefern – eine der dankbarsten [Wanderungen auf Teneriffa](/tenerife/top-10/mejores-rutas-de-senderismo-en-tenerife) für alle Niveaus.\n\nWeiter westlich, in Erjos, liegen die alten Teiche, die in der feuchten Jahreszeit Vögel anlocken, und dort beginnen Wege in den **Monte del Agua**, einen der am besten erhaltenen Lorbeerwälder der Insel, schon im Landschaftspark Teno und auf dem Weg nach [Los Silos](/tenerife/los-silos)."
+      },
+      {
+        "h2": "Essen und lokale Produkte",
+        "md": "Die Küche von El Tanque ist die der mittleren Lagen im Norden: Eintöpfe (Potajes) und Puchero, Ziegenfleisch, Kaninchen in Salmorejo, Kartoffeln mit Mojo und Gofio. Ziegenkäse und Wein von kleinen Parzellen, innerhalb der Ursprungsbezeichnung Ycoden-Daute-Isora, sind die typischsten Produkte. Zum Essen am Meer ist Garachico nur eine Viertelstunde mit dem Auto entfernt."
+      },
+      {
+        "h2": "Beste Reisezeit",
+        "md": "Wegen der Höhe ist es in El Tanque kühler und feuchter als an der Küste, und im Winter oder bei kräftigem Passatwind kann Nebel den Kiefernwald einhüllen. Frühling und Herbst sind die besten Jahreszeiten zum Wandern, mit milden Temperaturen und grüner Landschaft. Im Sommer startest du am besten früh auf die Wege am Chinyero, weil sich die Lava mittags aufheizt. Nimm immer eine warme Schicht mit: Hier ändert sich das Wetter schnell."
+      },
+      {
+        "h2": "Unterkunft",
+        "md": "El Tanque bietet vor allem Landhäuser, ideal für alle, die Ruhe und Wandern suchen. Wenn du mehr Infrastruktur möchtest, übernachte in Garachico oder [Icod de los Vinos](/tenerife/icod-de-los-vinos) und fahr tagsüber hinauf. Vom Südwesten aus sind [Santiago del Teide](/tenerife/santiago-del-teide) und die Gegend um Los Gigantes weniger als eine halbe Stunde entfernt."
+      }
+    ],
+    "facts": [
+      { "label": "Region", "value": "Westen und Isla Baja" },
+      { "label": "Anfahrt", "value": "TF-82 zwischen Icod de los Vinos und Santiago del Teide" },
+      { "label": "Nicht verpassen", "value": "Rundweg am Chinyero" },
+      { "label": "Landschaft", "value": "Kanarischer Kiefernwald, Lava von 1909 und Lorbeerwald bei Erjos" },
+      { "label": "Beste Reisezeit", "value": "Frühling und Herbst zum Wandern" }
+    ],
+    "faq": [
+      { "q": "Wann war der Ausbruch des Chinyero?", "a": "Im November 1909. Es ist der jüngste Ausbruch auf dem Festland Teneriffas, und seine Lava ist zwischen den Kiefern noch fast unberührt zu sehen." },
+      { "q": "Hat El Tanque einen Strand?", "a": "Nein, es ist eine Gemeinde im Landesinneren. Die nächsten Naturschwimmbecken und die Küste liegen wenige Kilometer entfernt in Garachico und Los Silos." },
+      { "q": "Ist es in El Tanque kalt?", "a": "Wegen der Höhe ist es kühler als an der Küste, und es kann neblig sein. Im Winter solltest du eine Jacke dabeihaben, vor allem zum Wandern im Kiefernwald." }
+    ]
+  },
+  "todo": {
+    "metaTitle": "Unternehmungen in El Tanque (Teneriffa): 9 Tipps",
+    "metaDescription": "Unternehmungen in El Tanque auf Teneriffa: Chinyero-Rundweg, Kiefernwald von San José de los Llanos, Teiche von Erjos, Lorbeerwald und Aussichtspunkte.",
+    "h1": "Unternehmungen in El Tanque (Teneriffa): 9 Tipps",
+    "h2": "Unternehmungen in El Tanque: Vulkane, Kiefernwälder und Wege",
+    "intro": "Bei Unternehmungen in El Tanque denkst du am besten an Wanderschuhe und ruhige Straßen: Das ist die ländlichste Seite der Isla Baja auf Teneriffa, mit junger Lava, Kiefernwald und Lorbeerwald nur wenige Minuten voneinander entfernt. Diese neun Tipps sind dafür da, sie ganz entspannt zu genießen. Wenn du Hintergrund brauchst, starte mit dem [Reiseführer El Tanque](/tenerife/el-tanque) und der Region [Westen und Isla Baja](/tenerife/oeste).",
+    "items": [
+      {
+        "title": "Den Rundweg am Chinyero wandern",
+        "md": "Der Starweg der Gemeinde: eine Rundwanderung von etwa zwei bis drei Stunden um den Vulkan Chinyero, zwischen Kanarischen Kiefern und der schwarzen Lava von 1909. Der Weg ist gut ausgeschildert und recht flach, sodass ihn mit passendem Schuhwerk fast jeder schafft. Meist startet man in der Gegend von San José de los Llanos. Nimm Wasser und eine Kappe mit, denn auf der Lava gibt es Abschnitte ohne Schatten.",
+        "image": "el-tanque-chinyero"
+      },
+      {
+        "title": "Spaziergang durch die Kiefernwälder von San José de los Llanos",
+        "md": "Der Ortsteil San José de los Llanos ist von Kanarischem Kiefernwald umgeben, einem lichten, duftenden Wald, der zum ziellosen Spazieren oder zu einem Picknick im Schatten einlädt. Das beste Beispiel für die Hochlandschaft in diesem Teil der Insel, an klaren Tagen mit gelegentlichem Blick auf den Teide. Ein einfacher Plan, perfekt für Familien, die etwas Natur ohne große Höhenunterschiede wollen.",
+        "image": "el-tanque-san-jose-de-los-llanos"
+      },
+      {
+        "title": "Vögel beobachten an den Teichen von Erjos",
+        "md": "Am Pass von Erjos haben sich ehemalige Erdgruben im Lauf der Jahre in kleine Teiche verwandelt, die sich in der Regenzeit füllen. Für die Insel ein ungewöhnlicher Ort, mit Binsen, Fröschen und durchziehenden Wasservögeln. Ihr Aussehen ändert sich je nach Jahr stark: Nach einem regenreichen Winter sind sie voll, im Sommer können sie fast ausgetrocknet sein. Nimm ein Fernglas und Geduld mit.",
+        "image": "el-tanque-charcas-de-erjos"
+      },
+      {
+        "title": "In den Lorbeerwald des Monte del Agua eintauchen",
+        "md": "Von Erjos aus führen Wege in den Monte del Agua, einen der am besten erhaltenen Lorbeerwälder Teneriffas, im Landschaftspark Teno. Moose, Farne und Lorbeerbäume schaffen eine feuchte, grüne Atmosphäre, völlig anders als der Kiefernwald und die Lava nur wenige Kilometer entfernt. Einige Routen führen hinunter bis Los Silos: Wenn du sie als Streckenwanderung gehst, organisiere den Rückweg, bevor du losläufst.",
+        "image": "el-tanque-monte-del-agua"
+      },
+      {
+        "title": "Über die TF-82 und den Pass von Erjos fahren",
+        "md": "Die TF-82 steigt von Icod de los Vinos an, durchquert El Tanque und erreicht den Pass von Erjos, bevor sie nach Santiago del Teide hinunterführt. Eine kurvige Straße mit einem sehr deutlichen Landschaftswechsel: vom grünen, wolkigen Norden in den trockenen, sonnigen Südwesten in wenigen Minuten. Fahr sie in Ruhe und halte an den Ausweichstellen mit Aussicht; an vielen Tagen siehst du das Wolkenmeer unter dir.",
+        "image": "el-tanque-puerto-de-erjos"
+      },
+      {
+        "title": "Durch den Ortskern und die Terrassenfelder streifen",
+        "md": "Der Ortskern von El Tanque ist klein und ruhig, mit Platz und Kirche als Zentrum des Dorflebens. Spannend ist die Umgebung: Trockensteinmauern, Gärten, Weinberge und Dreschplätze, die davon erzählen, wie in den mittleren Lagen des Nordens das Land bewirtschaftet wurde. Ein kurzer Spaziergang am späten Nachmittag, wenn das Licht über den Terrassen golden wird, ist die beste Art, den Charakter der Gemeinde zu verstehen.",
+        "image": "el-tanque-casco"
+      },
+      {
+        "title": "Mit Küstenblick hinunter nach Garachico",
+        "md": "Von El Tanque führt die Straße zur Küste über San Juan del Reparo und bietet eines der schönsten Panoramen der Isla Baja, mit Garachico und seinem Roque zu deinen Füßen. Die spektakulärste Art, in den Nachbarort zu kommen, und in einer Viertelstunde bist du vom Kiefernwald bei den Lavabecken. Ideen für dort findest du bei den [Unternehmungen in Garachico](/tenerife/garachico/que-hacer).",
+        "image": "el-tanque-vista-garachico"
+      },
+      {
+        "title": "Ziegenkäse und Wein aus der Gegend probieren",
+        "md": "In den mittleren Lagen des Nordwestens werden noch Ziegen gehalten und kleine Weinberge bewirtschaftet. Ziegenkäse, frisch oder gereift, und Wein der Ursprungsbezeichnung Ycoden-Daute-Isora sind die Produkte, die diese Gegend am besten repräsentieren. Such sie auf den Bauernmärkten der Region oder in den Dorfläden und iss dazu Runzelkartoffeln mit Mojo. Wenn du die kanarische Küche magst, schau auch in die Kategorie [Restaurants auf Teneriffa](/categoria-producto/restaurantes).",
+        "image": null
+      },
+      {
+        "title": "Weiter nach Santiago del Teide und Los Silos",
+        "md": "El Tanque liegt genau zwischen zwei sehr unterschiedlichen Routen. Im Südwesten öffnet [Santiago del Teide](/tenerife/santiago-del-teide/que-hacer) den Weg zu den Klippen von Los Gigantes und zum Mirador de Cherfe über Masca. An der Nordküste führen [Los Silos](/tenerife/los-silos/que-hacer) und Buenavista del Norte bis zur Punta de Teno. Mit El Tanque als Scharnier erlebst du an einem Tag den Kontrast zwischen grünem Norden und trockenem Süden.",
+        "image": null
+      }
+    ],
+    "faq": [
+      { "q": "Was kann man in El Tanque mit Kindern machen?", "a": "Der Weg am Chinyero ist flach und für Kinder geeignet, die ans Wandern gewöhnt sind, und die Kiefernwälder von San José de los Llanos sind ideal für ein Picknick." },
+      { "q": "Braucht man eine Genehmigung für den Weg am Chinyero?", "a": "Er ist kein kontingentierter Weg wie der zum Gipfel des Teide, liegt aber in einem Schutzgebiet: Verlass den Weg nicht und mach kein Feuer." }
+    ]
+  }
+}
