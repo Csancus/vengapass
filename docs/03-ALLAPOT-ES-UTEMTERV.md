@@ -40,7 +40,8 @@
 
 ## Mi van kész (1. fázis: kattintható, élesre tervezett frontend demóadatokkal)
 
-**Nyelvek:** spanyol (régi URL-ek, előtag nélkül) és angol (`/en/…`, angol útvonalnevekkel és landing-slugokkal), hreflang, kétnyelvű sitemap. Belsőleg minden oldal a `src/app/[lang]/<spanyol-szegmens>` alatt van; a `next.config.ts` rewrite-jai fordítanak. Új link: mindig `lp(lang, "/spanyol/utvonal")`.
+**Nyelvek (2026-12-09):** es, en (en-GB), fr, de, it, ru. Spanyol a gyökérben (régi WP-URL-ek), a többi előtaggal és lefordított útvonal-szegmensekkel, latin betűkkel (orosz átírva): `/fr/boutique`, `/fr/produit/<slug>`, `/de/shop`, `/de/produkt/<slug>`, `/de/teneriffa/<zóna>`, `/it/negozio`, `/it/prodotto/<slug>`, `/ru/magazin`, `/ru/produkt/<slug>`. Ajánlat-, partner- és zóna-slugok közösek; landing-slugok nyelvenként (`src/lib/i18n/slugs.ts`). Belsőleg minden oldal `src/app/[lang]/<spanyol-szegmens>` alatt; a `next.config.ts` minden nyelvre generálja a rewrite-okat és a 308-as átirányítást (`/fr/tienda` → `/fr/boutique`). Link mindig `lp(lang, "/spanyol/utvonal")`. hreflang mind a 6 + x-default → angol; sitemap nyelvenként; a fallback-szöveget mutató oldal (pl. nincs fordítás) noindex és kimarad a hreflangból/sitemapből (`pageMeta({ langs })`). Nyelvjavaslat-sáv (`src/components/lang-suggest.tsx`): a böngésző nyelve alapján felajánlja ugyanazt az oldalt, nincs automatikus átirányítás, a bezárás localStorage-ben marad. Rendelés `lang` → vásárlói e-mailek (bón, lejárat, visszatérítés) mind a 6 nyelven; PDF es/en/fr/de/it, orosz PDF angolul (a standard PDF-fontban nincs cirill). Blog: 6 nyelvet támogat (Admin › Blog nyelvválasztó, hreflang-csoport, `/fr/blog`, RSS nyelvenként); cikk nélküli nyelven az angol cikklista jelenik meg noindex-szel, sitemapben nincs. Admin és partnerpanel továbbra is csak spanyol.
+**Új nyelv hozzáadása:** 1) `src/lib/i18n/config.ts`: `LANGS`, `LANG_NAMES`, `LOCALE`, `OG_LOCALE`, `SEGMENTS`, `ACCOUNT_SEGMENTS`; `src/lib/i18n/slugs.ts`: landing-slugok; `src/proxy.ts` matcher (fiók-útvonal); 2) `npx tsc --noEmit -p .` kilistázza az összes `Record<Lang, …>` UI-szótárt, amit ki kell egészíteni (common.ts, oldalak, e-mailek `src/lib/commerce/emails.ts`, `src/lib/email/templates.ts`, nyelvjavaslat-sáv, RSS-cím); 3) opcionális tartalom (hiányzik → angol, noindex): `src/lib/data/<nyelv>/{catalog,content,zone-guides}.ts` (bekötés: `src/lib/i18n/localize.ts`, `src/lib/data/zone-guides.ts`), `content/legal/<nyelv>/<lokalizált-szegmens>.md`, `BLOG_CATEGORIES`; 4) Supabase: `blog_posts.lang` check (lásd `supabase/schema.sql`); 5) `tests/e2e/i18n.mjs` URL-táblája.
 
 **Új funkciók (2026-12-02):** e-mailes belépőlink (Supabase-re kész, demóban a demófiókok e-mailjével), kapcsolat-oldal, WhatsApp-gomb (`NEXT_PUBLIC_WHATSAPP`), kedvencek (localStorage, bejelentkezve a `favorites` táblában), térkép (Leaflet + OpenStreetMap), OG-képek, cookie-sáv Consent Mode v2-vel (csak ha `NEXT_PUBLIC_GA_ID` / `NEXT_PUBLIC_ADS_ID` / `NEXT_PUBLIC_META_PIXEL_ID` be van állítva), új jogi oldalak ES+EN (adatkezelési tájékoztató külön oldalon). A jogi szövegekben `[Pendiente: …]` jelöli a hiányzó cégadatokat.
 
@@ -94,7 +95,7 @@
 
 ## 3. fázis: növekedés
 
-- EN/DE nyelvi változat hreflanggal.
+- Blogcikkek fr/de/it/ru nyelven kulcsszókutatással (a keret kész).
 - Ajándékkártya szabad összeggel, belső kredit (visszatérítéshez).
 - Értékelések beváltás után, partneri válaszokkal.
 - Kiemelt ajánlatok (fizetős), kuponkódok, hírlevél.
