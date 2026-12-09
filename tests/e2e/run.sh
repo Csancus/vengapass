@@ -1,7 +1,7 @@
 #!/bin/bash
 # Runs one Playwright suite against a fresh `next start` on :3311 from a clean build snapshot.
 # Usage (from repo root):  bash tests/e2e/build.sh && bash tests/e2e/run.sh <suite> [stripe]
-# Suites: e2e commerce partner-lifecycle partner comm iban email i18n seo stripe (stripe needs the 2nd arg) run in
+# Suites: e2e commerce partner-lifecycle partner comm iban email i18n seo places stripe (stripe needs the 2nd arg) run in
 # preview (memory) mode: the Supabase/Resend keys in .env.local are blanked so nothing real is touched.
 # Database mode (Supabase TEST project from .env.test): bash tests/e2e/build.sh db && bash tests/e2e/run.sh supabase
 # Also: supabase-partner, supabase-commerce, supabase-content, and supabase-stripe (fake Stripe keys set automatically).

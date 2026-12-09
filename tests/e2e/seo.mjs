@@ -146,7 +146,10 @@ for (const l of LANGS) {
       ok(bad.length === 0, `${l} footer guide links answer 200${bad.length ? `: ${bad.join(", ")}` : ""}`);
     } else ok(foot.length === 0, `${l} footer: no guides from other languages (no ${l} posts)`);
     const n = await p.locator("footer a[href^='/']").count();
-    ok(n >= 25 && n <= 45, `${l} footer has ${n} internal links (25–45)`);
+    ok(n >= 25 && n <= 55, `${l} footer has ${n} internal links (25–55)`);
+    // "Tenerife" column of the Places section: island guide, regions, top-10 index (where indexable), all in the sitemap.
+    const ten = await p.locator("footer [data-testid=footer-tenerife] a").evaluateAll((as) => as.map((a) => a.getAttribute("href")));
+    ok(ten.every((h) => SITEMAP.has(h)), `${l} footer Tenerife column: ${ten.length} links, all in the sitemap`);
     await p.close();
   });
 }
