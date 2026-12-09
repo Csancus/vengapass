@@ -6,6 +6,8 @@ import { createHmac, timingSafeEqual } from "node:crypto";
 const KEY = process.env.STRIPE_SECRET_KEY ?? "";
 const WH = process.env.STRIPE_WEBHOOK_SECRET ?? "";
 export const stripeEnabled = !!(KEY && WH);
+/** Refunds only need the secret key (an order paid through Stripe is refunded through Stripe). */
+export const stripeKeySet = !!KEY;
 
 function form(obj: Record<string, unknown>, prefix = "", out = new URLSearchParams()) {
   for (const [k, v] of Object.entries(obj)) {
@@ -33,7 +35,22 @@ async function api<T>(path: string, body: Record<string, unknown>, idem?: string
   return json;
 }
 
+async function apiGet<T>(path: string): Promise<T> {
+  const res = await fetch(`https://api.stripe.com/v1/${path}`, { headers: { Authorization: `Bearer ${KEY}` }, cache: "no-store" });
+  const json = (await res.json()) as T & { error?: { message?: string } };
+  if (!res.ok) throw new Error(json.error?.message ?? `Stripe ${res.status}`);
+  return json;
+}
+
 const cents = (n: number) => Math.round(n * 100);
+
+/** Full refund of the payment behind a Checkout Session (idempotent per order: a retry never refunds twice). */
+export async function refundCheckoutPayment(sessionId: string, orderId: string): Promise<{ id: string; paymentIntent: string }> {
+  const s = await apiGet<{ payment_intent?: string | null }>(`checkout/sessions/${encodeURIComponent(sessionId)}`);
+  if (!s.payment_intent) throw new Error("la sesión de pago no tiene un cobro");
+  const r = await api<{ id: string }>("refunds", { payment_intent: s.payment_intent, reason: "requested_by_customer", metadata: { order_id: orderId } }, `refund-${orderId}`);
+  return { id: r.id, paymentIntent: s.payment_intent };
+}
 
 export async function createCheckoutSession(o: {
   orderId: string;

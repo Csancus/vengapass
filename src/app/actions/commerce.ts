@@ -2,6 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { getUser } from "@/lib/auth";
+import { refundOrder as refund } from "@/lib/commerce/refund";
 import { allCoupons, getCoupon, getVoucher, newKey, save } from "@/lib/commerce/store";
 import { categories } from "@/lib/data/catalog";
 import { getVendor } from "@/lib/queries";
@@ -26,6 +27,17 @@ export async function markNoShow(_: FormState, fd: FormData): Promise<FormState>
   await save("voucher", { ...v, status: "canjeado", redeemedAt: new Date().toISOString(), redeemedBy: user.email, redeemReason: "no-show", redeemReference: reference });
   revalidatePath("/admin/bonos");
   return { ok: true, message: `${code} marcado como canjeado (no-show).` };
+}
+
+/** Admin › Pedidos › Reembolsar (rules in lib/commerce/refund.ts). Same result shape as the partner actions (ReviewActions). */
+export async function refundOrder(orderId: string, reason: string): Promise<{ status: "ok" | "error"; message: string }> {
+  const user = await getUser();
+  if (user?.role !== "admin") return { status: "error", message: "Sin permiso." };
+  const r = await refund(String(orderId), user, String(reason ?? "").trim().slice(0, 500));
+  if (!r.ok) return { status: "error", message: r.error };
+  revalidatePath("/admin/pedidos");
+  revalidatePath("/admin/bonos");
+  return { status: "ok", message: `Pedido ${r.order.id} reembolsado${r.order.stripeRefundId ? " en Stripe" : ""}: ${r.vouchers.length} ${r.vouchers.length === 1 ? "bono anulado" : "bonos anulados"} y cliente avisado.` };
 }
 
 const num = (v: FormDataEntryValue | null) => {

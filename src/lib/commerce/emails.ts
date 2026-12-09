@@ -106,3 +106,28 @@ export async function sendExpiryReminder(order: Order, v: Voucher, previewOnly: 
     { previewOnly },
   );
 }
+
+/** Refund confirmation to the buyer (Admin › Pedidos › Reembolsar). */
+export async function sendRefundEmail(order: Order, list: Voucher[], previewOnly: boolean) {
+  const lang = order.lang ?? "es";
+  const en = lang === "en";
+  const codes = list.map((v) => `• ${getOfferById(v.offerId, lang)?.title ?? ""} · ${v.code}`).join("\n");
+  const amount = order.total.toLocaleString(en ? "en-GB" : "es-ES", { style: "currency", currency: "EUR" });
+  const how = order.stripeSessionId
+    ? en ? "The money goes back to the card you paid with; depending on your bank it can take 5–10 days to show." : "El dinero vuelve a la tarjeta con la que pagaste; según tu banco puede tardar de 5 a 10 días en verse."
+    : en ? "We will contact you if we need any detail to send you the money." : "Si necesitamos algún dato para devolverte el dinero, te escribiremos.";
+  return notify(
+    order.email,
+    "sencillo",
+    {
+      lang,
+      subject: en ? `Refund of your order ${order.id}` : `Reembolso de tu pedido ${order.id}`,
+      heading: en ? "We have refunded your order" : "Hemos reembolsado tu pedido",
+      body: en
+        ? `Hi {{nombre}},\n\nwe have refunded your VENGA!PASS order ${order.id} (${amount}). These vouchers are cancelled and can no longer be used:\n\n${codes}\n\n${how}\n\nIf you have any questions, just reply to this email.`
+        : `Hola {{nombre}}:\n\nhemos reembolsado tu pedido VENGA!PASS ${order.id} (${amount}). Estos bonos quedan anulados y ya no se pueden usar:\n\n${codes}\n\n${how}\n\nSi tienes cualquier duda, responde a este email.`,
+    },
+    order.customerName,
+    { previewOnly },
+  );
+}

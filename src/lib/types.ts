@@ -87,6 +87,8 @@ export interface User {
   vendor?: string;
   createdAt: string;
   city?: string;
+  /** Agreed to commercial email (profiles.marketing_opt_in). */
+  marketing?: boolean;
 }
 
 export type VoucherStatus = "activo" | "canjeado" | "caducado" | "reembolsado";
@@ -110,6 +112,8 @@ export interface Voucher {
   redeemReference?: string;
   /** Expiry reminder email sent (once, 14 days before). */
   reminderSentAt?: string;
+  /** Order refunded by an admin (status reembolsado: no longer redeemable). */
+  refundedAt?: string;
 }
 
 export interface Order {
@@ -130,6 +134,12 @@ export interface Order {
   paidAt?: string;
   failedAt?: string;
   stripeSessionId?: string;
+  stripePaymentIntent?: string;
+  /** Refund (Admin › Pedidos): who, when, why, and the Stripe refund id if the payment went through Stripe. */
+  refundedAt?: string;
+  refundedBy?: string;
+  refundReason?: string;
+  stripeRefundId?: string;
   accessKey?: string; // lets the buyer open the confirmation page / PDFs without an account
   lang?: "es" | "en";
   phone?: string;

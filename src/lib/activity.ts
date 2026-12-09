@@ -30,6 +30,12 @@ export const ACTION_LABEL: Record<string, string> = {
   "pago.pagar": "Pago marcado como pagado",
   "usuario.rol": "Rol de usuario cambiado",
   "bono.canjear": "Bono canjeado",
+  "pedido.reembolsar": "Pedido reembolsado",
+  "negocio.datos": "Datos del negocio cambiados",
+  "negocio.cambio_solicitado": "Cambio de datos solicitado",
+  "equipo.invitar": "Empleado invitado",
+  "equipo.quitar": "Empleado quitado",
+  "cuenta.borrado_solicitado": "Borrado de cuenta solicitado",
 };
 
 /**
