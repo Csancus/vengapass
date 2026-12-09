@@ -1,6 +1,7 @@
 import "server-only";
 import { payouts as seedPayouts } from "@/lib/data/ops";
 import { getOfferById, getVendor } from "@/lib/queries";
+import { supabaseEnabled } from "@/lib/supabase/server";
 import type { Payout } from "@/lib/types";
 import { round2 } from "./pricing";
 import { allVouchers } from "./store";
@@ -26,7 +27,8 @@ export async function livePayouts(vendor?: string): Promise<Payout[]> {
   }
   return [...groups.values()]
     .map((g) => {
-      const seed = seedPayouts.find((p) => p.vendor === g.vendor && p.period === g.period);
+      // Demo seed months only in the preview (database mode: the admin state lives in partner_records).
+      const seed = supabaseEnabled && process.env.SUPABASE_SERVICE_ROLE_KEY ? undefined : seedPayouts.find((p) => p.vendor === g.vendor && p.period === g.period);
       const commission = round2((g.gross * (getVendor(g.vendor)?.commission ?? 0)) / 100);
       return {
         id: `po-${g.vendor}-${g.period}`,

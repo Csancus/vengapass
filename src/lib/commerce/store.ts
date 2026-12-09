@@ -5,9 +5,9 @@ import { createAdminClient, supabaseEnabled } from "@/lib/supabase/server";
 import type { Coupon, Order, Voucher } from "@/lib/types";
 
 // Runtime commerce records: orders placed through the checkout, issued vouchers, coupons.
-// They are an overlay on the demo seed (src/lib/data/ops.ts): a record with the same id wins.
-// With Supabase they live in `commerce_records` (jsonb payload, like partner_records);
-// in the preview they live in server memory.
+// In the preview they live in server memory, as an overlay on the demo seed (src/lib/data/ops.ts):
+// a record with the same id wins. With Supabase they live in `commerce_records` (jsonb payload, like
+// partner_records) and the demo seed is not used (no fake orders in the admin, exports, payouts or cron).
 
 type Kind = "order" | "voucher" | "coupon";
 type Rec = { order: Order; voucher: Voucher; coupon: Coupon };
@@ -20,6 +20,8 @@ const mem = () => (g.__vpCommerce ??= { order: new Map(), voucher: new Map(), co
 const dbMode = () => supabaseEnabled && !!process.env.SUPABASE_SERVICE_ROLE_KEY;
 
 export const newKey = () => randomBytes(18).toString("base64url");
+const seedO = (): Order[] => (dbMode() ? [] : seedOrders);
+const seedV = (): Voucher[] => (dbMode() ? [] : seedVouchers);
 
 async function overlay<K extends Kind>(kind: K): Promise<Rec[K][]> {
   if (!dbMode()) return [...(mem()[kind] as Map<string, Rec[K]>).values()];
@@ -137,27 +139,27 @@ export function withExpiry(v: Voucher, now = Date.now()): Voucher {
 }
 
 export async function allOrders(): Promise<Order[]> {
-  return merge(seedOrders, await overlay("order"), (o) => o.id).sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+  return merge(seedO(), await overlay("order"), (o) => o.id).sort((a, b) => b.createdAt.localeCompare(a.createdAt));
 }
 
 export async function allVouchers(): Promise<Voucher[]> {
   const now = Date.now();
-  return merge(seedVouchers, await overlay("voucher"), (v) => v.code)
+  return merge(seedV(), await overlay("voucher"), (v) => v.code)
     .map((v) => withExpiry(v, now))
     .sort((a, b) => b.purchasedAt.localeCompare(a.purchasedAt));
 }
 
 export async function getOrder(id: string): Promise<Order | undefined> {
-  return (await getOne("order", id)) ?? seedOrders.find((o) => o.id === id);
+  return (await getOne("order", id)) ?? seedO().find((o) => o.id === id);
 }
 
 export async function getVoucher(code: string): Promise<Voucher | undefined> {
-  const v = (await getOne("voucher", code)) ?? seedVouchers.find((x) => x.code === code);
+  const v = (await getOne("voucher", code)) ?? seedV().find((x) => x.code === code);
   return v && withExpiry(v);
 }
 
 /** Raw voucher record, without the read-time expiry (for the cron that persists it). */
-export const rawVouchers = async () => merge(seedVouchers, await overlay("voucher"), (v) => v.code);
+export const rawVouchers = async () => merge(seedV(), await overlay("voucher"), (v) => v.code);
 
 export async function vouchersOfOrder(orderId: string): Promise<Voucher[]> {
   return (await allVouchers()).filter((v) => v.orderId === orderId);
