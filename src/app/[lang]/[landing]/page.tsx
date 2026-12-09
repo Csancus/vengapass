@@ -10,11 +10,13 @@ import { COMMON } from "@/lib/i18n/common";
 import type { Lang } from "@/lib/i18n/config";
 import { findLanding, landingLangs, landingsFor } from "@/lib/i18n/localize";
 import { lp } from "@/lib/i18n/paths";
-import { allCategories, allZones, filterOffers } from "@/lib/queries";
+import { categoryLinks, landingLinks, topZonesOf, zoneLinks } from "@/lib/links";
+import { filterOffers } from "@/lib/queries";
 
 const T = {
   es: {
     home: "Inicio",
+    bizHub: "Vender en Vengapass: guía para negocios",
     forBiz: "Para negocios",
     register: "Registra tu negocio gratis",
     seeHow: "Ver cómo funciona",
@@ -28,6 +30,7 @@ const T = {
   },
   en: {
     home: "Home",
+    bizHub: "Selling on Vengapass: guide for businesses",
     forBiz: "For businesses",
     register: "List your business for free",
     seeHow: "See how it works",
@@ -41,6 +44,7 @@ const T = {
   },
   fr: {
     home: "Accueil",
+    bizHub: "Vendre sur Vengapass : guide pour les pros",
     forBiz: "Pour les pros",
     register: "Inscrivez votre établissement gratuitement",
     seeHow: "Voir comment ça marche",
@@ -54,6 +58,7 @@ const T = {
   },
   de: {
     home: "Startseite",
+    bizHub: "Verkaufen auf Vengapass: Infos für Unternehmen",
     forBiz: "Für Unternehmen",
     register: "Ihr Unternehmen kostenlos eintragen",
     seeHow: "So funktioniert’s",
@@ -67,6 +72,7 @@ const T = {
   },
   it: {
     home: "Home",
+    bizHub: "Vendere su Vengapass: guida per le attività",
     forBiz: "Per le attività",
     register: "Registra la tua attività gratis",
     seeHow: "Scopri come funziona",
@@ -80,6 +86,7 @@ const T = {
   },
   ru: {
     home: "Главная",
+    bizHub: "Продажи на Vengapass: всё для бизнеса",
     forBiz: "Для бизнеса",
     register: "Добавьте своё заведение бесплатно",
     seeHow: "Как это работает",
@@ -115,6 +122,12 @@ export default async function LandingPage({ params }: PageProps<"/[lang]/[landin
   if (!l) notFound();
 
   if (l.kind === "negocio") {
+    // B2B pages cross-link each other: the B2B hub, the sign-up form and the other B2B landings.
+    const bizLinks = [
+      { href: lp(lang, "/para-negocios"), label: t.bizHub },
+      { href: lp(lang, "/registro-de-vendedor"), label: t.register },
+      ...landingLinks(lang, landingsFor(lang).filter((x) => x.kind === "negocio" && x.esSlug !== l.esSlug).map((x) => x.esSlug), 3),
+    ];
     return (
       <>
         <section className="bg-ink text-white">
@@ -135,7 +148,10 @@ export default async function LandingPage({ params }: PageProps<"/[lang]/[landin
             </div>
           </div>
         </section>
-        <section className="container-x grid gap-6 py-16 md:grid-cols-2">
+        <section className="container-x pt-16">
+          <h2 className="max-w-3xl text-3xl font-extrabold sm:text-4xl">{l.h2}</h2>
+        </section>
+        <section className="container-x grid gap-6 pb-16 pt-8 md:grid-cols-2">
           {l.blocks.map((b) => (
             <div key={b.title} className="card p-8">
               <h2 className="text-2xl font-bold">{b.title}</h2>
@@ -147,6 +163,18 @@ export default async function LandingPage({ params }: PageProps<"/[lang]/[landin
           <h2 className="mb-6 text-2xl font-extrabold">{COMMON[lang].faq}</h2>
           <Faq items={l.faq} />
           <JsonLd data={faqJsonLd(l.faq)} />
+        </section>
+        <section className="container-x pt-6">
+          <div className="rounded-[2rem] p-8 ring-1 ring-black/5">
+            <h2 className="mb-4 font-display text-sm font-bold uppercase tracking-wider text-black/45">{COMMON[lang].moreForBiz}</h2>
+            <ul className="flex flex-wrap gap-2">
+              {bizLinks.map((x) => (
+                <li key={x.href}>
+                  <Link href={x.href} className="chip bg-mist py-2 text-sm text-ink hover:bg-brand-50 hover:text-brand-700">{x.label}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
         </section>
         <section className="container-x py-12">
           <div className="flex flex-col items-start justify-between gap-6 rounded-[2rem] bg-gradient-to-r from-brand-600 to-magenta-500 p-10 text-white md:flex-row md:items-center">
@@ -168,13 +196,18 @@ export default async function LandingPage({ params }: PageProps<"/[lang]/[landin
       <ListingHero lang={lang} crumbs={[{ href: lp(lang, "/"), label: t.home }, { label: l.h1 }]} title={l.h1} intro={l.intro} image={image} count={list.length} />
       <ListingBody
         lang={lang}
+        heading={l.h2}
         offers={list}
         blocks={l.blocks}
         faq={l.faq}
         related={[
-          { title: t.categories, links: allCategories(lang).map((c) => ({ href: lp(lang, `/categoria-producto/${c.slug}`), label: c.name })) },
-          { title: t.zones, links: allZones(lang).map((z) => ({ href: lp(lang, `/tenerife/${z.slug}`), label: z.name })) },
-          { title: t.moreIdeas, links: landingsFor(lang).filter((x) => x.kind !== "negocio" && x.esSlug !== l.esSlug).map((x) => ({ href: lp(lang, `/${x.esSlug}`), label: x.h1 })) },
+          { title: t.categories, links: categoryLinks(lang, l.filter?.categories ?? [...new Set(list.map((o) => o.category))], 4) },
+          { title: t.zones, links: zoneLinks(lang, l.filter?.zones ?? topZonesOf(list), 4) },
+          {
+            title: t.moreIdeas,
+            // Same kind first (gift → gifts, intent → intents), at most three.
+            links: landingLinks(lang, landingsFor(lang).filter((x) => x.kind !== "negocio" && x.esSlug !== l.esSlug).sort((a, b) => Number(b.kind === l.kind) - Number(a.kind === l.kind)).map((x) => x.esSlug), 3),
+          },
         ]}
       />
     </>

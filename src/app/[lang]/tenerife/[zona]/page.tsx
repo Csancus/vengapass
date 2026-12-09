@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { clip, pageMeta } from "@/lib/seo";
 import { hasCatalogText } from "@/lib/i18n/localize";
-import { districtsOf, zoneGuide, zoneGuideLangs } from "@/lib/data/zone-guides";
+import { districtGuideLangs, districtsOf, zoneGuide, zoneGuideLangs } from "@/lib/data/zone-guides";
+import { zoneCatIndexable, zoneCategoryLinks, zoneLinks } from "@/lib/links";
 import { GuideSections } from "@/components/zone-guide";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -19,6 +20,8 @@ import { allCategories, allZones, discount, filterOffers, getZone } from "@/lib/
 const T = {
   es: {
     home: "Inicio",
+    byCategory: (z: string) => `Ofertas en ${z} por categoría`,
+    listH2: (z: string) => `Ofertas y planes en ${z} esta semana`,
     metaTitle: (z: string, max: number) => `Qué hacer en ${z}: ofertas${max ? ` hasta -${max}%` : ""}`,
     metaDesc: (intro: string, z: string) => `${intro} Restaurantes, actividades y spa con descuento en ${z}.`,
     h1: (z: string) => `Qué hacer en ${z}`,
@@ -31,6 +34,8 @@ const T = {
   },
   en: {
     home: "Home",
+    byCategory: (z: string) => `${z} deals by category`,
+    listH2: (z: string) => `Deals and things to do in ${z} this week`,
     metaTitle: (z: string, max: number) => `Things to do in ${z}: deals${max ? ` up to -${max}%` : ""}`,
     metaDesc: (intro: string, z: string) => `${intro} Restaurants, activities and spas with discounts in ${z}.`,
     h1: (z: string) => `Things to do in ${z}`,
@@ -43,6 +48,8 @@ const T = {
   },
   fr: {
     home: "Accueil",
+    byCategory: (z: string) => `Offres à ${z} par catégorie`,
+    listH2: (z: string) => `Bons plans et activités à ${z} cette semaine`,
     metaTitle: (z: string, max: number) => `Que faire à ${z} : bons plans${max ? ` jusqu'à -${max} %` : ""}`,
     metaDesc: (intro: string, z: string) => `${intro} Restaurants, activités et spas à prix réduit à ${z}.`,
     h1: (z: string) => `Que faire à ${z}`,
@@ -55,6 +62,8 @@ const T = {
   },
   de: {
     home: "Startseite",
+    byCategory: (z: string) => `Angebote in ${z} nach Kategorie`,
+    listH2: (z: string) => `Angebote und Unternehmungen in ${z} diese Woche`,
     metaTitle: (z: string, max: number) => `Unternehmungen in ${z}: Angebote${max ? ` bis zu -${max} %` : ""}`,
     metaDesc: (intro: string, z: string) => `${intro} Restaurants, Aktivitäten und Spas mit Rabatt in ${z}.`,
     h1: (z: string) => `Was man in ${z} unternehmen kann`,
@@ -67,6 +76,8 @@ const T = {
   },
   it: {
     home: "Home",
+    byCategory: (z: string) => `Offerte a ${z} per categoria`,
+    listH2: (z: string) => `Offerte e cose da fare a ${z} questa settimana`,
     metaTitle: (z: string, max: number) => `Cosa fare a ${z}: offerte${max ? ` fino al -${max}%` : ""}`,
     metaDesc: (intro: string, z: string) => `${intro} Ristoranti, attività e spa in sconto a ${z}.`,
     h1: (z: string) => `Cosa fare a ${z}`,
@@ -79,6 +90,8 @@ const T = {
   },
   ru: {
     home: "Главная",
+    byCategory: (z: string) => `Предложения в ${z} по категориям`,
+    listH2: (z: string) => `Предложения и развлечения в ${z} на этой неделе`,
     metaTitle: (z: string, max: number) => `Чем заняться в ${z}: скидки${max ? ` до -${max}%` : ""}`,
     metaDesc: (intro: string, z: string) => `${intro} Рестораны, развлечения и спа со скидкой в ${z}.`,
     h1: (z: string) => `Чем заняться в ${z}`,
@@ -119,10 +132,12 @@ export default async function ZonePage({ params }: PageProps<"/[lang]/tenerife/[
   const z = getZone(zona, lang);
   if (!z) notFound();
   const list = filterOffers({ zona: z.slug }, lang);
-  const cats = allCategories(lang).filter((c) => list.some((o) => o.category === c.slug));
+  // Links only to indexable pages: zone × category with enough offers, translated district guides.
+  const cats = allCategories(lang).filter((c) => zoneCatIndexable(z.slug, c.slug, lang));
   const zs = allZones(lang);
   const g = zoneGuide(z.slug, lang)?.guide;
-  const subs = districtsOf(z.slug);
+  const subs = districtsOf(z.slug).filter((d) => districtGuideLangs(d).includes(lang));
+  const byOffers = (slugs: string[]) => slugs.sort((a, b) => filterOffers({ zona: b }, lang).length - filterOffers({ zona: a }, lang).length);
   return (
     <>
       <ListingHero
@@ -158,13 +173,14 @@ export default async function ZonePage({ params }: PageProps<"/[lang]/tenerife/[
       )}
       <ListingBody
         lang={lang}
+        heading={t.listH2(z.name)}
         offers={list}
         emptyText={t.empty(z.name)}
         faq={g?.faq}
         related={[
-          ...(subs.length ? [{ title: t.areasTitle(z.name), links: subs.map((d) => ({ href: lp(lang, `/tenerife/${z.slug}/${d.slug}`), label: d.name })) }] : []),
-          { title: t.areaZones(z.area), links: zs.filter((x) => x.area === z.area && x.slug !== z.slug).map((x) => ({ href: lp(lang, `/tenerife/${x.slug}`), label: x.name })) },
-          { title: t.otherZones, links: zs.filter((x) => x.area !== z.area).map((x) => ({ href: lp(lang, `/tenerife/${x.slug}`), label: x.name })) },
+          { title: t.byCategory(z.name), links: zoneCategoryLinks(lang, z, 4) },
+          { title: t.areaZones(z.area), links: zoneLinks(lang, byOffers(zs.filter((x) => x.area === z.area && x.slug !== z.slug).map((x) => x.slug)), 3) },
+          { title: t.otherZones, links: zoneLinks(lang, byOffers(zs.filter((x) => x.area !== z.area).map((x) => x.slug)), 2) },
         ]}
       >
         {g && <GuideSections sections={g.sections} lang={lang} title={t.guide(z.name)} />}

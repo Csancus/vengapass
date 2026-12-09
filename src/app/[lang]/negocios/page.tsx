@@ -12,7 +12,8 @@ const T = {
     description: "Restaurantes, spas, bares y empresas de actividades de Tenerife que ofrecen bonos con descuento en Vengapass.",
     home: "Inicio",
     crumb: "Negocios",
-    h1: "Negocios colaboradores",
+    h1: "Negocios colaboradores en Tenerife",
+    listH2: "Restaurantes, spas y actividades: todos los negocios colaboradores",
     intro: "Empresas locales de Tenerife que publican sus ofertas en Vengapass.",
     offers: (n: number) => `${n} ofertas`,
   },
@@ -21,7 +22,8 @@ const T = {
     description: "Restaurants, spas, bars and activity companies in Tenerife that offer discount vouchers on Vengapass.",
     home: "Home",
     crumb: "Businesses",
-    h1: "Partner businesses",
+    h1: "Partner businesses in Tenerife",
+    listH2: "Restaurants, spas and activities: all our partner businesses",
     intro: "Local businesses in Tenerife that list their deals on Vengapass.",
     offers: (n: number) => (n === 1 ? "1 deal" : `${n} deals`),
   },
@@ -30,7 +32,8 @@ const T = {
     description: "Restaurants, spas, bars et prestataires d'activités à Tenerife qui proposent des bons de réduction sur Vengapass.",
     home: "Accueil",
     crumb: "Établissements",
-    h1: "Établissements partenaires",
+    h1: "Établissements partenaires à Tenerife",
+    listH2: "Restaurants, spas et activités : tous nos établissements partenaires",
     intro: "Des établissements locaux de Tenerife qui publient leurs offres sur Vengapass.",
     offers: (n: number) => (n <= 1 ? `${n} offre` : `${n} offres`),
   },
@@ -39,7 +42,8 @@ const T = {
     description: "Restaurants, Spas, Bars und Aktivitätsanbieter auf Teneriffa, die bei Vengapass Rabattgutscheine anbieten.",
     home: "Startseite",
     crumb: "Anbieter",
-    h1: "Partnerbetriebe",
+    h1: "Partnerbetriebe auf Teneriffa",
+    listH2: "Restaurants, Spas und Aktivitäten: alle unsere Partnerbetriebe",
     intro: "Lokale Betriebe auf Teneriffa, die ihre Angebote bei Vengapass veröffentlichen.",
     offers: (n: number) => (n === 1 ? "1 Angebot" : `${n} Angebote`),
   },
@@ -48,7 +52,8 @@ const T = {
     description: "Ristoranti, spa, bar e operatori di attività a Tenerife che offrono buoni sconto su Vengapass.",
     home: "Home",
     crumb: "Attività",
-    h1: "Attività partner",
+    h1: "Attività partner a Tenerife",
+    listH2: "Ristoranti, spa ed esperienze: tutte le nostre attività partner",
     intro: "Attività locali di Tenerife che pubblicano le loro offerte su Vengapass.",
     offers: (n: number) => (n === 1 ? "1 offerta" : `${n} offerte`),
   },
@@ -57,7 +62,8 @@ const T = {
     description: "Рестораны, спа, бары и организаторы развлечений на Тенерифе, которые предлагают купоны со скидкой на Vengapass.",
     home: "Главная",
     crumb: "Заведения",
-    h1: "Заведения-партнёры",
+    h1: "Заведения-партнёры на Тенерифе",
+    listH2: "Рестораны, спа и развлечения: все наши заведения-партнёры",
     intro: "Местные заведения Тенерифе, которые публикуют свои предложения на Vengapass.",
     offers: (n: number) =>
       `${n} ${n % 10 === 1 && n % 100 !== 11 ? "предложение" : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? "предложения" : "предложений"}`,
@@ -80,7 +86,8 @@ export default async function VendorsIndex({ params }: PageProps<"/[lang]/negoci
       <Breadcrumbs lang={lang} items={[{ href: lp(lang, "/"), label: t.home }, { label: t.crumb }]} />
       <h1 className="mt-4 text-4xl font-extrabold">{t.h1}</h1>
       <p className="mt-3 max-w-2xl text-black/60">{t.intro}</p>
-      <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <h2 className="mt-10 text-2xl font-extrabold">{t.listH2}</h2>
+      <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {active.map((v) => {
           const n = offers.filter((o) => o.vendor === v.slug).length;
           return (

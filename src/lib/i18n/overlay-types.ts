@@ -25,7 +25,7 @@ export interface CatalogT {
 }
 
 /** Translated landing, keyed by the SPANISH landing slug. Its URL slug comes from i18n/slugs.ts. */
-export type LandingT = Pick<Landing, "title" | "h1" | "description" | "intro" | "blocks" | "faq" | "keyword">;
+export type LandingT = Pick<Landing, "title" | "h1" | "h2" | "description" | "intro" | "blocks" | "faq" | "keyword">;
 
 /** Zone guides keyed by zone slug; district guides keyed by "<zone>/<district>". */
 export interface ZoneGuidesT {

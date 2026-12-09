@@ -1,3 +1,7 @@
+import Link from "next/link";
+import { COMMON } from "@/lib/i18n/common";
+import { lp } from "@/lib/i18n/paths";
+import { landingLinks } from "@/lib/links";
 import type { Metadata } from "next";
 import { clip, pageMeta } from "@/lib/seo";
 import { Check } from "lucide-react";
@@ -10,7 +14,7 @@ const T = {
     title: "Registra tu negocio gratis en Vengapass",
     description: "Solicita el alta de tu negocio en Vengapass. Es gratis, rápido y sin compromiso. Revisamos tu solicitud en 24–48 horas.",
     eyebrow: "Para negocios",
-    h1: "¡Promociona tu negocio sin coste!",
+    h1: "Registra tu negocio en Vengapass gratis",
     lead: "Completa el formulario. Nuestro equipo revisará la solicitud y te activará la cuenta.",
     points: [
       ["Sin costes fijos", "Registro y presencia en la web 100 % gratis."],
@@ -23,7 +27,7 @@ const T = {
     title: "List your business for free on Vengapass",
     description: "Apply to list your business on Vengapass. It is free, quick and without commitment. We review your application within 24–48 hours.",
     eyebrow: "For businesses",
-    h1: "Promote your business at no cost",
+    h1: "Register your business for free",
     lead: "Fill in the form. Our team will review your application and activate your account.",
     points: [
       ["No fixed costs", "Registration and listing on the site are 100% free."],
@@ -36,7 +40,7 @@ const T = {
     title: "Inscrivez gratuitement votre établissement sur Vengapass",
     description: "Demandez l'inscription de votre établissement sur Vengapass. C'est gratuit, rapide et sans engagement. Nous examinons votre demande sous 24 à 48 heures.",
     eyebrow: "Pour les professionnels",
-    h1: "Faites connaître votre établissement gratuitement !",
+    h1: "Inscrivez votre établissement gratuitement",
     lead: "Remplissez le formulaire. Notre équipe examinera votre demande et activera votre compte.",
     points: [
       ["Aucun coût fixe", "Inscription et présence sur le site 100 % gratuites."],
@@ -49,7 +53,7 @@ const T = {
     title: "Tragen Sie Ihren Betrieb kostenlos bei Vengapass ein",
     description: "Bewerben Sie sich mit Ihrem Betrieb bei Vengapass. Kostenlos, schnell und unverbindlich. Wir prüfen Ihre Anfrage innerhalb von 24–48 Stunden.",
     eyebrow: "Für Unternehmen",
-    h1: "Werben Sie kostenlos für Ihren Betrieb!",
+    h1: "Registrieren Sie Ihren Betrieb kostenlos",
     lead: "Füllen Sie das Formular aus. Unser Team prüft Ihre Anfrage und schaltet Ihr Konto frei.",
     points: [
       ["Keine Fixkosten", "Registrierung und Präsenz auf der Website sind 100 % kostenlos."],
@@ -62,7 +66,7 @@ const T = {
     title: "Registra gratis la tua attività su Vengapass",
     description: "Richiedi l'iscrizione della tua attività su Vengapass. È gratis, veloce e senza impegno. Esaminiamo la tua richiesta entro 24–48 ore.",
     eyebrow: "Per le attività",
-    h1: "Promuovi la tua attività a costo zero!",
+    h1: "Registra gratis la tua attività",
     lead: "Compila il modulo. Il nostro team esaminerà la richiesta e attiverà il tuo account.",
     points: [
       ["Nessun costo fisso", "Registrazione e presenza sul sito gratis al 100%."],
@@ -75,7 +79,7 @@ const T = {
     title: "Разместите своё заведение в Vengapass бесплатно",
     description: "Подайте заявку на размещение заведения в Vengapass. Бесплатно, быстро и без обязательств. Мы рассмотрим заявку в течение 24–48 часов.",
     eyebrow: "Для бизнеса",
-    h1: "Продвигайте своё заведение бесплатно!",
+    h1: "Регистрация заведения в Vengapass бесплатно",
     lead: "Заполните форму. Наша команда рассмотрит заявку и активирует ваш аккаунт.",
     points: [
       ["Без фиксированных платежей", "Регистрация и размещение на сайте — 100 % бесплатно."],
@@ -94,6 +98,10 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/registro-d
 export default async function VendorSignup({ params }: PageProps<"/[lang]/registro-de-vendedor">) {
   const lang = (await params).lang as Lang;
   const t = T[lang];
+  const bizLinks = [
+    { href: lp(lang, "/para-negocios"), label: COMMON[lang].forBusinesses },
+    ...landingLinks(lang, ["captar-turistas-para-tu-negocio-tenerife", "marketing-restaurantes-tenerife", "alternativa-groupon-tenerife"], 3),
+  ];
   const cats = allCategories(lang).map((c) => ({ slug: c.slug, name: c.name }));
   return (
     <section className="bg-grain">
@@ -107,6 +115,15 @@ export default async function VendorSignup({ params }: PageProps<"/[lang]/regist
               <li key={h} className="flex gap-3">
                 <span className="grid size-7 shrink-0 place-items-center rounded-full bg-emerald-100 text-emerald-700"><Check className="size-4" /></span>
                 <span><b>{h}.</b> <span className="text-black/60">{d}</span></span>
+              </li>
+            ))}
+          </ul>
+          {/* B2B cross-links: the B2B hub and the business landings. */}
+          <p className="mt-8 text-xs font-bold uppercase tracking-wider text-black/45">{COMMON[lang].moreForBiz}</p>
+          <ul className="mt-3 flex flex-wrap gap-2">
+            {bizLinks.map((x) => (
+              <li key={x.href}>
+                <Link href={x.href} className="chip bg-white py-2 text-sm text-ink ring-1 ring-black/10 hover:ring-brand-300">{x.label}</Link>
               </li>
             ))}
           </ul>

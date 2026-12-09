@@ -15,11 +15,13 @@ import { COMMON } from "@/lib/i18n/common";
 import type { Lang } from "@/lib/i18n/config";
 import { catalogLangs } from "@/lib/i18n/localize";
 import { lp } from "@/lib/i18n/paths";
+import { categoryLinks, zoneCatIndexable, zoneLinks } from "@/lib/links";
 import { SITE, discount, eur, getCategory, getOffer, getVendor, getZone, live } from "@/lib/queries";
 
 const T = {
   es: {
     home: "Inicio",
+    detailsH2: (s: string) => `Detalles del bono: ${s}`,
     metaTitle: (t: string, price: string, d: number) => `${t} por ${price} (-${d}%)`,
     metaDesc: (s: string, was: string, now: string) => `${s} Antes ${was}, ahora ${now} con Vengapass.`,
     flexible: "Flexible",
@@ -38,6 +40,7 @@ const T = {
   },
   en: {
     home: "Home",
+    detailsH2: (s: string) => `Voucher details: ${s}`,
     metaTitle: (t: string, price: string, d: number) => `${t} for ${price} (-${d}%)`,
     metaDesc: (s: string, was: string, now: string) => `${s} Was ${was}, now ${now} with Vengapass.`,
     flexible: "Flexible",
@@ -56,6 +59,7 @@ const T = {
   },
   fr: {
     home: "Accueil",
+    detailsH2: (s: string) => `Détails du bon : ${s}`,
     metaTitle: (t: string, price: string, d: number) => `${t} à ${price} (-${d} %)`,
     metaDesc: (s: string, was: string, now: string) => `${s} Avant ${was}, maintenant ${now} avec Vengapass.`,
     flexible: "Flexible",
@@ -74,6 +78,7 @@ const T = {
   },
   de: {
     home: "Startseite",
+    detailsH2: (s: string) => `Details zum Gutschein: ${s}`,
     metaTitle: (t: string, price: string, d: number) => `${t} für ${price} (-${d} %)`,
     metaDesc: (s: string, was: string, now: string) => `${s} Statt ${was} jetzt nur ${now} mit Vengapass.`,
     flexible: "Flexibel",
@@ -92,6 +97,7 @@ const T = {
   },
   it: {
     home: "Home",
+    detailsH2: (s: string) => `Dettagli del buono: ${s}`,
     metaTitle: (t: string, price: string, d: number) => `${t} a ${price} (-${d}%)`,
     metaDesc: (s: string, was: string, now: string) => `${s} Prima ${was}, ora ${now} con Vengapass.`,
     flexible: "Flessibile",
@@ -110,6 +116,7 @@ const T = {
   },
   ru: {
     home: "Главная",
+    detailsH2: (s: string) => `Подробности купона: ${s}`,
     metaTitle: (t: string, price: string, d: number) => `${t} за ${price} (-${d}%)`,
     metaDesc: (s: string, was: string, now: string) => `${s} Было ${was}, теперь ${now} с Vengapass.`,
     flexible: "Гибко",
@@ -168,6 +175,13 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/product
   const related = live(lang).filter((x) => x.id !== o.id && (x.category === o.category || x.zones.some((z) => o.zones.includes(z)))).slice(0, 4);
   const maps = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v.address)}`;
   const vendorHref = lp(lang, `/vendors/${v.slug}`);
+  // Keyword links to the offer's zone × category, zone, category and vendor pages (indexable ones only).
+  const explore = [
+    ...(zone && zoneCatIndexable(zone.slug, c.slug, lang) ? [{ href: lp(lang, `/tenerife/${zone.slug}/${c.slug}`), label: common.moreIn(c.name, zone.name) }] : []),
+    ...(zone ? zoneLinks(lang, [zone.slug], 1) : []),
+    ...categoryLinks(lang, [c.slug], 1),
+    ...(v.status === "activo" && catalogLangs("vendors", v.slug).includes(lang) ? [{ href: vendorHref, label: common.dealsFrom(v.name) }] : []),
+  ];
 
   return (
     <>
@@ -233,9 +247,10 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/product
           </div>
 
           <div className="mt-10 space-y-8">
+            <h2 className="text-2xl font-extrabold">{t.detailsH2(o.shortTitle)}</h2>
             {o.sections.map((s) => (
               <section key={s.title}>
-                <h2 className="text-xl font-bold">{s.title}</h2>
+                <h3 className="text-xl font-bold">{s.title}</h3>
                 {s.body && <p className="mt-3 leading-relaxed text-black/70">{s.body}</p>}
                 {s.list && (
                   <ul className="mt-3 grid gap-2 sm:grid-cols-2">
@@ -255,6 +270,18 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/product
               </ul>
               <Link href={lp(lang, "/condiciones-generales")} className="mt-4 inline-block text-xs font-semibold text-black/50 underline">{t.generalTerms}</Link>
             </section>
+            {explore.length > 0 && (
+              <section>
+                <h2 className="text-xl font-bold">{common.keepExploring}</h2>
+                <ul className="mt-3 flex flex-wrap gap-2">
+                  {explore.map((x) => (
+                    <li key={x.href}>
+                      <Link href={x.href} className="chip bg-mist py-2 text-sm text-ink hover:bg-brand-50 hover:text-brand-700">{x.label}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
           </div>
         </div>
 

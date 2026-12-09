@@ -3,6 +3,8 @@ import Link from "next/link";
 import { Rss } from "lucide-react";
 import { Cover } from "@/components/cover";
 import { Breadcrumbs, JsonLd } from "@/components/ui";
+import { RelatedLinks } from "@/components/listing";
+import { exploreGroups } from "@/lib/links";
 import { blogLangs, livePosts } from "@/lib/blog/store";
 import { postPath, readingMinutes } from "@/lib/blog/types";
 import type { Lang } from "@/lib/i18n/config";
@@ -17,6 +19,7 @@ const T = {
     home: "Inicio",
     crumb: "Guías",
     h1: "Guías de Tenerife",
+    listH2: "Últimas guías de Tenerife",
     intro: "Consejos de gente de aquí para aprovechar la isla: qué hacer en cada zona, dónde comer y cómo organizar las excursiones.",
     read: (n: number) => `${n} min`,
     empty: "Pronto publicaremos las primeras guías.",
@@ -28,6 +31,7 @@ const T = {
     home: "Home",
     crumb: "Guides",
     h1: "Tenerife guides",
+    listH2: "Latest Tenerife guides",
     intro: "Tips from people who live here: what to do in each area, where to eat and how to plan your day trips.",
     read: (n: number) => `${n} min`,
     empty: "The first guides are coming soon.",
@@ -39,17 +43,19 @@ const T = {
     home: "Accueil",
     crumb: "Guides",
     h1: "Guides de Tenerife",
+    listH2: "Derniers guides de Tenerife",
     intro: "Les conseils de ceux qui vivent ici pour profiter de l'île : que faire dans chaque zone, où manger et comment organiser vos excursions.",
     read: (n: number) => `${n} min`,
     empty: "Les premiers guides arrivent bientôt.",
     fallbackNote: "Il n'y a pas encore de guides en français. En attendant, voici nos guides en anglais.",
   },
   de: {
-    title: "Teneriffa-Reiseführer: Unternehmungen, Restaurants und Insidertipps",
+    title: "Teneriffa-Reiseführer: Ausflüge, Restaurants, Insidertipps",
     description: "Von Einheimischen geschrieben: Regionen, Routen, Essen, Aktivitäten und Tipps, um Teneriffa zu genießen und dabei zu sparen.",
     home: "Startseite",
     crumb: "Reiseführer",
     h1: "Teneriffa-Reiseführer",
+    listH2: "Neueste Teneriffa-Reiseführer",
     intro: "Tipps von Leuten, die hier leben: was man in jeder Region unternehmen kann, wo man gut isst und wie man Ausflüge plant.",
     read: (n: number) => `${n} Min.`,
     empty: "Die ersten Reiseführer erscheinen in Kürze.",
@@ -61,17 +67,19 @@ const T = {
     home: "Home",
     crumb: "Guide",
     h1: "Guide di Tenerife",
+    listH2: "Le ultime guide di Tenerife",
     intro: "Consigli di chi vive sull'isola per sfruttarla al meglio: cosa fare in ogni zona, dove mangiare e come organizzare le escursioni.",
     read: (n: number) => `${n} min`,
     empty: "Presto pubblicheremo le prime guide.",
     fallbackNote: "Non ci sono ancora guide in italiano. Nel frattempo, ecco le nostre guide in inglese.",
   },
   ru: {
-    title: "Путеводители по Тенерифе: чем заняться, где поесть и советы местных",
+    title: "Путеводители по Тенерифе: досуг, еда и советы местных",
     description: "Путеводители от местных жителей: районы, маршруты, кухня, развлечения и советы, как отдохнуть на Тенерифе и сэкономить.",
     home: "Главная",
     crumb: "Путеводители",
     h1: "Путеводители по Тенерифе",
+    listH2: "Новые путеводители по Тенерифе",
     intro: "Советы от тех, кто здесь живёт: чем заняться в каждом районе, где поесть и как спланировать поездки по острову.",
     read: (n: number) => `${n} мин`,
     empty: "Скоро мы опубликуем первые путеводители.",
@@ -118,15 +126,16 @@ export default async function Blog({ params }: PageProps<"/[lang]/blog">) {
       </div>
 
       {fallback && first && <p className="mt-8 rounded-2xl bg-brand-50 px-5 py-4 text-sm text-brand-700">{t.fallbackNote}</p>}
+      {first && <h2 className="mt-10 font-display text-sm font-bold uppercase tracking-wider text-black/45">{t.listH2}</h2>}
       {!first && <p className="mt-10 text-black/55">{t.empty}</p>}
       {first && (
-        <Link href={postPath(first)} className="group mt-10 grid overflow-hidden rounded-[2rem] bg-mist md:grid-cols-2">
+        <Link href={postPath(first)} className="group mt-4 grid overflow-hidden rounded-[2rem] bg-mist md:grid-cols-2">
           <div className="relative aspect-[16/10] md:aspect-auto">
             <Cover src={first.coverUrl} alt={first.coverAlt} priority sizes="(max-width:768px) 100vw, 50vw" />
           </div>
           <div className="p-8 lg:p-12">
             <p className="text-xs font-bold uppercase tracking-wider text-magenta-500">{first.category}</p>
-            <h2 className="mt-2 text-3xl font-extrabold group-hover:text-brand-600">{first.title}</h2>
+            <h3 className="mt-2 text-3xl font-extrabold group-hover:text-brand-600">{first.title}</h3>
             <p className="mt-3 text-black/60">{first.excerpt}</p>
             <p className="mt-6 text-xs text-black/45">{fmtDate(first.publishedAt, lang)} · {t.read(readingMinutes(first.html))}</p>
           </div>
@@ -140,11 +149,12 @@ export default async function Blog({ params }: PageProps<"/[lang]/blog">) {
               <Cover src={p.coverUrl} alt={p.coverAlt} sizes="(max-width:768px) 100vw, 33vw" className="transition group-hover:scale-105" />
             </div>
             <p className="mt-4 text-xs font-bold uppercase tracking-wider text-magenta-500">{p.category}</p>
-            <h2 className="mt-1 text-lg font-bold group-hover:text-brand-600">{p.title}</h2>
+            <h3 className="mt-1 text-lg font-bold group-hover:text-brand-600">{p.title}</h3>
             <p className="mt-1 text-sm text-black/55">{p.excerpt}</p>
           </Link>
         ))}
       </div>
+      <RelatedLinks groups={exploreGroups(lang)} className="mt-14" />
     </div>
   );
 }

@@ -6,11 +6,13 @@ import { categories } from "@/lib/data/catalog";
 import type { Lang } from "@/lib/i18n/config";
 import { catalogLangs } from "@/lib/i18n/localize";
 import { lp } from "@/lib/i18n/paths";
-import { allCategories, allZones, filterOffers, getCategory } from "@/lib/queries";
+import { categoryZoneLinks, landingLinks } from "@/lib/links";
+import { allCategories, filterOffers, getCategory } from "@/lib/queries";
 
 const T = {
   es: {
     home: "Inicio",
+    listH2: (c: string) => `${c} en Tenerife con descuento`,
     inZone: (c: string, z: string) => `${c} en ${z}`,
     byZone: (c: string) => `${c} por zona`,
     moreIdeas: "Más ideas",
@@ -20,6 +22,7 @@ const T = {
   },
   en: {
     home: "Home",
+    listH2: (c: string) => `${c} in Tenerife at a discount`,
     inZone: (c: string, z: string) => `${c} in ${z}`,
     byZone: (c: string) => `${c} by area`,
     moreIdeas: "More ideas",
@@ -29,6 +32,7 @@ const T = {
   },
   fr: {
     home: "Accueil",
+    listH2: (c: string) => `${c} à Tenerife à prix réduit`,
     inZone: (c: string, z: string) => `${c} à ${z}`,
     byZone: (c: string) => `${c} par zone`,
     moreIdeas: "Plus d'idées",
@@ -38,6 +42,7 @@ const T = {
   },
   de: {
     home: "Startseite",
+    listH2: (c: string) => `${c} auf Teneriffa mit Rabatt`,
     inZone: (c: string, z: string) => `${c} in ${z}`,
     byZone: (c: string) => `${c} nach Gegend`,
     moreIdeas: "Weitere Ideen",
@@ -47,6 +52,7 @@ const T = {
   },
   it: {
     home: "Home",
+    listH2: (c: string) => `${c} a Tenerife in offerta`,
     inZone: (c: string, z: string) => `${c} a ${z}`,
     byZone: (c: string) => `${c} per zona`,
     moreIdeas: "Altre idee",
@@ -56,6 +62,7 @@ const T = {
   },
   ru: {
     home: "Главная",
+    listH2: (c: string) => `${c} на Тенерифе со скидкой`,
     inZone: (c: string, z: string) => `${c}: ${z}`,
     byZone: (c: string) => `${c} по районам`,
     moreIdeas: "Ещё идеи",
@@ -83,9 +90,8 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/catego
   const c = getCategory(slug, lang);
   if (!c) notFound();
   const list = filterOffers({ categoria: c.slug }, lang);
-  const zoneLinks = allZones(lang)
-    .filter((z) => list.some((o) => o.zones.includes(z.slug)))
-    .map((z) => ({ href: lp(lang, `/tenerife/${z.slug}/${c.slug}`), label: t.inZone(c.name, z.name) }));
+  // Top zones for this category (only zone × category pages with enough offers to be indexed).
+  const zoneLinks = categoryZoneLinks(lang, c, 6);
   return (
     <>
       <ListingHero lang={lang} crumbs={[{ href: lp(lang, "/"), label: t.home }, { label: c.name }]} title={c.h1} intro={c.intro} image={c.image} count={list.length}>
@@ -93,16 +99,13 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/catego
       </ListingHero>
       <ListingBody
         lang={lang}
+        heading={t.listH2(c.name)}
         offers={list}
         related={[
           { title: t.byZone(c.name), links: zoneLinks },
           {
             title: t.moreIdeas,
-            links: [
-              { href: lp(lang, "/regalos-tenerife"), label: t.gifts },
-              { href: lp(lang, "/planes-en-pareja-tenerife"), label: t.couples },
-              { href: lp(lang, "/que-hacer-en-tenerife"), label: t.thingsToDo },
-            ],
+            links: landingLinks(lang, ["que-hacer-en-tenerife", "regalos-tenerife", "planes-en-pareja-tenerife"]),
           },
         ]}
       />

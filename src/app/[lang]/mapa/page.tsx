@@ -29,7 +29,7 @@ const T = {
     all: "All",
     home: "Home",
     mapLabel: "Map of deals in Tenerife",
-    list: "Businesses on the map",
+    list: "Businesses with deals on the map",
   },
   fr: {
     title: "Carte des offres à Tenerife",

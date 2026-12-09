@@ -3,6 +3,14 @@ import { ArrowRight } from "lucide-react";
 import type { GuideSection } from "@/lib/data/zone-guides";
 import type { Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
+import { zoneCatIndexable } from "@/lib/links";
+import { categories } from "@/lib/data/catalog";
+
+/** Editorial links may point to zone × category listings that are still thin (noindex): leave those out. */
+function indexable(href: string, lang: Lang) {
+  const m = href.match(/^\/tenerife\/([^/?#]+)\/([^/?#]+)$/);
+  return !m || !categories.some((c) => c.slug === m[2]) || zoneCatIndexable(m[1], m[2], lang);
+}
 
 /** Editorial guide sections of a zone or district page (H2 per section, internal links under each). */
 export function GuideSections({ sections, lang, title }: { sections: GuideSection[]; lang: Lang; title?: string }) {
@@ -12,7 +20,7 @@ export function GuideSections({ sections, lang, title }: { sections: GuideSectio
     <section className="container-x py-10">
       {title && <h2 className="mb-6 text-2xl font-extrabold sm:text-3xl">{title}</h2>}
       <div className="grid gap-6 md:grid-cols-2">
-        {sections.map((s) => (
+        {sections.map((s) => ({ ...s, links: s.links?.filter((l) => indexable(l.href, lang)) })).map((s) => (
           <div key={s.h} className="rounded-3xl bg-mist p-7 sm:p-8">
             <H className="text-xl font-bold">{s.h}</H>
             {s.p.map((p, i) => (

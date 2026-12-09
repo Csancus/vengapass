@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import { clsx } from "clsx";
 import type { Offer } from "@/lib/types";
 import { OfferGrid } from "./offer-card";
 import { Breadcrumbs, Empty, Faq, JsonLd, faqJsonLd } from "./ui";
@@ -49,20 +48,24 @@ export function ListingHero({
 export function ChipLinks({ items, active }: { items: { href: string; label: string }[]; active?: string }) {
   return (
     <div className="mt-6 flex flex-wrap gap-2">
-      {items.map((i) => (
-        <Link
-          key={i.href}
-          href={i.href}
-          className={clsx("chip py-2 text-sm ring-1 transition", active === i.href ? "bg-brand-600 text-white ring-brand-600" : "bg-white text-ink ring-black/10 hover:ring-brand-300")}
-        >
-          {i.label}
-        </Link>
-      ))}
+      {/* The current page's chip is not a link (a page never links to itself). */}
+      {items.map((i) =>
+        active === i.href ? (
+          <span key={i.href} aria-current="page" className="chip bg-brand-600 py-2 text-sm text-white ring-1 ring-brand-600">
+            {i.label}
+          </span>
+        ) : (
+          <Link key={i.href} href={i.href} className="chip bg-white py-2 text-sm text-ink ring-1 ring-black/10 transition hover:ring-brand-300">
+            {i.label}
+          </Link>
+        ),
+      )}
     </div>
   );
 }
 
 export function ListingBody({
+  heading,
   offers,
   blocks,
   faq,
@@ -72,6 +75,8 @@ export function ListingBody({
   lang = "es",
 }: {
   lang?: Lang;
+  /** First H2 of the page, above the offers: repeats the H1's keyword in a natural variant. */
+  heading?: string;
   /** Editorial content rendered between the offers and the FAQ. */
   children?: React.ReactNode;
   offers: Offer[];
@@ -81,9 +86,11 @@ export function ListingBody({
   emptyText?: string;
 }) {
   const t = COMMON[lang];
+  const rel = related?.filter((r) => r.links.length > 0);
   return (
     <>
       <section className="container-x py-10">
+        {heading && <h2 className="mb-6 text-2xl font-extrabold">{heading}</h2>}
         {offers.length ? (
           <OfferGrid offers={offers} priorityFirst lang={lang} />
         ) : (
@@ -120,24 +127,31 @@ export function ListingBody({
           <JsonLd data={faqJsonLd(faq)} />
         </section>
       )}
-      {!!related?.length && (
-        <section className="container-x py-10">
-          <div className="grid gap-8 rounded-[2rem] ring-1 ring-black/5 p-8 md:grid-cols-2 lg:grid-cols-3">
-            {related.map((r) => (
-              <div key={r.title}>
-                <h2 className="mb-3 font-display text-sm font-bold uppercase tracking-wider text-black/45">{r.title}</h2>
-                <ul className="flex flex-wrap gap-2">
-                  {r.links.map((l) => (
-                    <li key={l.href}>
-                      <Link href={l.href} className="chip bg-mist py-1.5 text-sm text-ink hover:bg-brand-50 hover:text-brand-700">{l.label}</Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </section>
-      )}
+      {!!rel?.length && <RelatedLinks groups={rel} />}
     </>
+  );
+}
+
+/** Blocks of keyword links to related indexable pages ("Restaurantes en Costa Adeje", "Planes en Los Cristianos"…). */
+export function RelatedLinks({ groups, className }: { groups: { title: string; links: { href: string; label: string }[] }[]; className?: string }) {
+  const rel = groups.filter((r) => r.links.length > 0);
+  if (!rel.length) return null;
+  return (
+    <section className={className ?? "container-x py-10"}>
+      <div className="grid gap-8 rounded-[2rem] ring-1 ring-black/5 p-8 md:grid-cols-2 lg:grid-cols-3">
+        {rel.map((r) => (
+          <div key={r.title}>
+            <h2 className="mb-3 font-display text-sm font-bold uppercase tracking-wider text-black/45">{r.title}</h2>
+            <ul className="flex flex-wrap gap-2">
+              {r.links.map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} className="chip bg-mist py-1.5 text-sm text-ink hover:bg-brand-50 hover:text-brand-700">{l.label}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
   );
 }

@@ -12,6 +12,7 @@ import { Breadcrumbs, DemoBadge, Empty, JsonLd, Stars } from "@/components/ui";
 import { vendors } from "@/lib/data/catalog";
 import { LOCALE, type Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
+import { categoryIndexable, zoneCatIndexable, zoneIndexable } from "@/lib/links";
 import { SITE, getCategory, getVendor, getZone, live } from "@/lib/queries";
 
 const T = {
@@ -38,7 +39,7 @@ const T = {
   fr: {
     home: "Accueil",
     crumb: "Établissements",
-    metaTitle: (n: string, z?: string) => `${n} (${z}) · Offres et bons de réduction`,
+    metaTitle: (n: string, z?: string) => `${n} (${z}) · Bons de réduction`,
     metaDesc: (d: string, n: string) => `${d} Achetez des bons ${n} à prix réduit sur Vengapass.`,
     web: "Site de l'établissement",
     offersOf: (n: string) => `Offres de ${n}`,
@@ -48,7 +49,7 @@ const T = {
   de: {
     home: "Startseite",
     crumb: "Anbieter",
-    metaTitle: (n: string, z?: string) => `${n} (${z}) · Angebote und Gutscheine`,
+    metaTitle: (n: string, z?: string) => `${n} (${z}) · Gutscheine`,
     metaDesc: (d: string, n: string) => `${d} Gutscheine für ${n} günstiger bei Vengapass kaufen.`,
     web: "Website des Anbieters",
     offersOf: (n: string) => `Angebote von ${n}`,
@@ -58,7 +59,7 @@ const T = {
   it: {
     home: "Home",
     crumb: "Locali",
-    metaTitle: (n: string, z?: string) => `${n} (${z}) · Offerte e buoni sconto`,
+    metaTitle: (n: string, z?: string) => `${n} (${z}) · Buoni sconto`,
     metaDesc: (d: string, n: string) => `${d} Acquista buoni sconto per ${n} su Vengapass.`,
     web: "Sito del locale",
     offersOf: (n: string) => `Offerte di ${n}`,
@@ -108,6 +109,7 @@ export default async function VendorPage({ params }: PageProps<"/[lang]/vendors/
   const z = getZone(v.zone, lang);
   const c = getCategory(v.category, lang);
   const list = live(lang).filter((o) => o.vendor === v.slug);
+  const catHref = c && z && zoneCatIndexable(z.slug, c.slug, lang) ? lp(lang, `/tenerife/${z.slug}/${c.slug}`) : c ? lp(lang, `/categoria-producto/${c.slug}`) : undefined;
   const reviews = (await listRecords("feedback")).filter((f) => f.vendorSlug === v.slug && f.status === "publicada");
   if (reviews.length) v = { ...v, reviews: reviews.length, rating: Math.round((reviews.reduce((a, f) => a + f.rating, 0) / reviews.length) * 10) / 10 };
   // Profile links only when they look like real URLs (the imported Instagram handle has spaces).
@@ -141,7 +143,13 @@ export default async function VendorPage({ params }: PageProps<"/[lang]/vendors/
           <div className="mt-6 flex flex-col gap-6 md:flex-row md:items-center">
             <span className="grid size-24 shrink-0 place-items-center rounded-3xl bg-gradient-to-br from-brand-600 to-magenta-500 font-display text-3xl font-extrabold text-white shadow-lift">{initials}</span>
             <div>
-              <p className="text-sm font-semibold text-magenta-500">{c?.emoji} {c?.name} · {z?.name}</p>
+              {/* Keyword links to the business's category and zone (zone × category when indexable). */}
+              <p className="text-sm font-semibold text-magenta-500">
+                {c?.emoji}{" "}
+                {c && categoryIndexable(c.slug, lang) ? <Link href={catHref!} className="hover:underline">{c.name}</Link> : c?.name}
+                {" · "}
+                {z && zoneIndexable(z.slug, lang) ? <Link href={lp(lang, `/tenerife/${z.slug}`)} className="hover:underline">{z.name}</Link> : z?.name}
+              </p>
               <h1 className="mt-1 flex items-center gap-3 text-4xl font-extrabold">{v.name} {v.demo && <DemoBadge />}</h1>
               <Stars value={v.rating} reviews={v.reviews} lang={lang} className="mt-2 text-sm" />
             </div>

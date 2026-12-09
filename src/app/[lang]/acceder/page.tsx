@@ -8,11 +8,12 @@ import { supabaseEnabled } from "@/lib/supabase/server";
 import type { Role } from "@/lib/types";
 import { LoginForm } from "./login-form";
 
-type Copy = { title: string; sub: string; preview: string; tryH: string; tryP: string; enter: string; role: Record<Role, string>; what: Record<Role, string> };
+type Copy = { title: string; desc: string; sub: string; preview: string; tryH: string; tryP: string; enter: string; role: Record<Role, string>; what: Record<Role, string> };
 
 const T: Record<Lang, Copy> = {
   es: {
-    title: "Acceder",
+    title: "Accede a tu cuenta",
+    desc: "Accede a tu cuenta de Vengapass para ver tus bonos y pedidos, o entra en el panel de tu negocio con un enlace que te enviamos por email.",
     sub: "Entra en tu cuenta de cliente o en el panel de tu negocio.",
     preview: "Vista previa",
     tryH: "Prueba cada rol con un clic",
@@ -28,7 +29,8 @@ const T: Record<Lang, Copy> = {
     },
   },
   en: {
-    title: "Log in",
+    title: "Log in to your account",
+    desc: "Log in to your Vengapass account to see your vouchers and orders, or open your business dashboard with a link we email to you.",
     sub: "Log in to your customer account or your business dashboard.",
     preview: "Preview",
     tryH: "Try each role with one click",
@@ -44,7 +46,8 @@ const T: Record<Lang, Copy> = {
     },
   },
   fr: {
-    title: "Connexion",
+    title: "Connexion à votre compte",
+    desc: "Connectez-vous à votre compte Vengapass pour retrouver vos bons et commandes, ou ouvrez l’espace de votre établissement via un lien reçu par e-mail.",
     sub: "Connectez-vous à votre compte client ou à l'espace de votre établissement.",
     preview: "Aperçu",
     tryH: "Testez chaque rôle en un clic",
@@ -60,8 +63,9 @@ const T: Record<Lang, Copy> = {
     },
   },
   de: {
-    title: "Anmelden",
-    sub: "Melden Sie sich in Ihrem Kundenkonto oder im Dashboard Ihres Betriebs an.",
+    title: "In Ihrem Konto anmelden",
+    desc: "Melden Sie sich bei Vengapass an, um Ihre Gutscheine und Bestellungen zu sehen, oder öffnen Sie das Dashboard Ihres Betriebs per E-Mail-Link.",
+    sub: "Melden Sie sich in Ihrem Konto als Kunde oder im Dashboard Ihres Betriebs an.",
     preview: "Vorschau",
     tryH: "Jede Rolle mit einem Klick testen",
     tryP: "Demo-Konten. Sie können die E-Mail-Adresse auch links eingeben.",
@@ -76,7 +80,8 @@ const T: Record<Lang, Copy> = {
     },
   },
   it: {
-    title: "Accedi",
+    title: "Accedi al tuo account",
+    desc: "Accedi al tuo account Vengapass per vedere buoni e ordini, oppure apri il pannello della tua attività con un link che ti inviamo via email.",
     sub: "Entra nel tuo account cliente o nel pannello della tua attività.",
     preview: "Anteprima",
     tryH: "Prova ogni ruolo con un clic",
@@ -92,7 +97,8 @@ const T: Record<Lang, Copy> = {
     },
   },
   ru: {
-    title: "Вход",
+    title: "Вход в аккаунт",
+    desc: "Войдите в аккаунт Vengapass, чтобы увидеть свои купоны и заказы, или откройте панель заведения по ссылке, которую мы пришлём на e-mail.",
     sub: "Войдите в свой аккаунт клиента или в панель управления заведением.",
     preview: "Предпросмотр",
     tryH: "Попробуйте каждую роль в один клик",
@@ -113,7 +119,7 @@ const ICON = { admin: Shield, editor: PenSquare, colaborador: Store, empleado: S
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/acceder">): Promise<Metadata> {
   const lang = (await params).lang as Lang;
-  return { title: T[lang].title, robots: { index: false }, alternates: alternates(lang, "/acceder") };
+  return { title: T[lang].title, description: T[lang].desc, robots: { index: false }, alternates: alternates(lang, "/acceder") };
 }
 
 export default async function Login({ params, searchParams }: PageProps<"/[lang]/acceder">) {
@@ -128,7 +134,7 @@ export default async function Login({ params, searchParams }: PageProps<"/[lang]
       <div className="container-x grid gap-10 py-12 lg:grid-cols-2 lg:py-20">
         <div className="card mx-auto w-full max-w-md p-8">
           <h1 className="text-3xl font-extrabold">{t.title}</h1>
-          <p className="mt-1 text-sm text-black/55">{t.sub}</p>
+          <h2 className="mt-1 font-sans text-sm font-normal tracking-normal text-black/55">{t.sub}</h2>
           <LoginForm next={next} linkError={sp.error === "link"} />
         </div>
         {showDemo && (

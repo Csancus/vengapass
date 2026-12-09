@@ -16,8 +16,8 @@ const T = {
     home: "Inicio",
     crumb: "Ofertas",
     results: (q: string) => `Resultados para «${q}»`,
-    all: "Todas las ofertas",
-    count: (n: number) => `${n} ofertas`,
+    all: "Todas las ofertas de Tenerife",
+    count: (n: number) => (n === 1 ? "1 oferta con descuento ahora mismo" : `${n} ofertas con descuento ahora mismo`),
     searchPh: "Buscar…",
     search: "Buscar",
     filters: "Filtros",
@@ -40,8 +40,8 @@ const T = {
     home: "Home",
     crumb: "Deals",
     results: (q: string) => `Results for “${q}”`,
-    all: "All deals",
-    count: (n: number) => (n === 1 ? "1 deal" : `${n} deals`),
+    all: "All Tenerife deals",
+    count: (n: number) => (n === 1 ? "1 discounted deal right now" : `${n} discounted deals right now`),
     searchPh: "Search…",
     search: "Search",
     filters: "Filters",
@@ -64,8 +64,8 @@ const T = {
     home: "Accueil",
     crumb: "Offres",
     results: (q: string) => `Résultats pour « ${q} »`,
-    all: "Toutes les offres",
-    count: (n: number) => (n <= 1 ? `${n} offre` : `${n} offres`),
+    all: "Toutes les offres à Tenerife",
+    count: (n: number) => (n <= 1 ? `${n} offre à prix réduit en ce moment` : `${n} offres à prix réduit en ce moment`),
     searchPh: "Rechercher…",
     search: "Rechercher",
     filters: "Filtres",
@@ -88,8 +88,8 @@ const T = {
     home: "Startseite",
     crumb: "Angebote",
     results: (q: string) => `Ergebnisse für „${q}“`,
-    all: "Alle Angebote",
-    count: (n: number) => (n === 1 ? "1 Angebot" : `${n} Angebote`),
+    all: "Alle Angebote auf Teneriffa",
+    count: (n: number) => (n === 1 ? "Jetzt 1 Angebot mit Rabatt" : `Jetzt ${n} Angebote mit Rabatt`),
     searchPh: "Suchen…",
     search: "Suchen",
     filters: "Filter",
@@ -112,8 +112,8 @@ const T = {
     home: "Home",
     crumb: "Offerte",
     results: (q: string) => `Risultati per «${q}»`,
-    all: "Tutte le offerte",
-    count: (n: number) => (n === 1 ? "1 offerta" : `${n} offerte`),
+    all: "Tutte le offerte a Tenerife",
+    count: (n: number) => (n === 1 ? "1 offerta scontata disponibile ora" : `${n} offerte scontate disponibili ora`),
     searchPh: "Cerca…",
     search: "Cerca",
     filters: "Filtri",
@@ -136,8 +136,8 @@ const T = {
     home: "Главная",
     crumb: "Предложения",
     results: (q: string) => `Результаты по запросу «${q}»`,
-    all: "Все предложения",
-    count: (n: number) => `${n} ${ruPl(n, "предложение", "предложения", "предложений")}`,
+    all: "Все предложения на Тенерифе",
+    count: (n: number) => `${n} ${ruPl(n, "предложение", "предложения", "предложений")} со скидкой прямо сейчас`,
     searchPh: "Поиск…",
     search: "Найти",
     filters: "Фильтры",
@@ -166,6 +166,13 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/tienda">):
   return pageMeta({ lang, esPath: "/tienda", title: t.title, description: clip(t.description) });
 }
 
+const pill = (active: boolean) => clsx("chip py-1.5 text-sm ring-1 transition", active ? "bg-brand-600 text-white ring-brand-600" : "bg-white ring-black/10 hover:ring-brand-300");
+
+/** Filter pill; the one for the current state is not a link (it would point to this same page). */
+function Pill({ href, active, children }: { href: string; active: boolean; children: React.ReactNode }) {
+  return active ? <span aria-current="page" className={pill(true)}>{children}</span> : <Link href={href} className={pill(false)}>{children}</Link>;
+}
+
 export default async function Shop({ params, searchParams }: PageProps<"/[lang]/tienda">) {
   const lang = (await params).lang as Lang;
   const t = T[lang];
@@ -181,7 +188,6 @@ export default async function Shop({ params, searchParams }: PageProps<"/[lang]/
     const qs = new URLSearchParams(Object.entries(next).filter(([, v]) => v) as [string, string][]).toString();
     return lp(lang, `/tienda${qs ? `?${qs}` : ""}`);
   };
-  const pill = (active: boolean) => clsx("chip py-1.5 text-sm ring-1 transition", active ? "bg-brand-600 text-white ring-brand-600" : "bg-white ring-black/10 hover:ring-brand-300");
 
   return (
     <div className="container-x py-8">
@@ -189,7 +195,8 @@ export default async function Shop({ params, searchParams }: PageProps<"/[lang]/
       <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="text-4xl font-extrabold">{f.q ? t.results(f.q) : t.all}</h1>
-          <p className="mt-2 text-black/55">{t.count(list.length)}</p>
+          {/* First H2: the count line, styled as before, repeats the keyword of the H1. */}
+          <h2 className="mt-2 font-sans text-base font-normal tracking-normal text-black/55">{t.count(list.length)}</h2>
         </div>
         <form action={lp(lang, "/tienda")} className="flex w-full max-w-sm gap-2">
           {f.categoria && <input type="hidden" name="categoria" value={f.categoria} />}
@@ -202,20 +209,20 @@ export default async function Shop({ params, searchParams }: PageProps<"/[lang]/
       <div className="mt-8 space-y-4 rounded-3xl bg-mist p-5">
         <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-black/45"><SlidersHorizontal className="size-3.5" /> {t.filters}</div>
         <div className="flex flex-wrap gap-2">
-          <Link href={href({ categoria: undefined })} className={pill(!f.categoria)}>{t.allCats}</Link>
+          <Pill href={href({ categoria: undefined })} active={!f.categoria}>{t.allCats}</Pill>
           {categories.map((c) => (
-            <Link key={c.slug} href={href({ categoria: c.slug })} className={pill(f.categoria === c.slug)}>{c.emoji} {c.label}</Link>
+            <Pill key={c.slug} href={href({ categoria: c.slug })} active={f.categoria === c.slug}>{c.emoji} {c.label}</Pill>
           ))}
         </div>
         <div className="flex flex-wrap gap-2">
-          <Link href={href({ zona: undefined })} className={pill(!f.zona)}>{t.wholeIsland}</Link>
+          <Pill href={href({ zona: undefined })} active={!f.zona}>{t.wholeIsland}</Pill>
           {zones.map((z) => (
-            <Link key={z.slug} href={href({ zona: z.slug })} className={pill(f.zona === z.slug)}>{z.name}</Link>
+            <Pill key={z.slug} href={href({ zona: z.slug })} active={f.zona === z.slug}>{z.name}</Pill>
           ))}
         </div>
         <div className="flex flex-wrap gap-2 border-t border-black/5 pt-4">
           {t.sorts.map((s) => (
-            <Link key={s.v} href={href({ orden: s.v || undefined })} className={pill((f.orden ?? "") === s.v)}>{s.l}</Link>
+            <Pill key={s.v} href={href({ orden: s.v || undefined })} active={(f.orden ?? "") === s.v}>{s.l}</Pill>
           ))}
         </div>
       </div>

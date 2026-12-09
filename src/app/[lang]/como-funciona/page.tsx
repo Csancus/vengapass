@@ -10,9 +10,9 @@ const T = {
   es: {
     title: "Cómo funciona Vengapass: compra, recibe y disfruta",
     description: "Elige una oferta, paga seguro con Stripe y recibe tu bono con código único y QR al instante. Así funciona Vengapass.",
-    eyebrow: "Cómo funciona",
-    h1: "Fácil, rápido y sin complicaciones",
-    lead: "Tres pasos entre tú y un plan más barato en Tenerife.",
+    eyebrow: "Fácil, rápido y sin complicaciones",
+    h1: "Cómo funciona Vengapass",
+    lead: "Así funciona: tres pasos entre tú y un plan más barato en Tenerife.",
     steps: [
       { t: "Explora y descubre", d: "Navega por las ofertas y filtra por categoría, zona o tipo de experiencia." },
       { t: "Compra segura", d: "Pago 100 % seguro procesado por Stripe. Recibes tu código y la factura al instante." },
@@ -44,9 +44,9 @@ const T = {
   en: {
     title: "How Vengapass works: buy, receive and enjoy",
     description: "Pick a deal, pay securely with Stripe and get your voucher with a unique code and QR instantly. This is how Vengapass works.",
-    eyebrow: "How it works",
-    h1: "Easy, quick and hassle-free",
-    lead: "Three steps between you and a cheaper plan in Tenerife.",
+    eyebrow: "Easy, quick and hassle-free",
+    h1: "How Vengapass works",
+    lead: "How it works: three steps between you and a cheaper plan in Tenerife.",
     steps: [
       { t: "Browse and discover", d: "Look through the deals and filter by category, area or type of experience." },
       { t: "Secure checkout", d: "100% secure payment processed by Stripe. You get your code and invoice instantly." },
@@ -78,9 +78,9 @@ const T = {
   fr: {
     title: "Comment fonctionne Vengapass : achetez, recevez, profitez",
     description: "Choisissez une offre, payez en toute sécurité avec Stripe et recevez aussitôt votre bon avec code unique et QR. Voici comment fonctionne Vengapass.",
-    eyebrow: "Comment ça marche",
-    h1: "Simple, rapide et sans prise de tête",
-    lead: "Trois étapes entre vous et une sortie moins chère à Tenerife.",
+    eyebrow: "Simple, rapide et sans prise de tête",
+    h1: "Comment fonctionne Vengapass",
+    lead: "Comment ça fonctionne : trois étapes entre vous et une sortie moins chère à Tenerife.",
     steps: [
       { t: "Explorez et découvrez", d: "Parcourez les offres et filtrez par catégorie, zone ou type d’expérience." },
       { t: "Achat sécurisé", d: "Paiement 100 % sécurisé traité par Stripe. Vous recevez aussitôt votre code et votre facture." },
@@ -112,9 +112,9 @@ const T = {
   de: {
     title: "So funktioniert Vengapass: kaufen, erhalten, genießen",
     description: "Angebot wählen, sicher mit Stripe bezahlen und den Gutschein mit persönlichem Code und QR sofort erhalten. So funktioniert Vengapass.",
-    eyebrow: "So funktioniert’s",
-    h1: "Einfach, schnell und unkompliziert",
-    lead: "Nur drei Schritte bis zu Ihrem günstigeren Erlebnis auf Teneriffa.",
+    eyebrow: "Einfach, schnell und unkompliziert",
+    h1: "So funktioniert Vengapass",
+    lead: "So funktioniert’s: nur drei Schritte bis zu Ihrem günstigeren Erlebnis auf Teneriffa.",
     steps: [
       { t: "Stöbern und entdecken", d: "Angebote durchsehen und nach Kategorie, Gebiet oder Art des Erlebnisses filtern." },
       { t: "Sicher bezahlen", d: "100 % sichere Zahlung über Stripe. Code und Rechnung erhalten Sie sofort." },
@@ -146,9 +146,9 @@ const T = {
   it: {
     title: "Come funziona Vengapass: compra, ricevi e goditi",
     description: "Scegli un’offerta, paga in sicurezza con Stripe e ricevi subito il tuo buono con codice unico e QR. Ecco come funziona Vengapass.",
-    eyebrow: "Come funziona",
-    h1: "Facile, veloce e senza complicazioni",
-    lead: "Tre passi tra te e un’esperienza più economica a Tenerife.",
+    eyebrow: "Facile, veloce e senza complicazioni",
+    h1: "Come funziona Vengapass",
+    lead: "Ecco come funziona: tre passi tra te e un’esperienza più economica a Tenerife.",
     steps: [
       { t: "Esplora e scopri", d: "Sfoglia le offerte e filtra per categoria, zona o tipo di esperienza." },
       { t: "Acquisto sicuro", d: "Pagamento sicuro al 100% gestito da Stripe. Ricevi subito il codice e la fattura." },
@@ -180,9 +180,9 @@ const T = {
   ru: {
     title: "Как работает Vengapass: купите, получите, наслаждайтесь",
     description: "Выберите предложение, безопасно оплатите через Stripe и сразу получите купон с уникальным кодом и QR. Вот как работает Vengapass.",
-    eyebrow: "Как это работает",
-    h1: "Просто, быстро и без хлопот",
-    lead: "Всего три шага до более выгодного отдыха на Тенерифе.",
+    eyebrow: "Просто, быстро и без хлопот",
+    h1: "Как работает Vengapass",
+    lead: "Вот как это работает: всего три шага до более выгодного отдыха на Тенерифе.",
     steps: [
       { t: "Смотрите и выбирайте", d: "Просматривайте предложения и фильтруйте по категории, району или типу впечатлений." },
       { t: "Безопасная покупка", d: "100 % безопасная оплата через Stripe. Код и счёт приходят сразу." },
@@ -232,7 +232,7 @@ export default async function HowItWorks({ params }: PageProps<"/[lang]/como-fun
         <div className="container-x py-16 text-center lg:py-24">
           <p className="text-xs font-bold uppercase tracking-[.18em] text-magenta-500">{t.eyebrow}</p>
           <h1 className="mx-auto mt-3 max-w-3xl text-5xl font-extrabold leading-tight sm:text-6xl">{t.h1}</h1>
-          <p className="mx-auto mt-5 max-w-xl text-lg text-black/65">{t.lead}</p>
+          <h2 className="mx-auto mt-5 max-w-xl font-sans text-lg font-normal tracking-normal text-black/65">{t.lead}</h2>
         </div>
       </section>
 

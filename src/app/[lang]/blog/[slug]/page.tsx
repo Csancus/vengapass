@@ -5,6 +5,9 @@ import { BlogContent } from "@/components/blog-content";
 import { Cover } from "@/components/cover";
 import { OfferGrid } from "@/components/offer-card";
 import { Breadcrumbs, JsonLd } from "@/components/ui";
+import { RelatedLinks } from "@/components/listing";
+import { COMMON } from "@/lib/i18n/common";
+import { exploreGroups, landingLinks, topZonesOf } from "@/lib/links";
 import { blockOfferSlugs } from "@/lib/blog/sanitize";
 import { getLivePost, livePosts, translationsOf } from "@/lib/blog/store";
 import { seedPosts } from "@/lib/blog/seed";
@@ -136,6 +139,12 @@ export default async function PostPage({ params }: PageProps<"/[lang]/blog/[slug
     .slice(0, 4);
   const more = (await livePosts(lang)).filter((x) => x.id !== p.id).slice(0, 3);
   const isBusiness = p.category === BUSINESS_CATEGORY[lang];
+  // Keyword links to the category / zone / landing pages the post is about (from the offers it features).
+  const featured = [...p.relatedOffers, ...inBlocks].map((s) => getOffer(s, lang)).filter((o): o is Offer => !!o);
+  const c = COMMON[lang];
+  const explore = isBusiness
+    ? [{ title: c.moreForBiz, links: [{ href: lp(lang, "/para-negocios"), label: c.forBusinesses }, { href: lp(lang, "/registro-de-vendedor"), label: c.registerFree }, ...landingLinks(lang, ["captar-turistas-para-tu-negocio-tenerife", "marketing-restaurantes-tenerife", "promocionar-actividades-turisticas-tenerife"], 3)] }]
+    : exploreGroups(lang, { categories: [...new Set(featured.map((o) => o.category))], zones: topZonesOf(featured, 4) });
   const url = `${SITE.url}${postPath(p)}`;
   return (
     <>
@@ -205,6 +214,7 @@ export default async function PostPage({ params }: PageProps<"/[lang]/blog/[slug
           </div>
         </section>
       )}
+      <RelatedLinks groups={explore} className="container-x pb-14" />
     </>
   );
 }

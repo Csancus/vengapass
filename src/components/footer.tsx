@@ -3,17 +3,59 @@ import { Lock, Mail } from "lucide-react";
 import type { Lang } from "@/lib/i18n/config";
 import { COMMON } from "@/lib/i18n/common";
 import { lp } from "@/lib/i18n/paths";
-import { SITE, allCategories, allZones } from "@/lib/queries";
+import { SITE } from "@/lib/queries";
+import { footerPosts } from "@/lib/blog/footer";
+import { categoryLinks, landingLinks, topZones, zoneLinks, type NavLink } from "@/lib/links";
 import { CookieSettingsLink } from "./consent";
 import { Logo } from "./ui";
 
-export function Footer({ lang }: { lang: Lang }) {
+/** One footer column of keyword links. */
+function Col({ title, links, testId }: { title: string; links: NavLink[]; testId?: string }) {
+  if (!links.length) return null;
+  return (
+    <div>
+      <p className="mb-3 font-display text-sm font-bold text-white">{title}</p>
+      <ul className="space-y-2 text-sm" data-testid={testId}>
+        {links.map((l) => (
+          <li key={l.href}>
+            <Link href={l.href} className="line-clamp-2 hover:text-white">{l.label}</Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+/**
+ * Site footer, also the cross-linking hub: keyword links to the top zones, categories, key landings, the
+ * latest guides of the language (from the blog store, cached) and the B2B pages. Indexable targets only.
+ */
+export async function Footer({ lang }: { lang: Lang }) {
   const t = COMMON[lang];
   const L = (p: string) => lp(lang, p);
+  const posts = await footerPosts(lang, 5);
+  const cols: { title: string; links: NavLink[]; testId?: string }[] = [
+    { title: t.zonesTitle, links: zoneLinks(lang, topZones(lang, 6), 6) },
+    { title: t.categories, links: categoryLinks(lang, undefined, 6) },
+    { title: t.footerIdeas, links: landingLinks(lang, ["que-hacer-en-tenerife", "ofertas-tenerife", "planes-en-pareja-tenerife", "regalos-tenerife", "tarjeta-regalo-tenerife"], 5) },
+    // The blog index is indexable only in languages with posts of their own.
+    { title: t.guidesLong, links: posts.length ? [...posts.map((p) => ({ href: p.href, label: p.title })), { href: L("/blog"), label: t.blog }] : [], testId: "footer-blog" },
+    {
+      title: "Vengapass",
+      links: [
+        { href: L("/como-funciona"), label: t.howItWorks },
+        { href: L("/para-negocios"), label: t.forBusinesses },
+        { href: L("/registro-de-vendedor"), label: t.registerBiz },
+        { href: L("/negocios"), label: t.partnerBusinesses },
+        { href: L("/mapa"), label: t.map },
+        { href: L("/contacto"), label: t.contact },
+      ],
+    },
+  ];
   return (
     <footer className="mt-24 bg-ink text-white/70">
-      <div className="container-x grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-5">
-        <div className="lg:col-span-2">
+      <div className="container-x grid grid-cols-2 gap-x-6 gap-y-10 py-14 md:grid-cols-3 lg:grid-cols-[1.3fr_repeat(5,1fr)]">
+        <div className="col-span-2 md:col-span-3 lg:col-span-1">
           <Logo white className="h-9" />
           <p className="mt-4 max-w-sm text-sm leading-relaxed">
             {t.footerAbout} {SITE.tagline[lang]}.
@@ -25,42 +67,9 @@ export function Footer({ lang }: { lang: Lang }) {
             <Lock className="size-3.5" /> {t.securePay}
           </p>
         </div>
-        <div>
-          <h3 className="mb-3 font-display text-sm font-bold text-white">{t.categories}</h3>
-          <ul className="space-y-2 text-sm">
-            {allCategories(lang).map((c) => (
-              <li key={c.slug}>
-                <Link href={L(`/categoria-producto/${c.slug}`)} className="hover:text-white">{c.name}</Link>
-              </li>
-            ))}
-            <li><Link href={L("/regalos-tenerife")} className="hover:text-white">{t.gifts}</Link></li>
-          </ul>
-        </div>
-        <div>
-          <h3 className="mb-3 font-display text-sm font-bold text-white">{t.zonesTitle}</h3>
-          <ul className="space-y-2 text-sm">
-            {allZones(lang).slice(0, 8).map((z) => (
-              <li key={z.slug}>
-                <Link href={L(`/tenerife/${z.slug}`)} className="hover:text-white">{z.name}</Link>
-              </li>
-            ))}
-            <li><Link href={L("/mapa")} className="hover:text-white">{t.map}</Link></li>
-            <li><Link href={L("/ofertas-tenerife")} className="hover:text-white">{t.seeAll}</Link></li>
-          </ul>
-        </div>
-        <div>
-          <h3 className="mb-3 font-display text-sm font-bold text-white">Vengapass</h3>
-          <ul className="space-y-2 text-sm">
-            <li><Link href={L("/como-funciona")} className="hover:text-white">{t.howItWorks}</Link></li>
-            <li><Link href={L("/que-hacer-en-tenerife")} className="hover:text-white">{t.thingsToDo}</Link></li>
-            <li><Link href={L("/blog")} className="hover:text-white">{t.blog}</Link></li>
-            <li><Link href={L("/favoritos")} className="hover:text-white">{t.favorites}</Link></li>
-            <li><Link href={L("/contacto")} className="hover:text-white">{t.contact}</Link></li>
-            <li><Link href={L("/para-negocios")} className="hover:text-white">{t.forBusinesses}</Link></li>
-            <li><Link href={L("/registro-de-vendedor")} className="hover:text-white">{t.registerBiz}</Link></li>
-            <li><Link href={L("/acceder")} className="hover:text-white">{t.login}</Link></li>
-          </ul>
-        </div>
+        {cols.map((c) => (
+          <Col key={c.title} {...c} />
+        ))}
       </div>
       <div className="border-t border-white/10">
         <div className="container-x flex flex-col gap-3 py-6 pr-20 text-xs sm:flex-row sm:items-center sm:justify-between">

@@ -1,6 +1,6 @@
 import type { Landing } from "../../types";
 
-type LandingEn = Pick<Landing, "slug" | "title" | "h1" | "description" | "intro" | "blocks" | "faq" | "keyword">;
+type LandingEn = Pick<Landing, "slug" | "title" | "h1" | "h2" | "description" | "intro" | "blocks" | "faq" | "keyword">;
 
 // Keyed by the SPANISH landing slug; value is the English landing.
 export const landingsEn: Record<string, LandingEn> = {
@@ -9,6 +9,7 @@ export const landingsEn: Record<string, LandingEn> = {
     keyword: "Tenerife deals",
     title: "Tenerife Deals up to -40%: Food, Spa and Activities",
     h1: "Deals and discounts in Tenerife",
+    h2: "This week's best deals in Tenerife",
     description: "All Tenerife deals in one place: restaurants, cocktails, spa, tours and nightlife at a discount. Buy online and get your voucher instantly.",
     intro: "Local businesses all over the island post their discounts here. You buy the voucher online, it arrives by email and you show it when you get there.",
     blocks: [
@@ -25,6 +26,7 @@ export const landingsEn: Record<string, LandingEn> = {
     keyword: "things to do in Tenerife",
     title: "Things to Do in Tenerife: Discounted Local Picks",
     h1: "Things to do in Tenerife",
+    h2: "Things to do in Tenerife for less",
     description: "Plans for every taste in Tenerife: Teide, boat trips, diving, guachinches, spa and nightlife. Real ideas at reduced prices.",
     intro: "If it is your first time on the island, start with Teide and the sea. If you already know it, try a guachinche in the north or a motorbike ride through Anaga.",
     blocks: [
@@ -41,6 +43,7 @@ export const landingsEn: Record<string, LandingEn> = {
     keyword: "couples activities Tenerife",
     title: "Couples Activities in Tenerife: Dinners, Spa, Sunsets",
     h1: "Couples activities in Tenerife",
+    h2: "Romantic things to do in Tenerife for couples",
     description: "Dinners with a view, spa for two, sunset cocktails and motorbike rides. The most romantic things to do in Tenerife, discounted.",
     intro: "A dinner by the sea, a spa circuit for two, or a cocktail while the sun sets behind La Gomera.",
     blocks: [{ title: "To surprise someone", body: "Almost all of these can be given as a gift. When you buy, mark it as a gift and we send you a voucher ready to hand over." }],
@@ -51,6 +54,7 @@ export const landingsEn: Record<string, LandingEn> = {
     keyword: "Tenerife with kids",
     title: "Things to Do in Tenerife with Kids, Discounted",
     h1: "Things to do in Tenerife with kids",
+    h2: "Family-friendly things to do in Tenerife with kids",
     description: "Dolphin boat trips, discovery dives, ice cream and activities for the whole family in Tenerife.",
     intro: "Activities that work with little ones: boat trips, the sea, artisan ice cream and short excursions.",
     blocks: [{ title: "Minimum age", body: "Each deal states whether there is a minimum age. Boat trips usually take children from 2 years old and diving from 10." }],
@@ -61,6 +65,7 @@ export const landingsEn: Record<string, LandingEn> = {
     keyword: "what to do in Tenerife when it rains",
     title: "What to Do in Tenerife When It Rains: Indoor Plans",
     h1: "What to do in Tenerife when it rains",
+    h2: "Indoor plans for when it rains in Tenerife",
     description: "Spa, wine tastings, massages and cafes: indoor plans for cloudy days in Tenerife.",
     intro: "It rains more in the north than in the south. If the day turns grey, go for a spa, a winery tasting or an afternoon of sweets.",
     blocks: [{ title: "Local tip", body: "If it rains in the north, it is often sunny in the south. Check the sky before you change your plans." }],
@@ -71,6 +76,7 @@ export const landingsEn: Record<string, LandingEn> = {
     keyword: "Tenerife nightlife",
     title: "Tenerife Nightlife: Clubs, Cocktails and Tapas",
     h1: "What to do in Tenerife at night",
+    h2: "Nightlife in Tenerife: cocktails, tapas and parties",
     description: "Clubs in Las Americas, rooftops, tapas routes in La Laguna and entry tickets with a drink included.",
     intro: "In the south, nightlife is in Las Americas. In the north, it is in La Laguna and Santa Cruz. Here are discounted plans for both.",
     blocks: [{ title: "Party areas", body: "Las Verónicas and the Golden Mile in Las Américas, the cuadrilátero in La Laguna and La Noria street in Santa Cruz." }],
@@ -81,6 +87,7 @@ export const landingsEn: Record<string, LandingEn> = {
     keyword: "where to eat in Tenerife",
     title: "Where to Eat in Tenerife: Restaurants and Guachinches",
     h1: "Where to eat in Tenerife",
+    h2: "Where to eat in Tenerife for less: restaurants and guachinches",
     description: "Restaurants with views, guachinches in the north and gastrobars in Santa Cruz, with a discount on your bill.",
     intro: "Eating well in Tenerife does not have to be expensive. Canarian cooking, fish of the day and creative tapas on reduced menus.",
     blocks: [{ title: "What to order", body: "Papas arrugadas with mojo, grilled cheese, goat meat, wreckfish (cherne) and, for dessert, quesillo or bienmesabe." }],
@@ -91,6 +98,7 @@ export const landingsEn: Record<string, LandingEn> = {
     keyword: "spa deals Tenerife",
     title: "Spa in Tenerife: Circuits and Massages Discounted",
     h1: "Spa and massages in Tenerife",
+    h2: "Spa circuits and massages in Tenerife at a discount",
     description: "Spa circuits for two, hot stone massages and treatments in Costa Adeje and Puerto de la Cruz.",
     intro: "Hotel spas and local massage centres at reduced prices. Ideal as a gift.",
     blocks: [{ title: "What to bring", body: "Swimsuit and flip-flops. Most spas give you a robe and a towel." }],
@@ -101,6 +109,7 @@ export const landingsEn: Record<string, LandingEn> = {
     keyword: "deals for residents in the Canary Islands",
     title: "Deals for Residents and Expats in the Canaries",
     h1: "Deals for residents living in Tenerife",
+    h2: "Deals for Canary Islands residents in Tenerife",
     description: "Plans for those of us who live on the island: guachinches, breakfasts, massages and tapas at a discount all year.",
     intro: "Not everything is for tourists. Some businesses want local customers midweek and in low season, and the price shows it.",
     blocks: [{ title: "Local business", body: "Every voucher you buy goes to a business on the island. Like the consumption vouchers, but all year round." }],
@@ -111,6 +120,7 @@ export const landingsEn: Record<string, LandingEn> = {
     keyword: "unique gifts Tenerife",
     title: "Unique Gifts in Tenerife: Experiences to Give",
     h1: "Unique gifts in Tenerife",
+    h2: "Experience gifts to give in Tenerife",
     description: "Give a dinner, a spa, a motorbike ride or a dolphin boat trip. The voucher arrives instantly by email, ready to hand over.",
     intro: "An experience is remembered longer than an object. Pick the plan, mark it as a gift and we send you a nice voucher to print or forward.",
     blocks: [
@@ -124,6 +134,7 @@ export const landingsEn: Record<string, LandingEn> = {
     keyword: "gift card Tenerife",
     title: "Tenerife Gift Card: Any Amount You Want",
     h1: "Vengapass gift card",
+    h2: "Tenerife gift card: you choose the amount",
     description: "A gift card from 20 € to spend on any Vengapass deal in Tenerife.",
     intro: "If you cannot decide what to pick, give credit. The other person chooses between restaurants, spa, activities or nightlife.",
     blocks: [{ title: "Coming soon", body: "The gift card with a free amount will be available in the new version of the platform." }],
@@ -134,6 +145,7 @@ export const landingsEn: Record<string, LandingEn> = {
     keyword: "Christmas gifts Tenerife",
     title: "Christmas Gifts in Tenerife: Discounted Experiences",
     h1: "Christmas gifts in Tenerife",
+    h2: "Christmas gift ideas in Tenerife: experiences at a discount",
     description: "Gift ideas for Christmas and Three Kings in Tenerife: dinners, spa, tastings, motorbike tours and boat trips.",
     intro: "This year, give a plan. There are ideas from 8 € up to full experiences for two.",
     blocks: [{ title: "For Secret Santa", body: "Cocktails, breakfasts and ice creams are all under 20 €." }],
@@ -144,6 +156,7 @@ export const landingsEn: Record<string, LandingEn> = {
     keyword: "attract tourists Tenerife",
     title: "How to Attract Tourists to Your Business in Tenerife",
     h1: "More tourists in your business, nothing to pay upfront",
+    h2: "How to attract tourists to your business in Tenerife",
     description: "List your offer free on Vengapass and reach tourists in Spanish, English and German. You only pay commission when you sell.",
     intro: "Tourists decide where to eat or what to do on their phone, often the same day. Vengapass puts your business in front of them.",
     blocks: [
@@ -160,6 +173,7 @@ export const landingsEn: Record<string, LandingEn> = {
     keyword: "restaurant marketing Tenerife",
     title: "Restaurant Marketing in Tenerife: Fill Midweek Tables",
     h1: "Fill your restaurant midweek",
+    h2: "Restaurant marketing in Tenerife that fills tables",
     description: "Create a special menu on Vengapass and get new customers on slow days. No fixed fee, free sign-up.",
     intro: "A set menu at a discount attracts new people who then come back at the normal price. You set the conditions.",
     blocks: [
@@ -173,6 +187,7 @@ export const landingsEn: Record<string, LandingEn> = {
     keyword: "promote tourist activities Tenerife",
     title: "Promote Your Tourist Activities in Tenerife",
     h1: "Sell more tours and activities in Tenerife",
+    h2: "How to promote tourist activities in Tenerife",
     description: "Tours, boats, diving or rentals: list your activity on Vengapass and sell with a lower commission than the big portals.",
     intro: "The big portals charge between 20 and 30 %. Vengapass is local, charges less and pays you every month.",
     blocks: [{ title: "Made in Tenerife", body: "We know the businesses on the island and help you set up the offer, the photos and the text." }],
@@ -183,6 +198,7 @@ export const landingsEn: Record<string, LandingEn> = {
     keyword: "Groupon alternative Tenerife",
     title: "A Local Groupon Alternative in Tenerife",
     h1: "A local alternative to the big coupon portals",
+    h2: "The local Groupon alternative in Tenerife",
     description: "Vengapass is a voucher platform made in Tenerife: free sign-up, low commission, monthly payouts and direct contact.",
     intro: "No call centres and no long contracts. You talk to people from here who know your area.",
     blocks: [

@@ -495,7 +495,7 @@ export const seedPosts: BlogPost[] = [
     publishedAt: "2026-12-01",
     relatedOffers: [MOTO_ANAGA, "avistamiento-delfines-ballenas-los-gigantes"],
     html: `<p>El invierno es temporada alta en Tenerife. Mientras en el resto de Europa hace frío, aquí se puede ir a la playa casi todos los días. Aun así, la isla cambia mucho de una zona a otra y conviene saberlo antes de planificar.</p>
-<h2>El tiempo: sur y norte</h2>
+<h2>El tiempo en invierno: sur y norte</h2>
 <p>El <strong>sur</strong> (Costa Adeje, Los Cristianos, Las Américas) es más cálido y seco. Por el día suele hacer más de 20 grados y llueve poco.</p>
 <p>El <strong>norte</strong> (Puerto de la Cruz, La Orotava, La Laguna) es más fresco y húmedo. Hay más nubes y algún día de lluvia, pero por eso está tan verde.</p>
 <p>El mar ronda los 19 o 20 grados. Para mucha gente es agua buena para bañarse; para otros, fresca. Por la noche refresca: lleva siempre una chaqueta.</p>
@@ -535,7 +535,7 @@ export const seedPosts: BlogPost[] = [
     publishedAt: "2026-12-01",
     relatedOffers: [MOTO_ANAGA, "avistamiento-delfines-ballenas-los-gigantes"],
     html: `<p>Winter is high season in Tenerife. While the rest of Europe is cold, here you can go to the beach most days. Still, the weather changes a lot from one side of the island to the other, so it is worth knowing before you plan.</p>
-<h2>The weather: south and north</h2>
+<h2>Winter weather: south and north</h2>
 <p>The <strong>south</strong> (Costa Adeje, Los Cristianos, Playa de las Américas) is warmer and drier. Daytime temperatures are usually above 20 degrees and it rarely rains.</p>
 <p>The <strong>north</strong> (Puerto de la Cruz, La Orotava, La Laguna) is cooler and damper. There is more cloud and the odd rainy day, which is why it is so green.</p>
 <p>The sea is around 19 to 20 degrees. Many people find it fine for swimming; others find it fresh. Evenings get cool, so always pack a jacket.</p>

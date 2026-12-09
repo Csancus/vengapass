@@ -8,12 +8,14 @@ import { lp } from "@/lib/i18n/paths";
 import { districtGuide, districtGuideLangs, districts, getDistrict, districtsOf, type District } from "@/lib/data/zone-guides";
 import { GuideSections } from "@/components/zone-guide";
 import { OfferMap } from "@/components/map";
+import { categoryLinks, categoryZoneLinks, zoneCatIndexable, zoneCategoryLinks, zoneLinks } from "@/lib/links";
 import type { Zone } from "@/lib/types";
 import { MIN_OFFERS_INDEX, allCategories, allZones, filterOffers, getCategory, getZone } from "@/lib/queries";
 
 const T = {
   es: {
     home: "Inicio",
+    listH2: (c: string, z: string) => `${c} en ${z} con descuento`,
     title: (c: string, z: string) => `${c} en ${z}: ofertas y descuentos`,
     desc: (c: string, z: string) => `Ofertas de ${c.toLowerCase()} en ${z}, Tenerife. Compra el bono online y paga menos.`,
     h1: (c: string, z: string) => `${c} en ${z}`,
@@ -26,6 +28,7 @@ const T = {
   },
   en: {
     home: "Home",
+    listH2: (c: string, z: string) => `${c} in ${z} at a discount`,
     title: (c: string, z: string) => `${c} in ${z}: deals and discounts`,
     desc: (c: string, z: string) => `${c} deals in ${z}, Tenerife. Buy the voucher online and pay less.`,
     h1: (c: string, z: string) => `${c} in ${z}`,
@@ -38,6 +41,7 @@ const T = {
   },
   fr: {
     home: "Accueil",
+    listH2: (c: string, z: string) => `${c} à ${z} à prix réduit`,
     title: (c: string, z: string) => `${c} à ${z} : offres et réductions`,
     desc: (c: string, z: string) => `${c} à ${z}, Tenerife : les bons plans du moment. Achetez votre bon en ligne et payez moins cher.`,
     h1: (c: string, z: string) => `${c} à ${z}`,
@@ -50,6 +54,7 @@ const T = {
   },
   de: {
     home: "Startseite",
+    listH2: (c: string, z: string) => `${c} in ${z} mit Rabatt`,
     title: (c: string, z: string) => `${c} in ${z}: Angebote und Rabatte`,
     desc: (c: string, z: string) => `${c} in ${z}, Teneriffa: aktuelle Angebote. Gutschein online kaufen und weniger zahlen.`,
     h1: (c: string, z: string) => `${c} in ${z}`,
@@ -62,6 +67,7 @@ const T = {
   },
   it: {
     home: "Home",
+    listH2: (c: string, z: string) => `${c} a ${z} in offerta`,
     title: (c: string, z: string) => `${c} a ${z}: offerte e sconti`,
     desc: (c: string, z: string) => `${c} a ${z}, Tenerife: le migliori offerte. Compra il buono online e paga meno.`,
     h1: (c: string, z: string) => `${c} a ${z}`,
@@ -74,6 +80,7 @@ const T = {
   },
   ru: {
     home: "Главная",
+    listH2: (c: string, z: string) => `${c} в ${z} со скидкой`,
     title: (c: string, z: string) => `${c} в ${z}: предложения и скидки`,
     desc: (c: string, z: string) => `${c} в ${z}, Тенерифе: выгодные предложения. Купите купон онлайн и платите меньше.`,
     h1: (c: string, z: string) => `${c} в ${z}`,
@@ -135,15 +142,16 @@ export default async function ZoneCategoryPage({ params }: PageProps<"/[lang]/te
         image={list[0]?.images[0] ?? c.image}
         count={list.length}
       >
-        <ChipLinks items={allCategories(lang).map((x) => ({ href: lp(lang, `/tenerife/${z.slug}/${x.slug}`), label: `${x.emoji} ${x.label}` }))} active={lp(lang, `/tenerife/${z.slug}/${c.slug}`)} />
+        <ChipLinks items={allCategories(lang).filter((x) => x.slug === c.slug || zoneCatIndexable(z.slug, x.slug, lang)).map((x) => ({ href: lp(lang, `/tenerife/${z.slug}/${x.slug}`), label: `${x.emoji} ${x.label}` }))} active={lp(lang, `/tenerife/${z.slug}/${c.slug}`)} />
       </ListingHero>
       <ListingBody
         lang={lang}
+        heading={t.listH2(c.name, z.name)}
         offers={list}
         emptyText={t.empty(c.name, z.name)}
         related={[
-          { title: t.otherZones(c.name), links: allZones(lang).filter((x) => x.slug !== z.slug).map((x) => ({ href: lp(lang, `/tenerife/${x.slug}/${c.slug}`), label: x.name })) },
-          { title: t.more, links: [{ href: lp(lang, `/tenerife/${z.slug}`), label: t.allIn(z.name) }, { href: lp(lang, `/categoria-producto/${c.slug}`), label: t.inTenerife(c.name) }] },
+          { title: t.otherZones(c.name), links: categoryZoneLinks(lang, c, 5, z.slug) },
+          { title: t.more, links: [...zoneLinks(lang, [z.slug], 1), ...categoryLinks(lang, [c.slug], 1), ...zoneCategoryLinks(lang, z, 2, c.slug)] },
         ]}
       />
     </>
@@ -151,12 +159,12 @@ export default async function ZoneCategoryPage({ params }: PageProps<"/[lang]/te
 }
 
 const DT = {
-  es: { home: "Inicio", nearby: (z: string) => `Ofertas en ${z}`, others: (z: string) => `Otras zonas de ${z}`, more: "Más", allIn: (z: string) => `Todo en ${z}`, empty: (z: string) => `Estamos sumando negocios en ${z}.` },
-  en: { home: "Home", nearby: (z: string) => `Deals in ${z}`, others: (z: string) => `Other areas of ${z}`, more: "More", allIn: (z: string) => `Everything in ${z}`, empty: (z: string) => `We are adding businesses in ${z}.` },
-  fr: { home: "Accueil", nearby: (z: string) => `Offres à ${z}`, others: (z: string) => `Autres secteurs de ${z}`, more: "Plus", allIn: (z: string) => `Tout à ${z}`, empty: (z: string) => `Nous ajoutons de nouveaux établissements à ${z}.` },
-  de: { home: "Startseite", nearby: (z: string) => `Angebote in ${z}`, others: (z: string) => `Weitere Ortsteile von ${z}`, more: "Mehr", allIn: (z: string) => `Alles in ${z}`, empty: (z: string) => `Wir nehmen gerade weitere Anbieter in ${z} auf.` },
-  it: { home: "Home", nearby: (z: string) => `Offerte a ${z}`, others: (z: string) => `Altre zone di ${z}`, more: "Altro", allIn: (z: string) => `Tutto a ${z}`, empty: (z: string) => `Stiamo aggiungendo nuovi locali a ${z}.` },
-  ru: { home: "Главная", nearby: (z: string) => `Предложения в ${z}`, others: (z: string) => `Другие районы: ${z}`, more: "Ещё", allIn: (z: string) => `Всё в ${z}`, empty: (z: string) => `Мы добавляем новые заведения в ${z}.` },
+  es: { home: "Inicio", guide: (d: string) => `Guía de ${d}`, nearby: (z: string) => `Ofertas en ${z}`, others: (z: string) => `Otras zonas de ${z}`, more: "Más", allIn: (z: string) => `Todo en ${z}`, empty: (z: string) => `Estamos sumando negocios en ${z}.` },
+  en: { home: "Home", guide: (d: string) => `${d} guide`, nearby: (z: string) => `Deals in ${z}`, others: (z: string) => `Other areas of ${z}`, more: "More", allIn: (z: string) => `Everything in ${z}`, empty: (z: string) => `We are adding businesses in ${z}.` },
+  fr: { home: "Accueil", guide: (d: string) => `Guide de ${d}`, nearby: (z: string) => `Offres à ${z}`, others: (z: string) => `Autres secteurs de ${z}`, more: "Plus", allIn: (z: string) => `Tout à ${z}`, empty: (z: string) => `Nous ajoutons de nouveaux établissements à ${z}.` },
+  de: { home: "Startseite", guide: (d: string) => `Reiseführer für ${d}`, nearby: (z: string) => `Angebote in ${z}`, others: (z: string) => `Weitere Ortsteile von ${z}`, more: "Mehr", allIn: (z: string) => `Alles in ${z}`, empty: (z: string) => `Wir nehmen gerade weitere Anbieter in ${z} auf.` },
+  it: { home: "Home", guide: (d: string) => `Guida a ${d}`, nearby: (z: string) => `Offerte a ${z}`, others: (z: string) => `Altre zone di ${z}`, more: "Altro", allIn: (z: string) => `Tutto a ${z}`, empty: (z: string) => `Stiamo aggiungendo nuovi locali a ${z}.` },
+  ru: { home: "Главная", guide: (d: string) => `Путеводитель: ${d}`, nearby: (z: string) => `Предложения в ${z}`, others: (z: string) => `Другие районы: ${z}`, more: "Ещё", allIn: (z: string) => `Всё в ${z}`, empty: (z: string) => `Мы добавляем новые заведения в ${z}.` },
 };
 
 /** District of a zone (e.g. La Caleta in Costa Adeje): guide text, the zone's offers, FAQ and links. */
@@ -164,7 +172,7 @@ function DistrictPage({ lang, zone: z, district: d }: { lang: Lang; zone: Zone; 
   const t = DT[lang];
   const g = districtGuide(d, lang).guide;
   const list = filterOffers({ zona: z.slug }, lang);
-  const siblings = districtsOf(z.slug).filter((x) => x.slug !== d.slug);
+  const siblings = districtsOf(z.slug).filter((x) => x.slug !== d.slug && districtGuideLangs(x).includes(lang));
   return (
     <>
       <ListingHero
@@ -175,9 +183,9 @@ function DistrictPage({ lang, zone: z, district: d }: { lang: Lang; zone: Zone; 
         image={d.image}
         count={list.length}
       >
-        <ChipLinks items={allCategories(lang).filter((c) => list.some((o) => o.category === c.slug)).map((c) => ({ href: lp(lang, `/tenerife/${z.slug}/${c.slug}`), label: `${c.emoji} ${c.label}` }))} />
+        <ChipLinks items={allCategories(lang).filter((c) => zoneCatIndexable(z.slug, c.slug, lang)).map((c) => ({ href: lp(lang, `/tenerife/${z.slug}/${c.slug}`), label: `${c.emoji} ${c.label}` }))} />
       </ListingHero>
-      <GuideSections sections={g.sections} lang={lang} />
+      <GuideSections sections={g.sections} lang={lang} title={t.guide(d.name)} />
       {d.center && (
         <section className="container-x">
           <OfferMap className="h-64" center={d.center} zoom={15} label={d.name} pins={[]} />
@@ -193,7 +201,7 @@ function DistrictPage({ lang, zone: z, district: d }: { lang: Lang; zone: Zone; 
         faq={g.faq}
         related={[
           { title: t.others(z.name), links: siblings.map((x) => ({ href: lp(lang, `/tenerife/${z.slug}/${x.slug}`), label: x.name })) },
-          { title: t.more, links: [{ href: lp(lang, `/tenerife/${z.slug}`), label: t.allIn(z.name) }, ...allZones(lang).filter((x) => x.area === z.area && x.slug !== z.slug).map((x) => ({ href: lp(lang, `/tenerife/${x.slug}`), label: x.name }))] },
+          { title: t.more, links: [...zoneLinks(lang, [z.slug, ...allZones(lang).filter((x) => x.area === z.area && x.slug !== z.slug).map((x) => x.slug)], 3), ...zoneCategoryLinks(lang, z, 3)] },
         ]}
       />
     </>

@@ -206,6 +206,8 @@ export interface Landing {
   kind: "intento" | "regalo" | "negocio";
   title: string; // <title>
   h1: string;
+  /** First H2: repeats the landing's keyword next to the H1 in a natural variant. */
+  h2: string;
   description: string;
   intro: string;
   filter?: { categories?: CategorySlug[]; tags?: string[]; zones?: string[] };

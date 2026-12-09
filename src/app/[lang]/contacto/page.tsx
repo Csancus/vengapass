@@ -10,12 +10,13 @@ import { ContactForm } from "./form";
 
 const T = {
   es: {
-    title: "Contacto",
+    title: "Contacto y atención al cliente",
+    crumb: "Contacto",
     desc: "Escríbenos si tienes dudas sobre un bono, un pedido o quieres sumar tu negocio a Vengapass en Tenerife.",
-    h1: "Hablemos",
+    h1: "Contacta con nosotros",
     intro: "¿Dudas con un bono o un pedido? ¿Quieres vender tu negocio en Vengapass? Escríbenos y te respondemos.",
     home: "Inicio",
-    emailH: "Email",
+    emailH: "Contacta por email",
     waH: "WhatsApp",
     waSoon: "Muy pronto también por WhatsApp.",
     waOpen: "Abrir WhatsApp",
@@ -24,12 +25,13 @@ const T = {
     bizCta: "Registrar mi negocio",
   },
   en: {
-    title: "Contact",
+    title: "Contact us and customer support",
+    crumb: "Contact",
     desc: "Get in touch about a voucher or an order, or to add your business to Vengapass in Tenerife.",
-    h1: "Get in touch",
+    h1: "Contact us",
     intro: "Questions about a voucher or an order? Want to sell your business on Vengapass? Write to us and we will reply.",
     home: "Home",
-    emailH: "Email",
+    emailH: "Contact us by email",
     waH: "WhatsApp",
     waSoon: "WhatsApp is coming soon.",
     waOpen: "Open WhatsApp",
@@ -38,12 +40,13 @@ const T = {
     bizCta: "List my business",
   },
   fr: {
-    title: "Contact",
+    title: "Nous contacter : service client",
+    crumb: "Contact",
     desc: "Contactez-nous pour une question sur un bon ou une commande, ou pour ajouter votre établissement à Vengapass à Tenerife.",
-    h1: "Parlons-en",
+    h1: "Contactez-nous",
     intro: "Une question sur un bon ou une commande ? Vous souhaitez proposer votre établissement sur Vengapass ? Écrivez-nous, nous vous répondrons.",
     home: "Accueil",
-    emailH: "E-mail",
+    emailH: "Contactez-nous par e-mail",
     waH: "WhatsApp",
     waSoon: "Bientôt disponible aussi sur WhatsApp.",
     waOpen: "Ouvrir WhatsApp",
@@ -52,12 +55,13 @@ const T = {
     bizCta: "Inscrire mon établissement",
   },
   de: {
-    title: "Kontakt",
+    title: "Kontakt und Kundenservice",
+    crumb: "Kontakt",
     desc: "Schreiben Sie uns bei Fragen zu einem Gutschein oder einer Bestellung oder wenn Sie Ihren Betrieb auf Teneriffa bei Vengapass anbieten möchten.",
     h1: "Kontakt aufnehmen",
     intro: "Fragen zu einem Gutschein oder einer Bestellung? Möchten Sie Ihren Betrieb auf Vengapass anbieten? Schreiben Sie uns, wir antworten Ihnen gern.",
     home: "Startseite",
-    emailH: "E-Mail",
+    emailH: "Kontakt per E-Mail",
     waH: "WhatsApp",
     waSoon: "Bald auch per WhatsApp erreichbar.",
     waOpen: "WhatsApp öffnen",
@@ -66,12 +70,13 @@ const T = {
     bizCta: "Meinen Betrieb registrieren",
   },
   it: {
-    title: "Contatti",
+    title: "Contatti e assistenza clienti",
+    crumb: "Contatti",
     desc: "Scrivici per domande su un buono o un ordine, o per aggiungere la tua attività a Vengapass a Tenerife.",
-    h1: "Parliamone",
+    h1: "Contattaci",
     intro: "Domande su un buono o un ordine? Vuoi vendere la tua attività su Vengapass? Scrivici e ti risponderemo.",
     home: "Home",
-    emailH: "Email",
+    emailH: "Contattaci via email",
     waH: "WhatsApp",
     waSoon: "Presto anche su WhatsApp.",
     waOpen: "Apri WhatsApp",
@@ -80,12 +85,13 @@ const T = {
     bizCta: "Registra la mia attività",
   },
   ru: {
-    title: "Контакты",
+    title: "Контакты и поддержка клиентов",
+    crumb: "Контакты",
     desc: "Напишите нам, если у вас вопрос по купону или заказу или вы хотите разместить своё заведение на Тенерифе в Vengapass.",
     h1: "Свяжитесь с нами",
     intro: "Вопрос по купону или заказу? Хотите продавать предложения своего заведения на Vengapass? Напишите нам, и мы ответим.",
     home: "Главная",
-    emailH: "Эл. почта",
+    emailH: "Свяжитесь с нами по эл. почте",
     waH: "WhatsApp",
     waSoon: "Скоро можно будет написать и в WhatsApp.",
     waOpen: "Открыть WhatsApp",
@@ -109,7 +115,7 @@ export default async function Contact({ params, searchParams }: PageProps<"/[lan
     <section className="bg-grain">
       <JsonLd data={{ "@context": "https://schema.org", "@type": "ContactPage", name: t.title, url: `${SITE.url}${lp(lang, "/contacto")}`, inLanguage: lang }} />
       <div className="container-x py-12 lg:py-16">
-        <Breadcrumbs lang={lang} items={[{ href: lp(lang, "/"), label: t.home }, { label: t.title }]} />
+        <Breadcrumbs lang={lang} items={[{ href: lp(lang, "/"), label: t.home }, { label: t.crumb }]} />
         <div className="mt-6 grid gap-10 lg:grid-cols-[1.4fr_1fr]">
           <div className="card p-6 sm:p-8">
             <h1 className="text-4xl font-extrabold">{t.h1}</h1>
