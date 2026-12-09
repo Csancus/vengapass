@@ -2,11 +2,11 @@
 // against the Supabase TEST project (simulated payment, no Stripe keys).
 //   bash tests/e2e/build.sh db && bash tests/e2e/run.sh supabase-commerce
 // Asserts on commerce_records / profiles and on what the anon key may read (RLS). Cleans up after itself.
-import { N, ok, step, db, b, base, sleep, anonClient, ensureUser, linkLogin, adminPage, hashedToken, outboxItems, buy, voucherRow, orderRow, patchCommerce, isPdf, deleteUsers } from "./db-helpers.mjs";
+import { N, ok, step, db, b, base, sleep, anonClient, ensureUser, linkLogin, adminPage, hashedToken, outboxItems, buy, voucherRow, orderRow, patchCommerce, isPdf, deleteUsers, soldOf, restoreSold } from "./db-helpers.mjs";
 
 const C1 = `cliente${N}@ejemplo-test.es`, C2 = `otro${N}@ejemplo-test.es`, PT = `socio-c${N}@ejemplo-test.es`, GB = `guest${N}@ejemplo-test.es`;
 const CP = `ADM${N}`;
-let admin, c1, c2, pt, offer, vendor;
+let admin, c1, c2, pt, offer, vendor, sold0;
 const mine = { orders: [], vouchers: [] };
 const track = (r) => { mine.orders.push(r.orderId); mine.vouchers.push(r.code); return r; };
 let o1, oA, oB; // C1 logged in, guest with C1's e-mail, guest with another e-mail
@@ -16,6 +16,7 @@ await step("setup: accounts + offer from the database", async () => {
   const { data } = await db.from("offers").select("id, slug, title, price, validity_days, vendors(id, slug, name, status)").eq("status", "publicada").gte("validity_days", 30).order("id");
   const row = data.find((x) => x.vendors?.status === "activo");
   offer = row; vendor = row.vendors;
+  sold0 = await soldOf(offer.id);
   await ensureUser(C1, { name: `Cliente ${N}` });
   await ensureUser(C2, { name: `Otro ${N}` });
   await ensureUser(PT, { name: `Socio ${N}`, role: "colaborador", vendor_id: vendor.id });
@@ -34,6 +35,7 @@ await step("checkout: logged-in and guest orders in commerce_records", async () 
   oA = track(await buy(offer.slug, { name: "Cliente Invitado", email: C1 }));
   oB = track(await buy(offer.slug, { name: "Otra Persona", email: GB }));
   ok((await orderRow(oB.orderId))?.data.customerId !== uid, "guest orders stored too");
+  ok((await soldOf(offer.id)) === sold0 + 3, `offers.sold counts the 3 issued vouchers (${sold0} → ${sold0 + 3})`);
 });
 
 await step("/mi-cuenta: own vouchers and orders only", async () => {
@@ -205,6 +207,7 @@ await step("cleanup", async () => {
   await db.from("commerce_records").delete().eq("kind", "order").in("id", mine.orders);
   await db.from("commerce_records").delete().eq("kind", "coupon").eq("ref", CP);
   await deleteUsers([C1, C2, PT]);
+  if (sold0 !== undefined) await restoreSold(offer.id, sold0);
   const { data } = await db.from("commerce_records").select("id").in("id", [...mine.vouchers, ...mine.orders, CP]);
   ok(!data?.length, "test orders, vouchers, coupon and accounts removed");
 });

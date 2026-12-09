@@ -256,4 +256,114 @@ await step("cron expiry", async () => {
   ok((await admin.locator("[data-testid=outbox] li", { hasText: "Tu bono caduca el" }).locator("text=rita@example.com").count()) === 1, "expiry reminder email in outbox");
 });
 
+// Formerly demo-only features, preview (memory) mode.
+const buyOne = async (slug, email) => {
+  const p = await (await b.newContext()).newPage();
+  await p.goto(base + "/producto/" + slug);
+  await p.getByRole("button", { name: "Comprar ahora" }).click();
+  await p.waitForURL("**/finalizar-pedido", { waitUntil: "commit" });
+  await p.waitForSelector("#name");
+  await p.fill("#name", "Rafa Reembolso"); await p.fill("#email", email);
+  await p.locator("input[name=terms]").check();
+  await p.getByRole("button", { name: /Pagar/ }).click();
+  await p.waitForURL("**/pedido-confirmado**", { timeout: 15000 });
+  const orderId = new URL(p.url()).searchParams.get("pedido");
+  const code = (await p.locator("text=/VP-[A-Z0-9]{4}-[A-Z0-9]{4}/").first().textContent()).trim().match(/VP-[A-Z0-9]{4}-[A-Z0-9]{4}/)[0];
+  await p.context().close();
+  return { orderId, code };
+};
+const soldTotal = async () => {
+  await partner.goto(base + "/panel/ofertas");
+  const cells = await partner.locator("tbody tr td:nth-child(4)").allTextContents();
+  return cells.reduce((s, x) => s + (Number(x.trim()) || 0), 0);
+};
+const refundIn = async (orderId) => {
+  await admin.goto(`${base}/admin/pedidos?q=${orderId}`);
+  const row = admin.locator("tr", { hasText: orderId });
+  await row.getByRole("button", { name: "Reembolsar" }).click();
+  await row.locator("textarea").fill("Prueba de reembolso");
+  await row.getByRole("button", { name: "Confirmar" }).click();
+  await admin.waitForTimeout(1500);
+};
+let r1, r2;
+await step("sold counter + refund (memory)", async () => {
+  const before = await soldTotal();
+  r1 = await buyOne(TEIDE, "rafa@example.com");
+  r2 = await buyOne(TEIDE, "rafa2@example.com");
+  ok((await soldTotal()) === before + 2, `sold counter +2 in Panel › Mis ofertas (${before} → ${before + 2})`);
+  await refundIn(r1.orderId);
+  await admin.goto(`${base}/admin/pedidos?q=${r1.orderId}`);
+  const row = admin.locator("tr", { hasText: r1.orderId });
+  ok((await row.locator("text=reembolsado").count()) >= 1 && (await row.getByRole("button", { name: "Reembolsar" }).count()) === 0, "order reembolsado in Admin › Pedidos");
+  await admin.goto(`${base}/admin/bonos?q=${r1.code}`);
+  ok((await admin.locator("tr", { hasText: r1.code }).locator("text=reembolsado").count()) >= 1, "voucher reembolsado in Admin › Bonos");
+  await admin.goto(base + "/admin/emails");
+  ok((await admin.locator("[data-testid=outbox] li", { hasText: `Reembolso de tu pedido ${r1.orderId}` }).count()) === 1, "refund e-mail to the customer (outbox)");
+  await partner.goto(base + "/panel/canjear");
+  await partner.fill('input[aria-label="Código del bono"]', r1.code);
+  await partner.keyboard.press("Enter");
+  await partner.waitForSelector("text=/reembolsado/i");
+  ok((await partner.getByRole("button", { name: "Canjear ahora" }).count()) === 0, "refunded voucher cannot be redeemed");
+  await partner.goto(base + "/panel/canjear");
+  await partner.fill('input[aria-label="Código del bono"]', r2.code);
+  await partner.keyboard.press("Enter");
+  await partner.waitForSelector("text=Bono válido");
+  await partner.getByRole("button", { name: "Canjear ahora" }).click();
+  await partner.waitForSelector("text=/Ya canjeado/");
+  await refundIn(r2.orderId);
+  await admin.goto(`${base}/admin/pedidos?q=${r2.orderId}`);
+  ok((await admin.locator("tr", { hasText: r2.orderId }).getByRole("button", { name: "Reembolsar" }).count()) === 1, "order with a redeemed voucher is not refunded");
+  await admin.goto(base + "/admin/actividad?accion=pedido.reembolsar");
+  ok((await admin.locator("main").textContent()).includes(r1.orderId), "Admin › Actividad: pedido.reembolsar");
+});
+
+await step("business details, team, photo hint (memory)", async () => {
+  await partner.goto(base + "/panel/negocio");
+  await partner.fill("#bz-description", "Rutas guiadas en moto por el Teide con guía local y paradas para fotos.");
+  await partner.fill("#bz-hours", "L–S 9:00–19:00");
+  await partner.getByRole("button", { name: "Guardar", exact: true }).click();
+  await partner.waitForSelector("text=Datos guardados");
+  const pub = await (await b.newContext()).newPage();
+  await pub.goto(base + "/vendors/teide-moto-experience");
+  ok((await pub.locator("main").textContent()).includes("paradas para fotos"), "public business page shows the saved description");
+  await pub.context().close();
+  await partner.goto(base + "/panel/equipo");
+  await partner.fill("#inv-name", "Pepe Taller");
+  await partner.fill("#inv-email", "pepe.taller@example.com");
+  await partner.getByRole("button", { name: "Enviar invitación" }).click();
+  await partner.waitForSelector("text=Invitación enviada a pepe.taller@example.com");
+  ok((await partner.locator("tr", { hasText: "pepe.taller@example.com" }).count()) === 1, "invited employee listed");
+  await partner.fill("#inv-name", "Laura"); await partner.fill("#inv-email", "admin@vengapass.com");
+  await partner.getByRole("button", { name: "Enviar invitación" }).click();
+  await partner.waitForSelector("text=otra cuenta profesional");
+  ok(true, "staff account cannot be invited");
+  const emp = await login("pepe.taller@example.com");
+  ok(new URL(emp.url()).pathname === "/panel/canjear", "invited employee logs in → /panel/canjear");
+  await emp.goto(base + "/panel/negocio");
+  ok(new URL(emp.url()).pathname === "/panel/canjear", "employee kept to /panel/canjear");
+  await partner.goto(base + "/panel/equipo");
+  await partner.locator("tr", { hasText: "pepe.taller@example.com" }).getByRole("button", { name: "Quitar" }).click();
+  await partner.waitForTimeout(1500);
+  await emp.goto(base + "/panel/canjear");
+  ok(new URL(emp.url()).pathname === "/mi-cuenta", "removed employee loses the panel");
+  await partner.goto(base + "/panel/ofertas/nueva");
+  ok((await partner.locator("input[type=file]").count()) === 0 && (await partner.locator("text=En la vista previa no se pueden subir fotos").count()) === 1, "no upload in the preview, link field + hint");
+});
+
+await step("profile (memory)", async () => {
+  const c = await login("sofia@example.com");
+  await c.goto(base + "/mi-cuenta/perfil");
+  await c.fill("#pf-name", "Sofía H. Prueba");
+  await c.fill("#pf-city", "Adeje");
+  await c.locator("input[name=marketing]").uncheck();
+  await c.getByRole("button", { name: "Guardar cambios" }).click();
+  await c.waitForSelector("text=Perfil actualizado");
+  await c.reload();
+  ok((await c.inputValue("#pf-name")) === "Sofía H. Prueba" && (await c.inputValue("#pf-city")) === "Adeje" && !(await c.locator("input[name=marketing]").isChecked()), "profile saved (name, town, consent off)");
+  await admin.goto(base + "/admin/emails");
+  await admin.getByRole("tab", { name: "Clientes" }).click();
+  await admin.fill('input[aria-label="Buscar contacto"]', "sofia@example.com");
+  ok((await admin.locator("ul li label").filter({ hasText: "sofia@example.com" }).locator("span.chip", { hasText: /^acepta$/ }).count()) === 0, "Admin › Emails follows the withdrawn consent");
+});
+
 await b.close();

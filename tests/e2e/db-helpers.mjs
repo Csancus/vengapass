@@ -155,6 +155,10 @@ export async function buy(slug, { name = "Ana Bono", email, page, marketing = fa
   return { orderId, code, page: p, confirmUrl: p.url() };
 }
 
+/** offers.sold of a shared (seeded) offer: suites that buy it put the counter back in their cleanup. */
+export const soldOf = async (id) => (await db.from("offers").select("sold").eq("id", id).single()).data.sold;
+export const restoreSold = (id, n) => db.from("offers").update({ sold: n }).eq("id", id);
+
 export async function voucherRow(code) {
   const { data } = await db.from("commerce_records").select("id, status, ref, data").eq("kind", "voucher").eq("id", code).maybeSingle();
   return data;

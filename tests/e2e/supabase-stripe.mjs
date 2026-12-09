@@ -3,10 +3,10 @@
 // Failed session → fallido order row; signed webhook → paid, voucher rows, invoice number; idempotent, also
 // for two concurrent deliveries (claimOrder); expired event does not un-pay. Cleans up after itself.
 import { createHmac } from "node:crypto";
-import { N, ok, step, db, b, base, sleep, adminPage, outboxItems, orderRow } from "./db-helpers.mjs";
+import { N, ok, step, db, b, base, sleep, adminPage, outboxItems, orderRow, patchCommerce, soldOf, restoreSold } from "./db-helpers.mjs";
 
 const WH = "whsec_test123";
-let admin, offer;
+let admin, offer, sold0;
 const orders = [];
 
 const send = (type, oid, sigOverride) => {
@@ -40,6 +40,7 @@ await step("setup", async () => {
   const { data } = await db.from("offers").select("id, slug, vendors(status)").eq("status", "publicada").order("id");
   offer = data.find((x) => x.vendors?.status === "activo");
   ok(!!offer, `offer ${offer?.slug}`);
+  sold0 = await soldOf(offer.id);
 });
 
 let oid;
@@ -61,6 +62,7 @@ await step("webhook: bad signature refused, signed event pays the order", async 
   const vs = await vouchersOf(oid);
   ok(vs.length === 1 && vs[0].status === "activo" && Number(vs[0].data.offerId) === offer.id, "voucher row issued");
   ok((await (await outboxItems(admin, `Tu código VENGA!PASS · pedido ${oid}`)).count()) === 1, "voucher e-mail");
+  ok((await soldOf(offer.id)) === sold0 + 1, "offers.sold +1 for the voucher issued by the webhook");
 });
 
 await step("webhook: replay and expired event", async () => {
@@ -77,6 +79,19 @@ await step("webhook: two concurrent deliveries issue one voucher", async () => {
   ok(a.status() === 200 && c.status() === 200, "both deliveries acknowledged");
   await sleep(1000);
   ok((await vouchersOf(id)).length === 1 && (await orderRow(id)).status === "pagado", "exactly one voucher, order pagado");
+  ok((await soldOf(offer.id)) === sold0 + 2, "offers.sold counted once for the two deliveries");
+});
+
+await step("refund of a Stripe-paid order goes to Stripe first (fake key: refused, nothing changed)", async () => {
+  await patchCommerce("order", oid, { stripeSessionId: `cs_test_${N}` });
+  await admin.goto(`${base}/admin/pedidos?q=${oid}`);
+  const row = admin.locator("tr", { hasText: oid });
+  await row.getByRole("button", { name: "Reembolsar" }).click();
+  await row.locator("textarea").fill("Prueba Stripe");
+  await row.getByRole("button", { name: "Confirmar" }).click();
+  await admin.waitForSelector("text=/Stripe no ha aceptado el reembolso/", { timeout: 20000 });
+  const vs = await vouchersOf(oid);
+  ok((await orderRow(oid)).status === "pagado" && vs.length === 1 && vs[0].status === "activo", "Stripe error: order stays pagado, voucher back to activo");
 });
 
 await step("webhook: payment failure keeps a pending order failed", async () => {
@@ -91,6 +106,7 @@ await step("cleanup", async () => {
     await db.from("commerce_records").delete().eq("kind", "voucher").eq("ref", id);
     await db.from("commerce_records").delete().eq("kind", "order").eq("id", id);
   }
+  if (sold0 !== undefined) await restoreSold(offer.id, sold0);
   const { data } = await db.from("commerce_records").select("id").in("id", orders);
   ok(!data?.length, "test orders and vouchers removed");
 });

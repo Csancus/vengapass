@@ -1,7 +1,7 @@
 // Database mode: blog engine, admin e-mail campaigns + unsubscribe, user roles, against the Supabase TEST project.
 //   bash tests/e2e/build.sh db && bash tests/e2e/run.sh supabase-content
 // Asserts on blog_posts, email_campaigns, email_suppressions, profiles and the activity rows. Cleans up after itself.
-import { N, ok, step, db, b, base, sleep, ensureUser, linkLogin, adminPage, buy, unsubToken, deleteUsers, cleanupActivity } from "./db-helpers.mjs";
+import { N, ok, step, db, b, base, sleep, ensureUser, linkLogin, adminPage, buy, unsubToken, deleteUsers, cleanupActivity, soldOf, restoreSold } from "./db-helpers.mjs";
 
 const today = () => new Date().toISOString().slice(0, 10);
 const inDays = (d) => new Date(Date.now() + d * 86400000).toISOString().slice(0, 10);
@@ -129,7 +129,7 @@ const SUBJ = `Campaña DB ${N}`;
 const campaigns = async () => (await db.from("email_campaigns").select("*").like("subject", `%DB ${N}%`).order("at")).data ?? [];
 const suppressed = async (e) => !!(await db.from("email_suppressions").select("email").eq("email", e).maybeSingle()).data;
 const optIn = async (e) => (await db.from("profiles").select("marketing_opt_in").eq("id", (await db.auth.admin.listUsers({ perPage: 1000 })).data.users.find((u) => u.email === e).id).single()).data.marketing_opt_in;
-let guestOrder, guestCode;
+let guestOrder, guestCode, boughtOffer, sold0;
 
 async function send({ to, purpose = "comercial", subject = SUBJ }) {
   await admin.goto(base + "/admin/emails");
@@ -148,7 +148,8 @@ await step("emails: audience from the database", async () => {
   await ensureUser(PARTNER, { name: `Socio ${N}`, role: "colaborador", vendor_id: vend.id });
   await ensureUser(OPT, { name: `Acepta ${N}`, marketing: true });
   await ensureUser(NOC, { name: `NoAcepta ${N}`, marketing: false });
-  const { data: o } = await db.from("offers").select("slug").eq("status", "publicada").order("id").limit(1).single();
+  const { data: o } = await db.from("offers").select("id, slug").eq("status", "publicada").order("id").limit(1).single();
+  boughtOffer = o.id; sold0 = await soldOf(o.id);
   const r = await buy(o.slug, { name: "Invitado Test", email: GUEST, marketing: true });
   guestOrder = r.orderId; guestCode = r.code;
   await r.page.context().close();
@@ -216,6 +217,7 @@ await step("emails: cleanup", async () => {
   await db.from("commerce_records").delete().eq("kind", "voucher").eq("id", guestCode ?? "-");
   await db.from("commerce_records").delete().eq("kind", "order").eq("id", guestOrder ?? "-");
   await deleteUsers([PARTNER, OPT, NOC]);
+  if (sold0 !== undefined) await restoreSold(boughtOffer, sold0);
   ok((await campaigns()).length === 0 && !(await suppressed(OPT)), "campaigns, suppressions, accounts removed");
 });
 
