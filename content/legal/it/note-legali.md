@@ -4,7 +4,7 @@ La presente è una traduzione in italiano fornita per comodità. In caso di disc
 
 In adempimento dell'articolo 10 della Ley spagnola 34/2002, dell'11 luglio, sui servizi della società dell'informazione e sul commercio elettronico (LSSI-CE), si forniscono le seguenti informazioni generali sul titolare del presente sito web.
 
-## 1. Dati del titolare
+## 1. Note legali: dati del titolare
 
 - Nome commerciale: VENGAPASS
 - Titolare (ragione sociale o nome e cognome): **[In attesa: titolare]**

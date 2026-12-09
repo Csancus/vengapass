@@ -7,12 +7,12 @@ import { FeedbackForm } from "./form";
 export const dynamic = "force-dynamic";
 
 const T = {
-  es: { title: "Opina sobre tu experiencia", desc: "Cuéntanos qué tal fue tu experiencia con un bono de Vengapass.", h1: "¿Qué tal fue?", p: "Tu opinión ayuda a otros viajeros y a los negocios a mejorar. La revisamos antes de publicarla." },
-  en: { title: "Rate your experience", desc: "Tell us how your Vengapass voucher experience went.", h1: "How was it?", p: "Your review helps other travellers and helps businesses improve. We check it before publishing." },
-  fr: { title: "Donnez votre avis", desc: "Racontez-nous comment s'est passée votre expérience avec un bon Vengapass.", h1: "Alors, c'était comment ?", p: "Votre avis aide les autres voyageurs et permet aux établissements de s'améliorer. Nous le vérifions avant de le publier." },
-  de: { title: "Bewerten Sie Ihr Erlebnis", desc: "Erzählen Sie uns, wie Ihr Erlebnis mit einem Vengapass-Gutschein war.", h1: "Wie war es?", p: "Ihre Bewertung hilft anderen Reisenden und den Anbietern, besser zu werden. Wir prüfen sie vor der Veröffentlichung." },
-  it: { title: "Valuta la tua esperienza", desc: "Raccontaci com'è andata la tua esperienza con un buono Vengapass.", h1: "Com'è andata?", p: "La tua opinione aiuta altri viaggiatori e aiuta i locali a migliorare. La controlliamo prima di pubblicarla." },
-  ru: { title: "Оцените свои впечатления", desc: "Расскажите, как прошло ваше посещение по купону Vengapass.", h1: "Как всё прошло?", p: "Ваш отзыв поможет другим путешественникам, а заведениям — стать лучше. Мы проверяем отзывы перед публикацией." },
+  es: { title: "Opina sobre tu experiencia", desc: "Cuéntanos qué tal fue tu experiencia con un bono de Vengapass. Tu opinión ayuda a otros viajeros y a los negocios de Tenerife.", h1: "¿Qué tal fue?", p: "Tu opinión ayuda a otros viajeros y a los negocios a mejorar. La revisamos antes de publicarla." },
+  en: { title: "Rate your experience", desc: "Tell us how your Vengapass voucher experience went. Your review helps other travellers and local businesses in Tenerife.", h1: "How was it?", p: "Your review helps other travellers and helps businesses improve. We check it before publishing." },
+  fr: { title: "Donnez votre avis", desc: "Racontez-nous comment s'est passée votre expérience avec un bon Vengapass. Votre avis aide les voyageurs et les établissements de Tenerife.", h1: "Alors, c'était comment ?", p: "Votre avis aide les autres voyageurs et permet aux établissements de s'améliorer. Nous le vérifions avant de le publier." },
+  de: { title: "Bewerten Sie Ihr Erlebnis", desc: "Erzählen Sie uns, wie Ihr Erlebnis mit einem Vengapass-Gutschein war. Ihre Bewertung hilft Reisenden und Betrieben auf Teneriffa.", h1: "Wie war es?", p: "Ihre Bewertung hilft anderen Reisenden und den Anbietern, besser zu werden. Wir prüfen sie vor der Veröffentlichung." },
+  it: { title: "Valuta la tua esperienza", desc: "Raccontaci com'è andata la tua esperienza con un buono Vengapass. La tua opinione aiuta altri viaggiatori e i locali di Tenerife.", h1: "Com'è andata?", p: "La tua opinione aiuta altri viaggiatori e aiuta i locali a migliorare. La controlliamo prima di pubblicarla." },
+  ru: { title: "Оцените свои впечатления", desc: "Расскажите, как прошло ваше посещение по купону Vengapass. Ваш отзыв поможет другим путешественникам и заведениям Тенерифе.", h1: "Как всё прошло?", p: "Ваш отзыв поможет другим путешественникам, а заведениям — стать лучше. Мы проверяем отзывы перед публикацией." },
 };
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/feedback">): Promise<Metadata> {

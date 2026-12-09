@@ -31,8 +31,13 @@ export function Stars({ value, reviews, className, lang = "es" }: { value: numbe
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://vengapass.com";
 
-/** Visible breadcrumb trail plus the matching BreadcrumbList JSON-LD (same items, absolute URLs). */
-export function Breadcrumbs({ items, lang = "es" }: { items: { href?: string; label: string }[]; lang?: Lang }) {
+/**
+ * Visible breadcrumb trail (Home › … › current page) plus the matching BreadcrumbList JSON-LD (same items,
+ * absolute URLs in the page language). The last item is the current page: never linked, aria-current="page".
+ * Not used on home, cart, checkout, login or account pages.
+ */
+export function Breadcrumbs({ items, lang = "es", className }: { items: { href?: string; label: string }[]; lang?: Lang; className?: string }) {
+  const last = items.length - 1;
   const ld = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -40,26 +45,28 @@ export function Breadcrumbs({ items, lang = "es" }: { items: { href?: string; la
       "@type": "ListItem",
       position: i + 1,
       name: it.label,
-      ...(it.href ? { item: it.href.startsWith("http") ? it.href : `${SITE_URL}${it.href}` } : {}),
+      ...(it.href && i < last ? { item: it.href.startsWith("http") ? it.href : `${SITE_URL}${it.href === "/" ? "" : it.href}` } : {}),
     })),
   };
   return (
     <>
-    <JsonLd data={ld} />
-    <nav aria-label={COMMON[lang].breadcrumb} className="flex flex-wrap items-center gap-1 text-xs text-black/50">
-      {items.map((it, i) => (
-        <span key={i} className="inline-flex items-center gap-1">
-          {i > 0 && <ChevronRight className="size-3" />}
-          {it.href ? (
-            <Link href={it.href} className="hover:text-brand-600">
-              {it.label}
-            </Link>
-          ) : (
-            <span className="text-black/70">{it.label}</span>
-          )}
-        </span>
-      ))}
-    </nav>
+      <JsonLd data={ld} />
+      <nav aria-label={COMMON[lang].breadcrumb} className={clsx("text-xs text-black/50", className)}>
+        <ol className="flex flex-wrap items-center gap-1">
+          {items.map((it, i) => (
+            <li key={i} className="inline-flex items-center gap-1">
+              {i > 0 && <ChevronRight className="size-3" aria-hidden />}
+              {it.href && i < last ? (
+                <Link href={it.href} className="hover:text-brand-600">
+                  {it.label}
+                </Link>
+              ) : (
+                <span aria-current={i === last ? "page" : undefined} className="text-black/70">{it.label}</span>
+              )}
+            </li>
+          ))}
+        </ol>
+      </nav>
     </>
   );
 }

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Clock, ShieldAlert } from "lucide-react";
 import type { Lang } from "@/lib/i18n/config";
+import { privateMeta } from "@/lib/i18n/private-meta";
 import { lp } from "@/lib/i18n/paths";
 import { contractTemplate } from "@/lib/partners/contract";
 import { findApplicationByToken } from "@/lib/partners/store";
@@ -21,7 +22,7 @@ const T = {
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/finalizar-registro">): Promise<Metadata> {
   const lang = (await params).lang as Lang;
-  return { title: T[lang].title, robots: { index: false, follow: false }, referrer: "no-referrer" };
+  return privateMeta("completeRegistration", lang, { referrer: "no-referrer" });
 }
 
 export default async function CompleteRegistration({ params, searchParams }: PageProps<"/[lang]/finalizar-registro">) {

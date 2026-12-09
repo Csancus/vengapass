@@ -1,5 +1,7 @@
-import { getUser } from "@/lib/auth";
+import type { Metadata } from "next";
 import type { Lang } from "@/lib/i18n/config";
+import { privateMeta } from "@/lib/i18n/private-meta";
+import { getUser } from "@/lib/auth";
 import { customerVouchers } from "../data";
 import { VoucherList } from "../vouchers";
 
@@ -11,6 +13,10 @@ const T = {
   it: "Mostra il QR o il codice il giorno del servizio. Per prenotare, comunica solo l'ID ordine.",
   ru: "Покажите QR-код или код в день услуги. При бронировании называйте только номер заказа.",
 };
+
+export async function generateMetadata({ params }: PageProps<"/[lang]/mi-cuenta/bonos">): Promise<Metadata> {
+  return privateMeta("vouchers", (await params).lang as Lang, { robots: { index: false } });
+}
 
 export default async function MyVouchers({ params }: PageProps<"/[lang]/mi-cuenta/bonos">) {
   const lang = (await params).lang as Lang;

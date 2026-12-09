@@ -4,7 +4,7 @@
 
 En esta página explicamos qué datos personales tratamos cuando usas www.vengapass.com, para qué los usamos, con quién los compartimos y qué derechos tienes. Esta política cumple el Reglamento (UE) 2016/679 (RGPD) y la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD).
 
-## 1. Responsable del tratamiento
+## 1. Privacidad: responsable del tratamiento
 
 - Nombre comercial: VENGAPASS
 - Titular (razón social o nombre y apellidos): **[Pendiente: titular]**

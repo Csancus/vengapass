@@ -1,7 +1,9 @@
+import type { Metadata } from "next";
+import type { Lang } from "@/lib/i18n/config";
+import { privateMeta } from "@/lib/i18n/private-meta";
 import { Empty } from "@/components/ui";
 import { StatusPill } from "@/components/dash";
 import { getUser } from "@/lib/auth";
-import type { Lang } from "@/lib/i18n/config";
 import { eur, fmtDate, getOfferById } from "@/lib/queries";
 import { invoicePdfPath } from "@/lib/commerce/access";
 import { customerOrders } from "../data";
@@ -14,6 +16,10 @@ const T = {
   it: { empty: "Ancora nessun ordine", cols: ["Ordine", "Data", "Offerta", "Totale", "Stato", "Fattura"], pdf: "PDF", pdfLabel: (id: string) => `Fattura dell'ordine ${id} (PDF)`, coupon: "Codice sconto" },
   ru: { empty: "Заказов пока нет", cols: ["Заказ", "Дата", "Предложение", "Сумма", "Статус", "Счёт"], pdf: "PDF", pdfLabel: (id: string) => `Счёт по заказу ${id} (PDF)`, coupon: "Промокод" },
 };
+
+export async function generateMetadata({ params }: PageProps<"/[lang]/mi-cuenta/pedidos">): Promise<Metadata> {
+  return privateMeta("orders", (await params).lang as Lang, { robots: { index: false } });
+}
 
 export default async function MyOrders({ params }: PageProps<"/[lang]/mi-cuenta/pedidos">) {
   const lang = (await params).lang as Lang;

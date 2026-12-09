@@ -18,7 +18,7 @@ Diese AGB gelten auf unbestimmte Zeit und finden auf alle über die Website www.
 
 Bei Fragen kann sich der Nutzer per E-Mail an info@vengapass.com wenden. Telefonischer Support wird nur in Ausnahmefällen nach vorheriger Vereinbarung angeboten.
 
-## 1. Vertragsgegenstand
+## 1. Gegenstand der Geschäftsbedingungen
 
 Über ihre digitale Plattform bietet VENGAPASS einen Raum, in dem lokale Unternehmen (nachfolgend „Partner“) digitale Gutscheine („VENGAPASS“) mit bestimmten Rabatten oder Aktionen veröffentlichen und verkaufen.
 

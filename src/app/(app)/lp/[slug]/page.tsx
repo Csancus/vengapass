@@ -1,3 +1,4 @@
+import { clip } from "@/lib/seo";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -28,7 +29,7 @@ export const generateStaticParams = () => adLandings.map((l) => ({ slug: l.slug 
 export async function generateMetadata({ params }: PageProps<"/lp/[slug]">): Promise<Metadata> {
   const l = getAdLanding((await params).slug);
   if (!l) return {};
-  return { title: l.h1, description: l.sub, robots: { index: false, follow: false } };
+  return { title: l.h1, description: clip(l.sub), robots: { index: false, follow: false } };
 }
 
 export default async function AdLandingPage({ params }: PageProps<"/lp/[slug]">) {

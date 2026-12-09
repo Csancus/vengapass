@@ -3,6 +3,7 @@ import { logout } from "@/app/actions/auth";
 import { AccountTabs } from "./tabs";
 import { requireRole } from "@/lib/auth";
 import type { Lang } from "@/lib/i18n/config";
+import { privateMeta } from "@/lib/i18n/private-meta";
 import { lp } from "@/lib/i18n/paths";
 
 const T = {
@@ -16,7 +17,7 @@ const T = {
 
 export async function generateMetadata({ params }: LayoutProps<"/[lang]/mi-cuenta">): Promise<Metadata> {
   const lang = (await params).lang as Lang;
-  return { title: T[lang].title, robots: { index: false } };
+  return privateMeta("account", lang, { robots: { index: false } });
 }
 
 export default async function AccountLayout({ children, params }: LayoutProps<"/[lang]/mi-cuenta">) {

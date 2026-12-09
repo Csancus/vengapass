@@ -32,7 +32,7 @@ export function pageMeta(opts: {
   // A page-level openGraph object hides the file-based opengraph-image of [lang], so point to it explicitly.
   const image = opts.image ?? `/${opts.lang}/opengraph-image`;
   return {
-    title: opts.absoluteTitle ? { absolute: opts.title } : opts.title,
+    title: opts.absoluteTitle || !withBrand(opts.title) ? { absolute: opts.title } : opts.title,
     description: opts.description,
     alternates: alt,
     openGraph: {
@@ -49,6 +49,17 @@ export function pageMeta(opts: {
     twitter: { card: "summary_large_image", title: opts.title, description: opts.description, images: [image] },
     ...(robots ? { robots } : {}),
   };
+}
+
+const BRAND_SUFFIX = " | Vengapass";
+const TITLE_MAX = 60;
+
+/**
+ * Whether the layout's "%s | Vengapass" template should be applied: not when the title already names the
+ * brand (no "Vengapass … | Vengapass") and not when the suffix would push it past ~60 characters.
+ */
+export function withBrand(title: string) {
+  return !/vengapass/i.test(title) && title.length + BRAND_SUFFIX.length <= TITLE_MAX;
 }
 
 /** Trim a description to ~155 characters on a word boundary. */

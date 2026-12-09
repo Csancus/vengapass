@@ -6,7 +6,7 @@ Diese deutsche Übersetzung dient lediglich der Information. Bei Abweichungen is
 
 Auf dieser Seite erläutern wir, welche personenbezogenen Daten wir verarbeiten, wenn Sie www.vengapass.com nutzen, wofür wir sie verwenden, an wen wir sie weitergeben und welche Rechte Sie haben. Diese Erklärung entspricht der Verordnung (EU) 2016/679 (DSGVO) und dem spanischen Organgesetz 3/2018 zum Schutz personenbezogener Daten und zur Gewährleistung digitaler Rechte (LOPDGDD).
 
-## 1. Verantwortlicher
+## 1. Datenschutz: Verantwortlicher
 
 - Handelsname: VENGAPASS
 - Inhaber (Firmenname oder vollständiger Name): **[Ausstehend: Inhaber]**

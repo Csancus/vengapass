@@ -3,7 +3,11 @@ import Link from "next/link";
 import { bricolage, inter } from "./fonts";
 import "./globals.css";
 
-export const metadata: Metadata = { title: "404 · Vengapass", robots: { index: false } };
+export const metadata: Metadata = {
+  title: "Página no encontrada · Page not found | Vengapass",
+  description: "Esta página de Vengapass no existe o la oferta ha terminado. This Vengapass page does not exist or the deal has ended.",
+  robots: { index: false },
+};
 
 export default function GlobalNotFound() {
   return (

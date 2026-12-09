@@ -18,7 +18,7 @@ These Terms are valid indefinitely and apply to all purchases made through the w
 
 For any questions, the User can write to info@vengapass.com. Telephone support is not offered except in exceptional cases arranged in advance.
 
-## 1. Purpose of the contract
+## 1. Purpose of these terms and conditions
 
 Through its digital platform, VENGAPASS offers a space where local businesses (hereinafter "Partners") publish and sell digital vouchers ("VENGAPASS") with specific discounts or promotions.
 

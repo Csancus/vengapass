@@ -4,7 +4,7 @@ Diese deutsche Übersetzung dient lediglich der Information. Bei Abweichungen is
 
 Gemäß Artikel 10 des spanischen Gesetzes 34/2002 vom 11. Juli über Dienste der Informationsgesellschaft und den elektronischen Geschäftsverkehr (LSSI-CE) werden nachfolgend die allgemeinen Angaben zum Inhaber dieser Website gemacht.
 
-## 1. Angaben zum Inhaber
+## 1. Impressum: Angaben zum Inhaber
 
 - Handelsname: VENGAPASS
 - Inhaber (Firmenname oder vollständiger Name): **[Ausstehend: Inhaber]**

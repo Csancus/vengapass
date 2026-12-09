@@ -18,7 +18,7 @@ Les présentes Conditions ont une durée indéterminée et s'appliquent à tous 
 
 Pour toute question, l'Utilisateur peut écrire à info@vengapass.com. Aucune assistance téléphonique n'est proposée, sauf dans des cas exceptionnels convenus au préalable.
 
-## 1. Objet du contrat
+## 1. Objet des conditions générales
 
 Par l'intermédiaire de sa plateforme numérique, VENGAPASS met à disposition un espace où des établissements locaux (ci-après les « Partenaires ») publient et vendent des bons numériques (« VENGAPASS ») assortis de réductions ou de promotions déterminées.
 

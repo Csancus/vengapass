@@ -1,3 +1,4 @@
+import { clip } from "@/lib/seo";
 import type { Metadata } from "next";
 import type { Lang } from "@/lib/i18n/config";
 import { alternates } from "@/lib/i18n/paths";
@@ -15,7 +16,7 @@ const T = {
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/favoritos">): Promise<Metadata> {
   const lang = (await params).lang as Lang;
-  return { title: T[lang].title, robots: { index: false }, alternates: alternates(lang, "/favoritos") };
+  return { title: T[lang].title, description: clip(T[lang].sub), robots: { index: false }, alternates: alternates(lang, "/favoritos") };
 }
 
 export default async function Favorites({ params }: PageProps<"/[lang]/favoritos">) {

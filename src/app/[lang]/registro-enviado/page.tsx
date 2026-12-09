@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CheckCircle2, FileSignature, MailCheck, SearchCheck } from "lucide-react";
 import type { Lang } from "@/lib/i18n/config";
+import { privateMeta } from "@/lib/i18n/private-meta";
 import { lp } from "@/lib/i18n/paths";
 
 const T = {
@@ -82,7 +83,7 @@ const ICONS = [SearchCheck, MailCheck, FileSignature];
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/registro-enviado">): Promise<Metadata> {
   const lang = (await params).lang as Lang;
-  return { title: T[lang].title, robots: { index: false } };
+  return privateMeta("applicationSent", lang, { robots: { index: false } });
 }
 
 export default async function Sent({ params }: PageProps<"/[lang]/registro-enviado">) {

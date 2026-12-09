@@ -2,7 +2,7 @@ import Link from "next/link";
 import { checkUnsubToken } from "@/lib/email/send";
 import { Confirm } from "./confirm";
 
-export const metadata = { title: "Darse de baja · Vengapass", robots: { index: false } };
+export const metadata = { title: "Darse de baja de los emails", description: "Deja de recibir los emails con ofertas de Vengapass en Tenerife. Puedes volver a suscribirte cuando quieras desde tu perfil.", robots: { index: false } };
 
 export default async function Unsubscribe({ searchParams }: { searchParams: Promise<{ e?: string; t?: string; ok?: string }> }) {
   const { e = "", t = "", ok } = await searchParams;

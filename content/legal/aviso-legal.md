@@ -2,7 +2,7 @@
 
 En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se facilita a los usuarios la siguiente información general sobre el titular de este sitio web.
 
-## 1. Datos del titular
+## 1. Aviso legal: datos del titular
 
 - Nombre comercial: VENGAPASS
 - Titular (razón social o nombre y apellidos): **[Pendiente: titular]**

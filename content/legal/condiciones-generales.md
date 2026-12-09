@@ -16,7 +16,7 @@ Estas condiciones tienen vigencia indefinida y se aplican a todas las compras y 
 
 Para cualquier consulta, el Usuario puede escribir a info@vengapass.com. No se ofrece atención telefónica salvo en casos excepcionales previamente concertados.
 
-## 1. Objeto del contrato
+## 1. Objeto de las condiciones generales
 
 VENGAPASS ofrece, a través de su plataforma digital, un espacio en el que negocios locales (en adelante, "Colaboradores") publican y venden cupones digitales ("VENGAPASS") con descuentos o promociones específicas.
 

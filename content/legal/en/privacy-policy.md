@@ -6,7 +6,7 @@ This is an English translation provided for convenience. In case of any discrepa
 
 This page explains what personal data we process when you use www.vengapass.com, what we use it for, who we share it with and what rights you have. This policy complies with Regulation (EU) 2016/679 (GDPR) and Spanish Organic Law 3/2018 on the Protection of Personal Data and Guarantee of Digital Rights (LOPDGDD).
 
-## 1. Data controller
+## 1. Privacy: data controller
 
 - Trade name: VENGAPASS
 - Owner (company name or full name): **[Pending: owner]**

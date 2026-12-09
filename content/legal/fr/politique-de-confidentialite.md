@@ -6,7 +6,7 @@ La présente traduction française est fournie à titre informatif. En cas de di
 
 Cette page explique quelles données personnelles nous traitons lorsque vous utilisez www.vengapass.com, à quelles fins nous les utilisons, avec qui nous les partageons et de quels droits vous disposez. La présente politique est conforme au Règlement (UE) 2016/679 (RGPD) et à la Ley Orgánica 3/2018 espagnole sur la protection des données personnelles et la garantie des droits numériques (LOPDGDD).
 
-## 1. Responsable du traitement
+## 1. Confidentialité : responsable du traitement
 
 - Nom commercial : VENGAPASS
 - Titulaire (raison sociale ou nom complet) : **[En attente : titulaire]**

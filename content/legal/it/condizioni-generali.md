@@ -18,7 +18,7 @@ Le presenti Condizioni hanno validità a tempo indeterminato e si applicano a tu
 
 Per qualsiasi domanda, l'Utente può scrivere a info@vengapass.com. Non è prevista assistenza telefonica, salvo in casi eccezionali concordati in anticipo.
 
-## 1. Oggetto del contratto
+## 1. Oggetto delle condizioni generali
 
 Tramite la propria piattaforma digitale, VENGAPASS offre uno spazio in cui attività locali (di seguito "Partner") pubblicano e vendono buoni digitali ("VENGAPASS") con sconti o promozioni specifiche.
 

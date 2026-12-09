@@ -4,7 +4,7 @@ This is an English translation provided for convenience. In case of any discrepa
 
 In compliance with article 10 of Spanish Law 34/2002, of 11 July, on Information Society Services and Electronic Commerce (LSSI-CE), the following general information about the owner of this website is provided.
 
-## 1. Owner details
+## 1. Legal notice: owner details
 
 - Trade name: VENGAPASS
 - Owner (company name or full name): **[Pending: owner]**

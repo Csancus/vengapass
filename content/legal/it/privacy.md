@@ -6,7 +6,7 @@ La presente è una traduzione in italiano fornita per comodità. In caso di disc
 
 Questa pagina spiega quali dati personali trattiamo quando utilizzi www.vengapass.com, per quali finalità, con chi li condividiamo e quali diritti hai. La presente informativa è conforme al Regolamento (UE) 2016/679 (GDPR) e alla Ley Orgánica spagnola 3/2018 sulla protezione dei dati personali e la garanzia dei diritti digitali (LOPDGDD).
 
-## 1. Titolare del trattamento
+## 1. Privacy: titolare del trattamento
 
 - Nome commerciale: VENGAPASS
 - Titolare (ragione sociale o nome e cognome): **[In attesa: titolare]**
