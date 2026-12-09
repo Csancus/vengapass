@@ -11,9 +11,12 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       { protocol: "https", hostname: "vengapass.com", pathname: "/wp-content/uploads/**" },
       { protocol: "https", hostname: "images.unsplash.com" },
+      // Offer photos uploaded from Panel › Nueva oferta (Supabase Storage, public bucket "media"), live and test project.
+      { protocol: "https", hostname: "*.supabase.co", pathname: "/storage/v1/object/public/media/**" },
     ],
   },
-  experimental: { globalNotFound: true },
+  // Photo uploads (server action, max. 10 MB + multipart overhead); /panel goes through the proxy, which buffers the body too.
+  experimental: { globalNotFound: true, serverActions: { bodySizeLimit: "11mb" }, proxyClientMaxBodySize: "11mb" },
   async redirects() {
     return [
       { source: "/compra", destination: "/carrito", permanent: true },

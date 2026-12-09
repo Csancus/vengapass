@@ -3,6 +3,7 @@ import { PageHead } from "@/components/dash";
 import { categories, zones } from "@/lib/data/catalog";
 import { findOffer, offerFields, vendorCanSell } from "@/lib/partners/lifecycle";
 import { list, type OfferFields } from "@/lib/partners/store";
+import { supabaseEnabled } from "@/lib/supabase/server";
 import { vendorContext } from "../../data";
 import { OfferEditor } from "./editor";
 
@@ -47,6 +48,7 @@ export default async function NewOffer({ searchParams }: PageProps<"/panel/ofert
         initial={initial}
         revisionOf={editing?.id}
         resubmit={rejected?.id}
+        uploads={supabaseEnabled && !!process.env.SUPABASE_SERVICE_ROLE_KEY}
       />
     </>
   );

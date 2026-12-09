@@ -2,8 +2,9 @@
 
 import Image from "next/image";
 import { useRouter } from "next/navigation";
-import { useActionState, useEffect, useState } from "react";
+import { useActionState, useEffect, useState, useTransition } from "react";
 import { submitOffer, type FormState } from "@/app/actions/partners";
+import { uploadOfferImage } from "@/app/actions/panel";
 import { ImagePlus, MapPin } from "lucide-react";
 import { demoToast, toast } from "@/components/toast";
 import { eur } from "@/lib/format";
@@ -25,8 +26,26 @@ interface Draft {
 }
 
 const PLACEHOLDER = "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=1200&q=75&auto=format&fit=crop";
+const ACCEPT = "image/jpeg,image/png,image/webp,image/gif,image/avif";
 
-export function OfferEditor({ vendorName, categories, zones, defaultCategory, defaultZone, initial, revisionOf, resubmit }: { vendorName: string; categories: Opt[]; zones: Opt[]; defaultCategory: string; defaultZone: string; initial?: Draft; revisionOf?: number; resubmit?: string }) {
+/** Big photos are scaled down in the browser (max 2400 px, WebP) so the upload stays under the hosting's request limit. GIF/AVIF go as they are. */
+async function shrink(file: File): Promise<File> {
+  if (file.size <= 3.5 * 1024 * 1024 || !/^image\/(jpeg|png|webp)$/.test(file.type)) return file;
+  try {
+    const bmp = await createImageBitmap(file);
+    const k = Math.min(1, 2400 / Math.max(bmp.width, bmp.height));
+    const c = document.createElement("canvas");
+    c.width = Math.round(bmp.width * k);
+    c.height = Math.round(bmp.height * k);
+    c.getContext("2d")!.drawImage(bmp, 0, 0, c.width, c.height);
+    const blob = await new Promise<Blob | null>((r) => c.toBlob(r, "image/webp", 0.85));
+    return blob ? new File([blob], file.name.replace(/\.\w+$/, "") + ".webp", { type: "image/webp" }) : file;
+  } catch {
+    return file;
+  }
+}
+
+export function OfferEditor({ vendorName, categories, zones, defaultCategory, defaultZone, initial, revisionOf, resubmit, uploads }: { vendorName: string; categories: Opt[]; zones: Opt[]; defaultCategory: string; defaultZone: string; initial?: Draft; revisionOf?: number; resubmit?: string; uploads?: boolean }) {
   const router = useRouter();
   const [d, setD] = useState<Draft>(
     initial ?? {
@@ -43,6 +62,19 @@ export function OfferEditor({ vendorName, categories, zones, defaultCategory, de
     },
   );
   const [state, action, pending] = useActionState<FormState, FormData>(submitOffer, { status: "idle" });
+  const [uploading, startUpload] = useTransition();
+  const [uploadError, setUploadError] = useState("");
+  const upload = (file: File | undefined) => {
+    if (!file) return;
+    setUploadError("");
+    startUpload(async () => {
+      const fd = new FormData();
+      fd.append("file", await shrink(file));
+      const r = await uploadOfferImage(fd).catch(() => ({ ok: false as const, error: "No se pudo subir la foto. Prueba con una más pequeña." }));
+      if (r.ok) set("image", r.url);
+      else setUploadError(r.error);
+    });
+  };
   useEffect(() => {
     if (state.status === "ok") {
       toast(state.message ?? "Oferta enviada a revisión");
@@ -68,12 +100,12 @@ export function OfferEditor({ vendorName, categories, zones, defaultCategory, de
         </div>
         <div>
           <label className="label">Resumen (1–2 frases)</label>
-          <textarea required name="summary" rows={2} value={d.summary} onChange={(e) => set("summary", e.target.value)} className="input" />
+          <textarea required name="summary" rows={2} value={d.summary} onChange={(e) => set("summary", e.target.value)} className="input" placeholder="Tres platos a elegir, postre y una bebida en nuestra terraza." />
         </div>
         <div className="grid gap-4 sm:grid-cols-3">
-          <div><label className="label">Precio normal (€)</label><input type="number" name="originalPrice" min={1} step="0.01" value={d.originalPrice} onChange={(e) => set("originalPrice", Number(e.target.value))} className="input" /></div>
-          <div><label className="label">Precio Vengapass (€)</label><input type="number" name="price" min={1} step="0.01" value={d.price} onChange={(e) => set("price", Number(e.target.value))} className="input" /></div>
-          <div><label className="label">Validez (días)</label><input type="number" name="validityDays" min={7} max={365} value={d.validityDays} onChange={(e) => set("validityDays", Number(e.target.value))} className="input" /></div>
+          <div><label className="label">Precio normal (€)</label><input type="number" name="originalPrice" min={1} step="0.01" value={d.originalPrice} onChange={(e) => set("originalPrice", Number(e.target.value))} className="input" placeholder="69" /></div>
+          <div><label className="label">Precio Vengapass (€)</label><input type="number" name="price" min={1} step="0.01" value={d.price} onChange={(e) => set("price", Number(e.target.value))} className="input" placeholder="49" /></div>
+          <div><label className="label">Validez (días)</label><input type="number" name="validityDays" min={7} max={365} value={d.validityDays} onChange={(e) => set("validityDays", Number(e.target.value))} className="input" placeholder="90" /></div>
         </div>
         {disc < 10 && <p className="rounded-xl bg-amber-50 px-3 py-2 text-xs text-amber-800">Consejo: con un 10–25 % de descuento las ofertas venden bastante más.</p>}
         <div className="grid gap-4 sm:grid-cols-3">
@@ -83,16 +115,23 @@ export function OfferEditor({ vendorName, categories, zones, defaultCategory, de
         </div>
         <div>
           <label className="label">Fotos</label>
-          <input name="image" value={d.image === PLACEHOLDER ? "" : d.image} onChange={(e) => set("image", e.target.value || PLACEHOLDER)} className="input" placeholder="https://… (enlace a una foto de al menos 1200 px)" />
-          <p className="mt-1 flex items-center gap-1 text-xs text-black/40"><ImagePlus className="size-3.5" /> La subida directa de fotos llega con el almacenamiento de la base de datos. Mientras, pega un enlace o envíanos las fotos por email.</p>
+          {uploads && (
+            <label className="mb-2 flex cursor-pointer items-center justify-center gap-2 rounded-2xl border border-dashed border-black/15 px-4 py-4 text-sm font-semibold text-brand-700 hover:bg-mist">
+              <ImagePlus className="size-4" /> {uploading ? "Subiendo…" : "Subir una foto (JPG, PNG, WebP, GIF o AVIF, máx. 10 MB)"}
+              <input type="file" accept={ACCEPT} disabled={uploading} className="sr-only" aria-label="Subir foto" onChange={(e) => { upload(e.target.files?.[0]); e.target.value = ""; }} />
+            </label>
+          )}
+          <input name="image" value={d.image === PLACEHOLDER ? "" : d.image} onChange={(e) => set("image", e.target.value || PLACEHOLDER)} className="input" placeholder="https://… (enlace a una foto de al menos 1200 px)" aria-label="Enlace de la foto" />
+          {uploadError && <p role="alert" className="mt-1 text-xs font-semibold text-red-600">{uploadError}</p>}
+          {!uploads && <p className="mt-1 flex items-center gap-1 text-xs text-black/40"><ImagePlus className="size-3.5" /> En la vista previa no se pueden subir fotos: pega un enlace o envíanos las fotos por email.</p>}
         </div>
         <div>
           <label className="label">Qué incluye (una línea por punto)</label>
-          <textarea name="includes" rows={4} value={d.includes} onChange={(e) => set("includes", e.target.value)} className="input" />
+          <textarea name="includes" rows={4} value={d.includes} onChange={(e) => set("includes", e.target.value)} className="input" placeholder={"Entrante para compartir\nPrincipal a elegir\nPostre y café"} />
         </div>
         <div>
           <label className="label">Condiciones (una por línea)</label>
-          <textarea name="conditions" rows={4} value={d.conditions} onChange={(e) => set("conditions", e.target.value)} className="input" />
+          <textarea name="conditions" rows={4} value={d.conditions} onChange={(e) => set("conditions", e.target.value)} className="input" placeholder={"Reserva previa obligatoria.\nNo acumulable con otras ofertas."} />
         </div>
         <div className="grid gap-4 sm:grid-cols-2">
           <div><label className="label">Días válidos</label><div className="flex flex-wrap gap-1.5">{["L", "M", "X", "J", "V", "S", "D"].map((x) => <label key={x} className="chip cursor-pointer bg-mist has-[:checked]:bg-brand-600 has-[:checked]:text-white"><input type="checkbox" name="days" value={x} defaultChecked={!d.days || d.days.includes(x)} className="hidden" />{x}</label>)}</div></div>

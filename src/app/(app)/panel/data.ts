@@ -1,6 +1,5 @@
 import "server-only";
 import { offers } from "@/lib/data/catalog";
-import { users } from "@/lib/data/ops";
 import { requireRole } from "@/lib/auth";
 import { allOrders, allVouchers } from "@/lib/commerce/store";
 import { getVendor } from "@/lib/queries";
@@ -15,6 +14,5 @@ export async function vendorContext(path: string, ownerOnly = true) {
   const myVouchers = vouchers.filter((v) => ids.has(v.offerId));
   const myOrders = orders.filter((o) => o.status !== "pendiente" && o.status !== "fallido" && o.items.some((i) => ids.has(i.offerId)));
   const myPayoutsWithState = await payoutsFor(vendor.slug); // live payouts (incl. no-show) + admin hold / paid state
-  const team = users.filter((u) => u.vendor === vendor.slug);
-  return { user, vendor, myOffers, myVouchers, myOrders, myPayouts: myPayoutsWithState, team };
+  return { user, vendor, myOffers, myVouchers, myOrders, myPayouts: myPayoutsWithState };
 }
