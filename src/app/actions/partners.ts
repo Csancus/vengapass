@@ -14,6 +14,7 @@ import { logActivity } from "@/lib/activity";
 import { isLang, pickLang, type Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
 import { SITE } from "@/lib/queries";
+import { applyRatings } from "@/lib/reviews";
 import { createAdminClient, supabaseEnabled } from "@/lib/supabase/server";
 import type { CategorySlug, Offer, Vendor } from "@/lib/types";
 
@@ -571,8 +572,9 @@ export async function moderateFeedback(id: string, status: "publicada" | "oculta
   const f = await update("feedback", id, { status });
   if (!f) return { status: "error", message: "No encontrada." };
   await logActivity(me, "opinion.moderar", `Opinión de ${f.name} sobre ${vendors.find((v) => v.slug === f.vendorSlug)?.name ?? f.vendorSlug} (${f.id})`, `${f.rating}★ → ${status}`);
+  await applyRatings(true); // published opinions count for the vendor's rating
   revalidatePath("/admin/opiniones");
-  revalidatePath("/[lang]/vendors/[slug]", "page");
+  revalidatePath("/[lang]", "layout");
   return { status: "ok", message: status === "publicada" ? "Opinión publicada." : "Opinión oculta." };
 }
 

@@ -219,6 +219,7 @@ export async function cleanupVendor(vendorSlug, emails = []) {
       await db.from("profiles").update({ vendor_id: null }).eq("vendor_id", v.id);
       await db.from("vendors").delete().eq("id", v.id);
     }
+    await db.from("voucher_reviews").delete().eq("vendor_slug", vendorSlug); // no-op if the table is not there
     for (const k of ["offer", "feedback", "payout", "exit"]) await db.from("partner_records").delete().eq("kind", k).eq("data->>vendorSlug", vendorSlug);
     await db.from("partner_records").delete().eq("kind", "application").eq("data->>vendorSlug", vendorSlug);
   }

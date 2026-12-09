@@ -5,10 +5,11 @@ import { EMAIL_FROM, emailEnabled } from "@/lib/email/send";
 import { outbox } from "@/lib/email/notify";
 import { recentEmails } from "@/lib/email/log";
 import { TEMPLATES } from "@/lib/email/templates";
-import { SITE } from "@/lib/queries";
+import { SITE, getVendor, live } from "@/lib/queries";
 import { adminOnly } from "../guard";
 import { Composer } from "./composer";
 import { LoginPreview } from "./login-preview";
+import { ReviewPreview } from "./review-preview";
 
 export const metadata = { title: "Emails" };
 export const dynamic = "force-dynamic";
@@ -16,6 +17,8 @@ export const dynamic = "force-dynamic";
 export default async function Emails() {
   await adminOnly("/admin/emails");
   const [contacts, history, log] = await Promise.all([getAudience(), campaignHistory(), recentEmails(60)]);
+  const sample = live("es").find((o) => !o.demo) ?? live("es")[0];
+  const sampleImg = sample?.images[0] ? (sample.images[0].startsWith("http") ? sample.images[0] : `${SITE.url}${sample.images[0]}`) : undefined;
   return (
     <>
       <PageHead
@@ -30,14 +33,21 @@ export default async function Emails() {
         </p>
         <LoginPreview siteUrl={SITE.url} />
       </Panel>
+      <Panel title="Email de opinión (después de canjear un bono)" className="mt-6">
+        <p className="mb-3 text-xs text-black/50">
+          El cron diario lo envía una vez por bono al comprador, al menos un día después del canje (no a los no-show ni a las direcciones dadas de baja), en el idioma del pedido.
+          Cada estrella abre el formulario con esa nota marcada; el enlace va firmado, sirve para una sola opinión y caduca a los 60 días.
+        </p>
+        <ReviewPreview siteUrl={SITE.url} offerTitle={sample?.shortTitle ?? "Tour en moto al Teide"} vendorName={(sample && getVendor(sample.vendor)?.name) ?? "Teide Moto Experience"} image={sampleImg} />
+      </Panel>
       {log.length > 0 && (
         <Panel title="Registro de emails automáticos" className="mt-6">
-          <p className="mb-3 text-xs text-black/50">Últimos envíos (accesos y avisos). Por seguridad no se guardan el contenido ni los enlaces.</p>
+          <p className="mb-3 text-xs text-black/50">Últimos envíos (accesos, avisos y peticiones de opinión). Por seguridad no se guardan el contenido ni los enlaces.</p>
           <Table head={["Fecha", "Tipo", "Para", "Asunto", "Estado"]}>
             {log.map((m, i) => (
               <tr key={i} data-email-log={m.kind}>
                 <td className="px-5 py-2.5 text-xs whitespace-nowrap">{new Date(m.created_at).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short", timeZone: "Atlantic/Canary" })}</td>
-                <td className="px-5 py-2.5 text-xs">{m.kind === "acceso" ? "Acceso" : "Aviso"}{m.lang ? ` · ${m.lang.toUpperCase()}` : ""}</td>
+                <td className="px-5 py-2.5 text-xs">{m.kind === "acceso" ? "Acceso" : m.kind === "resena" ? "Opinión" : "Aviso"}{m.lang ? ` · ${m.lang.toUpperCase()}` : ""}</td>
                 <td className="px-5 py-2.5 text-xs">{m.to_email}</td>
                 <td className="px-5 py-2.5">{m.subject}</td>
                 <td className={`px-5 py-2.5 text-xs ${m.status === "fallido" ? "font-semibold text-red-700" : m.status === "simulado" ? "text-amber-700" : "text-emerald-700"}`} title={m.error ?? undefined}>{m.status}</td>

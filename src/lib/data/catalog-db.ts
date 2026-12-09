@@ -63,6 +63,9 @@ export async function refreshCatalog(force = false): Promise<void> {
   if (!force && G.__vpCatalogAt && Date.now() - G.__vpCatalogAt < TTL_MS) return;
   G.__vpCatalogLoading ??= load()
     .then(() => { G.__vpCatalogAt = Date.now(); })
+    // Ratings only from real reviews (src/lib/reviews.ts), never the rating / reviews columns. Also when the
+    // database is not seeded and the built-in catalogue stays: its demo numbers must not show in database mode.
+    .finally(() => import("@/lib/reviews").then((m) => m.applyRatings()).catch(() => {}))
     .catch((e) => { console.error("[catalog] database load failed, keeping the current catalogue:", e); })
     .finally(() => { G.__vpCatalogLoading = undefined; });
   await G.__vpCatalogLoading;

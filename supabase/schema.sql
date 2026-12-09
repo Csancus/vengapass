@@ -386,3 +386,30 @@ create index if not exists email_log_to on email_log (to_email, created_at desc)
 create index if not exists email_log_ip on email_log (ip_hash, created_at desc);
 create index if not exists email_log_recent on email_log (created_at desc);
 alter table email_log enable row level security;
+
+-- ---------------------------------------------------------------- voucher reviews (2026-12-09)
+-- The day after a voucher is redeemed the daily cron (/api/cron/expire-vouchers) emails the buyer a signed,
+-- single-use link (60 days) to rate it: 1–5 stars + optional comment, one review per voucher (unique code).
+-- Offer and vendor ratings on the site come only from these (non-hidden) reviews + published /feedback opinions.
+-- Service role only (RLS on, no policies), like email_log. src/lib/reviews.ts.
+create table if not exists voucher_reviews (
+  id bigserial primary key,
+  created_at timestamptz not null default now(),
+  voucher_code text not null unique,
+  order_id text not null,
+  offer_id bigint not null, -- no FK: reviews outlive archived / deleted offers
+  vendor_slug text not null,
+  rating smallint not null check (rating between 1 and 5),
+  comment text check (comment is null or char_length(comment) <= 2000),
+  name text, -- buyer's first name, shown with the review
+  lang text,
+  hidden boolean not null default false, -- hidden by staff (Admin › Opiniones): no longer shown or counted
+  hidden_by text,
+  hidden_at timestamptz
+);
+create index if not exists voucher_reviews_offer on voucher_reviews (offer_id) where not hidden;
+create index if not exists voucher_reviews_vendor on voucher_reviews (vendor_slug, created_at desc);
+alter table voucher_reviews enable row level security;
+-- Review-request emails are logged as kind 'resena'.
+alter table email_log drop constraint if exists email_log_kind_check;
+alter table email_log add constraint email_log_kind_check check (kind in ('acceso', 'aviso', 'resena'));

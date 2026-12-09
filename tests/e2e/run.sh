@@ -4,7 +4,7 @@
 # Suites: e2e commerce partner-lifecycle partner comm iban email i18n seo places stripe (stripe needs the 2nd arg) run in
 # preview (memory) mode: the Supabase/Resend keys in .env.local are blanked so nothing real is touched.
 # Database mode (Supabase TEST project from .env.test): bash tests/e2e/build.sh db && bash tests/e2e/run.sh supabase
-# Also: supabase-partner, supabase-commerce, supabase-content, and supabase-stripe (fake Stripe keys set automatically).
+# Also: supabase-partner, supabase-commerce, supabase-content, supabase-reviews, and supabase-stripe (fake Stripe keys set automatically).
 # Why a snapshot: the on-disk ISR cache survives restarts (an archived offer would 404 in the next suite);
 # the per-IP rate limits of the server actions also need a fresh server per suite.
 set -e

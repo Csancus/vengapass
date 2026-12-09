@@ -6,7 +6,8 @@ import { createAdminClient, supabaseEnabled } from "@/lib/supabase/server";
 // Admin › Emails and used to rate-limit sign-in links. Never stores the body or links (sign-in links
 // are credentials). Without the database it is a no-op (the preview has the in-memory outbox).
 
-export type EmailKind = "acceso" | "aviso";
+/** resena: review request the day after a voucher is redeemed. */
+export type EmailKind = "acceso" | "aviso" | "resena";
 export interface EmailLogRow { created_at: string; to_email: string; kind: EmailKind; subject: string | null; status: "enviado" | "fallido" | "simulado"; error: string | null; lang: string | null }
 
 const dbMode = () => supabaseEnabled && !!process.env.SUPABASE_SERVICE_ROLE_KEY;
@@ -15,7 +16,11 @@ export const ipHash = (ip: string) => createHash("sha256").update(`vp:${ip}`).di
 export async function logEmail(row: Omit<EmailLogRow, "created_at"> & { ip_hash?: string }) {
   if (!dbMode()) return;
   try {
-    await createAdminClient().from("email_log").insert({ ...row, error: row.error?.slice(0, 300) ?? null });
+    const db = createAdminClient();
+    const rec = { ...row, error: row.error?.slice(0, 300) ?? null };
+    const { error } = await db.from("email_log").insert(rec);
+    // 23514: the kind check constraint predates a new kind (schema.sql not applied yet): log it as an aviso.
+    if (error?.code === "23514" && row.kind !== "aviso") await db.from("email_log").insert({ ...rec, kind: "aviso" });
   } catch {
     // logging must never break sending
   }

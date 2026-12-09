@@ -114,6 +114,9 @@ export interface Voucher {
   redeemReference?: string;
   /** Expiry reminder email sent (once, 14 days before). */
   reminderSentAt?: string;
+  /** Review-request email handled (once, the day after redemption), and why it was not sent if skipped. */
+  reviewRequestedAt?: string;
+  reviewRequestSkipped?: "suppressed" | "reviewed";
   /** Order refunded by an admin (status reembolsado: no longer redeemable). */
   refundedAt?: string;
 }

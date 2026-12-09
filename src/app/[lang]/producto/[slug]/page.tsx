@@ -17,6 +17,7 @@ import { catalogLangs } from "@/lib/i18n/localize";
 import { lp } from "@/lib/i18n/paths";
 import { categoryLinks, zoneCatIndexable, zoneLinks } from "@/lib/links";
 import { SITE, discount, eur, getCategory, getOffer, getVendor, getZone, live } from "@/lib/queries";
+import { applyRatings, hasRealRating } from "@/lib/reviews";
 
 const T = {
   es: {
@@ -166,6 +167,7 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/product
   const lang = l as Lang;
   const t = T[lang];
   const common = COMMON[lang];
+  await applyRatings(); // ratings only from real customer reviews (cached for a minute)
   const o = getOffer(slug, lang);
   if (!o || o.status === "archivada") notFound(); // archived: hidden everywhere (sold vouchers stay valid)
   const v = getVendor(o.vendor, lang)!;
@@ -194,7 +196,8 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/product
           image: o.images,
           description: o.summary,
           brand: { "@type": "Brand", name: v.name },
-          ...(o.reviews > 0 && !o.demo ? { aggregateRating: { "@type": "AggregateRating", ratingValue: o.rating, reviewCount: o.reviews } } : {}),
+          // Only ratings from real customer reviews (voucher reviews), never demo or self-made numbers.
+          ...(o.reviews > 0 && !o.demo && hasRealRating("offer", o.id) ? { aggregateRating: { "@type": "AggregateRating", ratingValue: o.rating, reviewCount: o.reviews, bestRating: 5, worstRating: 1 } } : {}),
           offers: {
             "@type": "Offer",
             price: o.price,

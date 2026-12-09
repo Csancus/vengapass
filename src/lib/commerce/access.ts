@@ -28,3 +28,22 @@ export const voucherPdfPath = (code: string, lang: Lang, signed = false) =>
   `/api/bonos/${encodeURIComponent(code)}/pdf?lang=${lang}${signed ? `&t=${docToken("bono", code)}` : ""}`;
 export const invoicePdfPath = (orderId: string, lang: Lang, signed = false) =>
   `/api/facturas/${encodeURIComponent(orderId)}/pdf?lang=${lang}${signed ? `&t=${docToken("factura", orderId)}` : ""}`;
+
+// Review link of a redeemed voucher (review-request email): /feedback?bono=CODE&e=EXPIRY&t=SIG.
+// Signed with the voucher code and its expiry (unix seconds); single use because a voucher takes one review.
+export const REVIEW_LINK_DAYS = 60;
+export const reviewToken = (code: string, exp: number) => createHmac("sha256", SECRET()).update(`resena:${code}:${exp}`).digest("base64url").slice(0, 32);
+
+export function checkReviewToken(code: string, exp: number, token: string | null | undefined): "ok" | "invalid" | "expired" {
+  if (!code || !token || !Number.isFinite(exp)) return "invalid";
+  const a = Buffer.from(reviewToken(code, exp));
+  const b = Buffer.from(token);
+  if (a.length !== b.length || !timingSafeEqual(a, b)) return "invalid";
+  return exp * 1000 < Date.now() ? "expired" : "ok";
+}
+
+/** Path of the review form for a voucher (localized by the caller with lp). */
+export function reviewQuery(code: string, now = Date.now()) {
+  const exp = Math.floor(now / 1000) + REVIEW_LINK_DAYS * 86400;
+  return `bono=${encodeURIComponent(code)}&e=${exp}&t=${reviewToken(code, exp)}`;
+}

@@ -14,6 +14,7 @@ import { LOCALE, type Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
 import { categoryIndexable, zoneCatIndexable, zoneIndexable } from "@/lib/links";
 import { SITE, getCategory, getVendor, getZone, live } from "@/lib/queries";
+import { applyRatings, hasRealRating, listReviews } from "@/lib/reviews";
 
 const T = {
   es: {
@@ -103,15 +104,21 @@ export default async function VendorPage({ params }: PageProps<"/[lang]/vendors/
   const { lang: l, slug } = await params;
   const lang = l as Lang;
   const t = T[lang];
+  await applyRatings(); // rating = real reviews only (voucher reviews + published opinions), cached for a minute
   const found = getVendor(slug, lang);
   if (!found) notFound();
-  let v = found;
+  const v = found;
   const z = getZone(v.zone, lang);
   const c = getCategory(v.category, lang);
   const list = live(lang).filter((o) => o.vendor === v.slug);
   const catHref = c && z && zoneCatIndexable(z.slug, c.slug, lang) ? lp(lang, `/tenerife/${z.slug}/${c.slug}`) : c ? lp(lang, `/categoria-producto/${c.slug}`) : undefined;
-  const reviews = (await listRecords("feedback")).filter((f) => f.vendorSlug === v.slug && f.status === "publicada");
-  if (reviews.length) v = { ...v, reviews: reviews.length, rating: Math.round((reviews.reduce((a, f) => a + f.rating, 0) / reviews.length) * 10) / 10 };
+  // Shown with a comment: published /feedback opinions + reviews of redeemed vouchers (not hidden by staff).
+  const [opinions, voucherReviews] = await Promise.all([listRecords("feedback"), listReviews({ vendor: v.slug })]);
+  const reviews = [
+    ...opinions.filter((f) => f.vendorSlug === v.slug && f.status === "publicada").map((f) => ({ id: f.id, rating: f.rating, comment: f.comment, name: f.name, createdAt: f.createdAt })),
+    ...voucherReviews.filter((r) => r.comment).map((r) => ({ id: r.id, rating: r.rating, comment: r.comment!, name: r.name ?? "", createdAt: r.createdAt })),
+  ].sort((a, b) => b.createdAt.localeCompare(a.createdAt)).slice(0, 20);
+  const realRating = v.reviews > 0 && hasRealRating("vendor", v.slug);
   // Profile links only when they look like real URLs (the imported Instagram handle has spaces).
   const sameAs = [v.web, v.instagram, v.facebook].filter((u): u is string => !!u && /^https:\/\/[^\s%]+$/.test(u));
   const initials = v.name.split(" ").map((w) => w[0]).slice(0, 2).join("");
@@ -133,7 +140,7 @@ export default async function VendorPage({ params }: PageProps<"/[lang]/vendors/
             ...(KNOWN_POS[v.slug] ? { geo: { "@type": "GeoCoordinates", latitude: KNOWN_POS[v.slug][0], longitude: KNOWN_POS[v.slug][1] } } : {}),
             ...(sameAs.length ? { sameAs } : {}),
             // Only ratings from published customer feedback, never seeded numbers.
-            ...(reviews.length ? { aggregateRating: { "@type": "AggregateRating", ratingValue: v.rating, reviewCount: reviews.length, bestRating: 5, worstRating: 1 } } : {}),
+            ...(realRating ? { aggregateRating: { "@type": "AggregateRating", ratingValue: v.rating, reviewCount: v.reviews, bestRating: 5, worstRating: 1 } } : {}),
           }}
         />
       )}
@@ -184,7 +191,7 @@ export default async function VendorPage({ params }: PageProps<"/[lang]/vendors/
               <li key={f.id} className="card p-5">
                 <Stars value={f.rating} reviews={1} lang={lang} className="text-sm" />
                 <p className="mt-2 text-sm text-black/75">«{f.comment}»</p>
-                <p className="mt-2 text-xs text-black/45">{f.name.split(" ")[0]} · {new Date(f.createdAt).toLocaleDateString(LOCALE[lang], { month: "long", year: "numeric" })}</p>
+                <p className="mt-2 text-xs text-black/45">{f.name.split(" ")[0]}{f.name ? " · " : ""}{new Date(f.createdAt).toLocaleDateString(LOCALE[lang], { month: "long", year: "numeric" })}</p>
               </li>
             ))}
           </ul>

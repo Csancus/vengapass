@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
 import type { Lang } from "@/lib/i18n/config";
 import { alternates } from "@/lib/i18n/paths";
-import { allVendors } from "@/lib/queries";
+import { allVendors, getOfferById, getVendor } from "@/lib/queries";
+import { checkReviewLink } from "@/lib/review-link";
+import { reviewsAvailable } from "@/lib/reviews";
 import { FeedbackForm } from "./form";
+import { VoucherReviewForm } from "./review-form";
 
 export const dynamic = "force-dynamic";
 
@@ -22,8 +25,26 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/feedback">
 
 export default async function FeedbackPage({ params, searchParams }: PageProps<"/[lang]/feedback">) {
   const lang = (await params).lang as Lang;
-  const sp = (await searchParams) as { negocio?: string; pedido?: string };
+  const sp = (await searchParams) as { negocio?: string; pedido?: string; bono?: string; e?: string; t?: string; r?: string };
   const t = T[lang];
+  // Signed link from the review-request email: rate one redeemed voucher (no name / email / business to fill in).
+  if (sp.bono) {
+    const code = String(sp.bono).trim().toUpperCase().slice(0, 40);
+    const exp = Number(sp.e);
+    const token = String(sp.t ?? "").slice(0, 64);
+    const link = await checkReviewLink(code, exp, token);
+    const state = link.state === "ok" && !(await reviewsAvailable()) ? "unavailable" : link.state;
+    const offer = link.offer && getOfferById(link.offer.id, lang);
+    const vendor = offer && getVendor(offer.vendor, lang);
+    return (
+      <section className="container-x max-w-2xl py-12">
+        <h1 className="font-display text-3xl font-extrabold sm:text-4xl">{t.h1}</h1>
+        {offer && <p className="mt-2 text-black/60" data-testid="review-offer">{offer.shortTitle}{vendor ? ` · ${vendor.name}` : ""}</p>}
+        {/* Always the same component: after submitting, the page re-renders as "reviewed" but the thanks stay. */}
+        <VoucherReviewForm code={code} exp={exp} token={token} initial={Number(sp.r) || undefined} linkState={state === "ok" && !offer ? "invalid" : state} />
+      </section>
+    );
+  }
   const vendors = allVendors(lang).filter((v) => v.status === "activo").map((v) => ({ slug: v.slug, name: v.name })).sort((a, b) => a.name.localeCompare(b.name));
   return (
     <section className="container-x max-w-2xl py-12">

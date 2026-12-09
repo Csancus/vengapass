@@ -1,5 +1,7 @@
 import "server-only";
-import { notify } from "@/lib/email/notify";
+import { deliver, notify } from "@/lib/email/notify";
+import { renderReviewEmail } from "@/lib/email/review-email";
+import { unsubToken } from "@/lib/email/send";
 import { firstName } from "@/lib/email/templates";
 import { list as listRecords } from "@/lib/partners/store";
 import { vendorOwner } from "@/lib/partners/lifecycle";
@@ -7,7 +9,7 @@ import { SITE, getOfferById, getVendor } from "@/lib/queries";
 import { LOCALE, isLang, type Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
 import type { Order, Voucher } from "@/lib/types";
-import { invoicePdfPath, voucherPdfPath } from "./access";
+import { invoicePdfPath, reviewQuery, voucherPdfPath } from "./access";
 
 const d = (iso: string, lang: Lang) => new Date(iso).toLocaleDateString(LOCALE[lang], { day: "numeric", month: "long", year: "numeric", timeZone: "Atlantic/Canary" });
 const money = (n: number, lang: Lang) => n.toLocaleString(LOCALE[lang], { style: "currency", currency: "EUR" });
@@ -231,4 +233,25 @@ export async function sendRefundEmail(order: Order, list: Voucher[], previewOnly
     order.customerName,
     { previewOnly },
   );
+}
+
+/** Review request the day after redemption (daily cron), with a signed single-use link to the review form. */
+export async function sendReviewRequest(order: Order, v: Voucher, previewOnly: boolean) {
+  const lang = orderLang(order);
+  const o = getOfferById(v.offerId, lang);
+  const vendor = o ? getVendor(o.vendor, lang) : undefined;
+  const url = `${SITE.url}${lp(lang, "/feedback")}?${reviewQuery(v.code)}`;
+  const q = `e=${encodeURIComponent(order.email)}&t=${unsubToken(order.email)}`;
+  const unsubUrl = `${SITE.url}/baja?${q}`;
+  const mail = renderReviewEmail({
+    lang,
+    url,
+    siteUrl: SITE.url,
+    name: order.customerName,
+    offerTitle: o?.shortTitle ?? o?.title ?? "",
+    vendorName: vendor?.name ?? MAIL[lang].theBusiness,
+    image: o?.images[0]?.startsWith("http") ? o.images[0] : o?.images[0] ? `${SITE.url}${o.images[0]}` : undefined,
+    unsubUrl,
+  });
+  return deliver(order.email, mail, { kind: "resena", lang, links: [url], unsubUrl, oneClickUrl: `${SITE.url}/api/unsubscribe?${q}`, previewOnly, logPreview: true });
 }
