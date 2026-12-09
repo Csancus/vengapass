@@ -2,10 +2,10 @@
   "name": "San Cristóbal de La Laguna",
   "hub": {
     "metaTitle": "La Laguna, Tenerife: guía de la ciudad Patrimonio",
-    "metaDescription": "Guía de La Laguna en Tenerife: casco histórico Patrimonio de la Humanidad, cómo llegar, Anaga, piscinas de Punta del Hidalgo, comida y fiestas.",
-    "h1": "San Cristóbal de La Laguna (Tenerife): guía del municipio",
+    "metaDescription": "Pasea el casco Patrimonio de La Laguna, tapea en su ambiente universitario y escápate a Anaga o Punta del Hidalgo. Organiza aquí tu visita.",
+    "h1": "San Cristóbal de La Laguna: la ciudad Patrimonio que inspiró a América",
     "h2": "Qué es La Laguna y por qué visitarla",
-    "intro": "San Cristóbal de La Laguna, en Tenerife, es la ciudad con más historia de Canarias: fundada a finales del siglo XV, su casco antiguo es Patrimonio de la Humanidad desde 1999 y sirvió de modelo para muchas ciudades coloniales de América. Hoy es también ciudad universitaria, con ambiente joven, bares de tapas y calles peatonales que invitan a perderse. El municipio, de unos 160.000 habitantes, baja hasta la costa de Bajamar y Punta del Hidalgo y sube a la laurisilva de Anaga, así que da para mucho más que un paseo.",
+    "intro": "San Cristóbal de La Laguna, en Tenerife, es una de las ciudades con más historia de Canarias: fundada a finales del siglo XV, fue la primera ciudad colonial no amurallada y su casco antiguo, Patrimonio de la Humanidad desde 1999, sirvió de modelo para muchas ciudades coloniales de América. Hoy es también ciudad universitaria, con ambiente joven, bares de tapas y calles peatonales que invitan a perderse. El municipio, de unos 160.000 habitantes, baja hasta la costa de Bajamar y Punta del Hidalgo y sube a la laurisilva de Anaga, así que da para mucho más que un paseo.",
     "sections": [
       {
         "h2": "Dónde está y cómo llegar",
@@ -40,7 +40,7 @@
       { "label": "Ideal para", "value": "Cultura, tapas, senderismo en Anaga" }
     ],
     "faq": [
-      { "q": "¿Por qué La Laguna es Patrimonio de la Humanidad?", "a": "Su trazado en cuadrícula, sin murallas, fue el primer ejemplo de ciudad colonial planificada y se exportó a América." },
+      { "q": "¿Por qué La Laguna es Patrimonio de la Humanidad?", "a": "Porque fue la primera ciudad colonial no amurallada: su trazado en cuadrícula, pensado sin murallas, sirvió de modelo para muchas ciudades fundadas después en América." },
       { "q": "¿Hace frío en La Laguna?", "a": "Es más fresca que la costa y a menudo amanece nublada, pero el frío nunca es extremo." },
       { "q": "¿Cuánto se tarda de Santa Cruz a La Laguna?", "a": "Unos 35 minutos en tranvía o diez en coche por la TF-5, según el tráfico." }
     ]
@@ -49,8 +49,8 @@
     "metaTitle": "Qué hacer en La Laguna, Tenerife: 13 planes",
     "metaDescription": "Qué hacer en La Laguna: casco histórico UNESCO, Catedral, museos, tapas, Cruz del Carmen, Chinamada y piscinas de Punta del Hidalgo. 13 planes.",
     "h1": "Qué hacer en La Laguna (Tenerife): 13 planes",
-    "h2": "Qué hacer en La Laguna según el tipo de viaje",
-    "intro": "Qué hacer en La Laguna, en Tenerife, se resume en tres palabras: historia, tapas y monte. Por la mañana, el casco antiguo Patrimonio de la Humanidad; a mediodía, el mercado y una tasca; por la tarde, la laurisilva de Anaga o un baño en las piscinas de Punta del Hidalgo. Estos 13 planes recogen lo mejor del municipio, del centro a la costa, para que montes tu día según te apetezca cultura, naturaleza o ambiente. Antes de salir, repasa la [guía de La Laguna](/tenerife/la-laguna) para orientarte.",
+    "h2": "Qué hacer en La Laguna entre el casco, las tascas y Anaga",
+    "intro": "Historia, tapas y monte: así se resume qué hacer en La Laguna, en Tenerife. Por la mañana, el casco antiguo Patrimonio de la Humanidad; a mediodía, el mercado y una tasca; por la tarde, la laurisilva de Anaga o un baño en las piscinas de Punta del Hidalgo. Estos 13 planes recogen lo mejor del municipio, del centro a la costa, para que montes tu día según te apetezca cultura, naturaleza o ambiente. Antes de salir, repasa la [guía de La Laguna](/tenerife/la-laguna) para orientarte.",
     "items": [
       {
         "title": "Pasear el casco histórico",

@@ -2,8 +2,8 @@
 group: g-g-north
 lang: es
 slug: que-ver-norte-tenerife-orotava-puerto-garachico
-title: "Qué ver en el norte de Tenerife: La Orotava, Puerto de la Cruz y Garachico en un día"
-metaTitle: "Qué ver en La Orotava, Puerto de la Cruz y Garachico"
+title: "Ruta de un día por el norte de Tenerife: La Orotava, Puerto de la Cruz y Garachico"
+metaTitle: "Ruta de un día por el norte de Tenerife: Orotava y Garachico"
 metaDescription: "Ruta de un día por el norte de Tenerife: qué ver en La Orotava, Puerto de la Cruz, Icod y Garachico, dónde comer por el camino y cómo hacerla en moto."
 excerpt: "Balcones de madera, piscinas junto al mar, un drago milenario y un pueblo que renació sobre la lava: la ruta clásica del norte de Tenerife, parada a parada."
 coverKey: garachico
@@ -13,15 +13,15 @@ category: Qué hacer
 tags: ["norte de Tenerife", "La Orotava", "Puerto de la Cruz", "Garachico", "Icod de los Vinos", "ruta"]
 publishedAt: 2026-12-09
 relatedOffers: ["tour-guiado-en-moto-a-icod-de-los-vinos-y-garachico-la-ruta-mas-autentica-de-tenerife", "alquiler-de-moto-voge-525-dsx-en-tenerife"]
-primaryKeyword: que ver en la orotava
-secondaryKeywords: ["que ver en puerto de la cruz", "que ver en garachico", "restaurantes puerto de la cruz", "donde comer en puerto de la cruz", "que hacer en puerto de la cruz", "spa puerto de la cruz"]
+primaryKeyword: ruta por el norte de tenerife
+secondaryKeywords: ["que ver en la orotava", "que ver en puerto de la cruz", "que ver en garachico", "restaurantes puerto de la cruz", "donde comer en puerto de la cruz", "spa puerto de la cruz"]
 ---
 
-El norte de Tenerife parece otra isla. Más verde, más fresco, con pueblos históricos, viñas en bancales y un Atlántico que rompe con fuerza contra la costa. Si solo tienes un día, la ruta La Orotava – Puerto de la Cruz – Icod – Garachico es la mejor manera de conocerlo. Empezamos por **qué ver en La Orotava**, bajamos luego a la costa y terminamos viendo atardecer en Garachico.
+El norte de Tenerife parece otra isla. Más verde, más fresco, con pueblos históricos, viñas en bancales y un Atlántico que rompe con fuerza contra la costa. Si solo tienes un día, esta ruta por el norte de Tenerife (La Orotava – Puerto de la Cruz – Icod – Garachico) es la mejor manera de conocerlo. Empezamos por **qué ver en La Orotava**, bajamos luego a la costa y terminamos viendo atardecer en Garachico.
 
 Son unos 50 kilómetros si sales desde La Orotava. Desde el sur, súmale algo más de una hora por la autopista o cruzando por el Teide.
 
-## Qué ver en La Orotava, Puerto de la Cruz y Garachico en un día: la ruta
+## Ruta de un día por La Orotava, Puerto de la Cruz y Garachico
 
 Este es el orden que te recomendamos, con tiempos aproximados:
 
