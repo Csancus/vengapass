@@ -512,7 +512,7 @@ export const catalog: CatalogT = {
           list: ["Gita in barca di 3 ore", "Cibo e bevande a bordo", "Sosta per bagno e snorkeling"],
         },
       ],
-      conditions: stdIt(["Bambini dai 2 agli 11 anni: stesso buono."]),
+      conditions: stdIt(["I bambini dai 2 agli 11 anni hanno bisogno di un proprio buono, allo stesso prezzo."]),
     },
     9012: {
       title: "Ingresso + 2 drink in una discoteca a Las Américas",

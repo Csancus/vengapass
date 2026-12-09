@@ -512,7 +512,7 @@ export const catalog: CatalogT = {
           list: ["3-stündige Bootsfahrt", "Essen und Getränke an Bord", "Stopp zum Baden und Schnorcheln"],
         },
       ],
-      conditions: stdDe(["Kinder von 2 bis 11 Jahren: gleicher Gutschein."]),
+      conditions: stdDe(["Kinder von 2 bis 11 Jahren brauchen einen eigenen Gutschein zum gleichen Preis."]),
     },
     9012: {
       title: "Eintritt + 2 Drinks in einem Nachtclub in Las Américas",

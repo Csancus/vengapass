@@ -89,7 +89,7 @@ const T = {
   },
   it: {
     nothing: "Niente da pagare", seeDeals: "Vedi le offerte", title: "Completa l'ordine", yourData: "I tuoi dati",
-    name: "Nome e cognome", email: "Email (qui riceverai il buono)", phone: "Telefono (facoltativo)", nif: "Codice fiscale per la fattura (facoltativo)",
+    name: "Nome e cognome", email: "Email (qui riceverai il buono)", phone: "Telefono (facoltativo)", nif: "Codice fiscale o NIF per la fattura (facoltativo)",
     gift: "È un regalo (buono senza prezzo)", giftName: "Nome del destinatario", giftMsg: "Messaggio (facoltativo)", giftPh: "Buon compleanno!",
     namePh: "Giulia Rossi", emailPh: "giulia@esempio.it", phonePh: "+39 312 345 6789", nifPh: "12345678Z", giftNamePh: "Laura",
     pay: "Pagamento", payText: "Cliccando su «Paga» si apre la pagina di pagamento sicura di Stripe (carta, Apple Pay, Google Pay).",

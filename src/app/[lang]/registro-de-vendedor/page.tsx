@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Breadcrumbs } from "@/components/ui";
 import { COMMON } from "@/lib/i18n/common";
 import { lp } from "@/lib/i18n/paths";
 import { landingLinks } from "@/lib/links";
@@ -95,6 +96,9 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/registro-d
   return pageMeta({ lang, esPath: "/registro-de-vendedor", title: T[lang].title, description: clip(T[lang].description) });
 }
 
+const CRUMB: Record<Lang, string> = { es: "Alta de negocio", en: "Become a partner", fr: "Devenir partenaire", de: "Partner werden", it: "Diventa partner", ru: "Стать партнёром" };
+const CRUMB_PARENT: Record<Lang, string> = { es: "Para negocios", en: "For businesses", fr: "Professionnels", de: "Für Unternehmen", it: "Per le aziende", ru: "Для бизнеса" };
+
 export default async function VendorSignup({ params }: PageProps<"/[lang]/registro-de-vendedor">) {
   const lang = (await params).lang as Lang;
   const t = T[lang];
@@ -104,7 +108,9 @@ export default async function VendorSignup({ params }: PageProps<"/[lang]/regist
   ];
   const cats = allCategories(lang).map((c) => ({ slug: c.slug, name: c.name }));
   return (
-    <section className="bg-grain">
+    <>
+      <div className="container-x pt-4"><Breadcrumbs lang={lang} items={[{ href: lp(lang, "/"), label: COMMON[lang].crumbHome }, { href: lp(lang, "/para-negocios"), label: CRUMB_PARENT[lang] }, { label: CRUMB[lang] }]} /></div>
+      <section className="bg-grain">
       <div className="container-x grid gap-12 py-12 lg:grid-cols-[1fr_1.2fr] lg:py-20">
         <div>
           <p className="text-xs font-bold uppercase tracking-[.18em] text-magenta-500">{t.eyebrow}</p>
@@ -131,5 +137,6 @@ export default async function VendorSignup({ params }: PageProps<"/[lang]/regist
         <VendorSignupForm categories={cats} />
       </div>
     </section>
+    </>
   );
 }

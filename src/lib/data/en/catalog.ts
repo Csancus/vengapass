@@ -525,7 +525,7 @@ export const offersEn: Record<
         list: ["3-hour boat trip", "Food and drink on board", "Stop for swimming and snorkelling"],
       },
     ],
-    conditions: stdEn(["Children aged 2 to 11: same voucher."]),
+    conditions: stdEn(["Children aged 2 to 11 need their own voucher, at the same price."]),
   },
   9012: {
     title: "Entry + 2 drinks at a nightclub in Las Américas",

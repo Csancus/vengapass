@@ -19,7 +19,7 @@ const NAV_ITEMS: { href: string; label: Record<Lang, string>; emoji: string }[] 
   { href: "/categoria-producto/dulces", label: { es: "Dulces", en: "Sweets", fr: "Douceurs", de: "Süßes", it: "Dolci", ru: "Сладкое" }, emoji: "🧁" },
   { href: "/categoria-producto/experiencias", label: { es: "Experiencias", en: "Experiences", fr: "Expériences", de: "Erlebnisse", it: "Esperienze", ru: "Впечатления" }, emoji: "🏍️" },
   { href: "/categoria-producto/bienestar", label: { es: "Bienestar", en: "Wellness", fr: "Bien-être", de: "Wellness", it: "Benessere", ru: "Велнес" }, emoji: "💆" },
-  { href: "/categoria-producto/fiesta", label: { es: "Fiesta", en: "Nightlife", fr: "Vie nocturne", de: "Nachtleben", it: "Vita notturna", ru: "Вечеринки" }, emoji: "🎉" },
+  { href: "/categoria-producto/fiesta", label: { es: "Fiesta", en: "Nightlife", fr: "Vie nocturne", de: "Nachtleben", it: "Vita notturna", ru: "Ночная жизнь" }, emoji: "🎉" },
 ];
 
 function LangSwitch({ lang, path, className }: { lang: Lang; path: string; className?: string }) {

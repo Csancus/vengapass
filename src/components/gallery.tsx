@@ -19,10 +19,9 @@ export function Gallery({ images, alt }: { images: string[]; alt: string }) {
             <button
               key={src}
               onClick={() => setI(k)}
-              aria-label={`Foto ${k + 1}`}
               className={clsx("relative h-16 w-24 shrink-0 overflow-hidden rounded-xl ring-2 transition", k === i ? "ring-brand-600" : "ring-transparent opacity-70 hover:opacity-100")}
             >
-              <Image src={src} alt="" fill sizes="96px" className="object-cover" />
+              <Image src={src} alt={`${alt} (${k + 1}/${images.length})`} fill sizes="96px" className="object-cover" />
             </button>
           ))}
         </div>

@@ -135,7 +135,7 @@ export const landingsEn: Record<string, LandingEn> = {
     title: "Tenerife Gift Card: Any Amount You Want",
     h1: "Vengapass gift card",
     h2: "Tenerife gift card: you choose the amount",
-    description: "A gift card from 20 € to spend on any Vengapass deal in Tenerife.",
+    description: "A Vengapass gift card from 20 €: they choose the plan in Tenerife, from spa days to dinners and boat trips.",
     intro: "If you cannot decide what to pick, give credit. The other person chooses between restaurants, spa, activities or nightlife.",
     blocks: [{ title: "Coming soon", body: "The gift card with a free amount will be available in the new version of the platform." }],
     faq: [{ q: "Does it expire?", a: "The gift card will be valid for 12 months." }],

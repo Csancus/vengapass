@@ -439,7 +439,7 @@ export const offers: Offer[] = (G.__vpOffers ??= [
     id: 9011, slug: "avistamiento-delfines-ballenas-los-gigantes", title: "Avistamiento de delfines y calderones en Los Gigantes (3 h)", shortTitle: "Avistamiento de cetáceos", vendor: "gigantes-sea-tours", category: "experiencias", zones: ["los-gigantes"],
     images: [IMG.costaSur, IMG.beach], price: 29, originalPrice: 45, validityDays: 90, duration: "3 horas",
     summary: "Barco con fondo de cristal, baño en una cala frente a los acantilados y comida a bordo.", sections: [{ title: "Qué incluye", list: ["Paseo de 3 horas", "Comida y bebida a bordo", "Parada para baño y snorkel"] }],
-    conditions: std(["Niños de 2 a 11 años: mismo bono."]), tags: ["ninos", "regalo"], sold: 620, rating: 4.7, reviews: 260, status: "publicada", featured: true, demo: true, createdAt: "2026-07-01",
+    conditions: std(["Niños de 2 a 11 años: necesitan su propio bono, al mismo precio."]), tags: ["ninos", "regalo"], sold: 620, rating: 4.7, reviews: 260, status: "publicada", featured: true, demo: true, createdAt: "2026-07-01",
   },
   {
     id: 9012, slug: "entrada-y-copa-discoteca-las-americas", title: "Entrada + 2 copas en discoteca de Las Américas", shortTitle: "Entrada + 2 copas", vendor: "noche-americas", category: "fiesta", zones: ["playa-de-las-americas"],

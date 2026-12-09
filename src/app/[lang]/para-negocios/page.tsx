@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { clip, pageMeta } from "@/lib/seo";
 import Link from "next/link";
+import { COMMON } from "@/lib/i18n/common";
 import { ArrowRight, BarChart3, Check, Globe2, QrCode, ScanLine, Store, Users, Wallet } from "lucide-react";
-import { Faq, JsonLd, SectionTitle, faqJsonLd } from "@/components/ui";
+import { Breadcrumbs, Faq, JsonLd, SectionTitle, faqJsonLd } from "@/components/ui";
 import type { Lang } from "@/lib/i18n/config";
 import { landingsFor } from "@/lib/i18n/localize";
 import { lp } from "@/lib/i18n/paths";
@@ -335,6 +336,8 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/para-negoc
 
 const ICONS = [Store, QrCode, BarChart3, Wallet, Users, Globe2];
 
+const CRUMB: Record<Lang, string> = { es: "Para negocios", en: "For businesses", fr: "Professionnels", de: "Für Unternehmen", it: "Per le aziende", ru: "Для бизнеса" };
+
 export default async function ForBusiness({ params }: PageProps<"/[lang]/para-negocios">) {
   const lang = (await params).lang as Lang;
   const t = T[lang];
@@ -342,6 +345,7 @@ export default async function ForBusiness({ params }: PageProps<"/[lang]/para-ne
   return (
     <>
       <JsonLd data={faqJsonLd(faq)} />
+      <div className="container-x pt-4"><Breadcrumbs lang={lang} items={[{ href: lp(lang, "/"), label: COMMON[lang].crumbHome }, { label: CRUMB[lang] }]} /></div>
       <section className="relative overflow-hidden bg-ink text-white">
         <div className="bg-grain absolute inset-0" />
         <div className="container-x relative grid items-center gap-12 py-16 lg:grid-cols-2 lg:py-24">

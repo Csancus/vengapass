@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { clip, pageMeta } from "@/lib/seo";
 import Link from "next/link";
+import { COMMON } from "@/lib/i18n/common";
 import { CalendarCheck, CreditCard, Gift, Layers, Mail, QrCode, Search, ShieldCheck, Sparkles, Zap } from "lucide-react";
-import { Faq, JsonLd, SectionTitle, faqJsonLd } from "@/components/ui";
+import { Breadcrumbs, Faq, JsonLd, SectionTitle, faqJsonLd } from "@/components/ui";
 import type { Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
 
@@ -222,12 +223,15 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/como-funci
   return pageMeta({ lang, esPath: "/como-funciona", title: t.title, description: clip(t.description) });
 }
 
+const CRUMB: Record<Lang, string> = { es: "Cómo funciona", en: "How it works", fr: "Comment ça marche", de: "So funktioniert’s", it: "Come funziona", ru: "Как это работает" };
+
 export default async function HowItWorks({ params }: PageProps<"/[lang]/como-funciona">) {
   const lang = (await params).lang as Lang;
   const t = T[lang];
   return (
     <>
       <JsonLd data={faqJsonLd(t.faq)} />
+      <div className="container-x pt-4"><Breadcrumbs lang={lang} items={[{ href: lp(lang, "/"), label: COMMON[lang].crumbHome }, { label: CRUMB[lang] }]} /></div>
       <section className="bg-grain">
         <div className="container-x py-16 text-center lg:py-24">
           <p className="text-xs font-bold uppercase tracking-[.18em] text-magenta-500">{t.eyebrow}</p>
