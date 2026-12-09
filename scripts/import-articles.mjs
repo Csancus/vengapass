@@ -7,7 +7,8 @@
 //
 // Markdown supported: ## / ### headings, paragraphs, - and 1. lists, tables (turned into lists,
 // so the admin editor can still edit the post), **bold**, *italic*, `code`, [links](/path),
-// and raw <div data-block="…"></div> lines (offer cards) passed through.
+// and raw single-line <div data-block="…"></div> (offer cards) and <figure><img …><figcaption>…</figcaption></figure>
+// lines passed through. Frontmatter `cover: /blog/<group>/<name>.webp` (public/) is preferred over coverKey.
 
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
@@ -60,7 +61,7 @@ export function mdToHtml(md) {
     let m;
     if ((m = l.match(/^(#{2,4})\s+(.*)$/))) { flush(); const n = Math.min(m[1].length, 3); out.push(`<h${n}>${inline(m[2])}</h${n}>`); continue; }
     if (/^#\s/.test(l)) { flush(); continue; } // H1 is the post title
-    if (/^\s*<div\b.*<\/div>\s*$/.test(l)) { flush(); out.push(l.trim()); continue; }
+    if (/^\s*<div\b.*<\/div>\s*$/.test(l) || /^\s*<figure>.*<\/figure>\s*$/.test(l)) { flush(); out.push(l.trim()); continue; }
     if (/^\s*(---|\*\*\*)\s*$/.test(l)) { flush(); out.push("<hr>"); continue; }
     if (/^\s*\|/.test(l)) {
       flush();
@@ -103,7 +104,10 @@ function parse(file, lang) {
   const blocks = [...html.matchAll(/data-slug="([^"]+)"/g)].map((x) => x[1]);
   const bad = [...(f.relatedOffers ?? []), ...blocks].filter((s) => !OFFER_SLUGS.has(s));
   if (bad.length) throw new Error(`${file}: unknown offer slugs ${bad.join(", ")}`);
-  if (!IMG[f.coverKey]) throw new Error(`${file}: unknown coverKey ${f.coverKey}`);
+  // `cover: /blog/<group>/<name>.webp` (a file in public/) wins over the catalogue coverKey.
+  if (f.cover && !(/^\/blog\/[a-z0-9/_-]+\.webp$/.test(f.cover) && existsSync(join("public", f.cover)))) throw new Error(`${file}: cover ${f.cover} not found in public/`);
+  if (!f.cover && !IMG[f.coverKey]) throw new Error(`${file}: unknown coverKey ${f.coverKey}`);
+  for (const m of html.matchAll(/<img [^>]*src="(\/[^"]+)"/g)) if (!existsSync(join("public", m[1]))) throw new Error(`${file}: image ${m[1]} not found in public/`);
   if (f.lang !== lang) throw new Error(`${file}: lang ${f.lang} in folder ${lang}`);
   const now = new Date().toISOString();
   return {
@@ -116,7 +120,7 @@ function parse(file, lang) {
     metaTitle: f.metaTitle,
     metaDescription: f.metaDescription,
     excerpt: f.excerpt,
-    coverUrl: IMG[f.coverKey],
+    coverUrl: f.cover || IMG[f.coverKey],
     coverAlt: f.coverAlt ?? "",
     category: f.category,
     tags: f.tags ?? [],

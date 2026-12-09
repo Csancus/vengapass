@@ -1,6 +1,6 @@
 # Blog articles: fr, it, ru
 
-Source plan: `docs/seo/blog-plan.md` (sections 5, 6, 7 and the cross-language map in section 8). One file per article: `docs/seo/articles/<lang>/<slug>.md`. YAML frontmatter matches the `BlogPost` fields; `coverKey` is a key of `IMG` in `src/lib/data/catalog.ts`. Body word counts below are `wc -w` on the body (frontmatter excluded). Every article has `publishedAt: 2026-12-09`.
+Source plan: `docs/seo/blog-plan.md` (sections 5, 6, 7 and the cross-language map in section 8). One file per article: `docs/seo/articles/<lang>/<slug>.md`. YAML frontmatter matches the `BlogPost` fields; `cover` (`/blog/<group>/<name>.webp`, a file in `public/`) is the cover image and wins over the older `coverKey` (a key of `IMG` in `src/lib/data/catalog.ts`). In-article photos are single-line `<figure><img …><figcaption>…</figcaption></figure>` blocks; sources and licences are in `docs/seo/image-credits.md`. Body word counts below are `wc -w` on the body (frontmatter excluded). Every article has `publishedAt: 2026-12-09`.
 
 | lang | slug | group | primary keyword | words |
 |---|---|---|---|---|

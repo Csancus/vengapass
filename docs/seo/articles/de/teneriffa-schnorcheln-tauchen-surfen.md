@@ -2,12 +2,13 @@
 group: g-e-water
 lang: de
 slug: teneriffa-schnorcheln-tauchen-surfen
-title: "Teneriffa Tauchen, Schnorcheln und Surfen: Spots, Kurse und Wassertemperatur"
-metaTitle: "Teneriffa Tauchen, Schnorcheln & Surfen: die Spots"
-metaDescription: "Teneriffa tauchen, schnorcheln und surfen: die besten Spots, Schnuppertauchen, Schildkröten, Kitesurfen in El Médano und Wassertemperatur nach Monat."
-excerpt: "Unter Wasser warten Rochen, Schildkröten und Lavariffe, über Wasser Wellen und Wind. Hier sind die besten Spots auf Teneriffa für Einsteiger und Fortgeschrittene."
+title: "Tauchen, Schnorcheln und Surfen auf Teneriffa: Spots, Kurse und Wassertemperatur"
+metaTitle: "Tauchen, Schnorcheln & Surfen auf Teneriffa: die Spots"
+metaDescription: "Auf Teneriffa tauchen, schnorcheln und surfen: die besten Spots, Schnuppertauchen, Schildkröten, Kitesurfen in El Médano und Wassertemperatur pro Monat."
+excerpt: "Unter Wasser warten Rochen, Schildkröten und Lavariffe, über Wasser Wellen und Wind. Die besten Spots auf Teneriffa für Einsteiger und Fortgeschrittene."
 coverKey: diving
-coverAlt: "Taucher unter Wasser im klaren blauen Meer"
+cover: /blog/g-e-water/kitesurf-el-medano.webp
+coverAlt: "Kites über dem Strand von El Médano, dahinter die Montaña Roja, im Sand liegen weitere Schirme"
 category: "Erlebnisse"
 tags: ["Tauchen", "Schnorcheln", "Surfen", "Kitesurfen", "Meer"]
 publishedAt: 2026-12-09
@@ -16,61 +17,65 @@ primaryKeyword: "teneriffa tauchen"
 secondaryKeywords: ["teneriffa surfen", "teneriffa schnorcheln", "teneriffa kitesurfen", "teneriffa schildkröten", "delfine schwimmen"]
 ---
 
-Teneriffa ist eine Vulkaninsel mitten im Atlantik. Das bedeutet: klares Wasser, steil abfallende Küsten und eine Unterwasserwelt aus Lavabögen, Höhlen und Felsen, in der Rochen, Barrakudas und Meeresschildkröten leben. Wer auf **Teneriffa tauchen** möchte, kann das das ganze Jahr tun. Auch Schnorchler kommen auf ihre Kosten, und über Wasser ist die Insel ein beliebtes Ziel für Surfer und Kitesurfer. Hier sind die Spots, die sich lohnen, wie ein Schnuppertauchgang abläuft und wie warm das Meer in welchem Monat ist.
+Teneriffa ist eine Vulkaninsel mitten im Atlantik. Das heißt: klares Wasser, steil abfallende Küsten und eine Unterwasserwelt aus Lavabögen, Höhlen und Felsen, in der Rochen, Barrakudas und Meeresschildkröten zu Hause sind. Auf **Teneriffa tauchen** kannst du das ganze Jahr. Auch Schnorchler kommen auf ihre Kosten, und über Wasser zieht die Insel Surfer und Kitesurfer an. Hier erfährst du, welche Spots sich lohnen, wie ein Schnuppertauchgang abläuft und wie warm das Meer in welchem Monat ist.
 
-## Schnorchelspots
+## Tauchen und Schnorcheln auf Teneriffa: die besten Spots
 
-Zum **Teneriffa schnorcheln** brauchst du nicht viel: Maske, Schnorchel, eventuell Flossen und ruhige See. Die besten Bedingungen findest du im Süden und Südwesten, wo das Meer meist ruhiger ist als im Norden.
+Zum Schnorcheln auf Teneriffa brauchst du nicht viel: Maske, Schnorchel, eventuell Flossen und ruhige See. Die besten Bedingungen findest du im Süden und Südwesten, wo das Meer meist ruhiger ist als im Norden.
 
-- **La Caleta (Costa Adeje):** felsige Buchten mit vielen Fischen, gut von der Küste erreichbar. Achte auf Seeigel und geh nur bei ruhiger See.
-- **El Puertito (bei Armeñime, Adeje):** eine kleine Bucht, bekannt für Meeresschildkröten, die oft nah an die Küste kommen.
-- **Alcalá (Guía de Isora):** ein kleiner Ort mit Naturbecken und Einstieg ins Meer über Treppen.
+- **[La Caleta in Costa Adeje](/de/teneriffa/costa-adeje/la-caleta):** felsige Buchten mit vielen Fischen, gut vom Ufer aus erreichbar. Pass auf Seeigel auf und geh nur bei ruhiger See rein.
+- **El Puertito (bei Armeñime, Adeje):** eine kleine Bucht, bekannt für Meeresschildkröten, die oft nah ans Ufer kommen.
+- **Alcalá (Guía de Isora):** kleiner Ort mit Naturbecken und Treppen ins Meer.
 - **Abades (Arico):** eine geschützte Bucht an der Ostküste mit ruhigem Wasser.
 - **Las Galletas:** Fischerort im Süden mit klarer Sicht bei gutem Wetter.
 
-Grundregeln: Schnorchel nie allein, nimm bei Wind und Wellen lieber einen Strandtag und halte Abstand zu Booten und Hafeneinfahrten. Fass keine Tiere an und füttere sie nicht.
+Grundregeln: Schnorchel nie allein, mach bei Wind und Wellen lieber einen Strandtag und halt Abstand zu Booten und Hafeneinfahrten. Fass keine Tiere an und füttere sie nicht.
 
-## Teneriffa tauchen: Schnuppertauchen und Tauchbasen
+<figure><img src="/blog/g-e-water/ornate-wrasse-teno-rasca.webp" alt="Bunter Meerpfau schwimmt über sandigem, bewachsenem Meeresboden im Meeresschutzgebiet Teno-Rasca" width="1200" height="800"><figcaption>Der farbenfrohe Meerpfau (pez verde) begegnet dir beim Schnorcheln oft. Foto: <a href="https://commons.wikimedia.org/wiki/File:Pez_verde_(Thalassoma_pavo),_franja_marina_Teno-Rasca,_Tenerife,_Espa%C3%B1a,_2022-01-05,_DD_70.jpg">Diego Delso</a> · CC BY-SA 4.0</figcaption></figure>
 
-Ein Schnuppertauchgang (auf Spanisch „bautismo de buceo“) ist der einfachste Weg, das Tauchen auszuprobieren. Du brauchst keine Vorkenntnisse, solltest aber schwimmen können und gesund sein.
+## Schnuppertauchen und Tauchbasen
+
+Ein Schnuppertauchgang (auf Spanisch *bautismo de buceo*) ist der einfachste Einstieg ins Tauchen. Vorkenntnisse brauchst du keine, du solltest aber schwimmen können und gesund sein.
 
 So läuft es meist ab:
 
 1. Kurze Theorie: Ausrüstung, Druckausgleich, Handzeichen.
-2. Übungen im flachen Wasser oder Pool.
-3. Ein Tauchgang mit Instruktor auf geringer Tiefe, meist bis etwa 6 bis 12 Meter, je nach Alter und Anbieter.
+2. Übungen im flachen Wasser oder im Pool.
+3. Ein Tauchgang mit Tauchlehrer in geringer Tiefe, meist bis etwa 6–12 Meter, je nach Alter und Anbieter.
 
-Viele Tauchbasen sitzen in Los Cristianos, Las Galletas, Costa del Silencio, Puerto de Santiago und rund um Costa Adeje. Achte auf Anbieter mit anerkannter Zertifizierung (zum Beispiel PADI oder SSI) und frag nach Gruppengröße und Mindestalter. Kinder dürfen meist ab etwa 8 bis 10 Jahren schnuppern, je nach Verband und Programm.
+Viele Tauchbasen sitzen in [Los Cristianos](/de/teneriffa/los-cristianos), Las Galletas, Costa del Silencio, Puerto de Santiago und rund um Costa Adeje. Achte auf Anbieter mit anerkannter Zertifizierung (zum Beispiel PADI oder SSI) und frag nach Gruppengröße und Mindestalter. Kinder dürfen je nach Verband und Programm meist ab etwa 8–10 Jahren schnuppern.
 
-Bekannte Tauchgebiete sind Montaña Amarilla bei Costa del Silencio mit Lavaformationen, die Gegend um Las Galletas und Los Cristianos, wo mit etwas Glück Rochen und sogar Engelhaie zu sehen sind, sowie die Küste unterhalb von Los Gigantes mit Steilwänden. Bei Tabaiba an der Ostküste liegt ein Wrack, das bei erfahrenen Tauchern beliebt ist.
+Bekannte Tauchgebiete sind die Montaña Amarilla bei Costa del Silencio mit ihren Lavaformationen, die Gegend um Las Galletas und Los Cristianos, wo du mit etwas Glück Rochen und sogar Engelhaie siehst, und die Steilwände unterhalb von Los Gigantes. Bei Tabaiba an der Ostküste liegt ein Wrack, das bei erfahrenen Tauchern beliebt ist.
 
-Preise variieren. Ein Schnuppertauchgang kostet häufig etwa 50 bis 90 Euro, ein Open-Water-Kurs meist mehrere hundert Euro. Vergleiche, was im Preis enthalten ist: Ausrüstung, Transfer, Fotos.
+<figure><img src="/blog/g-e-water/moray-eels-teno-rasca.webp" alt="Schwarze Muränen und eine Putzergarnele in einer Felsspalte im Meeresschutzgebiet Teno-Rasca" width="1200" height="1200"><figcaption>Muränen in einer Felsspalte vor der Südwestküste. Foto: <a href="https://commons.wikimedia.org/wiki/File:Morenas_negras_(Muraena_augusti),_franja_marina_Teno-Rasca,_Tenerife,_Espa%C3%B1a,_2022-01-09,_DD_52.jpg">Diego Delso</a> · CC BY-SA 4.0</figcaption></figure>
+
+Die Preise variieren. Ein Schnuppertauchgang kostet häufig etwa 50–90 €, ein Open-Water-Kurs meist mehrere Hundert Euro. Vergleich, was inklusive ist: Ausrüstung, Transfer, Fotos.
 
 ## Mit Schildkröten schwimmen
 
-**Teneriffa Schildkröten** sind für viele das Highlight eines Urlaubs. Vor allem Unechte Karettschildkröten und gelegentlich Grüne Meeresschildkröten kommen an einige Buchten im Südwesten nah an die Küste, etwa bei El Puertito. Auch viele Schnorchel- und Bootstouren steuern solche Stellen an.
+Die Schildkröten von Teneriffa sind für viele das Highlight des Urlaubs. Vor allem Unechte Karettschildkröten und gelegentlich Grüne Meeresschildkröten kommen in einigen Buchten im Südwesten nah ans Ufer, etwa bei El Puertito. Auch viele Schnorchel- und Bootstouren steuern solche Stellen an.
 
-Bitte respektiere die Tiere: nicht anfassen, nicht füttern, nicht verfolgen und genug Abstand halten. Füttern verändert ihr Verhalten und kann ihnen schaden.
+Bitte respektier die Tiere: nicht anfassen, nicht füttern, nicht verfolgen und genug Abstand halten. Füttern verändert ihr Verhalten und kann ihnen schaden.
 
-Und **mit Delfinen schwimmen**? In freier Wildbahn ist es in den Kanaren nicht erlaubt, gezielt mit Walen und Delfinen zu schwimmen oder sie zu bedrängen. Seriöse Anbieter beobachten die Tiere vom Boot aus und halten Abstand. Achte auf das Siegel „Barco Azul“. Mehr dazu in unserem Artikel über [Aktivitäten und Ausflüge](/de/blog/teneriffa-aktivitaeten-ausfluege).
+Und mit Delfinen schwimmen? Auf den Kanaren ist es verboten, gezielt mit wilden Walen und Delfinen zu schwimmen oder sie zu bedrängen. Seriöse Anbieter beobachten die Tiere vom Boot aus und halten Abstand. Achte auf das Siegel „Barco Azul“. Mehr dazu in unserem Artikel über [Aktivitäten und Ausflüge](/de/blog/teneriffa-aktivitaeten-ausfluege).
 
 ## Surfen und Kitesurfen (El Médano, Las Américas)
 
-**Teneriffa surfen** geht das ganze Jahr, im Winter sind die Wellen meist größer.
+Surfen kannst du auf Teneriffa das ganze Jahr, im Winter sind die Wellen meist größer.
 
-**Playa de las Américas und Costa Adeje:** Hier liegen mehrere bekannte Surfspots, teils über Riff und Lavafelsen. Einige Spots sind für Fortgeschrittene, für Anfänger gibt es Surfschulen, die je nach Bedingungen den passenden Strand auswählen.
+**Playa de las Américas und Costa Adeje:** Hier liegen mehrere bekannte Surfspots, teils über Riff und Lavafelsen. Manche sind nur etwas für Fortgeschrittene; Surfschulen suchen für Anfänger je nach Bedingungen den passenden Strand aus.
 
-**Norden:** In Puerto de la Cruz, an der Playa de Martiánez, und an Stränden in Anaga wie Almáciga gibt es kräftige Wellen. Sie sind eher etwas für Erfahrene. Die Strömungen an der Nordküste sind nicht zu unterschätzen.
+**Norden:** In Puerto de la Cruz an der Playa de Martiánez und an Stränden in Anaga wie Almáciga gibt es kräftige Wellen – eher etwas für Erfahrene. Die Strömungen an der Nordküste solltest du nicht unterschätzen.
 
-**El Médano:** Das Mekka für **Teneriffa Kitesurfen** und Windsurfen. Der Passatwind weht hier fast konstant, besonders im Sommer. Im Ort gibt es zahlreiche Schulen und Verleihe. Rund um die Montaña Roja und an der Playa de La Tejita gibt es verschiedene Bereiche. Achte auf die Regeln, wo Kites und Surfer erlaubt sind. Mehr zum Ort auf der [El-Médano-Seite](/de/teneriffa/el-medano).
+**El Médano:** das Mekka zum Kitesurfen und Windsurfen auf Teneriffa. Der Passat weht hier fast konstant, besonders im Sommer. Im Ort gibt es zahlreiche Schulen und Verleihe. Rund um die Montaña Roja und an der Playa de La Tejita gibt es verschiedene Bereiche; halt dich an die Regeln, wo Kites und Surfer erlaubt sind. Mehr zum Ort auf unserer [Seite zu El Médano](/de/teneriffa/el-medano).
 
-Für Anfänger gilt: Nimm am Anfang lieber eine Stunde mit Lehrer, als dich allein in die Wellen zu stürzen. Die Schulen stellen Brett und Neoprenanzug, kennen die Gezeiten und wissen, welcher Strand an welchem Tag passt. Wer schon surft und ein Brett mieten möchte, findet in Las Américas und El Médano mehrere Surfshops.
+Für Anfänger gilt: Buch am Anfang lieber eine Stunde mit Surflehrer, statt dich allein in die Wellen zu stürzen. Die Schulen stellen Brett und Neoprenanzug, kennen die Gezeiten und wissen, welcher Strand an welchem Tag passt. Wer schon surft und nur ein Brett leihen will, findet in Las Américas und El Médano mehrere Surfshops.
 
-Ein Surfkurs für Einsteiger kostet meist etwa 30 bis 60 Euro pro Session, je nach Dauer und Gruppengröße. Kitesurfen ist deutlich teurer, weil es Einzelunterricht und mehr Ausrüstung braucht.
+Ein Surfkurs für Einsteiger kostet meist etwa 30–60 € pro Einheit, je nach Dauer und Gruppengröße. Kitesurfen ist deutlich teurer, weil es Einzelunterricht und mehr Ausrüstung braucht.
 
 ## Wassertemperatur nach Monat
 
-Das Meer um Teneriffa ist nie richtig warm, aber das ganze Jahr über badbar. Ungefähre Werte im Süden:
+Richtig warm ist das Meer um Teneriffa nie, aber baden kannst du das ganze Jahr. Ungefähre Werte im Süden:
 
 | Monat | Wassertemperatur (ca.) |
 |---|---|
@@ -87,17 +92,17 @@ Das Meer um Teneriffa ist nie richtig warm, aber das ganze Jahr über badbar. Un
 | November | 21–22 °C |
 | Dezember | 20 °C |
 
-Im Norden ist das Wasser meist etwas kühler. Zum Tauchen reicht im Winter ein 5-mm-Anzug, im Sommer genügt oft ein 3-mm-Anzug. Zum Schnorcheln im Winter ist ein Shorty angenehm.
+Im Norden ist das Wasser meist etwas kühler. Zum Tauchen reicht im Winter ein 5-mm-Anzug, im Sommer oft ein 3-mm-Anzug. Beim Schnorcheln im Winter ist ein Shorty angenehm.
 
 ## Sicherheit im Atlantik
 
-Der Atlantik ist kein Mittelmeer. Auch an sonnigen Tagen können Wellen, Strömungen und plötzliche Brecher gefährlich werden, vor allem an der Nordküste und an offenen Stränden. Ein paar Regeln:
+Der Atlantik ist nicht das Mittelmeer. Auch an sonnigen Tagen können Wellen, Strömungen und plötzliche Brecher gefährlich werden, vor allem an der Nordküste und an offenen Stränden. Ein paar Regeln:
 
-- **Flaggen beachten:** Grün heißt baden erlaubt, Gelb Vorsicht, Rot Badeverbot.
-- **Nie allein ins Wasser:** Weder beim Schnorcheln noch beim Surfen.
-- **Nicht über nasse Felsen:** Natürliche Lavabecken sehen harmlos aus, aber Wellen können über die Felsen schlagen.
-- **Sonne:** Im Wasser merkst du die Sonne kaum. Trag ein Lycra-Shirt oder nutze wasserfeste Sonnencreme, möglichst riffschonend.
-- **Nach dem Tauchen nicht hoch hinaus:** Fahr nach einem Tauchgang nicht direkt auf den Teide. Wegen der Höhe solltest du den empfohlenen Abstand zwischen Tauchen und Bergtour einhalten. Frag deine Tauchbasis nach der passenden Wartezeit.
+- **Flaggen beachten:** Grün heißt Baden erlaubt, Gelb Vorsicht, Rot Badeverbot.
+- **Nie allein ins Wasser:** weder beim Schnorcheln noch beim Surfen.
+- **Weg von nassen Felsen:** Natürliche Lavabecken sehen harmlos aus, aber Wellen können über die Felsen schlagen.
+- **Sonne:** Im Wasser merkst du die Sonne kaum. Trag ein Lycra-Shirt oder wasserfeste, möglichst riffschonende Sonnencreme.
+- **Nach dem Tauchen nicht hoch hinaus:** Fahr nach einem Tauchgang nicht direkt auf den Teide. Wegen der Höhe solltest du den empfohlenen Abstand zwischen Tauchen und Bergtour einhalten; frag deine Tauchbasis nach der passenden Wartezeit.
 
 Wenn du unsicher bist, frag Einheimische, Rettungsschwimmer oder die Tauch- und Surfschulen vor Ort. Sie kennen die Bedingungen am besten.
 
@@ -107,32 +112,34 @@ Wenn du unsicher bist, frag Einheimische, Rettungsschwimmer oder die Tauch- und 
 - **Einsteiger:** Schnuppertauchen oder Surfkurs im Süden.
 - **Fortgeschrittene:** Tauchgänge an Steilwänden und Wracks, Wellen im Norden, Kitesurfen in El Médano.
 
-Für die Küste mal von oben: Eine geführte Motorradtour über die Panoramastraßen der Costa Sur bis zu den Klippen von Los Gigantes ist eine gute Ergänzung zum Wassertag. Mehr dazu in [Motorrad mieten auf Teneriffa](/de/blog/motorrad-mieten-teneriffa).
+Und wenn du die Küste mal von oben sehen willst: Eine geführte Motorradtour über die Panoramastraßen der Costa Sur bis zu den Klippen von Los Gigantes ist die perfekte Ergänzung zum Tag am Wasser. Mehr dazu unter [Motorrad mieten auf Teneriffa](/de/blog/motorrad-mieten-teneriffa).
 
 ## Angebote
 
-Auf VengaPass findest du Gutscheine für Erlebnisse lokaler Anbieter in der Kategorie [Erlebnisse](/de/kategorie/experiencias). Das Angebot rund ums Meer bauen wir laufend aus. Schau vorbei, bevor du einen Kurs oder Ausflug buchst. Weitere Ideen findest du auch unter [Unternehmungen auf Teneriffa](/de/unternehmungen-teneriffa).
+Auf VengaPass findest du Gutscheine für Erlebnisse lokaler Anbieter in der Kategorie [Erlebnisse](/de/kategorie/experiencias). Das Angebot rund ums Meer bauen wir laufend aus – schau also vorbei, bevor du einen Kurs oder Ausflug buchst. Weitere Ideen findest du unter [Unternehmungen auf Teneriffa](/de/unternehmungen-teneriffa).
 
 ## Häufige Fragen
 
 ### Kann ich auf Teneriffa ohne Erfahrung tauchen?
 
-Ja, mit einem Schnuppertauchgang. Du tauchst mit einem Instruktor auf geringer Tiefe. Du solltest schwimmen können und gesund sein.
+Ja, mit einem Schnuppertauchgang. Du tauchst mit einem Tauchlehrer in geringer Tiefe. Du solltest schwimmen können und gesund sein.
 
 ### Wo sieht man auf Teneriffa Schildkröten?
 
-Vor allem an einigen Buchten im Südwesten, etwa bei El Puertito in Adeje. Halte immer Abstand und füttere die Tiere nicht.
+Vor allem in einigen Buchten im Südwesten, etwa bei El Puertito in Adeje. Halt immer Abstand und füttere die Tiere nicht.
 
 ### Wo kann man auf Teneriffa surfen lernen?
 
-Im Süden rund um Playa de las Américas und Costa Adeje gibt es viele Surfschulen. Für Kitesurfen ist El Médano die erste Adresse.
+Im Süden rund um Playa de las Américas und Costa Adeje gibt es viele Surfschulen. Zum Kitesurfen ist El Médano die erste Adresse.
 
 ### Wie warm ist das Meer auf Teneriffa?
 
-Etwa 18 bis 19 Grad im Februar und März und bis zu 23 bis 24 Grad im September und Oktober.
+Etwa 18–19 Grad im Februar und März und bis zu 23–24 Grad im September und Oktober.
 
 ### Darf man mit Delfinen schwimmen?
 
-Nein, gezieltes Schwimmen mit wilden Walen und Delfinen ist nicht erlaubt. Beobachte sie vom Boot aus, bei Anbietern mit dem Siegel „Barco Azul“.
+Nein, gezieltes Schwimmen mit wilden Walen und Delfinen ist verboten. Beobachte sie vom Boot aus, am besten bei Anbietern mit dem Siegel „Barco Azul“.
 
-Bereit für den Sprung ins Wasser? [Entdecke die Erlebnisse auf VengaPass](/de/shop) und plane deinen Meer-Tag im Voraus.
+Bereit für den Sprung ins Wasser? [Entdecke die Erlebnisse auf VengaPass](/de/shop) und plan deinen Tag am Meer im Voraus.
+
+*Titelbild: [Mataparda](https://commons.wikimedia.org/wiki/File:Kitesurf_en_El_M%C3%A9dano.jpg) · CC BY-SA 2.0*

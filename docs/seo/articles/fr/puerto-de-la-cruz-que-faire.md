@@ -2,12 +2,13 @@
 group: g-g-north
 lang: fr
 slug: puerto-de-la-cruz-que-faire
-title: "Puerto de la Cruz (Tenerife) : que faire et où manger"
-metaTitle: "Puerto de la Cruz Tenerife : que faire, où manger"
-metaDescription: "Puerto de la Cruz à Tenerife : vieille ville, Lago Martiánez, plages, Jardin botanique, où manger et excursions vers La Orotava, le Teide et Garachico."
-excerpt: "Vieille ville, Lago Martiánez, Jardin botanique, plages de sable noir et bonnes tables : notre guide pour profiter de Puerto de la Cruz, au nord de Tenerife."
+title: "Puerto de la Cruz (Tenerife) : que faire et où manger"
+metaTitle: "Puerto de la Cruz Tenerife : que faire, où manger"
+metaDescription: "Puerto de la Cruz à Tenerife : vieille ville, Lago Martiánez, plages, Jardin botanique, où manger et excursions vers La Orotava, le Teide et Garachico."
+excerpt: "Vieille ville, Lago Martiánez, Jardin botanique, plages de sable noir et bonnes tables : notre guide pour profiter de Puerto de la Cruz, au nord de Tenerife."
 coverKey: streetCafe
-coverAlt: "Terrasse de café dans une rue de la vieille ville"
+cover: /blog/g-g-north/puerto-de-la-cruz-aerial.webp
+coverAlt: "Vue aérienne de la Playa Jardín et de Puerto de la Cruz, avec la vallée de La Orotava en arrière-plan"
 category: "Zones"
 tags: ["Puerto de la Cruz", "nord de Tenerife", "Lago Martiánez", "Jardin botanique"]
 publishedAt: 2026-12-09
@@ -18,89 +19,95 @@ primaryKeyword: "puerto de la cruz tenerife"
 secondaryKeywords: ["puerto de la cruz", "puerto de la cruz espagne", "restaurant puerto de la cruz", "jardin botanique puerto de la cruz", "location scooter puerto de la cruz"]
 ---
 
-Puerto de la Cruz, à Tenerife, est la station balnéaire historique de l'île. Bien avant que le sud ne se couvre d'hôtels, les voyageurs britanniques venaient y passer l'hiver, attirés par la douceur du climat et la vue sur le Teide. Aujourd'hui, la ville a gardé un vrai centre ancien, un port de pêche actif, des jardins centenaires et une ambiance plus canarienne que les stations du sud. C'est un excellent camp de base pour découvrir le nord. Voici ce qu'il faut voir à Puerto de la Cruz, où manger et quelles excursions faire depuis la ville.
+Puerto de la Cruz, à Tenerife, est la station balnéaire historique de l'île. Bien avant que le sud ne se couvre d'hôtels, les Britanniques venaient y passer l'hiver, séduits par la douceur du climat et la vue sur le Teide. La ville a gardé un vrai centre ancien, un port de pêche en activité, des jardins centenaires et une ambiance bien plus canarienne que les stations du sud. C'est un excellent point de chute pour découvrir le nord. Voici ce qu'il faut voir à Puerto de la Cruz, où manger et quelles excursions faire depuis la ville.
 
-## La vieille ville de Puerto de la Cruz
+## Puerto de la Cruz, Tenerife : la vieille ville et le port
 
-Commencez par la **Plaza del Charco**, le cœur de la ville. Bordée de lauriers d'Inde, de terrasses et de kiosques, elle s'anime du matin au soir. De là, quelques rues suffisent pour rejoindre l'essentiel :
+Commencez par la **Plaza del Charco**, le cœur de la ville. Plantée de lauriers d'Inde, bordée de terrasses et de kiosques, elle vit du matin au soir. De là, l'essentiel est à quelques rues :
 
-- **Le port de pêche (muelle pesquero)**, où les barques colorées sont tirées sur la rampe. Juste à côté, la **Casa de la Real Aduana**, ancienne douane, compte parmi les plus vieux bâtiments de la ville.
-- **L'église Nuestra Señora de la Peña de Francia**, avec ses jardins et sa place, en plein centre.
-- **La Ranilla**, l'ancien quartier des pêcheurs, aux maisons basses et aux murs décorés de grandes fresques de street art. C'est aussi un quartier où l'on mange bien.
-- **Le Castillo de San Felipe**, petit fort du XVIIe siècle au bout de la Playa Jardín, aujourd'hui centre culturel.
-- **La promenade de San Telmo**, avec sa petite chapelle blanche face à l'océan.
+- **Le port de pêche (muelle pesquero)**, où les barques colorées sont hissées sur la cale. Juste à côté, la **Casa de la Real Aduana**, l'ancienne douane, est l'un des plus vieux bâtiments de la ville.
+- **L'église Nuestra Señora de la Peña de Francia**, sa place et ses jardins, en plein centre.
+- **La Ranilla**, l'ancien quartier des pêcheurs, ses maisons basses et ses murs couverts de grandes fresques de street art. On y mange bien, aussi.
+- **Le Castillo de San Felipe**, petit fort du XVIIe siècle au bout de la Playa Jardín, devenu centre culturel.
+- **La promenade de San Telmo** et sa petite chapelle blanche face à l'océan.
 
-La vieille ville se visite à pied en une demi-journée. Montez ensuite au **Mirador de La Paz** pour une vue sur la baie et, par temps clair, sur le Teide.
+Une demi-journée à pied suffit pour la vieille ville. Montez ensuite au **Mirador de La Paz** pour la vue sur la baie et, par temps clair, sur le Teide.
 
 ## Lago Martiánez et plages de Puerto de la Cruz
 
-**Le Lago Martiánez** est l'emblème de Puerto. Imaginé par l'artiste lanzarotéen César Manrique, ce complexe de piscines d'eau de mer, de jardins et de sculptures en pierre volcanique s'avance au bord de l'océan. C'est la solution idéale quand la mer est trop agitée pour se baigner, ce qui arrive souvent sur cette côte nord exposée à la houle. L'entrée est payante ; vérifiez les horaires, qui varient selon la saison.
+**Le Lago Martiánez** est l'emblème de Puerto. Imaginé par l'artiste de Lanzarote César Manrique, cet ensemble de piscines d'eau de mer, de jardins et de sculptures en pierre volcanique s'avance au bord de l'océan. La solution idéale quand la mer est trop forte pour se baigner, ce qui arrive souvent sur cette côte nord exposée à la houle. L'entrée est payante ; vérifiez les horaires, qui changent selon la saison.
 
 **Les plages.** Ici, le sable est noir, d'origine volcanique.
-- **Playa Jardín** : une longue plage de sable noir bordée de jardins tropicaux, à l'ouest de la ville. La plus agréable pour passer la journée.
-- **Playa Martiánez** : à l'est, prisée des surfeurs et des bodyboarders.
-- **Playa de San Telmo** : petite plage protégée en plein centre, pratique pour une baignade rapide par mer calme.
+- **Playa Jardín** : une longue plage de sable noir bordée de jardins tropicaux, à l'ouest de la ville. La plus agréable pour y passer la journée.
+- **Playa Martiánez** : à l'est, le repaire des surfeurs et des bodyboardeurs.
+- **Playa de San Telmo** : petite plage abritée en plein centre, pratique pour un plongeon rapide par mer calme.
 
-Attention : la côte nord est puissante. Respectez toujours les drapeaux et ne vous baignez pas hors des zones surveillées quand la mer est forte.
+Attention, la mer est puissante sur la côte nord. Respectez toujours les drapeaux et ne vous baignez pas hors des zones surveillées quand elle est forte.
+
+<figure><img src="/blog/g-g-north/lago-martianez.webp" alt="Bassins bleus du Lago Martiánez, palmiers et plage de sable noir au bord de l'océan à Puerto de la Cruz" width="1200" height="523"><figcaption>Le Lago Martiánez, imaginé par César Manrique. Photo : <a href="https://commons.wikimedia.org/wiki/File:Lago_Marti%C3%A1nez_qtl1.jpg">Quartl</a> · CC BY-SA 3.0</figcaption></figure>
 
 ## Le Jardin botanique de Puerto de la Cruz
 
-Le **Jardín Botánico** (officiellement Jardín de Aclimatación de La Orotava) a été créé en 1788 sur ordre du roi Charles III. L'objectif : acclimater des plantes tropicales venues des colonies avant de les envoyer en Espagne. Plus de deux siècles plus tard, le jardin botanique de Puerto de la Cruz abrite des milliers d'espèces sur un peu plus de deux hectares : palmiers, ficus géants aux racines aériennes, broméliacées, arbres à épices. Comptez une à deux heures, et allez-y le matin pour profiter de la fraîcheur.
+Le **Jardín Botánico** (de son nom officiel Jardín de Aclimatación de La Orotava) a été créé en 1788 sur ordre du roi Charles III, pour acclimater les plantes tropicales venues des colonies avant de les envoyer en Espagne. Plus de deux siècles plus tard, le jardin botanique de Puerto de la Cruz réunit des milliers d'espèces sur un peu plus de deux hectares : palmiers, ficus géants aux racines aériennes, broméliacées, arbres à épices. Comptez une à deux heures et venez le matin, à la fraîche.
 
-Autres jardins à découvrir :
-- **Le Sitio Litre**, un jardin historique britannique connu pour ses orchidées et son dragonnier.
-- **Le parc Taoro**, sur les hauteurs, avec ses cascades, ses chemins et ses vues sur la ville.
+D'autres jardins valent la visite :
+- **Le Sitio Litre**, jardin historique d'origine britannique, connu pour ses orchidées et son dragonnier.
+- **Le parc Taoro**, sur les hauteurs, avec ses cascades, ses allées et ses vues sur la ville.
 
-Et bien sûr, **Loro Parque**, le grand parc animalier de la ville, qui attire des visiteurs de toute l'île. Son entrée est onéreuse : prévoyez une journée entière si vous y allez.
+Sans oublier **Loro Parque**, le grand parc animalier de la ville, qui attire des visiteurs de toute l'île. L'entrée est chère : prévoyez-y une journée entière.
+
+<figure><img src="/blog/g-g-north/botanical-garden.webp" alt="Allées, palmiers, cycas et arbres tropicaux du jardin botanique de Puerto de la Cruz" width="1200" height="1011"><figcaption>Dans les allées du Jardín Botánico. Photo : <a href="https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_Bot%C3%A1nico_de_Puerto_de_la_Cruz_%E2%80%93_Encephalartos_laurentianus.jpg">Cayambe</a> · CC BY-SA 4.0</figcaption></figure>
 
 ## Où manger à Puerto de la Cruz
 
-Puerto de la Cruz est l'une des meilleures villes de l'île pour manger canarien à prix raisonnable. Quelques repères pour choisir un restaurant à Puerto de la Cruz :
+Puerto de la Cruz est l'une des meilleures villes de l'île pour manger canarien sans se ruiner. Quelques repères pour choisir un restaurant à Puerto de la Cruz :
 
-- **Autour du port et à La Ranilla** : petites salles qui servent le poisson du jour grillé, les lapas, les calamars et les papas arrugadas avec mojo. Regardez ce que mangent les habitants et demandez ce qui est arrivé le matin.
-- **Dans la vieille ville** : bars à tapas et restaurants de cuisine canarienne traditionnelle (chèvre, lapin en salmorejo, potaje). Les terrasses de la Plaza del Charco sont agréables pour un verre, souvent plus chères pour un repas.
-- **Sur les hauteurs** : la vallée de La Orotava et Los Realejos, à quelques minutes en voiture, sont pleines de guachinches, ces tables familiales où l'on boit le vin de la maison. Notre [guide des guachinches](/blog/guachinches-tenerife-que-son) explique comment les choisir.
-- **Pour le café** : demandez un barraquito, le café en couches typique de Tenerife.
+- **Autour du port et à La Ranilla** : petites salles qui servent le poisson du jour grillé, les lapas (patelles), les calamars et les papas arrugadas au mojo. Regardez ce que mangent les habitants et demandez ce qui est arrivé le matin.
+- **Dans la vieille ville** : bars à tapas et cuisine canarienne traditionnelle (chèvre, lapin en salmorejo, potaje). Les terrasses de la Plaza del Charco sont parfaites pour un verre, souvent plus chères pour un repas.
+- **Sur les hauteurs** : la vallée de La Orotava et Los Realejos, à quelques minutes en voiture, regorgent de guachinches, ces tables familiales où l'on boit le vin de la maison.
+- **Pour le café** : demandez un barraquito, le café en couches typique de Tenerife.
 
-Prix indicatifs : un repas simple dans une adresse canarienne coûte souvent entre 15 et 30 € par personne, davantage pour une table plus élaborée ; les prix varient selon le lieu. Pour toutes les spécialités à goûter, voir [que manger à Tenerife](/fr/blog/que-manger-a-tenerife-specialites) et notre catégorie [restaurants](/fr/categorie/restaurantes).
+Côté budget, un repas simple dans une adresse canarienne revient souvent à 15–30 € par personne, davantage pour une table plus recherchée ; les prix varient d'un endroit à l'autre. Pour les spécialités à goûter, voir notre guide [que manger à Tenerife](/fr/blog/que-manger-a-tenerife-specialites), et pour les bons plans, nos offres de [restaurants à Puerto de la Cruz](/fr/tenerife/puerto-de-la-cruz/restaurantes).
 
-Après une journée de marche, la ville compte aussi de nombreux centres de massage et spas : voir notre catégorie [bien-être](/fr/categorie/bienestar).
+Après une journée de marche, les centres de massage et les spas ne manquent pas en ville : voir nos offres [massage et bien-être à Puerto de la Cruz](/fr/tenerife/puerto-de-la-cruz/bienestar).
 
 ## Excursions depuis Puerto de la Cruz
 
-Puerto est idéalement placé pour explorer le nord :
+Puerto est idéalement placé pour rayonner dans le nord :
 
-- **La Orotava** (15 minutes) : la vieille ville et ses balcons de bois, la Casa de los Balcones, l'église de la Concepción et les jardins du Marquesado de la Quinta Roja. Voir notre [page La Orotava](/fr/tenerife/la-orotava).
-- **Le Teide** (environ une heure) : par la route TF-21 qui traverse la vallée, puis la forêt de pins et enfin Las Cañadas. Notre [guide du Teide](/blog/excursion-al-teide-guia) donne les infos pratiques sur le téléphérique et le permis.
-- **Icod de los Vinos et Garachico** (environ 40 minutes) : le Drago millénaire, puis le village de Garachico reconstruit sur la lave et ses piscines naturelles d'El Caletón. Ce parcours est aussi le thème de notre [tour à moto à Icod et Garachico](/fr/produit/tour-guiado-en-moto-a-icod-de-los-vinos-y-garachico-la-ruta-mas-autentica-de-tenerife) (à partir de 159 €, tarif indicatif au moment de la rédaction).
-- **La Laguna et Anaga** : la ville classée UNESCO puis la forêt de lauriers, à environ 30 à 45 minutes.
-- **Le sentier côtier vers la Rambla de Castro** : une jolie balade entre falaises, palmiers et vieilles batteries de canons.
+- **La Orotava** (15 minutes) : la vieille ville et ses balcons de bois, la Casa de los Balcones, l'église de la Concepción et les jardins du Marquesado de la Quinta Roja. Voir notre page [que faire à La Orotava](/fr/tenerife/la-orotava).
+- **Le Teide** (environ une heure) : par la route TF-21 qui traverse la vallée, puis la forêt de pins et enfin Las Cañadas. Pensez à réserver le téléphérique et, pour le sommet, le permis du parc.
+- **Icod de los Vinos et Garachico** (environ 40 minutes) : le Drago millénaire, puis le village de Garachico reconstruit sur la lave et ses piscines naturelles d'El Caletón. Ce parcours est aussi le thème de notre [tour à moto à Icod et Garachico](/fr/produit/tour-guiado-en-moto-a-icod-de-los-vinos-y-garachico-la-ruta-mas-autentica-de-tenerife) (à partir de 159 €, tarif indicatif au moment de la rédaction).
+- **La Laguna et Anaga** : la ville classée UNESCO puis la forêt de lauriers, à environ 30 à 45 minutes.
+- **Le sentier côtier vers la Rambla de Castro** : une jolie balade entre falaises, palmiers et vieilles batteries de canons.
 
-**Se déplacer.** Les bus TITSA relient Puerto à La Orotava, Santa Cruz et Icod. Pour plus de liberté, une voiture ou une moto est idéale. La location de scooter à Puerto de la Cruz convient pour les trajets courts en ville et vers La Orotava ; pour le Teide ou Anaga, une moto plus puissante sera bien plus confortable dans les montées.
+**Se déplacer.** Les bus TITSA relient Puerto à La Orotava, à Santa Cruz et à Icod. Pour plus de liberté, rien ne vaut une voiture ou une moto. La location de scooter à Puerto de la Cruz suffit pour les petits trajets en ville et jusqu'à La Orotava ; pour le Teide ou Anaga, une moto plus puissante sera bien plus confortable dans les côtes.
 
-Pour le reste de l'île, consultez [que faire à Tenerife](/fr/blog/que-faire-a-tenerife) et notre [page Puerto de la Cruz](/fr/tenerife/puerto-de-la-cruz).
+Pour le reste de l'île, consultez nos idées [que faire à Tenerife](/fr/blog/que-faire-a-tenerife) ; toutes les offres de la ville sont sur notre page [Puerto de la Cruz](/fr/tenerife/puerto-de-la-cruz).
+
+<figure><img src="/blog/g-g-north/drago-icod.webp" alt="Le Drago millénaire d'Icod de los Vinos, son tronc massif et sa couronne en parasol, à côté d'un palmier" width="1000" height="667"><figcaption>Le Drago d'Icod de los Vinos, à 40 minutes de Puerto. Photo : <a href="https://commons.wikimedia.org/wiki/File:20250706_Drago_de_Icod_de_los_Vinos_05.jpg">Flocci Nivis</a> · CC BY-SA 4.0</figcaption></figure>
 
 ## Bons plans à Puerto de la Cruz
 
 - **Logez près de la vieille ville** pour tout faire à pied.
-- **Hiver comme été**, le climat reste doux, mais prévoyez un pull : les soirées du nord sont plus fraîches qu'au sud.
-- **Combinez** Lago Martiánez et Playa Jardín selon l'état de la mer.
+- **Hiver comme été**, le climat reste doux, mais prévoyez un pull : les soirées sont plus fraîches au nord qu'au sud.
+- **Alternez** Lago Martiánez et Playa Jardín selon l'état de la mer.
 - **Réservez** vos excursions à l'avance en haute saison, notamment en février.
 
 ## FAQ
 
-### Puerto de la Cruz vaut-il le détour ?
-Oui. C'est la ville la plus vivante et la plus authentique des stations balnéaires de Tenerife, avec un vrai centre ancien, de bonnes tables et un accès facile au Teide et aux villages du nord.
+### Puerto de la Cruz vaut-il le détour ?
+Oui. C'est la station balnéaire la plus vivante et la plus authentique de Tenerife, avec un vrai centre ancien, de bonnes tables et un accès facile au Teide et aux villages du nord.
 
-### Peut-on se baigner à Puerto de la Cruz ?
-Oui, à la Playa Jardín, à la Playa de San Telmo ou au Lago Martiánez. La mer peut être forte au nord : respectez les drapeaux.
+### Peut-on se baigner à Puerto de la Cruz ?
+Oui, à la Playa Jardín, à la Playa de San Telmo ou au Lago Martiánez. La mer peut être forte au nord : respectez les drapeaux.
 
-### Combien de temps pour visiter le Jardin botanique ?
+### Combien de temps pour visiter le Jardin botanique ?
 Une à deux heures suffisent pour en faire le tour tranquillement.
 
-### Faut-il une voiture à Puerto de la Cruz ?
+### Faut-il une voiture à Puerto de la Cruz ?
 Pas pour la ville, qui se visite à pied. Pour les excursions vers le Teide, Masca ou Anaga, une voiture ou une moto de location est plus pratique que le bus.
 
-Envie de partir à la découverte du nord ? Découvrez les [offres VengaPass à Tenerife](/fr/offres-tenerife) et nos tours guidés à moto vers le Teide, Icod et Garachico.
+Envie d'explorer le nord ? Découvrez les [offres VengaPass à Tenerife](/fr/offres-tenerife) et nos tours guidés à moto vers le Teide, Icod et Garachico.
 
-*Vous tenez un restaurant ou une activité à Puerto de la Cruz ? Présentez votre offre aux visiteurs sur [VengaPass pour les professionnels](/fr/professionnels).*
+*Vous tenez un restaurant ou une activité à Puerto de la Cruz ? Présentez votre offre aux visiteurs sur [VengaPass pour les professionnels](/fr/professionnels).*

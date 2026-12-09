@@ -2,12 +2,13 @@
 group: g-b-sights
 lang: fr
 slug: que-faire-a-tenerife
-title: "Que faire à Tenerife : 20 idées, du Teide aux plages du sud"
-metaTitle: "Que faire à Tenerife : 20 idées du Teide aux plages"
-metaDescription: "Que faire à Tenerife ? Teide, Anaga, Masca, villes coloniales, piscines naturelles et sorties en mer : 20 idées et un itinéraire de 4 ou 7 jours."
-excerpt: "Volcan, forêts de lauriers, villages coloniaux, piscines naturelles et océan : nos 20 idées pour visiter Tenerife, avec un itinéraire de 4 ou 7 jours."
+title: "Que faire à Tenerife : 20 idées, du Teide aux plages du sud"
+metaTitle: "Que faire à Tenerife : 20 idées du Teide aux plages"
+metaDescription: "Que faire à Tenerife ? Teide, Anaga, Masca, villes coloniales, piscines naturelles et sorties en mer : 20 idées et un itinéraire de 4 ou 7 jours."
+excerpt: "Volcan, forêts de lauriers, villages coloniaux, piscines naturelles et océan : nos 20 idées pour visiter Tenerife, avec un itinéraire de 4 ou 7 jours."
 coverKey: teide
-coverAlt: "Route volcanique au pied du Teide, dans le parc national"
+cover: /blog/g-b-sights/teide-roque-cinchado.webp
+coverAlt: "Le Teide derrière le Roque Cinchado, aux Roques de García, sous un ciel bleu"
 category: "Que faire"
 tags: ["Tenerife", "itinéraire", "Teide", "Anaga", "plages"]
 publishedAt: 2026-12-09
@@ -19,102 +20,110 @@ primaryKeyword: "que faire a tenerife"
 secondaryKeywords: ["que faire à tenerife", "tenerife que faire", "visiter tenerife", "tenerife que visiter", "visiter tenerife en une semaine", "que voir a tenerife", "tenerife nord"]
 ---
 
-Que faire à Tenerife quand on n'a qu'une semaine, ou même quatre jours ? L'île la plus grande des Canaries surprend tous ceux qui ne la connaissent que par ses plages du sud : on y trouve le plus haut sommet d'Espagne, une forêt primaire de lauriers, des villes coloniales classées, des falaises de six cents mètres et un océan où les dauphins vivent toute l'année. Voici 20 idées concrètes pour visiter Tenerife, classées par secteur, puis un itinéraire de 4 et de 7 jours. Nous vivons ici : les conseils sont pratiques, pas des cartes postales.
+Que faire à Tenerife quand on n'a qu'une semaine, voire quatre jours ? La plus grande des Canaries surprend ceux qui ne la connaissent que par les plages du sud : on y trouve le plus haut sommet d'Espagne, une forêt de lauriers d'un autre âge, une ville coloniale classée par l'UNESCO, des falaises de six cents mètres et un océan où les dauphins vivent toute l'année. Voici 20 idées concrètes pour visiter Tenerife, classées par secteur, suivies d'un itinéraire de 4 et de 7 jours. Nous vivons sur l'île : ce sont des conseils pratiques, pas des cartes postales.
 
-## Nord ou sud : où loger pour visiter Tenerife ?
+## Que faire à Tenerife : d'abord, loger au nord ou au sud ?
 
-C'est la première question, et elle conditionne tout le séjour.
+C'est la première question à se poser, car elle conditionne tout le séjour.
 
-- **Le sud** (Costa Adeje, Los Cristianos, Playa de las Américas) est sec et ensoleillé presque tous les jours. C'est là que se concentrent les hôtels, les plages aménagées et la vie nocturne. Idéal pour le farniente et les sorties en mer.
-- **Le nord** (Puerto de la Cruz, La Orotava, La Laguna) est plus vert, plus frais et plus canarien. Les nuages des alizés y passent souvent le matin, mais c'est le meilleur camp de base pour la randonnée, la gastronomie et les villages historiques.
+- **Le sud** (Costa Adeje, Los Cristianos, Playa de las Américas) est sec et ensoleillé presque tous les jours. Il concentre les hôtels, les plages aménagées et la vie nocturne. Idéal pour le farniente et les sorties en mer.
+- **Le nord** (Puerto de la Cruz, La Orotava, La Laguna) est plus vert, plus frais et plus canarien. Les nuages poussés par les alizés s'y accrochent souvent le matin, mais c'est le meilleur camp de base pour la randonnée, la bonne cuisine et les villes historiques.
 
-Tenerife n'est pas immense : l'autoroute fait le tour d'une bonne partie de l'île et on traverse du sud au nord en une heure environ. Beaucoup de voyageurs logent au sud et font deux ou trois journées d'excursion au nord. Si vous aimez marcher et manger local, l'inverse fonctionne très bien aussi. Pour le détail par zone, voyez nos pages [Costa Adeje](/fr/tenerife/costa-adeje) et [Puerto de la Cruz](/fr/tenerife/puerto-de-la-cruz).
+Tenerife n'est pas si grande : l'autoroute fait le tour d'une bonne partie de l'île et l'on rejoint le nord depuis le sud en une heure environ. Beaucoup de voyageurs logent au sud et consacrent deux ou trois journées au nord. Si vous aimez marcher et manger local, l'inverse marche très bien aussi.
 
-## Le Teide, incontournable de Tenerife
+## Le Teide, le géant de l'île
 
-**1. Monter au parc national du Teide.** Classé au patrimoine mondial de l'UNESCO, le parc est un paysage lunaire de coulées de lave, de pierres ponces et de cratères, à plus de 2 000 mètres. Même sans grimper au sommet, la route qui traverse Las Cañadas vaut à elle seule la journée.
+**1. Monter au parc national du Teide.** Inscrit au patrimoine mondial de l'UNESCO, le parc offre un paysage lunaire de coulées de lave, de pierre ponce et de cratères, à plus de 2 000 mètres d'altitude. Même sans viser le sommet, la route qui traverse Las Cañadas vaut à elle seule la journée.
 
-**2. Prendre le téléphérique.** Le Teleférico del Teide monte jusqu'à La Rambleta, vers 3 555 mètres. Réservez en ligne, surtout en haute saison, et vérifiez la météo : il ferme par grand vent. Pour atteindre le cratère (3 715 m), il faut un permis gratuit délivré par le parc national pour le dernier sentier, le Telesforo Bravo. Tous les détails dans notre [guide pour visiter le Teide](/blog/excursion-al-teide-guia).
+**2. Prendre le téléphérique.** Le Teleférico del Teide monte jusqu'à La Rambleta, vers 3 555 mètres. Réservez en ligne, surtout en haute saison, et surveillez la météo : il ne fonctionne pas par grand vent. Pour atteindre le cratère (3 715 m), le dernier sentier, le Telesforo Bravo, exige un permis gratuit délivré par le parc national. Offres et infos pratiques sur notre page [parc national du Teide](/fr/tenerife/teide).
 
-**3. Faire le tour des Roques de García.** Une boucle facile d'environ une heure et demie autour des formations rocheuses les plus photographiées de l'île.
+**3. Faire le tour des Roques de García.** Une boucle facile d'environ une heure et demie autour des rochers les plus photographiés de l'île.
 
-**4. Rester pour le coucher de soleil et les étoiles.** Le ciel du Teide est l'un des meilleurs d'Europe pour l'observation astronomique. Prévoyez une vraie veste : il peut faire près de zéro degré le soir, même en été.
+**4. Rester pour le coucher de soleil et les étoiles.** Le ciel du Teide compte parmi les meilleurs d'Europe pour observer les étoiles. Emportez une vraie veste : le soir, le thermomètre peut frôler zéro, même en été.
 
-**5. Y monter à moto.** Les quatre routes d'accès au Teide comptent parmi les plus belles d'Europe pour rouler. Notre [tour guidé à moto au Teide](/fr/produit/tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife) part de Costa Adeje et passe par Vilaflor (à partir de 189 €, tarif indicatif au moment de la rédaction).
+**5. Y monter à moto.** Les quatre routes qui mènent au Teide figurent parmi les plus belles d'Europe à moto. Notre [tour guidé à moto au Teide](/fr/produit/tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife) part de Costa Adeje et passe par Vilaflor (à partir de 189 €, tarif indicatif au moment de la rédaction).
 
 ## Anaga et Masca, la Tenerife sauvage
 
-**6. Marcher dans la laurisilva d'Anaga.** À l'extrême nord-est, le massif d'Anaga est une réserve de biosphère couverte d'une forêt humide héritée de l'ère tertiaire. Le centre des visiteurs de Cruz del Carmen et le court Sendero de los Sentidos sont parfaits pour commencer.
+**6. Marcher dans la laurisilva d'Anaga.** À la pointe nord-est, le massif d'Anaga, réserve de biosphère, est couvert d'une forêt humide héritée de l'ère tertiaire. Le centre d'accueil de Cruz del Carmen et le court Sendero de los Sentidos sont parfaits pour commencer.
 
-**7. Descendre à Taganana et Benijo.** Un village accroché aux pentes, puis des plages de sable noir battues par l'Atlantique, avec le Roque de las Bodegas en toile de fond.
+**7. Descendre à Taganana et Benijo.** Un village accroché à la pente, puis des plages de sable noir battues par l'Atlantique, avec le Roque de las Bodegas en toile de fond.
 
-**8. Découvrir le barranco de Masca.** Au nord-ouest, dans le massif de Teno, le hameau de Masca et son ravin spectaculaire attirent les randonneurs. L'accès au sentier du barranco se fait sur réservation et les conditions changent régulièrement : vérifiez avant de partir. Le village lui-même se visite librement par une route étroite et vertigineuse.
+**8. Découvrir le barranco de Masca.** Au nord-ouest, dans le massif de Teno, le hameau de Masca et son ravin spectaculaire attirent les randonneurs. Le sentier du barranco se fait sur réservation et les conditions d'accès changent régulièrement : renseignez-vous avant de partir. Le village, lui, se visite librement, au bout d'une route étroite et vertigineuse.
 
-**9. Rouler sur les crêtes d'Anaga.** Les virages entre Cruz del Carmen et le Pico del Inglés font le bonheur des motards. Voir notre [tour à moto dans Anaga](/fr/produit/tour-guiado-en-moto-por-anaga-bosques-miradores-y-carreteras-unicas). Pour les sentiers, lisez aussi notre guide [randonnée à Tenerife](/fr/blog/randonnee-tenerife-plus-beaux-sentiers).
+**9. Rouler sur les crêtes d'Anaga.** Les lacets entre Cruz del Carmen et le Pico del Inglés font le bonheur des motards. Pour les sentiers, lisez notre guide de la [randonnée à Tenerife](/fr/blog/randonnee-tenerife-plus-beaux-sentiers).
 
-## Villes et villages : La Laguna, La Orotava, Garachico
+<figure><img src="/blog/g-b-sights/anaga-roque-taborno.webp" alt="Montagnes verdoyantes d'Anaga et pointe du Roque de Taborno, avec l'Atlantique à l'horizon" width="1200" height="800"><figcaption>Le Roque de Taborno, dans le massif d'Anaga. Photo : <a href="https://commons.wikimedia.org/wiki/File:J00_722_Roque_de_Taborno.jpg">Falk2</a> · CC BY-SA 4.0</figcaption></figure>
 
-**10. Flâner dans La Laguna.** Ancienne capitale, ville universitaire et site UNESCO, San Cristóbal de La Laguna a servi de modèle à plusieurs villes coloniales d'Amérique. Rues piétonnes, façades colorées, cafés et bars à tapas : allez-y en fin d'après-midi. Plus d'infos sur la [page La Laguna](/fr/tenerife/la-laguna).
+## Villes et villages : La Laguna, La Orotava, Garachico
 
-**11. Admirer les balcons de La Orotava.** Le centre historique, avec la Casa de los Balcones et l'église de la Concepción, domine une vallée de bananiers et de vignes. C'est aussi le pays des guachinches, ces tables familiales où l'on boit le vin de la maison ([qu'est-ce qu'un guachinche ?](/blog/guachinches-tenerife-que-son)).
+**10. Flâner dans La Laguna.** Ancienne capitale, ville étudiante et site UNESCO, San Cristóbal de La Laguna a servi de modèle à plusieurs villes coloniales d'Amérique. Rues piétonnes, façades colorées, cafés et bars à tapas : le meilleur moment, c'est la fin d'après-midi. Plus d'adresses sur notre page [La Laguna](/fr/tenerife/la-laguna).
 
-**12. Passer une matinée à Puerto de la Cruz.** Le port de pêche, la place du Charco, le Jardín Botánico et le Lago Martiánez. Tout est détaillé dans notre article [Puerto de la Cruz : que faire et où manger](/fr/blog/puerto-de-la-cruz-que-faire).
+**11. Admirer les balcons de La Orotava.** Le centre historique, avec la Casa de los Balcones et l'église de la Concepción, domine une vallée de bananiers et de vignes. C'est aussi le pays des guachinches, ces tables familiales où l'on boit le vin de la maison.
+
+**12. Passer une matinée à Puerto de la Cruz.** Le petit port de pêche, la place du Charco, le Jardín Botánico et le Lago Martiánez. Tout est détaillé dans notre article [que faire à Puerto de la Cruz](/fr/blog/puerto-de-la-cruz-que-faire).
 
 **13. Voir le Drago d'Icod et Garachico.** À Icod de los Vinos, le dragonnier millénaire est le symbole végétal de l'île. Quelques kilomètres plus bas, Garachico, partiellement détruit par une éruption en 1706, a été reconstruit sur la lave.
 
-**14. Visiter Santa Cruz.** La capitale est souvent oubliée. Son Mercado de Nuestra Señora de África, l'Auditorio aux formes de vague et la plage de Las Teresitas, à dix minutes, méritent une demi-journée.
+**14. Visiter Santa Cruz.** On oublie souvent la capitale. Son Mercado de Nuestra Señora de África, l'Auditorio en forme de vague et la plage de Las Teresitas, à dix minutes, valent bien une demi-journée.
+
+<figure><img src="/blog/g-b-sights/la-orotava-casa-balcones.webp" alt="Façade de la Casa de los Balcones à La Orotava, avec ses balcons en bois sombre sculpté et ses jardinières" width="1200" height="674"><figcaption>La Casa de los Balcones, dans la vieille ville de La Orotava. Photo : <a href="https://commons.wikimedia.org/wiki/File:Casa_de_los_Balcones_(La_Orotava)_(Tenerife)_02.jpg">Axel Cotón Gutiérrez</a> · CC BY-SA 4.0</figcaption></figure>
 
 ## Plages et piscines naturelles de Tenerife
 
-**15. Se baigner dans les piscines naturelles.** El Caletón à Garachico, Bajamar et Punta del Hidalgo au nord : des bassins de lave où l'océan entre à marée haute. Ne vous baignez que par mer calme et respectez les drapeaux.
+**15. Se baigner dans les piscines naturelles.** El Caletón à Garachico, Bajamar et Punta del Hidalgo au nord : des bassins creusés dans la lave que l'océan remplit à marée haute. Ne vous y baignez que par mer calme et respectez les drapeaux.
 
-**16. Choisir sa plage au sud.** Playa del Duque et Fañabé à Costa Adeje, Las Vistas à Los Cristianos, Playa de Troya à Las Américas, La Tejita près d'El Médano pour la nature. Notre guide [Tenerife sud](/fr/blog/que-faire-tenerife-sud) détaille chaque coin.
+**16. Choisir sa plage dans le sud.** Playa del Duque et Fañabé à Costa Adeje, Las Vistas à Los Cristianos, Playa de Troya à Las Américas, La Tejita près d'El Médano pour le côté sauvage. Notre guide [que faire à Tenerife sud](/fr/blog/que-faire-tenerife-sud) passe chaque station en revue.
 
-**17. Le sable doré de Las Teresitas.** Près de Santa Cruz, cette grande plage abritée par une digue est la préférée des habitants le week-end.
+**17. Profiter du sable doré de Las Teresitas.** Près de Santa Cruz, cette grande plage protégée par une digue est le rendez-vous des habitants le week-end.
+
+<figure><img src="/blog/g-b-sights/garachico-roque.webp" alt="Garachico vu d'en haut, ses piscines naturelles sur la côte de lave et le Roque de Garachico au large" width="1200" height="664"><figcaption>Garachico, ses piscines naturelles et son rocher. Photo : <a href="https://commons.wikimedia.org/wiki/File:Vista_de_Garachico_y_su_roque,_Tenerife,_Espa%C3%B1a,_2022-01-07,_DD_51.jpg">Diego Delso</a> · CC BY-SA 4.0</figcaption></figure>
 
 ## Activités en mer
 
-**18. Voir dauphins et globicéphales.** Entre Tenerife et La Gomera vivent toute l'année des colonies de globicéphales et de grands dauphins. Choisissez un bateau respectueux des règles d'observation ([guide des cétacés](/blog/ver-delfines-en-tenerife)).
+**18. Voir dauphins et globicéphales.** Des groupes de globicéphales et de grands dauphins vivent toute l'année entre Tenerife et La Gomera. Choisissez un bateau qui respecte les règles d'observation.
 
-**19. Plonger ou faire du snorkeling avec les tortues.** Les eaux claires et la vie sous-marine se prêtent bien au baptême de plongée. Voir [plongée, snorkeling et jet ski à Tenerife](/fr/blog/plongee-snorkeling-jet-ski-tenerife).
+**19. Plonger ou nager avec les tortues.** L'eau claire et la vie sous-marine se prêtent bien à un baptême de plongée, au départ des ports du sud.
 
 **20. Longer les falaises de Los Gigantes.** En bateau depuis le port ou à moto par les routes panoramiques de la côte ouest.
 
-## Itinéraire : visiter Tenerife en 4 ou 7 jours
+## Itinéraire : visiter Tenerife en 4 ou 7 jours
 
 **En 4 jours**
-- Jour 1 : Teide (téléphérique ou Roques de García) et coucher de soleil.
-- Jour 2 : La Orotava et Puerto de la Cruz, dîner dans un guachinche.
-- Jour 3 : Anaga le matin, La Laguna l'après-midi.
-- Jour 4 : plage et sortie en mer dans le sud.
+- Jour 1 : Teide (téléphérique ou Roques de García) et coucher de soleil.
+- Jour 2 : La Orotava et Puerto de la Cruz, dîner dans un guachinche.
+- Jour 3 : Anaga le matin, La Laguna l'après-midi.
+- Jour 4 : plage et sortie en mer dans le sud.
 
 **Visiter Tenerife en une semaine**
-- Jour 1 : arrivée, plage et coucher de soleil dans le sud.
-- Jour 2 : parc national du Teide, avec la journée entière là-haut.
-- Jour 3 : Anaga (randonnée) et Taganana.
-- Jour 4 : La Laguna et Santa Cruz, marché et Las Teresitas.
-- Jour 5 : La Orotava, Puerto de la Cruz.
-- Jour 6 : Icod, Garachico, Masca et Los Gigantes.
-- Jour 7 : dauphins, plongée ou simplement repos.
+- Jour 1 : arrivée, plage et coucher de soleil dans le sud.
+- Jour 2 : toute la journée dans le parc national du Teide.
+- Jour 3 : Anaga (randonnée) et Taganana.
+- Jour 4 : La Laguna et Santa Cruz, marché et Las Teresitas.
+- Jour 5 : La Orotava, Puerto de la Cruz.
+- Jour 6 : Icod, Garachico, Masca et Los Gigantes.
+- Jour 7 : dauphins, plongée ou simplement repos.
 
-Une voiture ou une moto est très utile : les bus TITSA desservent bien l'île mais lentement vers les zones de montagne.
+Une voiture ou une moto change la vie : les bus TITSA couvrent bien l'île, mais ils sont lents dès qu'on monte en montagne.
 
 ## Bons plans activités à Tenerife
 
-Vous trouverez sur VengaPass des activités réservables avec des guides locaux, notamment des [expériences et tours à moto](/fr/categorie/experiencias) et la location de moto. Consultez aussi notre sélection [que faire à Tenerife](/fr/que-faire-a-tenerife) et nos [activités et excursions avec les prix](/fr/blog/activites-excursions-tenerife).
+Sur VengaPass, vous pouvez réserver des activités avec des guides de l'île, notamment des tours à moto et de la location. Pour comparer les tarifs, consultez notre sélection d'[activités et excursions à Tenerife](/fr/blog/activites-excursions-tenerife) avec les prix.
 
 ## FAQ
 
-### Combien de jours faut-il pour visiter Tenerife ?
+### Combien de jours faut-il pour visiter Tenerife ?
 Quatre jours suffisent pour voir le Teide, le nord et une plage. Une semaine permet d'ajouter Anaga, Masca, une sortie en mer et du repos sans courir.
 
-### Vaut-il mieux loger au nord ou au sud de Tenerife ?
-Le sud pour le soleil et la plage, le nord pour la randonnée, la cuisine canarienne et l'ambiance locale. Les distances restent courtes, on peut tout voir depuis un seul hébergement.
+### Vaut-il mieux loger au nord ou au sud de Tenerife ?
+Le sud pour le soleil et la plage, le nord pour la randonnée, la cuisine canarienne et l'ambiance locale. Les distances restent courtes : on peut tout voir depuis un seul hébergement.
 
-### Faut-il un permis pour monter au sommet du Teide ?
+### Faut-il un permis pour monter au sommet du Teide ?
 Oui, pour le dernier tronçon jusqu'au cratère, un permis gratuit du parc national est nécessaire, à réserver longtemps à l'avance. Il n'est pas demandé si vous dormez au refuge d'Altavista et montez tôt le matin.
 
-### Peut-on visiter Tenerife sans voiture ?
+### Peut-on visiter Tenerife sans voiture ?
 Oui, grâce aux bus TITSA et aux excursions organisées, mais une voiture ou une moto de location donne beaucoup plus de liberté, surtout pour Anaga, Teno et le Teide.
 
-Prêt à organiser votre séjour ? Parcourez les [offres VengaPass à Tenerife](/fr/offres-tenerife) : tours à moto, location et expériences avec des guides de l'île, réservés en quelques clics.
+Prêt à organiser votre séjour ? Parcourez les [offres VengaPass à Tenerife](/fr/offres-tenerife) : tours à moto, location et sorties avec des guides de l'île, à réserver en quelques clics.
+
+*Photo de couverture : [Thomas Wolf, www.foto-tw.de](https://commons.wikimedia.org/wiki/File:Roque_Cinchado_mit_Teide.jpg) · CC BY-SA 3.0 DE*

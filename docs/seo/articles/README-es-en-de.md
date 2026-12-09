@@ -1,6 +1,6 @@
 # Blog articles: es, en-GB, de
 
-24 articles (8 per language) following `docs/seo/blog-plan.md` sections 2–4. Frontmatter matches `BlogPost` fields (`coverKey` is an `IMG` key from `src/lib/data/catalog.ts`). Word count = body text (tags stripped), FAQ included. publishedAt: 2026-12-09.
+24 articles (8 per language) following `docs/seo/blog-plan.md` sections 2–4. Frontmatter matches `BlogPost` fields (`cover` is a `/blog/<group>/<name>.webp` file in `public/` and wins over the older `coverKey`, an `IMG` key from `src/lib/data/catalog.ts`; in-article photos are single-line `<figure>` blocks, credits in `docs/seo/image-credits.md`). Word count = body text (tags stripped), FAQ included. publishedAt: 2026-12-09.
 
 Groups: shared letters from the plan's cross-language map (`g-a-food`, `g-b-sights`, `g-c-excursions`, `g-d-moto`, `g-e-water`, `g-g-north`, `g-h-south`, `g-i-hiking`, `g-f-nightlife`); single-market topics use `g-<lang>-<slug-first-word>`, with the second word added where the first word collided (`mejores-…`, `best-…`).
 

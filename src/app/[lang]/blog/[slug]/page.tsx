@@ -146,7 +146,7 @@ export default async function PostPage({ params }: PageProps<"/[lang]/blog/[slug
           inLanguage: lang,
           headline: p.title,
           description: p.metaDescription || p.excerpt,
-          ...(p.coverUrl ? { image: [p.coverUrl] } : {}),
+          ...(p.coverUrl ? { image: [new URL(p.coverUrl, SITE.url).href] } : {}), // covers in public/blog/ are relative
           datePublished: p.publishedAt,
           dateModified: p.updatedAt,
           author: { "@type": "Organization", name: p.author || "Vengapass", url: SITE.url },
