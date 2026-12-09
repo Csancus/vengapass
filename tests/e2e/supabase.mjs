@@ -6,7 +6,8 @@ import fs from "node:fs";
 import { chromium } from "playwright";
 import { createClient } from "@supabase/supabase-js";
 
-if (fs.existsSync(".env.local")) process.loadEnvFile(".env.local");
+// Env already set (run.sh sources .env.test; CI sets secrets) wins over the files.
+for (const f of [".env.test", ".env.local"]) if (fs.existsSync(f)) process.loadEnvFile(f);
 const base = "http://localhost:3311";
 const ok = (c, m) => { console.log((c ? "PASS " : "FAIL ") + m); if (!c) process.exitCode = 1; };
 const step = async (n, f) => { try { await f(); } catch (e) { ok(false, `${n}: ${e.message.split("\n")[0]}`); } };

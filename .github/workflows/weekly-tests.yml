@@ -1,0 +1,83 @@
+# Mandatory weekly run of every end-to-end suite (preview mode + database mode on the Supabase TEST project).
+# A failed run turns red and GitHub e-mails the repo owner. Also runnable by hand: Actions › Weekly tests › Run workflow.
+# Secrets (Settings › Secrets › Actions), from the TEST project only, never the live one:
+#   TEST_SUPABASE_URL, TEST_SUPABASE_ANON_KEY, TEST_SUPABASE_SERVICE_ROLE_KEY
+name: Weekly tests
+
+on:
+  schedule:
+    - cron: "0 5 * * 1" # Mondays 05:00 UTC
+  workflow_dispatch:
+
+concurrency:
+  group: weekly-tests
+  cancel-in-progress: false
+
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install
+        run: |
+          npm ci
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+
+      - name: Typecheck + lint
+        run: |
+          npx next typegen
+          npx tsc --noEmit -p .
+          npx eslint src
+
+      - name: Preview-mode build
+        run: bash tests/e2e/build.sh
+
+      - name: Preview-mode suites
+        run: |
+          for s in e2e commerce partner-lifecycle partner comm iban email; do bash tests/e2e/run.sh "$s"; done
+          bash tests/e2e/run.sh stripe stripe
+
+      - name: Database-mode build (TEST project)
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.TEST_SUPABASE_URL }}
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.TEST_SUPABASE_ANON_KEY }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.TEST_SUPABASE_SERVICE_ROLE_KEY }}
+        run: bash tests/e2e/build.sh db
+
+      - name: Database-mode suites (TEST project)
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.TEST_SUPABASE_URL }}
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.TEST_SUPABASE_ANON_KEY }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.TEST_SUPABASE_SERVICE_ROLE_KEY }}
+        run: for f in tests/e2e/supabase*.mjs; do bash tests/e2e/run.sh "$(basename "$f" .mjs)"; done
+
+      - name: Verdict
+        if: always()
+        run: |
+          status=0
+          for f in tests/e2e/out/*.txt; do
+            pass=$(grep -c '^PASS' "$f" || true); fail=$(grep -c '^FAIL' "$f" || true)
+            echo "$(basename "$f" .txt): PASS $pass FAIL $fail" | tee -a "$GITHUB_STEP_SUMMARY"
+            # A suite with no PASS at all means the server or the script did not start: also a failure.
+            if [ "$fail" -gt 0 ] || [ "$pass" -eq 0 ]; then status=1; grep '^FAIL' "$f" | head -10 || true; fi
+          done
+          expected=$(( 8 + $(ls tests/e2e/supabase*.mjs | wc -l) ))
+          got=$(ls tests/e2e/out/*.txt | wc -l)
+          if [ "$got" -lt "$expected" ]; then echo "only $got of $expected suites produced output" | tee -a "$GITHUB_STEP_SUMMARY"; status=1; fi
+          exit $status
+
+      - name: Upload screenshots and logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-out
+          path: tests/e2e/out/
+          retention-days: 30

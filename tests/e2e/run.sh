@@ -3,19 +3,27 @@
 # Usage (from repo root):  bash tests/e2e/build.sh && bash tests/e2e/run.sh <suite> [stripe]
 # Suites: e2e commerce partner-lifecycle partner comm iban email stripe (stripe needs the 2nd arg) run in
 # preview (memory) mode: the Supabase/Resend keys in .env.local are blanked so nothing real is touched.
-# Database mode: bash tests/e2e/build.sh db && bash tests/e2e/run.sh supabase
+# Database mode (Supabase TEST project from .env.test): bash tests/e2e/build.sh db && bash tests/e2e/run.sh supabase
 # Why a snapshot: the on-disk ISR cache survives restarts (an archived offer would 404 in the next suite);
 # the per-IP rate limits of the server actions also need a fresh server per suite.
 set -e
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"; SNAP="$ROOT/.next-clean"; OUT="$ROOT/tests/e2e/out"
 mkdir -p "$OUT"
-kill_port() { for pid in $(netstat -ano 2>/dev/null | grep ":3311 .*LISTENING" | awk '{print $5}' | sort -u); do taskkill //PID $pid //F >/dev/null 2>&1 || kill $pid; done; }
+kill_port() {
+  if command -v taskkill >/dev/null 2>&1; then
+    for pid in $(netstat -ano 2>/dev/null | grep ":3311 .*LISTENING" | awk '{print $5}' | sort -u); do taskkill //PID $pid //F >/dev/null 2>&1 || true; done
+  else
+    (fuser -k 3311/tcp || lsof -ti tcp:3311 | xargs -r kill -9) >/dev/null 2>&1 || true
+  fi
+}
 kill_port
 cd "$ROOT"
 [ -d "$SNAP" ] || cp -r .next "$SNAP"
 rm -rf .next && cp -r "$SNAP" .next
 export CRON_SECRET=testcron
 # Real env vars win over .env.local in Next.js: blank the live services for the preview-mode suites.
+# Database suites use the TEST project (.env.test, or env vars already set by CI), never the live one.
+if [ "$1" = supabase ] && [ -f .env.test ]; then set -a; . ./.env.test; set +a; fi
 if [ "$1" != supabase ]; then export NEXT_PUBLIC_SUPABASE_URL= NEXT_PUBLIC_SUPABASE_ANON_KEY= SUPABASE_SERVICE_ROLE_KEY= RESEND_API_KEY= STRIPE_SECRET_KEY= STRIPE_WEBHOOK_SECRET=; fi
 if [ "$2" = stripe ]; then export STRIPE_SECRET_KEY=sk_test_invalid STRIPE_WEBHOOK_SECRET=whsec_test123; fi
 (npx next start -p 3311 > "$OUT/server.log" 2>&1 &)
