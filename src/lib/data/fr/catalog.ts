@@ -85,8 +85,8 @@ export const catalog: CatalogT = {
     bienestar: {
       label: "Bien-être",
       name: "Spa et bien-être",
-      seoTitle: "Offres spa et massages à Tenerife",
-      h1: "Spa, massages et bien-être à Tenerife",
+      seoTitle: "Bien-être à Tenerife : massages et détente en promo",
+      h1: "Offres bien-être à Tenerife",
       intro:
         "Circuits spa, massages en duo et soins de beauté dans les spas d’hôtel et les centres de bien-être de l’île, à prix réduit.",
     },

@@ -40,7 +40,7 @@ export async function Footer({ lang }: { lang: Lang }) {
     { title: PT[lang].tenerife, links: tenerifeLinks(lang), testId: "footer-tenerife" },
     { title: t.zonesTitle, links: zoneLinks(lang, topZones(lang, 6), 6) },
     { title: t.categories, links: categoryLinks(lang, undefined, 6) },
-    { title: t.footerIdeas, links: landingLinks(lang, ["que-hacer-en-tenerife", "ofertas-tenerife", "planes-en-pareja-tenerife", "regalos-tenerife", "tarjeta-regalo-tenerife"], 5) },
+    { title: t.footerIdeas, links: landingLinks(lang, ["que-hacer-en-tenerife", "ofertas-tenerife", "planes-en-pareja-tenerife", "regalos-tenerife", "brunch-tenerife", "tarjeta-regalo-tenerife"], 6) },
     // The blog index is indexable only in languages with posts of their own.
     { title: t.guidesLong, links: posts.length ? [...posts.map((p) => ({ href: p.href, label: p.title })), { href: L("/blog"), label: t.blog }] : [], testId: "footer-blog" },
     {

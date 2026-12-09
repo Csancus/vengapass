@@ -88,8 +88,8 @@ export const categories: Category[] = [
     slug: "bienestar",
     label: "Bienestar",
     name: "Spa y bienestar",
-    seoTitle: "Spa y masajes en Tenerife: ofertas y circuitos",
-    h1: "Spa, masajes y bienestar en Tenerife",
+    seoTitle: "Bienestar en Tenerife: ofertas de masajes y relax",
+    h1: "Ofertas de bienestar en Tenerife",
     intro: "Circuitos spa, masajes para dos y tratamientos de belleza en hoteles y centros locales, con descuento.",
     emoji: "💆",
     color: "from-teal-400 to-emerald-500",
@@ -378,7 +378,7 @@ export const offers: Offer[] = (G.__vpOffers ??= [
     images: [IMG.seaTerrace, IMG.fineDining, IMG.food], price: 59, originalPrice: 92, validityDays: 90, duration: "2 horas",
     summary: "Seis pases de cocina canaria de mercado y una botella de vino blanco de Tenerife, frente al Atlántico.",
     sections: [{ title: "Qué incluye", list: ["Aperitivo de bienvenida", "6 pases para compartir", "Postre casero", "1 botella de vino blanco DO Abona", "Agua y café"] }],
-    conditions: std(["Válido de lunes a jueves.", "No acumulable con otras promociones."]), tags: ["pareja", "regalo"], sold: 312, rating: 4.7, reviews: 96, status: "publicada", featured: true, demo: true, createdAt: "2026-09-01",
+    conditions: std(["Válido de lunes a jueves.", "No acumulable con otras promociones."]), tags: ["pareja", "regalo", "cumpleanos"], sold: 312, rating: 4.7, reviews: 96, status: "publicada", featured: true, demo: true, createdAt: "2026-09-01",
   },
   {
     id: 9002, slug: "comida-guachinche-para-cuatro-la-orotava", title: "Comida canaria en guachinche para 4 con vino de la casa", shortTitle: "Guachinche para 4", vendor: "guachinche-el-lagar", category: "restaurantes", zones: ["la-orotava"],
@@ -397,7 +397,7 @@ export const offers: Offer[] = (G.__vpOffers ??= [
     id: 9004, slug: "2-cocteles-atardecer-rooftop-las-americas", title: "2 cócteles al atardecer en rooftop de Las Américas", shortTitle: "2 cócteles en rooftop", vendor: "sunset-rooftop-americas", category: "bebidas", zones: ["playa-de-las-americas"],
     images: [IMG.cocktail, IMG.bar, IMG.whisky], price: 16, originalPrice: 26, validityDays: 90,
     summary: "Dos cócteles de autor y nachos para compartir mientras el sol cae detrás de La Gomera.", sections: [{ title: "Qué incluye", list: ["2 cócteles de la carta de autor", "Nachos para compartir", "Música DJ desde las 19:00"] }],
-    conditions: std(["Válido todos los días de 17:00 a 20:00."]), tags: ["pareja", "noche"], sold: 540, rating: 4.5, reviews: 201, status: "publicada", featured: true, demo: true, createdAt: "2026-08-20",
+    conditions: std(["Válido todos los días de 17:00 a 20:00."]), tags: ["pareja", "noche", "cumpleanos"], sold: 540, rating: 4.5, reviews: 201, status: "publicada", featured: true, demo: true, createdAt: "2026-08-20",
   },
   {
     id: 9005, slug: "visita-bodega-y-cata-vino-canario-la-orotava", title: "Visita a bodega y cata de 5 vinos canarios en el Valle de La Orotava", shortTitle: "Cata de 5 vinos canarios", vendor: "bodega-valle-norte", category: "bebidas", zones: ["la-orotava", "puerto-de-la-cruz"],
@@ -409,7 +409,7 @@ export const offers: Offer[] = (G.__vpOffers ??= [
     id: 9006, slug: "desayuno-dulce-para-dos-la-laguna", title: "Desayuno dulce para dos en pastelería artesana de La Laguna", shortTitle: "Desayuno dulce para 2", vendor: "dulce-laguna", category: "dulces", zones: ["la-laguna"],
     images: [IMG.coffee, IMG.cake, IMG.cupcakes], price: 12, originalPrice: 19, validityDays: 90,
     summary: "Dos cafés de especialidad, zumo natural y dos porciones de tarta del día.", sections: [{ title: "Qué incluye", list: ["2 cafés de especialidad", "2 zumos naturales", "2 porciones de tarta"] }],
-    conditions: std(["No requiere reserva previa."]), tags: ["pareja", "residentes", "lluvia"], sold: 233, rating: 4.8, reviews: 88, status: "publicada", demo: true, createdAt: "2026-10-10",
+    conditions: std(["No requiere reserva previa."]), tags: ["pareja", "residentes", "lluvia", "brunch"], sold: 233, rating: 4.8, reviews: 88, status: "publicada", demo: true, createdAt: "2026-10-10",
   },
   {
     id: 9007, slug: "copa-helado-artesano-frutas-canarias-los-cristianos", title: "2 copas de helado artesano con frutas canarias en Los Cristianos", shortTitle: "2 copas de helado artesano", vendor: "helados-la-playa", category: "dulces", zones: ["los-cristianos"],
@@ -421,7 +421,7 @@ export const offers: Offer[] = (G.__vpOffers ??= [
     id: 9008, slug: "circuito-spa-y-masaje-para-dos-costa-adeje", title: "Circuito spa + masaje de 30 minutos para dos en Costa Adeje", shortTitle: "Spa + masaje para 2", vendor: "oceano-spa", category: "bienestar", zones: ["costa-adeje"],
     images: [IMG.spa, IMG.massage, IMG.stones], price: 79, originalPrice: 130, validityDays: 90, duration: "2 horas",
     summary: "Circuito de aguas, sauna y baño turco, seguido de un masaje relajante en cabina doble.", sections: [{ title: "Qué incluye", list: ["Circuito spa de 90 minutos", "Masaje relajante de 30 minutos por persona", "Infusión y fruta", "Albornoz y zapatillas"] }],
-    conditions: std(["Imprescindible traer bañador."]), tags: ["pareja", "regalo", "lluvia"], sold: 286, rating: 4.8, reviews: 140, status: "publicada", featured: true, demo: true, createdAt: "2026-08-02",
+    conditions: std(["Imprescindible traer bañador."]), tags: ["pareja", "regalo", "lluvia", "cumpleanos"], sold: 286, rating: 4.8, reviews: 140, status: "publicada", featured: true, demo: true, createdAt: "2026-08-02",
   },
   {
     id: 9009, slug: "masaje-piedras-calientes-60-min-puerto-de-la-cruz", title: "Masaje con piedras calientes de 60 minutos en Puerto de la Cruz", shortTitle: "Masaje piedras calientes 60'", vendor: "zen-puerto", category: "bienestar", zones: ["puerto-de-la-cruz"],
@@ -451,7 +451,7 @@ export const offers: Offer[] = (G.__vpOffers ??= [
     id: 9013, slug: "reservado-cumpleanos-8-personas-las-americas", title: "Reservado para cumpleaños (8 personas) con botella y tarta", shortTitle: "Reservado de cumpleaños", vendor: "noche-americas", category: "fiesta", zones: ["playa-de-las-americas"],
     images: [IMG.balloons, IMG.club], price: 149, originalPrice: 220, validityDays: 90,
     summary: "Mesa reservada, una botella premium con refrescos, tarta y bengalas.", sections: [{ title: "Qué incluye", list: ["Reservado para 8", "1 botella premium + 8 refrescos", "Tarta de cumpleaños"] }],
-    conditions: std(["Reserva con 72 h de antelación."]), tags: ["noche", "regalo"], sold: 41, rating: 4.5, reviews: 14, status: "publicada", demo: true, createdAt: "2026-10-20",
+    conditions: std(["Reserva con 72 h de antelación."]), tags: ["noche", "regalo", "cumpleanos"], sold: 41, rating: 4.5, reviews: 14, status: "publicada", demo: true, createdAt: "2026-10-20",
   },
   {
     id: 9014, slug: "ruta-de-tapas-guiada-la-laguna", title: "Ruta guiada de tapas por La Laguna (4 bares)", shortTitle: "Ruta de tapas en La Laguna", vendor: "la-laguna-tapas-tour", category: "fiesta", zones: ["la-laguna"],

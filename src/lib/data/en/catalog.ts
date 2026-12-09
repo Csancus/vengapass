@@ -39,8 +39,8 @@ export const categoriesEn: Record<
   bienestar: {
     label: "Wellness",
     name: "Spa and wellness",
-    seoTitle: "Spa and massage deals in Tenerife",
-    h1: "Spa, massage and wellness in Tenerife",
+    seoTitle: "Wellness deals in Tenerife: massages and relaxation",
+    h1: "Wellness deals in Tenerife",
     intro:
       "Spa circuits, massages for two and beauty treatments in local hotels and wellness centres, at a discount.",
   },

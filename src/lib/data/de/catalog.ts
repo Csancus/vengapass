@@ -85,8 +85,8 @@ export const catalog: CatalogT = {
     bienestar: {
       label: "Wellness",
       name: "Spa und Wellness",
-      seoTitle: "Spa- und Massage-Angebote auf Teneriffa",
-      h1: "Spa, Massagen und Wellness auf Teneriffa",
+      seoTitle: "Wellness auf Teneriffa: Massagen und Entspannung mit Rabatt",
+      h1: "Wellness-Angebote auf Teneriffa",
       intro:
         "Spa-Rundgänge, Paarmassagen und Kosmetikbehandlungen in Hotels und Wellnesszentren der Insel – zum reduzierten Preis.",
     },

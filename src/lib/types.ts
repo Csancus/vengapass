@@ -213,7 +213,16 @@ export interface Landing {
   h2: string;
   description: string;
   intro: string;
-  filter?: { categories?: CategorySlug[]; tags?: string[]; zones?: string[] };
+  filter?: {
+    categories?: CategorySlug[];
+    tags?: string[];
+    zones?: string[];
+    /** Thin offer sets: offers of this filter are appended (after the matches) while there are fewer than MIN_OFFERS_INDEX. */
+    fallback?: { categories?: CategorySlug[]; tags?: string[] };
+  };
+  /** Spanish slugs of the landings listed first under "More ideas" (then same-kind landings fill up the block). */
+  related?: string[];
+  /** Block bodies may contain [keyword links](/canonical/spanish/path): localised, plain text when not indexable. */
   blocks: { title: string; body: string }[];
   faq: { q: string; a: string }[];
   keyword: string;

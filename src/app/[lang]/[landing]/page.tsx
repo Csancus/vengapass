@@ -11,8 +11,9 @@ import type { Lang } from "@/lib/i18n/config";
 import { findLanding, landingLangs, landingsFor } from "@/lib/i18n/localize";
 import { lp } from "@/lib/i18n/paths";
 import { categoryLinks, landingLinks, placeLinks, regionSlugs, top10Links, topZonesOf, zoneLinks } from "@/lib/links";
+import { PlaceMd } from "@/components/places/place-md";
 import { PT } from "@/lib/places/i18n";
-import { filterOffers } from "@/lib/queries";
+import { MIN_OFFERS_INDEX, filterOffers } from "@/lib/queries";
 
 const T = {
   es: {
@@ -190,7 +191,22 @@ export default async function LandingPage({ params }: PageProps<"/[lang]/[landin
     );
   }
 
-  const list = filterOffers({ categories: l.filter?.categories, tags: l.filter?.tags, zones: l.filter?.zones }, lang);
+  const matches = filterOffers({ categories: l.filter?.categories, tags: l.filter?.tags, zones: l.filter?.zones }, lang);
+  // Thin offer set: top up with the landing's fallback filter (related offers, listed after the exact matches).
+  const fb = l.filter?.fallback;
+  const list =
+    fb && matches.length < MIN_OFFERS_INDEX
+      ? [...matches, ...filterOffers({ categories: fb.categories, tags: fb.tags }, lang).filter((o) => !matches.some((m) => m.id === o.id))]
+      : matches;
+  // "More ideas": the landing's own related landings first, then same kind (gift → gifts, intent → intents).
+  const related = l.related ?? [];
+  const ideas = [
+    ...related,
+    ...landingsFor(lang)
+      .filter((x) => x.kind !== "negocio" && x.esSlug !== l.esSlug && !related.includes(x.esSlug))
+      .sort((a, b) => Number(b.kind === l.kind) - Number(a.kind === l.kind))
+      .map((x) => x.esSlug),
+  ];
   const image = list[0]?.images[0] ?? (l.kind === "regalo" ? IMG.balloons : IMG.beach);
   return (
     <>
@@ -199,20 +215,30 @@ export default async function LandingPage({ params }: PageProps<"/[lang]/[landin
         lang={lang}
         heading={l.h2}
         offers={list}
-        blocks={l.blocks}
         faq={l.faq}
         related={[
           { title: t.categories, links: categoryLinks(lang, l.filter?.categories ?? [...new Set(list.map((o) => o.category))], 4) },
           { title: t.zones, links: zoneLinks(lang, l.filter?.zones ?? topZonesOf(list), 4) },
           {
             title: t.moreIdeas,
-            // Same kind first (gift → gifts, intent → intents), at most three.
-            links: landingLinks(lang, landingsFor(lang).filter((x) => x.kind !== "negocio" && x.esSlug !== l.esSlug).sort((a, b) => Number(b.kind === l.kind) - Number(a.kind === l.kind)).map((x) => x.esSlug), 3),
+            links: landingLinks(lang, ideas, related.length ? 4 : 3),
           },
           // Region hubs of the Places section plus two top-10 lists (indexable in this language only).
           { title: PT[lang].explore, links: [...placeLinks(lang, regionSlugs(), 3), ...top10Links(lang, undefined, 2)] },
         ]}
-      />
+      >
+        {/* Editorial blocks with keyword links (markdown links to canonical Spanish paths, see PlaceMd). */}
+        {!!l.blocks.length && (
+          <section className="container-x grid gap-6 py-10 md:grid-cols-2">
+            {l.blocks.map((b) => (
+              <div key={b.title} className="rounded-3xl bg-mist p-8">
+                <h2 className="text-xl font-bold">{b.title}</h2>
+                <PlaceMd md={b.body} lang={lang} ctx={`landing ${l.esSlug}`} className="mt-3 leading-relaxed text-black/65 [&_a]:font-semibold [&_a]:text-brand-600 [&_a]:underline [&_a]:decoration-brand-200 [&_a]:underline-offset-2 [&_a:hover]:decoration-brand-600" />
+              </div>
+            ))}
+          </section>
+        )}
+      </ListingBody>
     </>
   );
 }

@@ -21,6 +21,17 @@ const U = {
   it: { home: "/it", shop: "/it/negozio", category: "/it/categoria/restaurantes", zone: "/it/tenerife/costa-adeje", zoneCat: "/it/tenerife/costa-adeje/bienestar", landing: "/it/cosa-fare-a-tenerife", product: `/it/prodotto/${PRODUCT}`, vendor: `/it/attivita/${VENDOR}`, vendors: "/it/locali", blog: "/it/blog", legal: "/it/note-legali", b2b: "/it/per-le-aziende", login: "/it/accedi" },
   ru: { home: "/ru", shop: "/ru/magazin", category: "/ru/kategoriya/restaurantes", zone: "/ru/tenerife/costa-adeje", zoneCat: "/ru/tenerife/costa-adeje/bienestar", landing: "/ru/chto-delat-na-tenerife", product: `/ru/produkt/${PRODUCT}`, vendor: `/ru/zavedeniya/${VENDOR}`, vendors: "/ru/kompanii", blog: "/ru/blog", legal: "/ru/pravovaya-informatsiya", b2b: "/ru/dlya-biznesa", login: "/ru/vhod" },
 };
+// Search-intent landings audited one by one (brunch, romantic dinner, birthday, Valentine's, plus the family and
+// rainy-day deals pages that must not clash with their top-10 lists). Each must also have ≥ 3 inlinks from other pages' <main>.
+const LANDINGS = {
+  es: ["/brunch-tenerife", "/cena-romantica-tenerife", "/celebrar-cumpleanos-tenerife", "/san-valentin-tenerife", "/planes-con-ninos-tenerife", "/que-hacer-en-tenerife-cuando-llueve"],
+  en: ["/en/brunch-tenerife", "/en/romantic-dinner-tenerife", "/en/birthday-ideas-tenerife", "/en/valentines-day-tenerife", "/en/tenerife-with-kids", "/en/rainy-day-tenerife"],
+  fr: ["/fr/brunch-tenerife", "/fr/diner-romantique-tenerife", "/fr/anniversaire-tenerife", "/fr/saint-valentin-tenerife", "/fr/tenerife-en-famille", "/fr/tenerife-quand-il-pleut"],
+  de: ["/de/brunch-teneriffa", "/de/romantisches-abendessen-teneriffa", "/de/geburtstag-feiern-teneriffa", "/de/valentinstag-teneriffa", "/de/teneriffa-mit-kindern", "/de/teneriffa-bei-regen"],
+  it: ["/it/brunch-tenerife", "/it/cena-romantica-tenerife", "/it/festeggiare-compleanno-tenerife", "/it/san-valentino-tenerife", "/it/tenerife-con-bambini", "/it/tenerife-quando-piove"],
+  ru: ["/ru/branch-na-tenerife", "/ru/romanticheskiy-uzhin-tenerife", "/ru/den-rozhdeniya-na-tenerife", "/ru/den-svyatogo-valentina-tenerife", "/ru/tenerife-s-detmi", "/ru/tenerife-v-dozhd"],
+};
+const NEW_LANDINGS = Object.values(LANDINGS).flatMap((ps) => ps.slice(0, 4));
 const CRUMBS = new Set(["category", "zone", "zoneCat", "landing", "product", "vendor", "vendors", "blog", "blogPost", "legal"]);
 const NO_CRUMBS = new Set(["home", "login"]);
 // Minimum number of contextual links (in <main>, to other indexable pages) per page type.
@@ -130,6 +141,26 @@ for (const l of LANGS) {
   });
 }
 
+// 1b. The search-intent landings: same audit as the representative landing, all in the sitemap, and their H1
+// differs from every top-10 H1 of the language (the top-10 lists own the informational query).
+for (const l of LANGS) {
+  await step(`intent landings ${l}`, async () => {
+    const p = await (await b.newContext({ viewport: { width: 1280, height: 900 } })).newPage();
+    const top10 = new Set();
+    for (const h of [...SITEMAP].filter((x) => x.includes("/top-10/") && (l === "es" ? !/^\/(en|fr|de|it|ru)\//.test(x) : x.startsWith(`/${l}/`)))) {
+      const html = await (await fetch(base + h)).text();
+      const m = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/);
+      if (m) top10.add(m[1].replace(/<[^>]+>/g, "").trim().toLowerCase());
+    }
+    for (const path of LANDINGS[l]) {
+      ok(SITEMAP.has(path), `${l} landing ${path} is in the sitemap`);
+      const d = await audit(p, l, "landing", path);
+      ok(!top10.has((d?.h1[0] ?? "").toLowerCase()), `${l} landing ${path}: H1 differs from the top-10 H1s ("${d?.h1[0]}")`);
+    }
+    await p.close();
+  });
+}
+
 // 2. Footer: the latest guides of the page language (from the blog store), each one 200; none from other languages.
 for (const l of LANGS) {
   await step(`footer ${l}`, async () => {
@@ -166,12 +197,14 @@ await step("sitemap crawl", async () => {
       const r = await fetch(base + path);
       const html = await r.text();
       const head = html.slice(0, html.indexOf("</head>") + 1 || undefined);
+      const main = html.slice(html.indexOf("<main"), html.indexOf("</main>") + 1 || undefined);
       res.push({
         path,
         status: r.status,
         h1: (html.match(/<h1[\s>]/g) ?? []).length,
         title: decode(head.match(/<title>([^<]*)<\/title>/)?.[1] ?? ""),
         desc: decode(head.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? ""),
+        links: new Set([...main.matchAll(/<a[^>]+href="(\/[^"?#]*)"/g)].map((m) => m[1])),
       });
     }
   }));
@@ -184,6 +217,11 @@ await step("sitemap crawl", async () => {
   report(bad((x) => x.title.length > 65), "sitemap: titles at most 65 characters");
   report(bad((x) => x.desc.length > 160), "sitemap: descriptions at most 160 characters");
   report(bad((x) => /Vengapass.*\|\s*Vengapass/i.test(x.title)), "sitemap: no double brand in titles");
+  // Inlinks of the new search-intent landings: linked from the body of at least 3 other indexable pages.
+  for (const path of NEW_LANDINGS) {
+    const from = res.filter((x) => x.path !== path && x.links.has(path)).map((x) => x.path);
+    ok(from.length >= 3, `sitemap: ${path} has ${from.length} inlinks from other pages (min 3)${from.length ? `: ${from.slice(0, 4).join(", ")}` : ""}`);
+  }
   for (const key of ["title", "desc"]) {
     const seen = new Map();
     for (const x of res) seen.set(x[key], [...(seen.get(x[key]) ?? []), x.path]);
