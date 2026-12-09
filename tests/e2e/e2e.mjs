@@ -130,11 +130,12 @@ await step("seo", async () => {
   await p.goto(base + "/en/tienda");
   ok(p.url().endsWith("/en/shop"), "/en/tienda redirects to /en/shop");
   await p.goto(base + "/");
-  await p.locator('a[hreflang="en"]').first().click();
+  await p.locator("header button[aria-haspopup]").first().click();
+  await p.locator('header [role=menu] a[hreflang="en"]').click();
   await p.waitForURL("**/en", { waitUntil: "commit" });
   ok(true, "language switch ES → EN");
   const s = await (await p.goto(base + "/sitemap.xml")).text();
-  ok(s.includes("/tenerife/costa-adeje") && s.includes("/en/category/restaurantes") && s.includes("hreflang"), "sitemap has both languages + hreflang");
+  ok(s.includes("/tenerife/costa-adeje") && s.includes("/en/category/restaurantes") && s.includes("hreflang"), "sitemap has the languages + hreflang");
   ok((await p.goto(base + "/no-existe-esto")).status() === 404, "unknown slug → 404");
   ok((await p.goto(base + "/en/no-such-page")).status() === 404, "unknown EN slug → 404");
   await p.goto(base + "/compra");
