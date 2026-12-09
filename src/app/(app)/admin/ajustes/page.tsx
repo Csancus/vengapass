@@ -10,7 +10,7 @@ const INTEGRATIONS = [
   { name: "Supabase (base de datos + auth)", state: "Por conectar", hint: "Esquema listo en supabase/schema.sql" },
   { name: "Email (Resend)", state: "Por conectar", hint: "Bono con QR, avisos y envíos desde Admin › Emails (RESEND_API_KEY, EMAIL_FROM)" },
   { name: "Google Analytics 4 + Ads", state: "Por conectar", hint: "Conversiones de compra y alta de negocio" },
-  { name: "Meta Pixel / CAPI", state: "Por conectar", hint: "Campañas para turistas en ES/EN/DE" },
+  { name: "Meta Pixel / CAPI", state: "Por conectar", hint: "Campañas para turistas en ES/EN/DE/FR/IT/RU" },
   { name: "Consentimiento de cookies (Consent Mode v2)", state: "Por conectar", hint: "Sustituye a Complianz" },
 ];
 

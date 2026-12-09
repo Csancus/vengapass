@@ -395,7 +395,7 @@ export const offers: Offer[] = (G.__vpOffers ??= [
   },
   {
     id: 9004, slug: "2-cocteles-atardecer-rooftop-las-americas", title: "2 cócteles al atardecer en rooftop de Las Américas", shortTitle: "2 cócteles en rooftop", vendor: "sunset-rooftop-americas", category: "bebidas", zones: ["playa-de-las-americas"],
-    images: [IMG.cocktail, IMG.bar, IMG.whisky], price: 16, originalPrice: 26, validityDays: 60,
+    images: [IMG.cocktail, IMG.bar, IMG.whisky], price: 16, originalPrice: 26, validityDays: 90,
     summary: "Dos cócteles de autor y nachos para compartir mientras el sol cae detrás de La Gomera.", sections: [{ title: "Qué incluye", list: ["2 cócteles de la carta de autor", "Nachos para compartir", "Música DJ desde las 19:00"] }],
     conditions: std(["Válido todos los días de 17:00 a 20:00."]), tags: ["pareja", "noche"], sold: 540, rating: 4.5, reviews: 201, status: "publicada", featured: true, demo: true, createdAt: "2026-08-20",
   },
@@ -413,7 +413,7 @@ export const offers: Offer[] = (G.__vpOffers ??= [
   },
   {
     id: 9007, slug: "copa-helado-artesano-frutas-canarias-los-cristianos", title: "2 copas de helado artesano con frutas canarias en Los Cristianos", shortTitle: "2 copas de helado artesano", vendor: "helados-la-playa", category: "dulces", zones: ["los-cristianos"],
-    images: [IMG.dessert, IMG.donuts], price: 8, originalPrice: 13, validityDays: 60,
+    images: [IMG.dessert, IMG.donuts], price: 8, originalPrice: 13, validityDays: 90,
     summary: "Plátano, gofio, mango o almendra: helado hecho cada mañana frente al paseo.", sections: [{ title: "Qué incluye", list: ["2 copas medianas de 3 sabores", "Topping a elegir"] }],
     conditions: std(["No requiere reserva previa."]), tags: ["ninos"], sold: 410, rating: 4.7, reviews: 120, status: "publicada", demo: true, createdAt: "2026-07-25",
   },
@@ -443,7 +443,7 @@ export const offers: Offer[] = (G.__vpOffers ??= [
   },
   {
     id: 9012, slug: "entrada-y-copa-discoteca-las-americas", title: "Entrada + 2 copas en discoteca de Las Américas", shortTitle: "Entrada + 2 copas", vendor: "noche-americas", category: "fiesta", zones: ["playa-de-las-americas"],
-    images: [IMG.club, IMG.concert, IMG.balloons], price: 18, originalPrice: 30, validityDays: 60,
+    images: [IMG.club, IMG.concert, IMG.balloons], price: 18, originalPrice: 30, validityDays: 90,
     summary: "Acceso sin cola y dos copas. Jueves a sábado.", sections: [{ title: "Qué incluye", list: ["Entrada sin cola", "2 copas (combinado o cerveza)"] }],
     conditions: std(["Mayores de 18 años.", "Válido jueves, viernes y sábado."]), tags: ["noche"], sold: 350, rating: 4.3, reviews: 110, status: "publicada", demo: true, createdAt: "2026-09-05",
   },

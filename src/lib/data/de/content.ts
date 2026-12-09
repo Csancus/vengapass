@@ -132,7 +132,7 @@ export const landings: Record<string, LandingT> = {
     description: "Stellen Sie Ihr Angebot kostenlos auf Vengapass ein und erreichen Sie Touristen auf Spanisch, Englisch und Deutsch. Provision nur bei Verkauf.",
     intro: "Touristen entscheiden auf dem Handy, wo sie essen oder was sie unternehmen – oft am selben Tag. Vengapass bringt Ihren Betrieb genau dorthin.",
     blocks: [
-      { title: "Sichtbar in drei Sprachen", body: "Ihr Angebot erscheint auf Spanisch, Englisch und Deutsch in den Suchergebnissen für die Gegend, in der Ihr Betrieb liegt." },
+      { title: "Sichtbar in sechs Sprachen", body: "Ihr Angebot erscheint auf Spanisch, Englisch, Deutsch, Französisch, Italienisch und Russisch in den Suchergebnissen für die Gegend, in der Ihr Betrieb liegt." },
       { title: "Ruhige Zeiten füllen", body: "Sie bestimmen, an welchen Tagen und zu welchen Uhrzeiten das Angebot gilt. Nutzen Sie es für Dienstagabende oder die Nebensaison." },
     ],
     faq: [

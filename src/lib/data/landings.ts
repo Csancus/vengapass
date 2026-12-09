@@ -170,7 +170,7 @@ export const landings: Landing[] = [
     description: "Publica tu oferta gratis en Vengapass y llega a turistas en español, inglés y alemán. Solo pagas comisión cuando vendes.",
     intro: "Los turistas deciden dónde comer o qué hacer en el móvil, muchas veces el mismo día. Vengapass pone tu negocio delante de ellos.",
     blocks: [
-      { title: "Visibilidad en tres idiomas", body: "Tu oferta aparece en español, inglés y alemán, en las búsquedas de la zona donde está tu negocio." },
+      { title: "Visibilidad en seis idiomas", body: "Tu oferta aparece en español, inglés, alemán, francés, italiano y ruso, en las búsquedas de la zona donde está tu negocio." },
       { title: "Llena las horas flojas", body: "Tú decides qué días y horarios aplica la oferta. Úsala para los martes por la noche o la temporada baja." },
     ],
     faq: [

@@ -147,7 +147,7 @@ export const landingsEn: Record<string, LandingEn> = {
     description: "List your offer free on Vengapass and reach tourists in Spanish, English and German. You only pay commission when you sell.",
     intro: "Tourists decide where to eat or what to do on their phone, often the same day. Vengapass puts your business in front of them.",
     blocks: [
-      { title: "Visibility in three languages", body: "Your offer appears in Spanish, English and German, in searches for the area where your business is." },
+      { title: "Visibility in six languages", body: "Your offer appears in Spanish, English, German, French, Italian and Russian, in searches for the area where your business is." },
       { title: "Fill the quiet hours", body: "You decide which days and times the offer applies. Use it for Tuesday nights or low season." },
     ],
     faq: [
