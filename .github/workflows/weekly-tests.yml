@@ -42,7 +42,7 @@ jobs:
 
       - name: Preview-mode suites
         run: |
-          for s in e2e commerce partner-lifecycle partner comm iban email i18n; do bash tests/e2e/run.sh "$s"; done
+          for s in e2e commerce partner-lifecycle partner comm iban email i18n seo; do bash tests/e2e/run.sh "$s"; done
           bash tests/e2e/run.sh stripe stripe
 
       - name: Database-mode build (TEST project)
@@ -69,7 +69,7 @@ jobs:
             # A suite with no PASS at all means the server or the script did not start: also a failure.
             if [ "$fail" -gt 0 ] || [ "$pass" -eq 0 ]; then status=1; grep '^FAIL' "$f" | head -10 || true; fi
           done
-          expected=$(( 9 + $(ls tests/e2e/supabase*.mjs | wc -l) ))
+          expected=$(( 10 + $(ls tests/e2e/supabase*.mjs | wc -l) ))
           got=$(ls tests/e2e/out/*.txt | wc -l)
           if [ "$got" -lt "$expected" ]; then echo "only $got of $expected suites produced output" | tee -a "$GITHUB_STEP_SUMMARY"; status=1; fi
           exit $status
