@@ -112,6 +112,7 @@ for (const l of LANGS) {
     await p.locator("[data-testid=buy-now]").click();
     await p.waitForURL(`**${U[l].checkout}`, { waitUntil: "commit" });
     await p.goto(base + U[l].cart);
+    await p.locator(`main a[href="${productPath(l)}"]`).first().waitFor({ timeout: 10000 }).catch(() => {}); // cart hydrates from localStorage
     ok((await p.locator(`a[href="${productPath(l)}"]`).count()) > 0 && !BAD.test(await p.locator("body").innerText()), `${l} cart lists the product with a localized link`);
     await p.goto(base + U[l].checkout);
     await p.fill("#name", `Test ${l.toUpperCase()}`);
