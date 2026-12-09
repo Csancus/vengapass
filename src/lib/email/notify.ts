@@ -1,5 +1,6 @@
 import "server-only";
 import { SITE } from "@/lib/queries";
+import { logEmail } from "./log";
 import { emailEnabled, sendMany } from "./send";
 import { renderEmail, type EmailContent, type TemplateId } from "./templates";
 
@@ -30,6 +31,7 @@ export async function notify(to: string, template: TemplateId, content: EmailCon
       sent = false;
     }
   }
+  if (!opts.previewOnly) await logEmail({ to_email: to, kind: "aviso", subject: r.subject, status: emailEnabled ? (sent ? "enviado" : "fallido") : "simulado", error: null, lang: content.lang ?? "es" });
   const links = [content.ctaUrl, ...(content.body.match(/https?:\/\/\S+/g) ?? [])].filter((x): x is string => !!x);
   outbox().unshift({ at: new Date().toISOString(), to, subject: r.subject, html: r.html, links, sent });
   outbox().splice(50);

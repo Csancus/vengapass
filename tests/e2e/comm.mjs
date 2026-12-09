@@ -62,4 +62,26 @@ await step("sign with commission", async () => {
   const q = await login(EMAIL); await q.goto(base + "/panel/pagos");
   ok((await q.locator("text=22.5 %").count()) >= 1, "partner panel shows 22.5 %");
 });
+await step("sign-in email design (Admin › Emails)", async () => {
+  await admin.goto(base + "/admin/emails");
+  const pv = admin.getByTestId("login-preview");
+  ok((await pv.textContent()).includes("Tu enlace para entrar en Vengapass"), "login email preview (ES subject)");
+  await pv.getByRole("button", { name: "Deutsch" }).click();
+  ok((await pv.textContent()).includes("Dein Anmeldelink für Vengapass"), "login email preview switches to DE");
+  await pv.getByRole("checkbox").check();
+  ok((await pv.textContent()).includes("Bestätige deine E-Mail"), "welcome variant for new accounts");
+  const html = await pv.locator("iframe").getAttribute("srcdoc");
+  ok(html.includes("Bestätigen und anmelden") && html.includes("token_hash=EJEMPLO"), "preview iframe has the button and the link");
+});
+
+await step("SEPA payout file", async () => {
+  await admin.goto(base + "/admin/pagos");
+  const sepa = admin.getByTestId("sepa");
+  ok((await sepa.textContent()).includes("SEPA_DEBTOR_IBAN"), "SEPA panel asks for the debtor IBAN when not configured");
+  const r = await admin.request.get(base + "/admin/sepa");
+  ok(r.status() === 409, "SEPA download refused without a debtor account (409)");
+  const anon = await (await b.newContext()).request.get(base + "/admin/sepa", { maxRedirects: 0 });
+  ok(anon.status() !== 200, "SEPA file not available without admin session");
+});
+
 await b.close();

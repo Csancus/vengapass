@@ -1,0 +1,2461 @@
+keyword;volume;cpc;competition;kd;intent;cluster
+jet ski tenerife;1000;1.32;0.94;0;informational;acuaticos
+scuba diving tenerife;720;2.61;0.88;17;informational;acuaticos
+surfing tenerife;480;6.1;0.99;0;informational;acuaticos
+kayak tenerife;170;1.6;1.0;0;informational;acuaticos
+snorkelling tenerife;70;1.16;0.98;0;informational;acuaticos
+swim with turtles tenerife;70;1.1;1.0;0;transactional;acuaticos
+snorkel tenerife excursions;10;;0.67;;commercial;acuaticos
+try dive tenerife;10;2.31;0.71;;;acuaticos
+dolphin watching tenerife;1600;2.5;1.0;8;informational;ballenas-delfines
+tenerife whale and dolphin watching;1600;2.5;1;0;informational;ballenas-delfines
+tenerife whale watching;1600;2.5;1;0;informational;ballenas-delfines
+whale and dolphin watching in tenerife;1600;2.5;1;0;informational;ballenas-delfines
+whale and dolphin watching tenerife;1600;2.5;1;0;informational;ballenas-delfines
+whale dolphin watching tenerife;1600;2.5;1;7;informational;ballenas-delfines
+whale watching in tenerife;1600;2.5;1;0;informational;ballenas-delfines
+whale watching tenerife;1600;2.5;1.0;0;informational;ballenas-delfines
+whale watching costa adeje;210;2.62;1.0;12;informational;ballenas-delfines:costa-adeje
+whale watching costa adeje tenerife;210;2.62;1;12;informational;ballenas-delfines:costa-adeje
+whale watching tenerife costa adeje;210;2.62;1;12;informational;ballenas-delfines:costa-adeje
+dolphin and whale watching in tenerife;90;2.5;0.72;10;informational;ballenas-delfines
+dolphin and whale watching tenerife;90;2.5;0.72;21;informational;ballenas-delfines
+dolphin whale watching tenerife;90;2.5;0.72;7;informational;ballenas-delfines
+los gigantes dolphin watching;90;2.37;1;0;informational;ballenas-delfines:los-gigantes
+los gigantes whale watching;90;2.37;1;3;informational;ballenas-delfines:los-gigantes
+tenerife dolphin and whale watching;90;2.5;0.72;12;informational;ballenas-delfines
+tenerife whale watching season;90;1.06;0.44;0;informational;ballenas-delfines
+whale watching los cristianos tenerife;90;2.29;0.98;1;commercial;ballenas-delfines:los-cristianos
+whale watching los gigantes;90;2.37;1.0;1;informational;ballenas-delfines:los-gigantes
+whale watching los gigantes tenerife;90;2.37;1;0;commercial;ballenas-delfines:los-gigantes
+whale watching season tenerife;90;1.06;0.44;0;informational;ballenas-delfines
+whale watching tenerife los cristianos;90;2.29;0.98;1;informational;ballenas-delfines:los-cristianos
+whale watching tenerife los gigantes;90;2.37;1;1;informational;ballenas-delfines:los-gigantes
+whale watching tenerife season;90;1.06;0.44;0;informational;ballenas-delfines
+dolphin boat trip tenerife;70;2.47;0.64;7;commercial;ballenas-delfines
+tenerife dolphin boat trip;70;2.47;0.64;8;commercial;ballenas-delfines
+best time for whale watching in tenerife;50;1.03;0.32;0;informational;ballenas-delfines
+best time for whale watching tenerife;50;1.03;0.32;0;informational;ballenas-delfines
+tenerife whale watching best time;50;1.03;0.32;0;informational;ballenas-delfines
+best whale watching in tenerife;30;1.32;0.7;;informational;ballenas-delfines
+best whale watching tenerife;30;1.32;0.7;;informational;ballenas-delfines
+eco whale watching tenerife;30;1.5;0.47;;informational;ballenas-delfines
+tenerife whale watching tour;30;2.83;0.97;22;commercial;ballenas-delfines
+tenerife whale watching tours;30;2.83;0.97;22;commercial;ballenas-delfines
+whale watching puerto de la cruz tenerife;30;1.41;1;0;informational;ballenas-delfines:puerto-de-la-cruz
+whale watching tour tenerife;30;2.83;0.97;22;commercial;ballenas-delfines
+whale watching tours tenerife;30;2.83;0.97;22;commercial;ballenas-delfines
+whale and dolphin boat trip tenerife;20;3.81;0.73;;transactional;ballenas-delfines
+whale watching in tenerife south;20;1.63;0.73;19;informational;ballenas-delfines:sur
+whale watching tenerife south;20;1.63;0.73;19;informational;ballenas-delfines:sur
+best months for whale watching tenerife;10;;0.57;;informational;ballenas-delfines
+best whale and dolphin watching tenerife;10;1.3;0.98;;informational;ballenas-delfines
+best whale watching tour tenerife;10;1.36;0.96;;commercial;ballenas-delfines
+boat trip dolphins tenerife;10;1.79;0.86;8;commercial;ballenas-delfines
+catamaran whale watching tenerife;10;3.08;0.97;;informational;ballenas-delfines
+eco yacht whale watching tenerife;10;2.38;0.76;;commercial;ballenas-delfines
+ethical whale watching tenerife;10;;0.64;;informational;ballenas-delfines
+katrin whale watching tenerife;10;;;;informational;ballenas-delfines
+killer whale watching tenerife;10;;0.14;;informational;ballenas-delfines
+los gigantes tenerife whale watching;10;1.39;0.78;0;commercial;ballenas-delfines:los-gigantes
+no chase whale watching tenerife;10;2.27;0.67;;transactional;ballenas-delfines
+private whale watching tenerife;10;3.98;0.67;;commercial;ballenas-delfines
+royal delfin boat trip tenerife;10;1.62;0.81;;commercial;ballenas-delfines
+santa cruz de tenerife whale watching;10;0.9;0.93;;informational;ballenas-delfines:santa-cruz-de-tenerife
+sea shepherd whale watching tenerife;10;;;;informational;ballenas-delfines
+tenerife boat trip dolphins;10;;0.29;8;informational;ballenas-delfines
+whale and dolphin watching tenerife los cristianos;10;1.1;0.98;;commercial;ballenas-delfines:los-cristianos
+whale and dolphin watching tenerife south;10;;;;informational;ballenas-delfines:sur
+whale boat trip tenerife;10;4.61;0.43;;commercial;ballenas-delfines
+whale watching boat trips tenerife;10;;;;transactional;ballenas-delfines
+whale watching in tenerife canary islands;10;0.75;0.96;;informational;ballenas-delfines
+whale watching north tenerife;10;0.8;0.68;;informational;ballenas-delfines:norte
+whale watching puerto colon tenerife;10;2.32;0.89;;informational;ballenas-delfines
+whale watching santa cruz tenerife;10;1.11;1;;informational;ballenas-delfines:santa-cruz-de-tenerife
+whale watching tenerife adeje;10;4.99;0.43;;informational;ballenas-delfines
+whale watching tenerife april;10;;;;informational;ballenas-delfines
+whale watching tenerife best time;10;;0.43;0;informational;ballenas-delfines
+whale watching tenerife best time of year;10;2.02;0.41;;informational;ballenas-delfines
+whale watching tenerife blue boat;10;;;;informational;ballenas-delfines
+whale watching tenerife december;10;;0.4;;informational;ballenas-delfines
+whale watching tenerife february;10;;0.19;;informational;ballenas-delfines
+whale watching tenerife january;10;;0.12;;informational;ballenas-delfines
+whale watching tenerife july;10;;;;informational;ballenas-delfines
+whale watching tenerife june;10;;0;;informational;ballenas-delfines
+whale watching tenerife march;10;;0;;informational;ballenas-delfines
+whale watching tenerife may;10;;;;informational;ballenas-delfines
+whale watching tenerife november;10;2.67;0.43;;informational;ballenas-delfines
+whale watching tenerife october;10;4.99;0.83;;informational;ballenas-delfines
+whale watching tenerife playa de las americas;10;1.63;0.76;;informational;ballenas-delfines:playa-de-las-americas
+whale watching tenerife puerto de la cruz;10;0.89;0.6;0;informational;ballenas-delfines:puerto-de-la-cruz
+whale watching tenerife reddit;10;;;;informational;ballenas-delfines
+whale watching trip tenerife;10;2.2;0.91;;commercial;ballenas-delfines
+whale watching trips tenerife;10;2.2;0.91;;commercial;ballenas-delfines
+boat trip tenerife;1000;2.07;1.0;0;commercial;barco
+boat trips tenerife;1000;2.07;1.0;0;informational;barco
+tenerife boat trip;1000;2.07;1;0;commercial;barco
+boat party tenerife;880;1.44;0.81;0;informational;barco
+boat excursions in tenerife;140;1.49;1;2;commercial;barco
+boat excursions tenerife;140;1.49;1;0;commercial;barco
+boat trip in tenerife;140;1.49;1;0;commercial;barco
+catamaran tenerife;140;2.99;0.99;0;informational;barco
+boat trip los gigantes;110;1.78;0.99;0;commercial;barco:los-gigantes
+boat trips los gigantes;110;1.78;0.99;0;commercial;barco:los-gigantes
+los gigantes boat trip;110;1.78;0.99;0;informational;barco:los-gigantes
+los gigantes boat trips;110;1.78;0.99;0;commercial;barco:los-gigantes
+los gigantes tenerife boat trip;110;1.78;0.99;0;commercial;barco:los-gigantes
+private boat hire tenerife;70;1.85;0.76;10;transactional;barco
+boat trip tenerife costa adeje;50;2.48;0.92;10;transactional;barco:costa-adeje
+private boat trip tenerife;50;2.87;0.75;7;commercial;barco
+viking boat trip tenerife;40;2.1;0.63;;commercial;barco
+boat trip tenerife south;30;2.09;0.73;;commercial;barco:sur
+best boat trip tenerife;20;1.52;0.74;;informational;barco
+boat trip from tenerife to la gomera;20;0.52;0.68;;transactional;barco
+boat trip los gigantes tenerife;20;1.91;0.95;;commercial;barco:los-gigantes
+boat trip to la gomera from tenerife;20;0.52;0.68;;transactional;barco
+boat trip tenerife los gigantes;10;2.19;1;;commercial;barco:los-gigantes
+catamaran boat trip tenerife;10;2.28;1;;commercial;barco
+flipper uno boat trip tenerife;10;;0.29;;transactional;barco
+glass bottom boat trip tenerife;10;0.7;0.42;;transactional;barco
+kailani boat trip tenerife;10;;;;commercial;barco
+lady shelley boat trip tenerife;10;;0.29;;navigational;barco
+luxury boat trip tenerife;10;2.83;1;;commercial;barco
+masca boat trip;10;1.44;1.0;;;barco
+masca boat trip tenerife;10;;1;;commercial;barco
+monte cristo boat trip tenerife;10;1.53;0.67;;commercial;barco
+pirate boat trip tenerife;10;2.08;0.6;;commercial;barco
+private boat trip tenerife costa adeje;10;2.68;0.77;;transactional;barco:costa-adeje
+romantic boat trip tenerife;10;1.52;1;;commercial;barco
+shogun boat trip tenerife;10;0.12;0.55;;informational;barco
+sunset boat trip tenerife;10;1.65;0.86;;informational;barco
+tenerife boat excursions;10;1.31;0.94;2;commercial;barco
+tenerife boat trip los cristianos;10;1.14;0.97;0;commercial;barco:los-cristianos
+tenerife sunset boat trip;10;4.63;1;;commercial;barco
+carnival in tenerife;480;0.02;0.03;5;informational;carnaval
+carnival of tenerife;480;0.02;0.03;5;informational;carnaval
+carnival tenerife;480;0.02;0.03;5;informational;carnaval
+tenerife carnival;480;0.02;0.03;5;informational;carnaval
+tenerife carnival 2026;480;;0.05;0;informational;carnaval
+santa cruz carnival;140;;0.05;20;informational;carnaval:santa-cruz-de-tenerife
+carnival de tenerife;110;;0.04;5;informational;carnaval
+carnival in santa cruz de tenerife;110;;0.04;20;informational;carnaval:santa-cruz-de-tenerife
+carnival of santa cruz de tenerife;110;;0.04;28;informational;carnaval:santa-cruz-de-tenerife
+tenerife carnival 2027;110;3.03;0.09;0;informational;carnaval
+carnival santa cruz de tenerife;90;;0.03;28;informational;carnaval:santa-cruz-de-tenerife
+carnival tenerife 2026;90;;0.07;6;informational;carnaval
+santa cruz de tenerife carnival;90;1.9;0.05;20;informational;carnaval:santa-cruz-de-tenerife
+tenerife carnival santa cruz;90;;0.03;5;informational;carnaval:santa-cruz-de-tenerife
+tenerife carnival 2026 dates;70;;0.1;0;informational;carnaval
+santa cruz de tenerife carnival 2026;50;1.72;0.07;6;informational;carnaval:santa-cruz-de-tenerife
+carnival de santa cruz de tenerife;20;;0;20;informational;carnaval:santa-cruz-de-tenerife
+carnival of santa cruz de tenerife 2026;20;;0;6;informational;carnaval:santa-cruz-de-tenerife
+carnival santa cruz de tenerife 2026;20;;0;6;informational;carnaval:santa-cruz-de-tenerife
+carnival tenerife 2027;20;;0.02;0;informational;carnaval
+carnival tenerife dates;20;;0.0;;informational;carnaval
+santa cruz carnival tenerife;20;;0.1;5;informational;carnaval:santa-cruz-de-tenerife
+santa cruz de tenerife carnival 2027;20;1.2;0.06;;informational;carnaval:santa-cruz-de-tenerife
+santa cruz tenerife carnival;20;;0;5;informational;carnaval:santa-cruz-de-tenerife
+tenerife carnival 2026 tickets price;20;;0.12;;commercial;carnaval
+tenerife carnival 2027 dates;20;3.46;0.1;;informational;carnaval
+tenerife carnival dates;20;;0;;informational;carnaval
+tenerife carnival february 2026;20;;;;informational;carnaval
+when is carnival in tenerife 2026;20;;0.21;;informational;carnaval
+when is tenerife carnival;20;;0.01;;informational;carnaval
+2024 carnival of santa cruz de tenerife tickets;10;;;;transactional;carnaval:santa-cruz-de-tenerife
+2025 carnival of santa cruz de tenerife;10;;;;informational;carnaval:santa-cruz-de-tenerife
+carnival de santa cruz de tenerife 2026;10;;0;0;informational;carnaval:santa-cruz-de-tenerife
+carnival festival tenerife;10;;0;;informational;carnaval
+carnival house tenerife;10;;0.04;;navigational;carnaval
+carnival in los cristianos tenerife;10;;;;informational;carnaval:los-cristianos
+carnival in tenerife 2025;10;;;;informational;carnaval
+carnival in tenerife spain;10;;;;informational;carnaval
+carnival museum tenerife;10;;0;;navigational;carnaval
+carnival of santa cruz de tenerife 2022;10;;;34;informational;carnaval:santa-cruz-de-tenerife
+carnival of santa cruz de tenerife 2025;10;;;;informational;carnaval:santa-cruz-de-tenerife
+carnival of santa cruz de tenerife 2027;10;;0.01;;informational;carnaval:santa-cruz-de-tenerife
+carnival of santa cruz de tenerife facts;10;;0;;informational;carnaval:santa-cruz-de-tenerife
+carnival of santa cruz de tenerife next date;10;;;;transactional;carnaval:santa-cruz-de-tenerife
+carnival of santa cruz de tenerife spain;10;;;;informational;carnaval:santa-cruz-de-tenerife
+carnival parade tenerife;10;;;;informational;carnaval
+carnival santa cruz de tenerife 2023;10;;;;informational;carnaval:santa-cruz-de-tenerife
+carnival santa cruz de tenerife 2025;10;;;;informational;carnaval:santa-cruz-de-tenerife
+carnival santa cruz tenerife;10;;0;5;informational;carnaval:santa-cruz-de-tenerife
+carnival santa cruz tenerife 2024;10;;;;informational;carnaval:santa-cruz-de-tenerife
+carnival tenerife 2019;10;;;;informational;carnaval
+carnival tenerife 2020;10;;;;informational;carnaval
+carnival tenerife 2023 puerto de la cruz;10;;;22;informational;carnaval:puerto-de-la-cruz
+carnival tenerife 2024;10;;;5;informational;carnaval
+carnival tenerife 2025;10;;;;informational;carnaval
+carnival tenerife 2026 dates;10;;;0;informational;carnaval
+carnival tenerife february 2025;10;;;;informational;carnaval
+carnival tenerife south;10;;;;informational;carnaval:sur
+los cristianos tenerife carnival;10;;;;informational;carnaval:los-cristianos
+los gigantes carnival 2025 dates tenerife;10;;;;commercial;carnaval:los-gigantes
+los gigantes carnival 2026 dates tenerife;10;;;;commercial;carnaval:los-gigantes
+puerto de la cruz carnival 2025 dates tenerife;10;;;;informational;carnaval:puerto-de-la-cruz
+santa cruz de tenerife carnival 2023;10;;;;informational;carnaval:santa-cruz-de-tenerife
+santa cruz de tenerife carnival 2024;10;;;;informational;carnaval:santa-cruz-de-tenerife
+santa cruz de tenerife carnival 2025;10;;0;;informational;carnaval:santa-cruz-de-tenerife
+santa cruz de tenerife carnival 2025 dates;10;;;;informational;carnaval:santa-cruz-de-tenerife
+santa cruz de tenerife carnival 2026 dates;10;;;;commercial;carnaval:santa-cruz-de-tenerife
+santa cruz de tenerife carnival program;10;;;;informational;carnaval:santa-cruz-de-tenerife
+santa cruz tenerife carnival 2023;10;;;;informational;carnaval:santa-cruz-de-tenerife
+santa cruz tenerife carnival 2024;10;;;;informational;carnaval:santa-cruz-de-tenerife
+santa cruz tenerife carnival 2027;10;;0.04;;informational;carnaval:santa-cruz-de-tenerife
+tenerife carnival 2016;10;;;;informational;carnaval
+tenerife carnival 2019;10;;;;informational;carnaval
+tenerife carnival 2020;10;;;;informational;carnaval
+tenerife carnival 2023;10;;;2;informational;carnaval
+tenerife carnival 2023 puerto de la cruz;10;;0;22;informational;carnaval:puerto-de-la-cruz
+tenerife carnival 2024;10;;0;5;informational;carnaval
+tenerife carnival 2024 dates;10;;;0;informational;carnaval
+tenerife carnival 2025;10;;0;7;informational;carnaval
+tenerife carnival 2025 cancelled;10;;;;informational;carnaval
+tenerife carnival 2025 dates;10;;;1;informational;carnaval
+tenerife carnival 2025 schedule;10;;;;informational;carnaval
+tenerife carnival 2025 tickets;10;;;;transactional;carnaval
+tenerife carnival 2025 tickets price;10;;0;;transactional;carnaval
+tenerife carnival 2026 los cristianos;10;;;;informational;carnaval:los-cristianos
+tenerife carnival 2026 opening parade;10;;;;informational;carnaval
+tenerife carnival 2026 program;10;;0;;informational;carnaval
+tenerife carnival 2026 puerto de la cruz;10;;;;commercial;carnaval:puerto-de-la-cruz
+tenerife carnival 2026 schedule;10;;;;informational;carnaval
+tenerife carnival 2026 theme;10;;;;informational;carnaval
+tenerife carnival cancelled;10;;;;informational;carnaval
+tenerife carnival costumes;10;;0;;transactional;carnaval
+tenerife carnival dates 2022;10;;;;informational;carnaval
+tenerife carnival dates 2025;10;;;1;informational;carnaval
+tenerife carnival february;10;;0.03;;informational;carnaval
+tenerife carnival february 2025;10;;;;informational;carnaval
+tenerife carnival location;10;;;;navigational;carnaval
+tenerife carnival los cristianos;10;;0;;informational;carnaval:los-cristianos
+tenerife carnival march;10;;;;informational;carnaval
+tenerife carnival parade;10;;;;informational;carnaval
+tenerife carnival queen;10;;0;;informational;carnaval
+tenerife carnival reddit;10;;0;;informational;carnaval
+tenerife carnival schedule;10;;;;informational;carnaval
+tenerife carnival spain;10;;;;informational;carnaval
+tenerife carnival tickets;10;;;;transactional;carnaval
+tenerife february carnival;10;;0.03;;informational;carnaval
+tenerife santa cruz carnival;10;;0;5;informational;carnaval:santa-cruz-de-tenerife
+tenerife spain carnival;10;;0;;informational;carnaval
+what does the carnival of santa cruz de tenerife celebrate;10;;;;informational;carnaval:santa-cruz-de-tenerife
+when is carnival in tenerife;10;;0.03;;informational;carnaval
+when is carnival in tenerife 2024;10;;;0;informational;carnaval
+when is carnival in tenerife 2025;10;;;0;informational;carnaval
+when is carnival of santa cruz de tenerife;10;;0;;informational;carnaval:santa-cruz-de-tenerife
+when is carnival tenerife;10;;;;informational;carnaval
+when is santa cruz de tenerife carnival;10;;0.07;;informational;carnaval:santa-cruz-de-tenerife
+when is tenerife carnival 2025;10;;;0;informational;carnaval
+when is the carnival in santa cruz tenerife;10;;0;;informational;carnaval:santa-cruz-de-tenerife
+when is the carnival in tenerife 2025;10;;;;informational;carnaval
+where is tenerife carnival;10;;0;;informational;carnaval
+where is the tenerife carnival;10;;0;;informational;carnaval
+excursions from tenerife;2900;1.01;1;11;commercial;excursiones
+excursions in tenerife;2900;1.01;1;11;commercial;excursiones
+excursions tenerife;2900;1.01;1;11;commercial;excursiones
+tenerife excursions;2900;1.01;1.0;11;commercial;excursiones
+activities in tenerife;880;1.15;1;3;informational;excursiones
+activities in tenerife spain;880;1.15;1;3;informational;excursiones
+activities tenerife;880;1.15;1;3;informational;excursiones
+stargazing tenerife;880;2.01;0.63;0;informational;excursiones
+tenerife activities;880;1.15;1;3;informational;excursiones
+day trips tenerife;320;1.01;0.95;9;commercial;excursiones
+tenerife day trips;320;1.01;0.95;9;commercial;excursiones
+day trips from tenerife to la gomera;210;1.07;0.86;0;transactional;excursiones
+day trips to la gomera from tenerife;210;1.07;0.86;0;transactional;excursiones
+la gomera day trips from tenerife;210;1.07;0.86;0;transactional;excursiones
+tenerife la gomera day trips;210;1.07;0.86;0;transactional;excursiones
+activities in costa adeje tenerife;140;1.01;1;0;informational;excursiones:costa-adeje
+activities to do in tenerife;140;1.22;1;2;informational;excursiones
+admiral excursions tenerife;140;2.2;0.3;0;commercial;excursiones
+excursions in tenerife costa adeje;140;1.12;1;5;commercial;excursiones:costa-adeje
+tenerife activities costa adeje;140;1.01;1;0;informational;excursiones:costa-adeje
+tenerife excursions costa adeje;140;1.12;1;5;commercial;excursiones:costa-adeje
+tenerife excursions from costa adeje;140;1.12;1;5;commercial;excursiones:costa-adeje
+excursions in tenerife south;110;1.32;0.89;24;commercial;excursiones:sur
+excursions tenerife south;110;1.32;0.89;24;commercial;excursiones:sur
+south tenerife excursions;110;1.32;0.89;16;commercial;excursiones:sur
+tenerife south excursions;110;1.32;0.89;20;commercial;excursiones:sur
+day excursions in tenerife;90;0.65;0.98;6;commercial;excursiones
+day trips in tenerife;90;0.65;0.98;6;commercial;excursiones
+day trips on tenerife;90;0.65;0.98;0;commercial;excursiones
+tenerife helicopter excursions;90;0.66;0.98;0;commercial;excursiones
+activities in tenerife playa de las americas;70;1.29;0.93;0;informational;excursiones:playa-de-las-americas
+activities in tenerife south;70;1.24;0.97;0;informational;excursiones:sur
+activities tenerife south;70;1.24;0.97;5;informational;excursiones:sur
+best excursions in tenerife;70;0.8;0.91;20;informational;excursiones
+best excursions tenerife;70;0.8;0.91;12;informational;excursiones
+south tenerife activities;70;1.24;0.97;4;informational;excursiones:sur
+tenerife playa de las americas activities;70;1.29;0.93;0;commercial;excursiones:playa-de-las-americas
+tenerife south activities;70;1.24;0.97;0;informational;excursiones:sur
+tenerife travel excursions;70;1.06;0.99;13;commercial;excursiones
+day trip to la gomera;50;1.08;1.0;0;informational;excursiones
+la gomera day trip;50;1.08;1.0;0;informational;excursiones
+day trips from tenerife;40;0.77;1;9;commercial;excursiones
+tenerife 1st excursions;40;0.35;0.42;20;commercial;excursiones
+tenerife activities for adults;40;0.76;0.74;7;informational;excursiones
+tenerife excursions las americas;40;0.66;0.56;;commercial;excursiones:playa-de-las-americas
+fun activities in tenerife;30;0.84;0.74;3;informational;excursiones
+island excursions tenerife;30;1.78;1;;commercial;excursiones
+tenerife water activities;30;1.16;0.64;0;informational;excursiones
+water activities in tenerife;30;1.16;0.64;0;informational;excursiones
+water activities tenerife;30;1.16;0.64;0;informational;excursiones
+activities in las americas tenerife;20;2.28;0.57;;informational;excursiones:playa-de-las-americas
+all excursions tenerife;20;1.2;0.51;;commercial;excursiones
+atlantico excursions tenerife;20;1.43;0.24;;commercial;excursiones
+best tenerife excursions;20;0.58;1;20;informational;excursiones
+book excursions tenerife;20;3.27;0.78;;transactional;excursiones
+book tenerife excursions;20;3.27;0.78;;transactional;excursiones
+day trips from costa adeje tenerife;20;0.57;0.92;;informational;excursiones:costa-adeje
+day trips from tenerife to morocco;20;1.25;0.64;0;transactional;excursiones
+day trips in tenerife playa de las americas;20;0.45;0.49;;transactional;excursiones:playa-de-las-americas
+excursions tenerife costa adeje;20;1.19;1;5;commercial;excursiones:costa-adeje
+indoor activities tenerife;20;0.1;0.25;;informational;excursiones
+jet 2 excursions tenerife;20;4.21;0.35;15;commercial;excursiones
+shore excursions tenerife;20;0.58;1;;commercial;excursiones
+tenerife activities playa las americas;20;2.28;0.57;;navigational;excursiones:playa-de-las-americas
+tenerife day trips to morocco;20;1.25;0.64;0;transactional;excursiones
+tenerife excursions channel;20;0.73;0.62;1;commercial;excursiones
+tenerife excursions los cristianos;20;0.96;0.97;;commercial;excursiones:los-cristianos
+tenerife las americas activities;20;2.28;0.57;;informational;excursiones:playa-de-las-americas
+tenerife shore excursions;20;0.58;1;;commercial;excursiones
+top activities in tenerife;20;0.59;0.91;20;informational;excursiones
+activities in tenerife costa adeje;10;0.74;1;0;informational;excursiones:costa-adeje
+activities to do in tenerife playa de las americas;10;0.96;0.86;;informational;excursiones:playa-de-las-americas
+activities to do in tenerife south;10;0.9;0.79;;informational;excursiones:sur
+admiral travel tenerife excursions;10;;;;navigational;excursiones
+adventure activities in tenerife;10;2.06;0.86;;commercial;excursiones
+adventure excursions tenerife;10;;1;;commercial;excursiones
+atlantic excursions tenerife;10;;0.29;;commercial;excursiones
+best activities in tenerife;10;0.35;1;;informational;excursiones
+best activities tenerife;10;0.67;1;;informational;excursiones
+best day trips in tenerife;10;1.02;0.53;;informational;excursiones
+best day trips tenerife;10;1.25;0.37;;informational;excursiones
+black sand excursions tenerife;10;;;;transactional;excursiones
+book tenerife activities;10;;;;transactional;excursiones
+class excursions tenerife;10;;;;commercial;excursiones
+costa adeje tenerife activities;10;0.92;1;0;informational;excursiones:costa-adeje
+day trips from las americas tenerife;10;0.94;0.74;;commercial;excursiones:playa-de-las-americas
+day trips from puerto de la cruz tenerife;10;0.79;0.8;;commercial;excursiones:puerto-de-la-cruz
+day trips from santa cruz de tenerife;10;0.59;0.95;;commercial;excursiones:santa-cruz-de-tenerife
+day trips from santa cruz tenerife;10;0.51;0.89;;commercial;excursiones:santa-cruz-de-tenerife
+day trips from tenerife south;10;0.85;0.64;;commercial;excursiones:sur
+day trips from tenerife to africa;10;;0.67;0;commercial;excursiones
+day trips from tenerife to other islands;10;0.33;0.36;;informational;excursiones
+day trips in tenerife costa adeje;10;0.66;0.84;;commercial;excursiones:costa-adeje
+day trips tenerife south;10;0.48;0.52;;commercial;excursiones:sur
+elegant excursions tenerife;10;;0.36;;commercial;excursiones
+epic excursions tenerife;10;;0.07;;commercial;excursiones
+excursions aloha tenerife;10;;0;;commercial;excursiones
+excursions costa adeje tenerife;10;1.9;0.67;5;commercial;excursiones:costa-adeje
+excursions from golf del sur tenerife;10;0.65;1;;commercial;excursiones:el-medano
+excursions from santa cruz de tenerife;10;0.38;0.65;;commercial;excursiones:santa-cruz-de-tenerife
+excursions in tenerife los cristianos;10;0.82;0.8;;commercial;excursiones:los-cristianos
+excursions in tenerife playa de las americas;10;0.39;0.66;;navigational;excursiones:playa-de-las-americas
+excursions jesus tenerife;10;;0.1;;commercial;excursiones
+excursions tenerife canaries;10;0.56;0.68;;commercial;excursiones
+excursions tenerife playa de las americas;10;2.9;1;;informational;excursiones:playa-de-las-americas
+excursions tenerife sud;10;;;;commercial;excursiones:sur
+excursions to do in tenerife;10;0.91;0.61;;informational;excursiones
+first choice excursions tenerife;10;;;;commercial;excursiones
+fun activities tenerife;10;0.86;0.9;;informational;excursiones
+goat excursions tenerife;10;;0.07;;commercial;excursiones
+highlights tenerife excursions;10;;;;informational;excursiones
+indoor activities in tenerife;10;;;;informational;excursiones
+jesus excursions tenerife;10;;0.54;;commercial;excursiones
+jet 2 excursions in tenerife;10;0.66;0.63;15;commercial;excursiones
+la gomera excursions from tenerife;10;0.77;1;;commercial;excursiones
+magic moments excursions tenerife;10;;1;;commercial;excursiones
+magma excursions tenerife;10;;;;commercial;excursiones
+my tenerife excursions;10;0.11;0.6;;informational;excursiones
+north tenerife excursions;10;0.89;0.49;;commercial;excursiones:norte
+outdoor activities in tenerife;10;;0.71;;informational;excursiones
+outdoor activities tenerife;10;0.74;0.99;;informational;excursiones
+p&o excursions tenerife;10;;0.42;;commercial;excursiones
+playa de las americas excursions tenerife;10;1.9;0.71;;informational;excursiones:playa-de-las-americas
+pool excursions tenerife;10;;;;commercial;excursiones
+proper excursions tenerife;10;;0.64;;commercial;excursiones
+puerto de la cruz tenerife activities;10;;0.71;;informational;excursiones:puerto-de-la-cruz
+sanasty excursions tenerife;10;2.17;0.21;;commercial;excursiones
+santa cruz de tenerife activities;10;;0;;informational;excursiones:santa-cruz-de-tenerife
+santa cruz de tenerife shore excursions;10;0.27;0.36;;commercial;excursiones:santa-cruz-de-tenerife
+santa cruz tenerife excursions;10;0.67;1;;commercial;excursiones:santa-cruz-de-tenerife
+shore excursions santa cruz tenerife;10;0.29;0.71;;commercial;excursiones:santa-cruz-de-tenerife
+spanish dave excursions tenerife;10;;0.67;;navigational;excursiones
+tenerife activities to do;10;1.14;0.79;2;informational;excursiones
+tenerife adventure activities;10;1.78;0.82;;commercial;excursiones
+tenerife bbb excursions;10;;0.31;;commercial;excursiones
+tenerife beach activities;10;0.68;0.71;;informational;excursiones
+tenerife best excursions;10;0.4;0.79;11;informational;excursiones
+tenerife canary islands shore excursions;10;;;;commercial;excursiones
+tenerife costa adeje activities;10;;0;0;informational;excursiones:costa-adeje
+tenerife costa adeje excursions;10;2.12;0.98;5;commercial;excursiones:costa-adeje
+tenerife day excursions;10;2.17;0.93;10;commercial;excursiones
+tenerife day trips attractions;10;;;;informational;excursiones
+tenerife excursions from playa de las americas;10;;;;commercial;excursiones:playa-de-las-americas
+tenerife excursions from puerto de la cruz;10;1.24;1;;commercial;excursiones:puerto-de-la-cruz
+tenerife excursions playa las americas;10;1.21;0.96;0;informational;excursiones:playa-de-las-americas
+tenerife excursions prices;10;;;;;excursiones
+tenerife excursions puerto de la cruz;10;0.47;0.64;;commercial;excursiones:puerto-de-la-cruz
+tenerife excursions thomas cook;10;;;;navigational;excursiones
+tenerife excursions thomson;10;;;;commercial;excursiones
+tenerife excursions tickets;10;;;;transactional;excursiones
+tenerife indoor activities;10;;0.14;;informational;excursiones
+tenerife las americas excursions;10;1.9;0.79;;informational;excursiones:playa-de-las-americas
+tenerife outdoor activities;10;0.74;0.99;;informational;excursiones
+tenerife playa de las americas excursions;10;0.53;0.83;;navigational;excursiones:playa-de-las-americas
+tenerife private excursions;10;;;;commercial;excursiones
+tenerife star excursions;10;1.29;0.93;;commercial;excursiones
+tenerife sunshine excursions;10;;0;;commercial;excursiones
+tenerife tickets excursions;10;0.18;0.71;;transactional;excursiones
+tenerife tours excursions;10;2.17;0.93;;commercial;excursiones
+tenerife trips excursions;10;1.21;1;6;commercial;excursiones
+things to do in la gomera tenerife;10;;0;;informational;excursiones
+thomas cook excursions tenerife;10;;;;navigational;excursiones
+thomas cook tenerife excursions;10;;;;navigational;excursiones
+thomson excursions tenerife;10;;;;commercial;excursiones
+viator tenerife excursions;10;0.61;0.37;;commercial;excursiones
+what activities can you do in tenerife;10;0.23;0.71;;informational;excursiones
+white tenerife excursions;10;;;;commercial;excursiones
+costa adeje;49500;1.66;0.34;0;informational;general:costa-adeje
+los gigantes en tenerife;9900;1.62;0.34;21;informational;general:los-gigantes
+los gigantes tenerife;9900;1.62;0.34;0;informational;general:los-gigantes
+alua soul costa adeje;8100;2.22;0.71;0;commercial;general:costa-adeje
+landmar costa los gigantes;5400;2.79;0.86;0;commercial;general:los-gigantes
+los gigantes;5400;2.03;0.19;0;informational;general:los-gigantes
+costa adeje cam;4400;7.72;0;5;informational;general:costa-adeje
+costa adeje en tenerife;4400;1.84;0.42;5;informational;general:costa-adeje
+costa adeje tenerife;4400;1.84;0.42;0;informational;general:costa-adeje
+hovima cool costa adeje;4400;2.04;0.71;0;informational;general:costa-adeje
+hovima costa adeje;4400;1.48;0.73;0;informational;general:costa-adeje
+baobab costa adeje;3600;2.38;0.67;0;transactional;general:costa-adeje
+costa adeje market;3600;1.51;0.19;0;navigational;general:costa-adeje
+costa adeje market tenerife;3600;1.51;0.19;0;navigational;general:costa-adeje
+costa adeje markets;3600;1.51;0.19;0;navigational;general:costa-adeje
+market costa adeje;3600;1.51;0.19;0;navigational;general:costa-adeje
+market costa adeje tenerife;3600;1.51;0.19;0;navigational;general:costa-adeje
+market in tenerife costa adeje;3600;1.51;0.19;0;commercial;general:costa-adeje
+markets costa adeje;3600;1.51;0.19;0;navigational;general:costa-adeje
+markets in costa adeje;3600;1.51;0.19;0;informational;general:costa-adeje
+markets in costa adeje tenerife;3600;1.51;0.19;0;informational;general:costa-adeje
+papagayo tenerife;3600;0.92;0.05;0;informational;general
+tenerife markets costa adeje;3600;1.51;0.19;0;navigational;general:costa-adeje
+14 day forecast for costa adeje;2900;0.36;0;0;informational;general:costa-adeje
+costa adeje 14 day forecast;2900;0.36;0;0;informational;general:costa-adeje
+acantilados de los gigantes;2400;0.81;0.09;14;informational;general:los-gigantes
+costa adeje golf;2400;1.89;0.12;0;informational;general:costa-adeje
+golf costa adeje;2400;1.89;0.12;0;informational;general:costa-adeje
+tenerife costa adeje;2400;1.94;0.42;0;informational;general:costa-adeje
+go karting tenerife;1600;1.03;0.98;0;transactional;general
+tenerife strip;1600;3.14;0.09;0;informational;general
+golf tenerife;1000;2.26;0.59;3;informational;general
+landmar los gigantes;1000;3;0.91;0;informational;general:los-gigantes
+sholeo lodges los gigantes;1000;1.87;0.57;0;navigational;general:los-gigantes
+landmar los gigantes tenerife;720;3.37;0.85;0;navigational;general:los-gigantes
+landmar costa los gigantes review;590;1.16;0.15;0;informational;general:los-gigantes
+los gigantes spain;480;3.77;0.01;0;informational;general:los-gigantes
+tenerife los gigantes;480;1.87;0.29;0;informational;general:los-gigantes
+acantilado de los gigantes;390;0.37;0.1;17;informational;general:los-gigantes
+los gigantes cliffs;390;0.67;0.13;0;informational;general:los-gigantes
+los gigantes cliffs tenerife;390;0.67;0.13;1;navigational;general:los-gigantes
+el marques los gigantes;320;1.73;0.9;0;informational;general:los-gigantes
+los gigantes beach;320;1.31;0.32;0;informational;general:los-gigantes
+tipsy terrace los gigantes;320;;0.04;0;navigational;general:los-gigantes
+tipsy terrace los gigantes tenerife;320;;0.04;0;navigational;general:los-gigantes
+costa los gigantes;260;3.47;0.76;0;informational;general:los-gigantes
+el marques palace los gigantes;260;1.56;0.79;0;navigational;general:los-gigantes
+el sombrero los gigantes;260;1.12;0.56;0;informational;general:los-gigantes
+el sombrero los gigantes tenerife;260;1.23;0.48;0;informational;general:los-gigantes
+horse riding tenerife;260;0.83;0.79;0;informational;general
+calzada de los gigantes;210;0.95;1;1;informational;general:los-gigantes
+fishing trip tenerife;210;1.11;1.0;0;informational;general
+los gigantes oasis;210;5.95;0.02;0;informational;general:los-gigantes
+los gigantes town centre;210;0.23;0.09;0;navigational;general:los-gigantes
+oasis los gigantes;210;5.95;0.02;0;navigational;general:los-gigantes
+tipsy los gigantes;210;1.09;0.04;0;informational;general:los-gigantes
+barcelo santiago los gigantes;170;2.34;0.95;0;informational;general:los-gigantes
+barceló santiago los gigantes;170;2.34;0.95;0;informational;general:los-gigantes
+costa los gigantes tenerife;170;2.01;0.84;0;commercial;general:los-gigantes
+i love los gigantes;170;;0.04;0;informational;general:los-gigantes
+los gigantes natural pool;170;;0.01;0;informational;general:los-gigantes
+paul ruane los gigantes;170;2.41;0.02;9;informational;general:los-gigantes
+el agujero los gigantes tenerife;140;;0.01;11;informational;general:los-gigantes
+piscina natural acantilado de los gigantes;140;;0.06;0;informational;general:los-gigantes
+viewpoint los gigantes;140;;0.03;0;navigational;general:los-gigantes
+where is los gigantes;140;0.5;0.06;0;informational;general:los-gigantes
+where is los gigantes in tenerife;140;0.5;0.06;4;informational;general:los-gigantes
+where is los gigantes tenerife;140;0.5;0.06;0;informational;general:los-gigantes
+charlie's bistro los gigantes;110;;0.01;0;navigational;general:los-gigantes
+highland paddy los gigantes;110;;0;0;navigational;general:los-gigantes
+highland paddy los gigantes tenerife;110;;0;0;navigational;general:los-gigantes
+landmar costa los gigantes tenerife;110;2.74;0.86;0;navigational;general:los-gigantes
+las rosas los gigantes;110;1.51;0.74;0;informational;general:los-gigantes
+los gigantes facebook;110;;0;0;navigational;general:los-gigantes
+los gigantes to costa adeje;110;2.89;0.06;0;informational;general:costa-adeje
+lidl los gigantes;90;;0;15;navigational;general:los-gigantes
+lidl tenerife los gigantes;90;;0;15;navigational;general:los-gigantes
+los gigantes landmar;90;3.78;0.77;0;informational;general:los-gigantes
+puerto de los gigantes;90;0.27;0.08;0;informational;general:los-gigantes
+things to see and do in costa adeje tenerife;10;0.37;0.69;;informational;general:costa-adeje
+guachinches;590;0.03;0.03;0;informational;guachinches
+guachinche tenerife;320;0.06;0.09;0;informational;guachinches
+things to do in tenerife in the rain;50;0.64;0.59;0;informational;lluvia
+things to do in tenerife when it rains;50;0.64;0.59;0;informational;lluvia
+things to do in tenerife when raining;50;0.64;0.59;0;informational;lluvia
+rainy day tenerife;10;;;;;lluvia
+tenerife rainy day activities;10;;0;;informational;lluvia
+things to do in costa adeje when it rains;10;1.74;0.95;;informational;lluvia:costa-adeje
+things to do in tenerife south when it rains;10;;1;;informational;lluvia:sur
+things to do in tenerife when it's raining;10;0.33;0.24;0;informational;lluvia
+quad bike in tenerife;590;1.66;0.73;0;transactional;moto-quad
+quad bike tenerife;590;1.66;0.73;0;transactional;moto-quad
+quad bikes in tenerife;590;1.66;0.73;0;transactional;moto-quad
+quad bikes tenerife;590;1.66;0.73;0;commercial;moto-quad
+quad biking in tenerife;590;1.66;0.73;0;informational;moto-quad
+quad biking tenerife;590;1.66;0.73;0;commercial;moto-quad
+tenerife quad bike;590;1.66;0.73;0;transactional;moto-quad
+tenerife quad bikes;590;1.66;0.73;0;transactional;moto-quad
+tenerife quad biking;590;1.66;0.73;0;commercial;moto-quad
+motorbike hire tenerife;390;0.36;0.61;3;transactional;moto-quad
+scooter hire tenerife;260;0.76;0.51;0;transactional;moto-quad
+quad bike hire in tenerife;210;1.08;0.5;0;transactional;moto-quad
+quad bike hire tenerife;210;1.08;0.5;0;transactional;moto-quad
+quad bike rental in tenerife;210;1.08;0.5;0;transactional;moto-quad
+quad bike rental tenerife;210;1.08;0.5;0;transactional;moto-quad
+quad bikes tenerife hire;210;1.08;0.5;0;transactional;moto-quad
+rent a quad bike tenerife;210;1.08;0.5;0;transactional;moto-quad
+tenerife quad bike hire;210;1.08;0.5;0;commercial;moto-quad
+tenerife quad bike rental;210;1.08;0.5;0;transactional;moto-quad
+buggy tour tenerife;170;1.73;0.99;0;commercial;moto-quad
+quad bike tour tenerife;90;2.54;1;0;commercial;moto-quad
+quad bike tours tenerife;90;2.54;1;0;commercial;moto-quad
+quad en tenerife;90;1.63;0.72;0;navigational;moto-quad
+quad hire in tenerife;90;1.22;0.44;0;commercial;moto-quad
+quad hire tenerife;90;1.22;0.44;0;commercial;moto-quad
+quad rental tenerife;90;0.83;0.5;0;transactional;moto-quad
+quad tenerife;90;1.63;0.72;0;informational;moto-quad
+quad tenerife rent;90;0.83;0.5;0;transactional;moto-quad
+quad tour tenerife;90;2.54;1;0;commercial;moto-quad
+quad tours tenerife;90;2.54;1;0;commercial;moto-quad
+rent a quad tenerife;90;0.83;0.5;0;transactional;moto-quad
+tenerife quad;90;1.63;0.72;0;informational;moto-quad
+tenerife quad bike tour;90;2.54;1;0;commercial;moto-quad
+tenerife quad bike tours;90;2.54;1;0;commercial;moto-quad
+tenerife quad hire;90;1.22;0.44;0;commercial;moto-quad
+tenerife quad rental;90;0.83;0.5;0;transactional;moto-quad
+jeep safari in tenerife;70;1.15;0.61;0;commercial;moto-quad
+jeep safari tenerife;70;1.15;0.61;0;commercial;moto-quad
+tenerife jeep safari;70;1.15;0.61;0;commercial;moto-quad
+quad biking tenerife playa de las americas;40;0.96;0.71;0;navigational;moto-quad:playa-de-las-americas
+quad bike hire tenerife costa adeje;30;0.96;0.65;0;transactional;moto-quad:costa-adeje
+quad biking tenerife costa adeje;30;2.97;0.81;39;navigational;moto-quad:costa-adeje
+quad excursions tenerife;30;1.38;1;0;commercial;moto-quad
+quad safari tenerife;30;1.98;0.68;0;commercial;moto-quad
+tenerife quad safari;30;1.98;0.68;0;commercial;moto-quad
+quad bike hire tenerife playa de las americas;20;1.44;0.63;0;transactional;moto-quad:playa-de-las-americas
+quad bike tenerife no license;20;0.85;0.51;0;transactional;moto-quad
+quad riders tenerife;20;0.94;0.57;;informational;moto-quad
+sunset quad tour tenerife;20;3.77;0.79;0;commercial;moto-quad
+buggy & quad excursions tenerife;10;;;;transactional;moto-quad
+buggy and quad excursions tenerife;10;;;;transactional;moto-quad
+can you hire quad bikes in tenerife;10;;0.46;;transactional;moto-quad
+can you rent quad bikes in tenerife;10;;0.29;;transactional;moto-quad
+escursione quad tenerife;10;;;;commercial;moto-quad
+escursioni quad tenerife;10;;;;commercial;moto-quad
+excursion quad tenerife;10;3.41;0.93;0;commercial;moto-quad
+hire quad bikes tenerife;10;;0.71;0;commercial;moto-quad
+jeep safari la gomera tenerife;10;;;;commercial;moto-quad
+jeep safari tenerife excursion;10;0.66;0.74;;commercial;moto-quad
+jeep safari tenerife la gomera;10;;;;commercial;moto-quad
+jeep safari tenerife south;10;;0.86;;commercial;moto-quad:sur
+jld quad tenerife;10;1.48;0.63;;navigational;moto-quad
+la gomera jeep safari tour from tenerife;10;0.97;0.63;;transactional;moto-quad
+location quad tenerife;10;;;;navigational;moto-quad
+monster quad tenerife;10;5.87;0.54;;navigational;moto-quad
+noleggio quad tenerife;10;;;;transactional;moto-quad
+off road quad biking tenerife;10;1.68;0.71;;transactional;moto-quad
+off-road quad biking tenerife;10;1.68;0.71;;transactional;moto-quad
+quad a tenerife;10;;;0;commercial;moto-quad
+quad adventure tenerife;10;1.76;0.63;;commercial;moto-quad
+quad bike hire tenerife las americas;10;;;;transactional;moto-quad:playa-de-las-americas
+quad bike hire tenerife los cristianos;10;0.96;0.43;;transactional;moto-quad:los-cristianos
+quad bike rental tenerife south;10;0.97;0.5;9;transactional;moto-quad:sur
+quad bike safari tenerife;10;3.48;0.55;;transactional;moto-quad
+quad bike tenerife los cristianos;10;;;;navigational;moto-quad:los-cristianos
+quad biking in tenerife costa adeje;10;;;39;transactional;moto-quad:costa-adeje
+quad biking tenerife no license;10;0.94;0.5;0;transactional;moto-quad
+quad biking tenerife prices;10;;;;commercial;moto-quad
+quad biking tenerife south;10;1.2;1;;commercial;moto-quad:sur
+quad gigantes tenerife;10;;;;navigational;moto-quad:los-gigantes
+quad hire tenerife costa adeje;10;;0.07;;transactional;moto-quad:costa-adeje
+quad hire tenerife playa las americas;10;0.87;0.8;0;transactional;moto-quad:playa-de-las-americas
+quad park tenerife;10;;0.86;;navigational;moto-quad
+quad rental tenerife south;10;0.66;0.57;;transactional;moto-quad:sur
+quad tenerife sud;10;;;;informational;moto-quad:sur
+quad trip tenerife;10;1.37;0.86;;commercial;moto-quad
+rent a quad in tenerife;10;0.99;0.71;0;transactional;moto-quad
+rent quad bike tenerife;10;;0.64;0;transactional;moto-quad
+rent quad tenerife;10;1.43;0.52;0;transactional;moto-quad
+segway tenerife;10;0.75;0.51;;;moto-quad
+self drive quad hire tenerife;10;1.21;0.49;;transactional;moto-quad
+sunset quad biking tenerife;10;2.04;0.81;0;navigational;moto-quad
+sunset quad tenerife;10;;0.86;;navigational;moto-quad
+tamaran jeep safari tenerife;10;1.9;0.67;;commercial;moto-quad
+tenerife off road buggy excursions;10;4.1;0.77;;commercial;moto-quad
+tenerife off-road buggy excursions;10;4.1;0.77;;transactional;moto-quad
+tenerife quad bike safari;10;3.48;0.55;;commercial;moto-quad
+tenerife quad hire prices;10;;0;;commercial;moto-quad
+tenerife quad tour;10;1.47;0.63;0;commercial;moto-quad
+tenerife quad trip;10;1.37;0.86;;commercial;moto-quad
+tenerife sunset quad tour;10;2.68;1;;informational;moto-quad
+best family area in tenerife;140;2.21;0.78;0;commercial;ninos-familia
+things to do in costa adeje for families;40;0.68;1;0;commercial;ninos-familia:costa-adeje
+family activities in tenerife;30;0.48;0.9;17;informational;ninos-familia
+family tenerife;30;3.68;0.64;0;informational;ninos-familia
+gf fanabe tenerife family room;30;0.95;0.4;;transactional;ninos-familia:costa-adeje
+tenerife family;30;3.68;0.64;0;informational;ninos-familia
+tenerife family attractions;30;0.48;0.9;0;informational;ninos-familia
+tenerife family church;30;;0.01;10;navigational;ninos-familia
+best place to go with family in tenerife;20;2.32;0.63;;informational;ninos-familia
+family activities tenerife;20;0.43;1;17;informational;ninos-familia
+family things to do in tenerife;20;0.48;1;15;informational;ninos-familia
+is tenerife family friendly;20;;0.1;;informational;ninos-familia
+tenerife family activities;20;0.43;1.0;17;informational;ninos-familia
+where to stay in tenerife with family;20;1.45;0.8;0;informational;ninos-familia
+tenerife activities for families;10;0.83;1;17;informational;ninos-familia
+things to do in tenerife for families;10;0.1;0.9;15;informational;ninos-familia
+tenerife veronicas;5400;0.53;0.07;2;informational;noche-fiesta:playa-de-las-americas
+veronicas tenerife;5400;0.53;0.07;2;navigational;noche-fiesta:playa-de-las-americas
+beach clubs tenerife;2900;1.4;0.19;4;commercial;noche-fiesta
+nightlife in tenerife;1900;1.11;0.26;0;informational;noche-fiesta
+nightlife tenerife;1900;1.11;0.26;0;navigational;noche-fiesta
+tenerife clubs;1900;1.11;0.26;10;informational;noche-fiesta
+tenerife nightlife;1900;1.11;0.26;0;informational;noche-fiesta
+tenerife spain nightlife;1900;1.11;0.26;0;informational;noche-fiesta
+veronicas strip;1000;2.01;0.01;0;informational;noche-fiesta:playa-de-las-americas
+bars costa adeje tenerife;880;0.48;0.13;0;informational;noche-fiesta:costa-adeje
+bars in costa adeje tenerife;880;0.48;0.13;0;informational;noche-fiesta:costa-adeje
+bars in tenerife costa adeje;880;0.48;0.13;0;navigational;noche-fiesta:costa-adeje
+beach club costa adeje;880;1.33;0.17;4;informational;noche-fiesta:costa-adeje
+costa adeje nightlife;880;0.9;0.26;0;informational;noche-fiesta:costa-adeje
+costa adeje tenerife bars;880;0.48;0.13;0;navigational;noche-fiesta:costa-adeje
+costa adeje tenerife nightlife;880;0.9;0.26;0;informational;noche-fiesta:costa-adeje
+nightlife costa adeje tenerife;880;0.9;0.26;0;informational;noche-fiesta:costa-adeje
+nightlife in costa adeje tenerife;880;0.9;0.26;0;informational;noche-fiesta:costa-adeje
+tenerife bars costa adeje;880;0.48;0.13;0;informational;noche-fiesta:costa-adeje
+tenerife costa adeje nightlife;880;0.9;0.26;0;informational;noche-fiesta:costa-adeje
+bars in los cristianos tenerife;720;0.28;0.13;0;commercial;noche-fiesta:los-cristianos
+bars in tenerife los cristianos;720;0.28;0.13;0;commercial;noche-fiesta:los-cristianos
+bars los cristianos tenerife;720;0.28;0.13;0;navigational;noche-fiesta:los-cristianos
+los cristianos tenerife bars;720;0.28;0.13;0;navigational;noche-fiesta:los-cristianos
+nightlife in playa de las americas tenerife;720;0.82;0.07;0;informational;noche-fiesta:playa-de-las-americas
+nightlife in tenerife playa de las americas;720;0.82;0.07;0;informational;noche-fiesta:playa-de-las-americas
+nightlife playa de las americas;720;0.82;0.07;0;informational;noche-fiesta:playa-de-las-americas
+nightlife tenerife playa de las americas;720;0.82;0.07;0;navigational;noche-fiesta:playa-de-las-americas
+playa de americas tenerife nightlife;720;0.82;0.07;0;informational;noche-fiesta:playa-de-las-americas
+playa de las americas tenerife nightlife;720;0.82;0.07;0;navigational;noche-fiesta:playa-de-las-americas
+tenerife los cristianos bars;720;0.28;0.13;0;navigational;noche-fiesta:los-cristianos
+tenerife nightlife playa de las americas;720;0.82;0.07;0;navigational;noche-fiesta:playa-de-las-americas
+tenerife playa de las americas nightlife;720;0.82;0.07;0;informational;noche-fiesta:playa-de-las-americas
+tenerife veronicas strip;720;1.76;0.03;0;informational;noche-fiesta:playa-de-las-americas
+bars in tenerife;590;;0.1;0;commercial;noche-fiesta
+bars tenerife;590;;0.1;0;navigational;noche-fiesta
+gay bars in tenerife;590;0.23;0.02;0;commercial;noche-fiesta
+gay bars tenerife;590;0.23;0.02;1;commercial;noche-fiesta
+tenerife bars;590;;0.1;0;commercial;noche-fiesta
+tenerife gay bars;590;0.23;0.02;1;commercial;noche-fiesta
+bars in las americas tenerife;480;0.42;0.06;0;informational;noche-fiesta:playa-de-las-americas
+bars in playa las americas tenerife;480;0.42;0.06;0;informational;noche-fiesta:playa-de-las-americas
+bars in tenerife las americas;480;0.42;0.06;0;informational;noche-fiesta:playa-de-las-americas
+bars las americas tenerife;480;0.42;0.06;0;informational;noche-fiesta:playa-de-las-americas
+bars tenerife las americas;480;0.42;0.06;0;navigational;noche-fiesta:playa-de-las-americas
+best bars in costa adeje tenerife;480;0.52;0.07;0;informational;noche-fiesta:costa-adeje
+las americas tenerife bars;480;0.42;0.06;0;navigational;noche-fiesta:playa-de-las-americas
+los cristianos nightlife;480;1.75;0.28;0;commercial;noche-fiesta:los-cristianos
+los cristianos tenerife nightlife;480;1.75;0.28;0;navigational;noche-fiesta:los-cristianos
+nightlife in los cristianos tenerife;480;1.75;0.28;0;commercial;noche-fiesta:los-cristianos
+nightlife los cristianos tenerife;480;1.75;0.28;0;navigational;noche-fiesta:los-cristianos
+tenerife bars las americas;480;0.42;0.06;0;navigational;noche-fiesta:playa-de-las-americas
+tenerife los cristianos nightlife;480;1.75;0.28;0;navigational;noche-fiesta:los-cristianos
+bars in playa de las americas tenerife;390;0.44;0.1;0;informational;noche-fiesta:playa-de-las-americas
+bars in tenerife playa de las americas;390;0.44;0.1;0;navigational;noche-fiesta:playa-de-las-americas
+bars tenerife playa de las americas;390;0.44;0.1;0;informational;noche-fiesta:playa-de-las-americas
+las americas nightlife tenerife;390;0.68;0.04;0;navigational;noche-fiesta:playa-de-las-americas
+las americas tenerife nightlife;390;0.68;0.04;0;navigational;noche-fiesta:playa-de-las-americas
+nightlife in las americas tenerife;390;0.68;0.04;0;informational;noche-fiesta:playa-de-las-americas
+playa americas tenerife nightlife;390;0.68;0.04;0;informational;noche-fiesta:playa-de-las-americas
+playa das americas tenerife nightlife;390;0.68;0.04;0;informational;noche-fiesta:playa-de-las-americas
+playa de las americas tenerife bars;390;0.44;0.1;0;navigational;noche-fiesta:playa-de-las-americas
+playa del americas tenerife nightlife;390;0.68;0.04;0;informational;noche-fiesta:playa-de-las-americas
+playa des americas tenerife nightlife;390;0.68;0.04;0;informational;noche-fiesta:playa-de-las-americas
+playa las americas tenerife nightlife;390;0.68;0.04;0;informational;noche-fiesta:playa-de-las-americas
+tenerife las americas nightlife;390;0.68;0.04;0;informational;noche-fiesta:playa-de-las-americas
+tenerife nightlife las americas;390;0.68;0.04;0;informational;noche-fiesta:playa-de-las-americas
+tenerife playa las americas nightlife;390;0.68;0.04;0;navigational;noche-fiesta:playa-de-las-americas
+harbour club los gigantes;260;1.87;0.82;0;navigational;noche-fiesta:los-gigantes
+rangers bars in tenerife;260;;0;0;navigational;noche-fiesta
+rangers bars tenerife;260;;0;0;navigational;noche-fiesta
+the harbour club los gigantes;260;1.86;0.71;0;navigational;noche-fiesta:los-gigantes
+bars in los gigantes;210;0.43;0.07;0;informational;noche-fiesta:los-gigantes
+bars in los gigantes tenerife;210;0.43;0.07;0;commercial;noche-fiesta:los-gigantes
+bars los gigantes;210;0.43;0.07;0;navigational;noche-fiesta:los-gigantes
+best bars in tenerife;210;0.45;0.09;0;informational;noche-fiesta
+best bars tenerife;210;0.45;0.09;0;informational;noche-fiesta
+los gigantes bars;210;0.43;0.07;0;informational;noche-fiesta:los-gigantes
+stag do tenerife;210;3.14;0.65;0;informational;noche-fiesta
+stag party tenerife;210;3.14;0.65;0;informational;noche-fiesta
+bars and restaurants in costa adeje;170;0.78;0.29;0;commercial;noche-fiesta:costa-adeje
+bars to buy in tenerife;170;0.07;0.03;0;transactional;noche-fiesta
+best bars in los cristianos tenerife;170;0.32;0.07;0;commercial;noche-fiesta:los-cristianos
+costa adeje bars and restaurants;170;0.78;0.29;0;navigational;noche-fiesta:costa-adeje
+costa adeje restaurants and bars;170;0.78;0.29;0;navigational;noche-fiesta:costa-adeje
+hen party tenerife;170;2.25;0.58;0;informational;noche-fiesta
+sports bars in tenerife;170;0.31;0.19;0;commercial;noche-fiesta
+sports bars tenerife;170;0.31;0.19;0;commercial;noche-fiesta
+bars in adeje tenerife;140;0.22;0.1;0;navigational;noche-fiesta
+best bars in tenerife playa de las americas;140;1.63;0.06;0;commercial;noche-fiesta:playa-de-las-americas
+best nightlife in tenerife;140;0.51;0.23;0;informational;noche-fiesta
+best nightlife tenerife;140;0.51;0.23;0;informational;noche-fiesta
+best place for nightlife in tenerife;140;0.51;0.23;0;informational;noche-fiesta
+good nightlife in tenerife;140;0.51;0.23;0;informational;noche-fiesta
+las veronicas tenerife;140;0.92;0.04;0;informational;noche-fiesta:playa-de-las-americas
+puerto de santiago tenerife nightlife;140;3.51;0.03;0;informational;noche-fiesta
+tenerife puerto de santiago nightlife;140;3.51;0.03;0;informational;noche-fiesta
+veronica strip tenerife bars;140;;0;0;informational;noche-fiesta
+veronicas strip las americas tenerife;140;5.03;0.04;0;navigational;noche-fiesta:playa-de-las-americas
+bars in callao salvaje tenerife;110;0.34;0.14;0;navigational;noche-fiesta:costa-adeje
+best bars in las americas tenerife;110;0.22;0.06;0;informational;noche-fiesta:playa-de-las-americas
+callao salvaje tenerife bars;110;0.34;0.14;0;navigational;noche-fiesta:costa-adeje
+celtic bars tenerife;110;;0.02;0;navigational;noche-fiesta
+golf del sur tenerife nightlife;110;1.4;0.15;0;navigational;noche-fiesta:el-medano
+los gigantes beach club;110;2.64;0.01;0;navigational;noche-fiesta:los-gigantes
+los gigantes nightlife;110;1.62;0.2;0;navigational;noche-fiesta:los-gigantes
+los gigantes tenerife nightlife;110;1.62;0.2;0;navigational;noche-fiesta:los-gigantes
+nightlife in los gigantes;110;1.62;0.2;0;commercial;noche-fiesta:los-gigantes
+veronicas las americas tenerife;110;1.04;0.03;4;navigational;noche-fiesta:playa-de-las-americas
+veronicas tenerife dangerous;110;;0;0;informational;noche-fiesta:playa-de-las-americas
+where is veronicas strip in tenerife;110;;0.03;0;informational;noche-fiesta:playa-de-las-americas
+where is veronicas strip tenerife;110;;0.03;0;informational;noche-fiesta:playa-de-las-americas
+beach bars tenerife;90;2.53;0.07;5;informational;noche-fiesta
+best area in tenerife for nightlife;90;2.97;0.48;0;informational;noche-fiesta
+best part of tenerife for nightlife;90;2.97;0.48;0;informational;noche-fiesta
+best place in tenerife for nightlife;90;2.97;0.48;0;informational;noche-fiesta
+best places in tenerife for nightlife;90;2.97;0.48;0;informational;noche-fiesta
+cocktail bars costa adeje;90;0.15;0.06;0;commercial;noche-fiesta:costa-adeje
+cocktail bars in tenerife;90;;0.02;0;commercial;noche-fiesta
+cocktail bars tenerife;90;;0.02;0;commercial;noche-fiesta
+el medano tenerife nightlife;90;0.59;0.17;0;navigational;noche-fiesta:el-medano
+karaoke bars in tenerife;90;1.49;0.02;0;commercial;noche-fiesta
+karaoke bars tenerife;90;1.49;0.02;0;commercial;noche-fiesta
+nightlife in santa cruz tenerife;90;0.67;0.11;0;commercial;noche-fiesta:santa-cruz-de-tenerife
+nightlife santa cruz tenerife;90;0.67;0.11;0;navigational;noche-fiesta:santa-cruz-de-tenerife
+rooftop bars tenerife;90;0.68;0.12;0;navigational;noche-fiesta
+santa cruz nightlife tenerife;90;0.67;0.11;0;navigational;noche-fiesta:santa-cruz-de-tenerife
+santa cruz tenerife nightlife;90;0.67;0.11;0;informational;noche-fiesta:santa-cruz-de-tenerife
+tenerife veronicas bars;90;;0.02;0;navigational;noche-fiesta:playa-de-las-americas
+veronicas bar tenerife;90;;0.02;0;navigational;noche-fiesta:playa-de-las-americas
+veronicas tenerife bars;90;;0.02;0;navigational;noche-fiesta:playa-de-las-americas
+live music tenerife;70;0.6;0.9;0;informational;noche-fiesta
+puerto de la cruz tenerife nightlife;70;;0.06;0;informational;noche-fiesta:puerto-de-la-cruz
+soul bars in tenerife;70;;0;0;commercial;noche-fiesta
+veronicas strip tenerife location;70;;0.06;0;informational;noche-fiesta:playa-de-las-americas
+adeje tenerife nightlife;50;0.11;0.3;0;informational;noche-fiesta
+bars and restaurants in los cristianos;50;0.03;0.22;0;commercial;noche-fiesta:los-cristianos
+bars golf del sur tenerife;50;1.32;0.07;0;navigational;noche-fiesta:el-medano
+bars in golf del sur tenerife;50;1.32;0.07;0;commercial;noche-fiesta:el-medano
+gay bars puerto de la cruz tenerife;50;;0;0;informational;noche-fiesta:puerto-de-la-cruz
+golf del sur tenerife bars;50;1.32;0.07;0;navigational;noche-fiesta:el-medano
+karaoke tenerife;50;5.09;0.06;0;informational;noche-fiesta
+los cristianos bars and restaurants;50;0.03;0.22;0;commercial;noche-fiesta:los-cristianos
+tenerife adeje nightlife;50;0.11;0.3;0;informational;noche-fiesta
+veronicas tenerife 1990;50;;0;0;informational;noche-fiesta:playa-de-las-americas
+best bars in tenerife las americas;40;;0.03;0;informational;noche-fiesta:playa-de-las-americas
+gay bars in tenerife las americas;40;;0.02;0;informational;noche-fiesta:playa-de-las-americas
+nightlife las americas tenerife;40;0.39;0.11;0;navigational;noche-fiesta:playa-de-las-americas
+stag activities tenerife;40;1.34;0.85;;informational;noche-fiesta
+stag do activities tenerife;40;1.09;0.7;0;informational;noche-fiesta
+tenerife at night;40;;0.04;0;informational;noche-fiesta
+tenerife beach bars;40;0.08;0.03;0;informational;noche-fiesta
+tenerife stag do activities;40;1.09;0.7;0;navigational;noche-fiesta
+where is the nightlife in tenerife;40;1.89;0.16;0;informational;noche-fiesta
+bars in playa paraiso tenerife;30;;0.17;16;informational;noche-fiesta
+bars in puerto de la cruz tenerife;30;;0.16;;commercial;noche-fiesta:puerto-de-la-cruz
+bars in santa cruz tenerife;30;0.64;0.07;0;commercial;noche-fiesta:santa-cruz-de-tenerife
+bars santa cruz tenerife;30;0.64;0.07;0;commercial;noche-fiesta:santa-cruz-de-tenerife
+best bars in tenerife costa adeje;30;;0.06;0;informational;noche-fiesta:costa-adeje
+c c veronicas tenerife;30;;0.03;;informational;noche-fiesta:playa-de-las-americas
+cc veronicas tenerife;30;;0.03;;navigational;noche-fiesta:playa-de-las-americas
+gay bars in tenerife south;30;;0.09;;commercial;noche-fiesta:sur
+gay bars tenerife south;30;;0.09;;commercial;noche-fiesta:sur
+knightstrider tenerife excursions;30;0.56;0.5;;commercial;noche-fiesta
+la caleta tenerife bars;30;;0.23;24;navigational;noche-fiesta:costa-adeje
+la caleta tenerife nightlife;30;;0.03;;informational;noche-fiesta:costa-adeje
+los gigantes tenerife bars;30;;0.02;0;navigational;noche-fiesta:los-gigantes
+nightlife in santa cruz de tenerife;30;;0.02;0;informational;noche-fiesta:santa-cruz-de-tenerife
+nightlife in tenerife in january;30;;0.17;0;informational;noche-fiesta
+nightlife in tenerife in november;30;;0.09;0;informational;noche-fiesta
+nightlife in tenerife south;30;;0.14;0;commercial;noche-fiesta:sur
+puerto de la cruz bars and restaurants;30;;0.02;0;commercial;noche-fiesta:puerto-de-la-cruz
+santa cruz de tenerife nightlife;30;;0.02;0;informational;noche-fiesta:santa-cruz-de-tenerife
+santa cruz tenerife bars;30;0.64;0.07;0;commercial;noche-fiesta:santa-cruz-de-tenerife
+south tenerife nightlife;30;;0.14;0;navigational;noche-fiesta:sur
+tenerife cocktail bars;30;;0.04;0;commercial;noche-fiesta
+tenerife in january nightlife;30;;0.17;0;informational;noche-fiesta
+tenerife in november nightlife;30;;0.09;0;informational;noche-fiesta
+tenerife nightlife in january;30;;0.17;0;informational;noche-fiesta
+tenerife nightlife in november;30;;0.09;0;informational;noche-fiesta
+tenerife nightlife january;30;;0.17;0;informational;noche-fiesta
+tenerife nightlife november;30;;0.09;0;informational;noche-fiesta
+tenerife november nightlife;30;;0.09;0;informational;noche-fiesta
+tenerife south nightlife;30;;0.14;0;navigational;noche-fiesta:sur
+where is the best nightlife in tenerife;30;;0.02;0;informational;noche-fiesta
+bars for lease in tenerife;20;;0.01;;transactional;noche-fiesta
+bars for rent in tenerife;20;;0.01;15;commercial;noche-fiesta
+bars for rent in tenerife spain;20;;0.01;;commercial;noche-fiesta
+bars for rent tenerife;20;;0.01;15;commercial;noche-fiesta
+bars in fanabe tenerife;20;;0.07;;commercial;noche-fiesta:costa-adeje
+bars in la caleta tenerife;20;;0.39;24;informational;noche-fiesta:costa-adeje
+bars in san blas tenerife;20;;0.01;;informational;noche-fiesta
+bars in san eugenio tenerife;20;;0.01;0;commercial;noche-fiesta:costa-adeje
+bars on veronicas strip tenerife;20;;0.02;0;commercial;noche-fiesta:playa-de-las-americas
+bars to rent in tenerife;20;;0.01;15;transactional;noche-fiesta
+bars to rent tenerife;20;;0;15;transactional;noche-fiesta
+best bars in adeje tenerife;20;;0.01;30;commercial;noche-fiesta
+best bars los cristianos tenerife;20;0.13;0.17;0;commercial;noche-fiesta:los-cristianos
+best cocktail bars tenerife;20;1;0.05;21;commercial;noche-fiesta
+best place to stay in tenerife for nightlife;20;2.04;0.42;0;commercial;noche-fiesta
+best places to stay in tenerife for nightlife;20;2.04;0.42;0;commercial;noche-fiesta
+best tenerife nightlife;20;;0.29;0;informational;noche-fiesta
+callao salvaje tenerife nightlife;20;0.28;0.37;;informational;noche-fiesta:costa-adeje
+does tenerife have good nightlife;20;;0;;informational;noche-fiesta
+is tenerife good for nightlife;20;;0;;informational;noche-fiesta
+nightlife in puerto de la cruz tenerife;20;;0.13;0;informational;noche-fiesta:puerto-de-la-cruz
+nightlife in tenerife in december;20;;0.07;0;informational;noche-fiesta
+nightlife in tenerife in february;20;;0.18;;informational;noche-fiesta
+nightlife in tenerife in march;20;;0;;informational;noche-fiesta
+ole tropical tenerife to veronicas strip;20;;0;0;informational;noche-fiesta:playa-de-las-americas
+playa paraiso tenerife nightlife;20;;0.01;31;informational;noche-fiesta
+puerto de la cruz tenerife canary islands nightlife;20;;0.12;;informational;noche-fiesta:puerto-de-la-cruz
+rock bars tenerife;20;;0.03;0;navigational;noche-fiesta
+san blas tenerife bars;20;;0.01;;navigational;noche-fiesta
+san eugenio tenerife bars;20;;0.01;0;navigational;noche-fiesta:costa-adeje
+sol tenerife to veronicas strip;20;;0.01;0;informational;noche-fiesta:playa-de-las-americas
+tenerife best bars;20;0.25;0.09;0;informational;noche-fiesta
+tenerife best nightlife;20;;0.29;0;informational;noche-fiesta
+tenerife best place for nightlife;20;;0.29;0;informational;noche-fiesta
+tenerife costa adeje bars;20;1.43;0.36;0;informational;noche-fiesta:costa-adeje
+tenerife december nightlife;20;;0.07;0;informational;noche-fiesta
+tenerife excursions knightstrider;20;0.82;0.38;;transactional;noche-fiesta
+tenerife in december nightlife;20;;0.07;0;informational;noche-fiesta
+tenerife in march nightlife;20;;0;;informational;noche-fiesta
+tenerife nightlife area;20;0.23;0.11;0;informational;noche-fiesta
+tenerife nightlife december;20;;0.07;0;informational;noche-fiesta
+tenerife nightlife february;20;;0.18;;informational;noche-fiesta
+tenerife nightlife in december;20;;0.07;0;informational;noche-fiesta
+tenerife nightlife in february;20;;0.18;;informational;noche-fiesta
+tenerife nightlife in march;20;;0;;informational;noche-fiesta
+tenerife nightlife march;20;;0;;informational;noche-fiesta
+tenerife veronicas clubs;20;;0.05;;informational;noche-fiesta:playa-de-las-americas
+veronicas strip tenerife drugs;20;;0;0;navigational;noche-fiesta:playa-de-las-americas
+veronicas tenerife nightlife;20;;0.01;;commercial;noche-fiesta:playa-de-las-americas
+where is veronicas in tenerife;20;;0.02;;informational;noche-fiesta:playa-de-las-americas
+are all the bars open in tenerife;10;;;;informational;noche-fiesta
+are bars and restaurants open in tenerife today;10;;;40;informational;noche-fiesta
+are bars closing in tenerife;10;;;;informational;noche-fiesta
+are bars open in costa adeje tenerife;10;;;37;informational;noche-fiesta:costa-adeje
+are bars open in tenerife;10;;;32;informational;noche-fiesta
+arona tenerife bars;10;;0.05;;navigational;noche-fiesta
+arona tenerife nightlife;10;;0;0;navigational;noche-fiesta
+bars and clubs in tenerife;10;0.06;0.65;0;commercial;noche-fiesta
+bars and restaurants in costa del silencio tenerife;10;;;;commercial;noche-fiesta
+bars and restaurants in playa de las americas;10;;0.02;0;commercial;noche-fiesta:playa-de-las-americas
+bars and restaurants in puerto de la cruz;10;;0.5;0;commercial;noche-fiesta:puerto-de-la-cruz
+bars and restaurants in tenerife;10;;;45;informational;noche-fiesta
+bars for rent in tenerife south;10;;0;;commercial;noche-fiesta:sur
+bars in costa del silencio tenerife;10;0.19;0.03;;informational;noche-fiesta
+bars in el medano tenerife;10;0.58;0.17;;navigational;noche-fiesta:el-medano
+bars in puerto colon tenerife;10;;0.07;16;commercial;noche-fiesta
+bars in tenerife south;10;;;;commercial;noche-fiesta:sur
+bars in torviscas tenerife;10;;0;;navigational;noche-fiesta
+bars in veronicas tenerife;10;;0;0;commercial;noche-fiesta:playa-de-las-americas
+bars near ole tropical tenerife;10;;0.14;;transactional;noche-fiesta
+bars near oro blanco tenerife;10;;;11;commercial;noche-fiesta
+bars near tenerife spain;10;;0.14;;commercial;noche-fiesta
+bars on the patch tenerife;10;;;21;navigational;noche-fiesta
+beach bars in tenerife;10;;0.05;4;informational;noche-fiesta
+best area to stay in tenerife for nightlife;10;;0.6;;informational;noche-fiesta
+best bars and restaurants in costa adeje;10;;0.26;;commercial;noche-fiesta:costa-adeje
+best bars in golf del sur tenerife;10;;0.03;;commercial;noche-fiesta:el-medano
+best bars in la caleta tenerife;10;0.1;0.11;;informational;noche-fiesta:costa-adeje
+best bars in santa cruz de tenerife;10;;0.06;;commercial;noche-fiesta:santa-cruz-de-tenerife
+best bars in santa cruz tenerife;10;0.19;0.05;;commercial;noche-fiesta:santa-cruz-de-tenerife
+best bars on veronicas strip tenerife;10;;;;commercial;noche-fiesta:playa-de-las-americas
+best bars santa cruz tenerife;10;;0;;commercial;noche-fiesta:santa-cruz-de-tenerife
+best cocktail bars in tenerife;10;;0.07;21;commercial;noche-fiesta
+best place for nightlife tenerife;10;0.24;0.05;0;informational;noche-fiesta
+best places for nightlife in tenerife;10;;0.62;0;informational;noche-fiesta
+best places to go in tenerife for nightlife;10;;0.24;;informational;noche-fiesta
+best time to go to tenerife for nightlife;10;;0.57;;informational;noche-fiesta
+bobby's veronicas tenerife;10;;0;;navigational;noche-fiesta:playa-de-las-americas
+british bars in las americas tenerife;10;;0;;informational;noche-fiesta:playa-de-las-americas
+candelaria tenerife nightlife;10;;0.46;;informational;noche-fiesta
+celtic bars in tenerife;10;;0;0;informational;noche-fiesta
+clubs and bars in tenerife playa de las americas;10;;0.14;42;navigational;noche-fiesta:playa-de-las-americas
+costa del silencio tenerife nightlife;10;;1;36;informational;noche-fiesta
+english bars in tenerife;10;;0.14;;commercial;noche-fiesta
+family bars in las americas tenerife;10;;;;commercial;noche-fiesta:playa-de-las-americas
+family bars tenerife;10;;0;11;commercial;noche-fiesta
+family entertainment bars tenerife;10;;0;;commercial;noche-fiesta
+gay bars costa adeje tenerife;10;;0.01;;informational;noche-fiesta:costa-adeje
+gay bars in costa adeje tenerife;10;;0.02;;informational;noche-fiesta:costa-adeje
+gay bars in puerto de la cruz tenerife;10;;0;0;informational;noche-fiesta:puerto-de-la-cruz
+gay bars las americas tenerife;10;;0;0;informational;noche-fiesta:playa-de-las-americas
+gay bars playa de las americas tenerife;10;;0.1;;informational;noche-fiesta:playa-de-las-americas
+gay bars santa cruz tenerife;10;;0;;informational;noche-fiesta:santa-cruz-de-tenerife
+gay bars tenerife los cristianos;10;;0.02;;navigational;noche-fiesta:los-cristianos
+gay nightlife tenerife;10;;0;;informational;noche-fiesta
+granada park tenerife to veronicas strip;10;;;;informational;noche-fiesta:playa-de-las-americas
+hen party activities tenerife;10;0.57;0.71;;commercial;noche-fiesta
+is nightlife open in tenerife;10;;;;informational;noche-fiesta
+is tenerife nightlife good;10;;0;;informational;noche-fiesta
+is veronicas strip open tenerife;10;;;24;informational;noche-fiesta:playa-de-las-americas
+is veronicas tenerife open;10;;;;informational;noche-fiesta:playa-de-las-americas
+is veronicas tenerife safe;10;;0;;informational;noche-fiesta:playa-de-las-americas
+jumping jacks veronicas tenerife;10;;;;navigational;noche-fiesta:playa-de-las-americas
+kfc veronicas tenerife;10;;0;;navigational;noche-fiesta:playa-de-las-americas
+la laguna tenerife nightlife;10;;0;;navigational;noche-fiesta:la-laguna
+las caletillas tenerife nightlife;10;;0.1;;navigational;noche-fiesta
+las piramides tenerife nightlife;10;;;;navigational;noche-fiesta
+las piramides tenerife to veronicas strip;10;;;;informational;noche-fiesta:playa-de-las-americas
+las veronicas tenerife clubs;10;;;;informational;noche-fiesta:playa-de-las-americas
+las veronicas tenerife sur;10;;;;informational;noche-fiesta:playa-de-las-americas
+los americanos tenerife nightlife;10;;;;navigational;noche-fiesta
+los americas tenerife nightlife;10;1.13;0.19;;navigational;noche-fiesta:playa-de-las-americas
+main nightlife in tenerife;10;;0;;informational;noche-fiesta
+medieval night tenerife food;10;;0.05;;informational;noche-fiesta
+nightlife adeje tenerife;10;;0.07;0;informational;noche-fiesta
+nightlife in adeje tenerife;10;;0.07;0;informational;noche-fiesta
+nightlife in playa las americas tenerife;10;0.63;0.1;0;informational;noche-fiesta:playa-de-las-americas
+nightlife in tenerife in april;10;;0.1;;informational;noche-fiesta
+nightlife in tenerife in october;10;2.59;0.24;;informational;noche-fiesta
+nightlife in tenerife in september;10;;;0;informational;noche-fiesta
+nightlife playa de las americas tenerife;10;;;0;navigational;noche-fiesta:playa-de-las-americas
+nightlife puerto de la cruz tenerife;10;;0;0;navigational;noche-fiesta:puerto-de-la-cruz
+nightlife santa cruz de tenerife;10;;;0;navigational;noche-fiesta:santa-cruz-de-tenerife
+nightlife tenerife costa adeje;10;;0.19;0;informational;noche-fiesta:costa-adeje
+nightlife tenerife december;10;;0.14;0;informational;noche-fiesta
+nightlife tenerife january;10;;;0;informational;noche-fiesta
+nightlife tenerife south;10;;0;0;navigational;noche-fiesta:sur
+northern soul bars in tenerife;10;;0.02;13;commercial;noche-fiesta:norte
+palm beach tenerife to veronicas strip;10;;0;;informational;noche-fiesta:playa-de-las-americas
+palm mar tenerife bars;10;;0.5;;commercial;noche-fiesta
+palm mar tenerife nightlife;10;;0;;informational;noche-fiesta
+palm-mar tenerife nightlife;10;;0;;navigational;noche-fiesta
+playa de la arena tenerife nightlife;10;;0;;informational;noche-fiesta
+playa de la cruz tenerife nightlife;10;;;;informational;noche-fiesta
+playa de las americas bars and restaurants;10;;0.02;0;navigational;noche-fiesta:playa-de-las-americas
+playa de las americas restaurants and bars;10;;0.13;0;informational;noche-fiesta:playa-de-las-americas
+playa paraiso tenerife bars;10;;0;16;navigational;noche-fiesta
+playa paraiso tenerife bars and restaurants;10;;0.43;;navigational;noche-fiesta
+playas de las americas tenerife nightlife;10;;;0;informational;noche-fiesta:playa-de-las-americas
+playas las americas tenerife nightlife;10;;;0;informational;noche-fiesta:playa-de-las-americas
+puerto colon tenerife bars;10;;0;;commercial;noche-fiesta
+puerto de la cruz nightlife tenerife;10;;0;0;navigational;noche-fiesta:puerto-de-la-cruz
+puerto de la cruz tenerife spain nightlife;10;;0.02;;informational;noche-fiesta:puerto-de-la-cruz
+puerto santiago tenerife nightlife;10;;0.29;;informational;noche-fiesta:los-gigantes
+rangers bars tenerife playa de las americas;10;;0;;navigational;noche-fiesta:playa-de-las-americas
+restaurants near veronicas tenerife;10;;0.14;;commercial;noche-fiesta:playa-de-las-americas
+rock bars in tenerife;10;;0;0;commercial;noche-fiesta
+rooftop bars tenerife playa de las americas;10;;0.03;0;navigational;noche-fiesta:playa-de-las-americas
+safari centre tenerife bars;10;;0;26;navigational;noche-fiesta
+san blas tenerife nightlife;10;;0;;informational;noche-fiesta
+san miguel tenerife nightlife;10;;0.03;;informational;noche-fiesta
+singles bars in tenerife;10;;;;commercial;noche-fiesta
+sol tenerife nightlife;10;1.57;0.24;;navigational;noche-fiesta
+sports bars las americas tenerife;10;;0.04;;navigational;noche-fiesta:playa-de-las-americas
+tenerife bars and clubs;10;0.06;0.65;0;commercial;noche-fiesta
+tenerife bars and restaurants;10;;;45;commercial;noche-fiesta
+tenerife bars closed;10;;0;44;informational;noche-fiesta
+tenerife bars for rent;10;;0;15;commercial;noche-fiesta
+tenerife bars open;10;;;40;informational;noche-fiesta
+tenerife best nightlife area;10;;;0;informational;noche-fiesta
+tenerife celtic bars;10;;0.05;0;informational;noche-fiesta
+tenerife clubs and bars;10;0.06;0.65;0;commercial;noche-fiesta
+tenerife gay bars las americas;10;;0;0;informational;noche-fiesta:playa-de-las-americas
+tenerife hen party activities;10;;0;;commercial;noche-fiesta
+tenerife in april nightlife;10;;0.1;;informational;noche-fiesta
+tenerife in may nightlife;10;;;;informational;noche-fiesta
+tenerife in october nightlife;10;2.59;0.24;;informational;noche-fiesta
+tenerife in september nightlife;10;;;;informational;noche-fiesta
+tenerife karaoke bars;10;;0;0;commercial;noche-fiesta
+tenerife las veronicas;10;;0.1;0;informational;noche-fiesta:playa-de-las-americas
+tenerife nightlife april;10;;0;;informational;noche-fiesta
+tenerife nightlife in april;10;;0.1;;informational;noche-fiesta
+tenerife nightlife in june;10;;0;;informational;noche-fiesta
+tenerife nightlife in may;10;;0.07;;informational;noche-fiesta
+tenerife nightlife in october;10;2.59;0.24;;informational;noche-fiesta
+tenerife nightlife in september;10;;;;informational;noche-fiesta
+tenerife nightlife june;10;;;;informational;noche-fiesta
+tenerife nightlife may;10;;0.07;;informational;noche-fiesta
+tenerife nightlife october;10;0.43;0.03;;informational;noche-fiesta
+tenerife nightlife reddit;10;;0;;informational;noche-fiesta
+tenerife nightlife september;10;;0.14;;informational;noche-fiesta
+tenerife nightlife veronicas;10;;0;;navigational;noche-fiesta:playa-de-las-americas
+tenerife october nightlife;10;2.59;0.24;;informational;noche-fiesta
+tenerife playa de las americas nightlife in november;10;;0.02;;informational;noche-fiesta:playa-de-las-americas
+tenerife playa de las americas veronicas;10;;0.29;;informational;noche-fiesta:playa-de-las-americas
+tenerife puerto de la cruz nightlife;10;;0.67;0;informational;noche-fiesta:puerto-de-la-cruz
+tenerife puerto santiago nightlife;10;;;;informational;noche-fiesta:los-gigantes
+tenerife singles bars;10;;;;commercial;noche-fiesta
+tenerife veronicas strip playa las americas;10;;;43;informational;noche-fiesta:playa-de-las-americas
+tenerife young nightlife;10;;;;informational;noche-fiesta
+things to do at night in tenerife;10;0.87;1;0;informational;noche-fiesta
+things to do in costa adeje at night;10;;1;0;informational;noche-fiesta:costa-adeje
+things to do in tenerife at night;10;0.29;0.6;0;informational;noche-fiesta
+things to do in tenerife hen party;10;;0.64;;informational;noche-fiesta
+things to do in tenerife nightlife;10;;;;informational;noche-fiesta
+things to do in tenerife south at night;10;;0.43;;informational;noche-fiesta:sur
+things to do in tenerife stag;10;1.46;0.76;;informational;noche-fiesta
+veronicas #tenerife fight;10;;;;informational;noche-fiesta:playa-de-las-americas
+veronicas club tenerife;10;;0.03;;navigational;noche-fiesta:playa-de-las-americas
+veronicas nightclub tenerife;10;;0.02;;navigational;noche-fiesta:playa-de-las-americas
+veronicas playa de las americas tenerife;10;;0;;informational;noche-fiesta:playa-de-las-americas
+veronicas strip playa de las americas tenerife;10;;0.02;;navigational;noche-fiesta:playa-de-las-americas
+veronicas strip tenerife clubs;10;;0;;informational;noche-fiesta:playa-de-las-americas
+veronicas strip tenerife missing people;10;;;;informational;noche-fiesta:playa-de-las-americas
+veronicas tenerife address;10;;;;navigational;noche-fiesta:playa-de-las-americas
+veronicas tenerife clubs;10;;0.14;;informational;noche-fiesta:playa-de-las-americas
+veronicas tenerife dangerous for tourists;10;;0;;informational;noche-fiesta:playa-de-las-americas
+veronicas tenerife dangerous reddit;10;;;;informational;noche-fiesta:playa-de-las-americas
+veronicas tenerife directions;10;;;;navigational;noche-fiesta:playa-de-las-americas
+veronicas tenerife drugs;10;;0;;commercial;noche-fiesta:playa-de-las-americas
+veronicas tenerife fight;10;;;;informational;noche-fiesta:playa-de-las-americas
+veronicas tenerife opening times;10;;0;;informational;noche-fiesta:playa-de-las-americas
+veronicas tenerife playa de las americas;10;;0.14;;informational;noche-fiesta:playa-de-las-americas
+veronicas tenerife reddit;10;;;;navigational;noche-fiesta:playa-de-las-americas
+veronicas tenerife shopping centre;10;;0.05;;navigational;noche-fiesta:playa-de-las-americas
+welsh bars in tenerife;10;;0;;commercial;noche-fiesta
+whala tenerife to veronicas strip;10;;0;;informational;noche-fiesta:playa-de-las-americas
+what bars are open in tenerife;10;;;;informational;noche-fiesta
+what is the nightlife like in tenerife;10;;0;;informational;noche-fiesta
+what time do bars shut in tenerife;10;;;;informational;noche-fiesta
+what time do the bars close in tenerife;10;;;31;informational;noche-fiesta
+when does tenerife celebrate christmas;10;;0.04;;informational;noche-fiesta
+where in tenerife is best for nightlife;10;;0.08;0;informational;noche-fiesta
+where is best nightlife in tenerife;10;;0;0;informational;noche-fiesta
+where is best to stay in tenerife for nightlife;10;;0.23;;informational;noche-fiesta
+where is nightlife in tenerife;10;;0;0;informational;noche-fiesta
+where is tenerife nightlife;10;;;0;informational;noche-fiesta
+where to go in tenerife for nightlife;10;;0.32;;informational;noche-fiesta
+where to stay in tenerife for nightlife;10;;0.37;0;informational;noche-fiesta
+which part of tenerife is best for nightlife;10;;0.03;;commercial;noche-fiesta
+who owns veronicas tenerife;10;;0;;informational;noche-fiesta:playa-de-las-americas
+tenerife deals october;320;2.14;0.81;13;commercial;ofertas-bonos
+deals for tenerife;260;1.95;0.81;23;commercial;ofertas-bonos
+deals tenerife;260;1.95;0.81;14;commercial;ofertas-bonos
+tenerife deals;260;1.95;0.81;23;commercial;ofertas-bonos
+cheap deals for tenerife;210;2.15;0.84;13;commercial;ofertas-bonos
+cheap deals tenerife;210;2.15;0.84;13;commercial;ofertas-bonos
+cheap deals to tenerife;210;2.15;0.84;13;commercial;ofertas-bonos
+cheapest deals to tenerife;210;2.15;0.84;13;commercial;ofertas-bonos
+golf tenerife deals;210;2.88;0.76;0;commercial;ofertas-bonos
+siam park tenerife deals;140;2.16;0.74;6;commercial;ofertas-bonos
+late tenerife deals;90;1.99;0.8;2;commercial;ofertas-bonos
+deals to tenerife;70;1.82;0.8;27;commercial;ofertas-bonos
+groupon tenerife;70;0.5;0.26;6;commercial;ofertas-bonos
+best deals for tenerife;50;1.89;0.79;17;commercial;ofertas-bonos
+best deals tenerife;50;1.89;0.79;10;commercial;ofertas-bonos
+cheap deals to tenerife in december;50;1.85;0.83;25;transactional;ofertas-bonos
+cheap tenerife deals;50;2.19;0.81;23;commercial;ofertas-bonos
+tenerife cheap deals;50;2.19;0.81;22;commercial;ofertas-bonos
+is tenerife cheap for food and drink;40;;0.45;0;informational;ofertas-bonos
+cheap christmas breaks in tenerife;30;2.24;0.84;15;commercial;ofertas-bonos
+cheap christmas breaks tenerife;30;2.24;0.84;15;commercial;ofertas-bonos
+cheap xmas deals tenerife;30;2.24;0.84;15;commercial;ofertas-bonos
+free things to do in tenerife;30;0.34;0.17;0;informational;ofertas-bonos
+hard rock tenerife deals;30;2.55;0.81;8;commercial;ofertas-bonos
+weekend in tenerife deals;30;1.82;0.8;;commercial;ofertas-bonos
+best tenerife deals;20;4.15;0.82;17;commercial;ofertas-bonos
+cheap things to do in tenerife;20;0.38;0.48;;informational;ofertas-bonos
+cheap winter breaks in tenerife;20;1.51;0.86;;commercial;ofertas-bonos
+christmas deals tenerife;20;2.32;0.84;15;commercial;ofertas-bonos
+gluten free restaurants costa adeje;20;0.14;0.1;;informational;ofertas-bonos:costa-adeje
+tenerife best deals;20;2.24;0.92;17;commercial;ofertas-bonos
+tenerife christmas deals;20;2.32;0.84;15;commercial;ofertas-bonos
+tenerife deals december;20;2.09;0.83;17;commercial;ofertas-bonos
+tenerife deals january;20;1.7;0.8;25;commercial;ofertas-bonos
+tenerife december deals;20;2.09;0.83;17;commercial;ofertas-bonos
+tenerife january deals;20;1.7;0.8;25;commercial;ofertas-bonos
+tenerife november deals;20;2.52;0.84;;commercial;ofertas-bonos
+tenerife october deals;20;1.81;0.83;13;commercial;ofertas-bonos
+tenerife xmas deals;20;2.32;0.84;15;commercial;ofertas-bonos
+best cheap restaurants costa adeje;10;0.48;0.17;;commercial;ofertas-bonos:costa-adeje
+best cheap restaurants los cristianos;10;;0.24;;commercial;ofertas-bonos:los-cristianos
+best cheap restaurants playa de las americas;10;;;0;commercial;ofertas-bonos:playa-de-las-americas
+cheap 3 month winter rentals in tenerife;10;0.31;0.43;;commercial;ofertas-bonos
+cheap bars tenerife;10;;0;;commercial;ofertas-bonos
+cheap eats tenerife;10;;;;;ofertas-bonos
+cheap excursions tenerife;10;;0.19;;commercial;ofertas-bonos
+cheap restaurants costa adeje;10;;0.14;;commercial;ofertas-bonos:costa-adeje
+cheap restaurants playa de las americas;10;;0;;commercial;ofertas-bonos:playa-de-las-americas
+cheap things to do in costa adeje;10;0.57;0.68;;informational;ofertas-bonos:costa-adeje
+christmas deals to tenerife;10;1.76;0.86;;commercial;ofertas-bonos
+free things to do in costa adeje;10;0.34;0.18;43;informational;ofertas-bonos:costa-adeje
+free things to do in costa adeje for families;10;;0.46;;commercial;ofertas-bonos:costa-adeje
+free things to do in golf del sur tenerife;10;;0.07;;informational;ofertas-bonos:el-medano
+free things to do in santa cruz tenerife;10;;0.09;;informational;ofertas-bonos:santa-cruz-de-tenerife
+free things to do in tenerife playa de las americas;10;0.33;0.14;16;informational;ofertas-bonos:playa-de-las-americas
+free things to do in tenerife south;10;;0.07;;informational;ofertas-bonos:sur
+gf victoria tenerife deals;10;2.97;0.24;;commercial;ofertas-bonos
+gluten free food tenerife;10;;0;;transactional;ofertas-bonos
+gluten free restaurants in los cristianos tenerife;10;;0;;commercial;ofertas-bonos:los-cristianos
+gluten free restaurants los cristianos;10;;0;;commercial;ofertas-bonos:los-cristianos
+gluten free restaurants playa de las americas;10;;0;;informational;ofertas-bonos:playa-de-las-americas
+hays travel tenerife deals;10;;;;commercial;ofertas-bonos
+january deals to tenerife;10;;0.86;25;commercial;ofertas-bonos
+tenerife 5 star deals;10;2.41;0.86;;commercial;ofertas-bonos
+tenerife april deals;10;1.75;0.75;;commercial;ofertas-bonos
+tenerife black friday deals;10;;;;commercial;ofertas-bonos
+tenerife deals april 2025;10;;;;commercial;ofertas-bonos
+tenerife deals from belfast;10;1.01;0.86;;commercial;ofertas-bonos
+tenerife deals in january;10;1.37;0.86;25;commercial;ofertas-bonos
+tenerife deals june;10;;;;commercial;ofertas-bonos
+tenerife discounts;10;;;;;ofertas-bonos
+tenerife july deals;10;;;;commercial;ofertas-bonos
+tenerife on a budget;10;;0.43;;;ofertas-bonos
+tenerife travel deals;10;1.95;0.86;;commercial;ofertas-bonos
+tenerife vouchers;10;;;;;ofertas-bonos
+things to do for free in tenerife;10;;0.71;0;informational;ofertas-bonos
+things to do in tenerife for free;10;0.49;0.39;0;informational;ofertas-bonos
+paragliding in tenerife;590;1.82;0.97;4;informational;parapente
+paragliding tenerife;590;1.82;0.97;6;informational;parapente
+tenerife paragliding;590;1.82;0.97;1;informational;parapente
+paragliding in tenerife south;40;1.58;0.74;0;informational;parapente:sur
+paragliding tenerife south;40;1.58;0.74;0;navigational;parapente:sur
+tenerife top paragliding;30;0.83;0.41;0;informational;parapente
+paragliding tandem tenerife;20;1.71;0.83;6;informational;parapente
+paragliding tenerife costa adeje;20;4.38;0.91;3;navigational;parapente:costa-adeje
+tandem paragliding tenerife;20;1.71;0.83;6;informational;parapente
+tenerife tandem paragliding;20;1.71;0.83;6;informational;parapente
+air tenerife paragliding;10;;;;navigational;parapente
+best paragliding tenerife;10;;;;informational;parapente
+brisa paragliding tenerife;10;11.95;0.4;32;navigational;parapente
+fly paragliding tenerife;10;0.46;0.44;;informational;parapente
+fly tenerife paragliding;10;0.46;0.44;;transactional;parapente
+kangaroo paragliding tenerife;10;;;;informational;parapente
+kangaroo tandem tenerife paragliding center;10;;0.14;;navigational;parapente
+paragliding adeje tenerife;10;4.48;0.96;0;navigational;parapente
+paragliding costa adeje tenerife;10;2.72;0.76;3;navigational;parapente:costa-adeje
+paragliding course tenerife;10;1.03;0.24;;informational;parapente
+paragliding guide tenerife;10;;0.79;;informational;parapente
+paragliding in tenerife adeje;10;1.18;1;0;informational;parapente
+paragliding la caleta tenerife;10;3.31;1;;informational;parapente:costa-adeje
+paragliding park tenerife taucho;10;;0.14;0;navigational;parapente
+paragliding puerto de la cruz tenerife;10;3.14;0.86;;navigational;parapente:puerto-de-la-cruz
+paragliding sites tenerife;10;;0.52;;navigational;parapente
+paragliding tenerife adeje;10;;;0;navigational;parapente
+paragliding tenerife north;10;;0.05;;navigational;parapente:norte
+paragliding tenerife playa de las americas;10;1.12;0.95;;navigational;parapente:playa-de-las-americas
+paragliding tenerife price;10;0.74;0.5;;commercial;parapente
+paragliding tenerife prices;10;0.74;0.5;;commercial;parapente
+paragliding tenerife puerto de la cruz;10;;0.25;;navigational;parapente:puerto-de-la-cruz
+paragliding tour tenerife;10;;0;;commercial;parapente
+somos paragliding tenerife;10;;0.14;;navigational;parapente
+tenerfly paragliding tenerife;10;;;;navigational;parapente
+tenerife activities paragliding;10;;;;informational;parapente
+tenerife paragliding adeje;10;;;0;navigational;parapente
+tenerife paragliding competition;10;;;;informational;parapente
+tenerife paragliding guide;10;;1;;informational;parapente
+tenerife paragliding prices;10;0.74;0.5;;commercial;parapente
+tenerife paragliding sites;10;;0.52;;navigational;parapente
+tenerife tandem paragliding adeje;10;;;;informational;parapente
+tenerife top paragliding adeje;10;;;;navigational;parapente
+top paragliding tenerife;10;;;;commercial;parapente
+top tenerife paragliding;10;;;0;navigational;parapente
+things to do in costa adeje for couples;30;0.45;1;0;informational;pareja-romantico:costa-adeje
+romantic things to do in tenerife;20;1.09;0.94;0;informational;pareja-romantico
+tenerife for couples;20;1.35;0.44;0;informational;pareja-romantico
+things to do in tenerife for couples;20;0.78;0.5;0;informational;pareja-romantico
+romantic things to do in costa adeje;10;0.4;0.81;16;informational;pareja-romantico:costa-adeje
+things for couples to do in tenerife;10;1.03;0.67;0;informational;pareja-romantico
+things to do in tenerife as a couple;10;;0.71;;informational;pareja-romantico
+things to do in tenerife couples;10;;0.07;0;informational;pareja-romantico
+things to do in tenerife for young couples;10;0.72;0.29;;informational;pareja-romantico
+siam park;74000;1.57;0.92;16;informational;parques-tematicos
+siam park costa adeje;74000;1.57;0.92;10;informational;parques-tematicos:costa-adeje
+siam park in costa adeje;74000;1.57;0.92;16;transactional;parques-tematicos:costa-adeje
+loro parque;12100;1.16;0.92;8;informational;parques-tematicos
+siam park tickets;12100;2.35;1.0;0;transactional;parques-tematicos
+aqualand costa adeje;8100;1.68;0.77;13;navigational;parques-tematicos:costa-adeje
+aqualand costa adeje tenerife;8100;1.68;0.77;11;navigational;parques-tematicos:costa-adeje
+aqualand costa adeje water park tenerife;8100;1.68;0.77;13;navigational;parques-tematicos:costa-adeje
+aqualand in costa adeje;8100;1.68;0.77;7;informational;parques-tematicos:costa-adeje
+aqualand tenerife;8100;1.68;0.77;3;navigational;parques-tematicos
+aqualand tenerife costa adeje;8100;1.68;0.77;13;navigational;parques-tematicos:costa-adeje
+costa adeje aqualand;8100;1.68;0.77;11;navigational;parques-tematicos:costa-adeje
+costa adeje aqualand tenerife;8100;1.68;0.77;13;informational;parques-tematicos:costa-adeje
+tenerife aqualand costa adeje;8100;1.68;0.77;13;navigational;parques-tematicos:costa-adeje
+jungle park tenerife;2900;1.26;0.63;0;informational;parques-tematicos
+loro parque tickets;1600;2.04;1.0;0;transactional;parques-tematicos
+excursions to loro parque tenerife;10;;0.71;;commercial;parques-tematicos
+loro parque tenerife excursions;10;;;;commercial;parques-tematicos
+siam park tenerife excursions;10;0.71;1;;commercial;parques-tematicos
+tenerife excursions siam park;10;1.92;0.92;;commercial;parques-tematicos
+things to do in aqualand costa adeje;10;;0.4;;commercial;parques-tematicos:costa-adeje
+things to do in tenerife;6600;0.63;1;2;informational;que-hacer
+things to do in tenerife canary islands;6600;0.63;1;2;informational;que-hacer
+things to do in tenerife spain;6600;0.63;1;2;informational;que-hacer
+things to do in costa adeje;1900;0.55;1.0;0;informational;que-hacer:costa-adeje
+things to do in costa adeje tenerife;1900;0.55;1;0;informational;que-hacer:costa-adeje
+things to do in canary islands tenerife;1300;0.64;1;2;informational;que-hacer
+things to do in puerto de la cruz;1000;0.55;1.0;0;informational;que-hacer:puerto-de-la-cruz
+things to do in puerto de la cruz tenerife;1000;0.55;1;0;informational;que-hacer:puerto-de-la-cruz
+things to do in tenerife puerto de la cruz;1000;0.55;1;0;informational;que-hacer:puerto-de-la-cruz
+things to do in south tenerife;880;0.76;0.79;0;informational;que-hacer:sur
+things to do in southern tenerife;880;0.76;0.79;0;informational;que-hacer:sur
+things to do in tenerife south;880;0.76;0.79;0;informational;que-hacer:sur
+things to do in los cristianos;720;0.52;1.0;0;commercial;que-hacer:los-cristianos
+things to do in los cristianos tenerife;720;0.52;1;0;informational;que-hacer:los-cristianos
+things to do in tenerife los cristianos;720;0.52;1;0;informational;que-hacer:los-cristianos
+things to do in playa de americas tenerife;590;0.53;0.84;0;informational;que-hacer:playa-de-las-americas
+things to do in playa de las americas;590;0.53;0.84;0;informational;que-hacer:playa-de-las-americas
+things to do in playa de las americas tenerife;590;0.53;0.84;0;informational;que-hacer:playa-de-las-americas
+things to do in playas de las americas tenerife;590;0.53;0.84;0;informational;que-hacer:playa-de-las-americas
+things to do in santa cruz tenerife;590;0.47;1.0;5;informational;que-hacer:santa-cruz-de-tenerife
+things to do in tenerife santa cruz;590;0.47;1;6;informational;que-hacer:santa-cruz-de-tenerife
+best things to do in tenerife;480;0.65;1;0;informational;que-hacer
+best things to do in tenerife canary islands;480;0.65;1;2;informational;que-hacer
+cool things to do in tenerife;480;0.65;1;0;informational;que-hacer
+things to do in las americas tenerife;390;0.64;0.77;0;informational;que-hacer:playa-de-las-americas
+things to do in playa das americas tenerife;390;0.64;0.77;0;informational;que-hacer:playa-de-las-americas
+things to do in tenerife playa las americas;390;0.64;0.77;0;informational;que-hacer:playa-de-las-americas
+things to do in adeje tenerife;210;0.56;1;0;informational;que-hacer
+things to do in golf del sur;210;0.58;1.0;0;informational;que-hacer:el-medano
+things to do in golf del sur tenerife;210;0.58;1;0;informational;que-hacer:el-medano
+things to do in los gigantes;210;0.57;1.0;0;informational;que-hacer:los-gigantes
+things to do in los gigantes tenerife;210;0.57;1;0;informational;que-hacer:los-gigantes
+things to do in tenerife for adults;210;0.56;0.61;1;informational;que-hacer
+things to do los gigantes;210;0.57;1;0;informational;que-hacer:los-gigantes
+things to do in north tenerife;170;0.61;0.77;0;informational;que-hacer:norte
+things to do in northern tenerife;170;0.61;0.77;0;informational;que-hacer:norte
+things to do in santa cruz de tenerife;170;0.44;0.98;7;informational;que-hacer:santa-cruz-de-tenerife
+things to do in santa cruz de tenerife spain;170;0.44;0.98;7;informational;que-hacer:santa-cruz-de-tenerife
+things to do in tenerife north;170;0.61;0.77;0;informational;que-hacer:norte
+top things to do in tenerife;140;0.79;1;2;informational;que-hacer
+top things to do in tenerife spain;140;0.79;1;2;informational;que-hacer
+fun things to do in tenerife;110;1.06;0.93;3;informational;que-hacer
+things to do in puerto de santiago tenerife;110;0.72;1;0;informational;que-hacer
+things to do in tenerife las americas;110;0.63;0.82;0;informational;que-hacer:playa-de-las-americas
+10 best things to do in tenerife;90;0.43;0.94;0;informational;que-hacer
+los gigantes tenerife things to do;90;0.58;0.97;0;informational;que-hacer:los-gigantes
+los gigantes things to do;90;0.58;0.97;0;informational;que-hacer:los-gigantes
+tenerife hidden gems;90;0.85;0.24;0;informational;que-hacer
+tenerife los gigantes things to do;90;0.58;0.97;0;informational;que-hacer:los-gigantes
+things to do in callao salvaje;90;0.66;1.0;0;informational;que-hacer:costa-adeje
+things to do in callao salvaje tenerife;90;0.66;1;0;informational;que-hacer:costa-adeje
+things to do in tenerife costa adeje;90;0.47;0.98;0;informational;que-hacer:costa-adeje
+top 10 things to do in tenerife;90;0.43;0.94;0;informational;que-hacer
+best things to do in costa adeje;70;0.81;1;0;informational;que-hacer:costa-adeje
+things to do in los americas tenerife;70;0.56;0.86;0;informational;que-hacer:playa-de-las-americas
+things to do in tenerife playa de las americas;70;0.42;0.71;0;informational;que-hacer:playa-de-las-americas
+things to do in costa adeje for adults;50;1.62;0.9;0;informational;que-hacer:costa-adeje
+things to do in el medano;50;0.58;1.0;0;informational;que-hacer:el-medano
+things to do in el medano tenerife;50;0.58;1;0;informational;que-hacer:el-medano
+things to do in tenerife for young adults;50;1.1;0.74;0;informational;que-hacer
+best things to do in south tenerife;40;0.7;0.61;40;informational;que-hacer:sur
+best things to do in tenerife south;40;0.7;0.61;40;informational;que-hacer:sur
+unusual things to do in tenerife;40;0.5;0.81;0;informational;que-hacer
+things to do in garachico;30;0.35;1.0;0;informational;que-hacer:garachico
+things to do in garachico tenerife;30;0.35;1;0;informational;que-hacer:garachico
+things to do in la caleta tenerife;30;0.61;0.73;0;informational;que-hacer:costa-adeje
+things to do in la orotava;30;0.7;0.45;0;informational;que-hacer:la-orotava
+things to do in las caletillas tenerife;30;0.46;1;0;informational;que-hacer
+things to do in playa de la arena tenerife;30;1.41;0.38;0;informational;que-hacer
+things to do in playa paraiso;30;0.89;1.0;0;informational;que-hacer
+things to do in playa paraiso tenerife;30;0.53;0.97;0;informational;que-hacer
+things to do in tenerife in march;30;0.93;0.79;48;informational;que-hacer
+things to do in tenerife in october;30;0.62;0.97;;informational;que-hacer
+things to do in tenerife march;30;0.93;0.79;;informational;que-hacer
+things to do in tenerife october;30;0.62;0.97;;informational;que-hacer
+best things to do in los cristianos tenerife;20;0.52;1;;informational;que-hacer:los-cristianos
+things to do in alcala tenerife;20;0.47;0.95;;informational;que-hacer
+things to do in arona tenerife;20;0.55;0.95;20;informational;que-hacer
+things to do in la laguna tenerife;20;0.28;1.0;44;informational;que-hacer:la-laguna
+things to do in los abrigos tenerife;20;;0.99;0;informational;que-hacer
+things to do in palm mar tenerife;20;4.53;1;0;informational;que-hacer
+things to do in palm-mar tenerife;20;4.53;1;0;informational;que-hacer
+things to do in puerto santiago;20;0.41;1.0;;informational;que-hacer:los-gigantes
+things to do in puerto santiago tenerife;20;0.41;1;;informational;que-hacer:los-gigantes
+things to do in san miguel de abona tenerife;20;0.72;0.86;;informational;que-hacer
+things to do in south of tenerife;20;0.83;0.74;0;informational;que-hacer:sur
+things to do in tenerife april;20;0.74;0.82;;informational;que-hacer
+things to do in tenerife in april;20;0.74;0.82;;informational;que-hacer
+things to do in tenerife with teenagers;20;0.5;0.42;;commercial;que-hacer
+things to do in the south of tenerife;20;0.83;0.74;0;informational;que-hacer:sur
+10 things to do in tenerife;10;0.33;0.98;;informational;que-hacer
+25 things to do in tenerife;10;;;;informational;que-hacer
+30 things to do in tenerife;10;;;;informational;que-hacer
+best things to do in adeje tenerife;10;0.34;0.71;;informational;que-hacer
+best things to do in las americas tenerife;10;0.57;0.83;;informational;que-hacer:playa-de-las-americas
+best things to do in north tenerife;10;0.12;1;;informational;que-hacer:norte
+best things to do in santa cruz de tenerife;10;;0.83;;informational;que-hacer:santa-cruz-de-tenerife
+best things to do in santa cruz tenerife;10;0.37;1;;informational;que-hacer:santa-cruz-de-tenerife
+best things to do in tenerife in march;10;;0.71;;informational;que-hacer
+best things to do in tenerife playa de las americas;10;0.49;0.84;;informational;que-hacer:playa-de-las-americas
+cultural things to do in tenerife;10;0.56;0.73;;informational;que-hacer
+different things to do in tenerife;10;0.15;0.84;;informational;que-hacer
+exciting things to do in tenerife;10;0.58;1;;informational;que-hacer
+fun things to do in costa adeje;10;0.47;0.91;;informational;que-hacer:costa-adeje
+fun things to do in south tenerife;10;0.64;0.76;;informational;que-hacer:sur
+fun things to do in tenerife playa de las americas;10;0.69;1;;informational;que-hacer:playa-de-las-americas
+fun things to do in tenerife south;10;0.27;0.86;;informational;que-hacer:sur
+good things to do in tenerife;10;0.73;0.52;;informational;que-hacer
+luxury things to do in tenerife;10;0.59;1;;commercial;que-hacer
+non touristy things to do in tenerife;10;0.36;0.71;;informational;que-hacer
+relaxing things to do in tenerife;10;0.44;0.54;;informational;que-hacer
+secret things to do in tenerife;10;;0.86;;informational;que-hacer
+ten best things to do in tenerife;10;;;;informational;que-hacer
+tenerife bucket list;10;;0.0;;;que-hacer
+tenerife things to do in march;10;;;;informational;que-hacer
+tenerife things to do in may;10;;;;informational;que-hacer
+tenerife things to do in october;10;0.19;0.76;;informational;que-hacer
+the best things to do in tenerife;10;0.68;0.57;0;informational;que-hacer
+things to do in abades tenerife;10;;0.6;;commercial;que-hacer
+things to do in candelaria tenerife;10;1.4;1;;informational;que-hacer
+things to do in costa adeje in tenerife;10;0.12;1;0;informational;que-hacer:costa-adeje
+things to do in costa del silencio tenerife;10;1.1;1;;informational;que-hacer
+things to do in fanabe;10;1.05;1.0;;;que-hacer:costa-adeje
+things to do in fanabe tenerife;10;1.05;1;;informational;que-hacer:costa-adeje
+things to do in la orotava tenerife;10;;1;;informational;que-hacer:la-orotava
+things to do in las galletas tenerife;10;;0.86;;informational;que-hacer
+things to do in playa las america tenerife;10;;;0;informational;que-hacer
+things to do in san eugenio;10;;;;;que-hacer:costa-adeje
+things to do in san isidro tenerife;10;;;;informational;que-hacer
+things to do in san miguel tenerife;10;;;;informational;que-hacer
+things to do in santa cruz tenerife today;10;0.36;0.94;;informational;que-hacer:santa-cruz-de-tenerife
+things to do in santa de la cruz tenerife;10;0.48;1;;informational;que-hacer
+things to do in santa ursula tenerife;10;0.77;1;;informational;que-hacer
+things to do in santiago tenerife;10;0.68;1;;informational;que-hacer
+things to do in south tenerife for adults;10;0.5;0.84;;commercial;que-hacer:sur
+things to do in tenerife adeje;10;0.47;1;0;informational;que-hacer
+things to do in tenerife adults;10;0.03;0.71;1;informational;que-hacer
+things to do in tenerife for teenagers;10;0.56;0.29;;informational;que-hacer
+things to do in tenerife golf del sur;10;0.74;0.68;0;informational;que-hacer:el-medano
+things to do in tenerife in august;10;;1;;informational;que-hacer
+things to do in tenerife in july;10;;;;informational;que-hacer
+things to do in tenerife in june;10;;;;informational;que-hacer
+things to do in tenerife in may;10;0.34;0.86;;informational;que-hacer
+things to do in tenerife in september;10;;0;;informational;que-hacer
+things to do in tenerife los gigantes;10;0.73;1;0;informational;que-hacer:los-gigantes
+things to do in tenerife near me;10;;;;commercial;que-hacer
+things to do in tenerife on your own;10;1.26;0.93;;informational;que-hacer
+things to do in tenerife reddit;10;;0.54;;informational;que-hacer
+things to do in tenerife south for adults;10;0.44;0.62;;commercial;que-hacer:sur
+things to do in tenerife today;10;0.62;1;;informational;que-hacer
+things to do in tenerife when it's cloudy;10;;0;;informational;que-hacer
+things to do in tenerife when its cloudy;10;;0.29;;informational;que-hacer
+things to do in tenerife when pregnant;10;;0.29;;informational;que-hacer
+things to do in the evening in tenerife;10;;;;informational;que-hacer
+things to do in the north of tenerife;10;0.61;0.74;0;informational;que-hacer:norte
+things to do in vilaflor tenerife;10;;0.4;;informational;que-hacer
+top 10 things to do in tenerife costa adeje;10;0.17;0.71;;informational;que-hacer:costa-adeje
+top 10 things to do in tenerife south;10;;0.71;;informational;que-hacer:sur
+top 5 things to do in tenerife;10;0.5;1;;informational;que-hacer
+top things to do in costa adeje;10;0.7;1;;informational;que-hacer:costa-adeje
+top things to do in las americas tenerife;10;0.84;0.71;;informational;que-hacer:playa-de-las-americas
+top things to do in santa cruz tenerife;10;0.73;1;;informational;que-hacer:santa-cruz-de-tenerife
+top things to do in tenerife south;10;0.77;0.57;;informational;que-hacer:sur
+unique things to do in costa adeje;10;;0.71;;informational;que-hacer:costa-adeje
+unique things to do in santa cruz tenerife;10;0.28;0.57;;informational;que-hacer:santa-cruz-de-tenerife
+unique things to do in tenerife;10;0.38;0.52;;informational;que-hacer
+unique things to do in tenerife for adults;10;;;;informational;que-hacer
+unusual things to do in tenerife for adults;10;0.65;0.38;;informational;que-hacer
+unusual things to do in tenerife south;10;;0.36;;informational;que-hacer:sur
+gift excursions tenerife;10;;0.12;;commercial;regalos
+tenerife gift ideas;10;0.4;0.83;;;regalos
+costa adeje restaurant;3600;0.27;0.43;0;navigational;restaurantes-comida:costa-adeje
+costa adeje restaurants;3600;0.27;0.43;0;navigational;restaurantes-comida:costa-adeje
+restaurant costa adeje;3600;0.27;0.43;0;navigational;restaurantes-comida:costa-adeje
+restaurant in costa adeje;3600;0.27;0.43;0;navigational;restaurantes-comida:costa-adeje
+restaurants costa adeje;3600;0.27;0.43;0;navigational;restaurantes-comida:costa-adeje
+restaurants in costa adeje;3600;0.27;0.43;0;commercial;restaurantes-comida:costa-adeje
+best costa adeje restaurants;2400;0.22;0.24;0;commercial;restaurantes-comida:costa-adeje
+best restaurant costa adeje;2400;0.22;0.24;0;commercial;restaurantes-comida:costa-adeje
+best restaurants costa adeje;2400;0.22;0.24;0;commercial;restaurantes-comida:costa-adeje
+best restaurants costa adeje tenerife;2400;0.22;0.24;0;commercial;restaurantes-comida:costa-adeje
+best restaurants in costa adeje;2400;0.22;0.24;0;informational;restaurantes-comida:costa-adeje
+best restaurants in costa adeje tenerife;2400;0.22;0.24;0;commercial;restaurantes-comida:costa-adeje
+best restaurants in tenerife costa adeje;2400;0.22;0.24;0;commercial;restaurantes-comida:costa-adeje
+costa adeje best restaurants;2400;0.22;0.24;0;informational;restaurantes-comida:costa-adeje
+good restaurants in costa adeje;2400;0.22;0.24;0;commercial;restaurantes-comida:costa-adeje
+tenerife costa adeje best restaurants;2400;0.22;0.24;0;informational;restaurantes-comida:costa-adeje
+top restaurants costa adeje;2400;0.22;0.24;0;informational;restaurantes-comida:costa-adeje
+top restaurants in costa adeje;2400;0.22;0.24;0;commercial;restaurantes-comida:costa-adeje
+mojo sauce;1900;0.24;0.42;0;informational;restaurantes-comida
+canarian restaurants tenerife;1600;0.54;0.42;0;commercial;restaurantes-comida
+restaurants in tenerife;1600;0.54;0.42;0;commercial;restaurantes-comida
+restaurants in tenerife spain;1600;0.54;0.42;0;informational;restaurantes-comida
+restaurants tenerife;1600;0.54;0.42;0;commercial;restaurantes-comida
+tenerife restaurants;1600;0.54;0.42;0;commercial;restaurantes-comida
+best restaurants in tenerife;1300;0.46;0.26;0;informational;restaurantes-comida
+best restaurants in tenerife spain;1300;0.46;0.26;0;informational;restaurantes-comida
+best restaurants tenerife;1300;0.46;0.26;0;informational;restaurantes-comida
+good restaurants in tenerife;1300;0.46;0.26;0;informational;restaurantes-comida
+good restaurants tenerife;1300;0.46;0.26;0;commercial;restaurantes-comida
+tenerife top restaurants;1300;0.46;0.26;0;informational;restaurantes-comida
+top restaurants in tenerife;1300;0.46;0.26;0;informational;restaurantes-comida
+los cristianos restaurants;1000;0.22;0.35;0;commercial;restaurantes-comida:los-cristianos
+papas arrugadas;1000;;0.0;6;informational;restaurantes-comida
+restaurants in los cristianos;1000;0.22;0.35;0;commercial;restaurantes-comida:los-cristianos
+best restaurants in los cristianos;880;0.36;0.27;0;commercial;restaurantes-comida:los-cristianos
+best restaurants in los cristianos tenerife;880;0.36;0.27;0;commercial;restaurantes-comida:los-cristianos
+best restaurants in tenerife los cristianos;880;0.36;0.27;0;commercial;restaurantes-comida:los-cristianos
+best restaurants los cristianos;880;0.36;0.27;0;commercial;restaurantes-comida:los-cristianos
+best restaurants los cristianos tenerife;880;0.36;0.27;0;commercial;restaurantes-comida:los-cristianos
+good restaurants in los cristianos;880;0.36;0.27;0;commercial;restaurantes-comida:los-cristianos
+los cristianos best restaurants;880;0.36;0.27;0;informational;restaurantes-comida:los-cristianos
+top restaurants in los cristianos;880;0.36;0.27;0;commercial;restaurantes-comida:los-cristianos
+food from tenerife;720;0.66;0.26;0;informational;restaurantes-comida
+food in tenerife;720;0.66;0.26;0;informational;restaurantes-comida
+food of tenerife;720;0.66;0.26;0;informational;restaurantes-comida
+food tenerife;720;0.66;0.26;0;informational;restaurantes-comida
+playa de las americas restaurants;720;0.49;0.31;0;commercial;restaurantes-comida:playa-de-las-americas
+restaurants in playa de las americas;720;0.49;0.31;0;commercial;restaurantes-comida:playa-de-las-americas
+restaurants playa de las americas;720;0.49;0.31;0;commercial;restaurantes-comida:playa-de-las-americas
+tenerife food;720;0.66;0.26;0;informational;restaurantes-comida
+best restaurants in las americas tenerife;590;0.38;0.26;0;commercial;restaurantes-comida:playa-de-las-americas
+best restaurants in playa de las americas;590;0.52;0.17;0;informational;restaurantes-comida:playa-de-las-americas
+best restaurants in playa de las americas tenerife;590;0.52;0.17;0;commercial;restaurantes-comida:playa-de-las-americas
+best restaurants in playa las americas tenerife;590;0.38;0.26;0;commercial;restaurantes-comida:playa-de-las-americas
+best restaurants in tenerife las americas;590;0.38;0.26;0;commercial;restaurantes-comida:playa-de-las-americas
+best restaurants in tenerife playa de las americas;590;0.52;0.17;0;commercial;restaurantes-comida:playa-de-las-americas
+best restaurants las americas tenerife;590;0.38;0.26;0;commercial;restaurantes-comida:playa-de-las-americas
+best restaurants playa de las americas;590;0.52;0.17;0;informational;restaurantes-comida:playa-de-las-americas
+best restaurants playa de las americas tenerife;590;0.52;0.17;0;commercial;restaurantes-comida:playa-de-las-americas
+best restaurants playa las americas tenerife;590;0.38;0.26;0;commercial;restaurantes-comida:playa-de-las-americas
+best restaurants tenerife playa las americas;590;0.38;0.26;0;commercial;restaurantes-comida:playa-de-las-americas
+costa adeje tenerife restaurants;590;0.27;0.51;0;navigational;restaurantes-comida:costa-adeje
+la caleta tenerife restaurants;590;0.47;0.27;0;navigational;restaurantes-comida:costa-adeje
+las americas restaurants tenerife;590;0.39;0.31;0;commercial;restaurantes-comida:playa-de-las-americas
+las americas tenerife restaurants;590;0.39;0.31;0;commercial;restaurantes-comida:playa-de-las-americas
+playa de las americas best restaurants;590;0.52;0.17;0;informational;restaurantes-comida:playa-de-las-americas
+restaurants costa adeje tenerife;590;0.27;0.51;0;navigational;restaurantes-comida:costa-adeje
+restaurants in costa adeje tenerife;590;0.27;0.51;0;commercial;restaurantes-comida:costa-adeje
+restaurants in las americas tenerife;590;0.39;0.31;0;commercial;restaurantes-comida:playa-de-las-americas
+restaurants in tenerife costa adeje;590;0.27;0.51;0;commercial;restaurantes-comida:costa-adeje
+restaurants in tenerife las americas;590;0.39;0.31;0;commercial;restaurantes-comida:playa-de-las-americas
+restaurants las americas tenerife;590;0.39;0.31;0;commercial;restaurantes-comida:playa-de-las-americas
+restaurants tenerife costa adeje;590;0.27;0.51;0;commercial;restaurantes-comida:costa-adeje
+restaurants tenerife las americas;590;0.39;0.31;0;commercial;restaurantes-comida:playa-de-las-americas
+steak restaurants tenerife;590;0.55;0.18;13;commercial;restaurantes-comida
+tenerife costa adeje restaurants;590;0.27;0.51;0;navigational;restaurantes-comida:costa-adeje
+tenerife las americas restaurants;590;0.39;0.31;0;commercial;restaurantes-comida:playa-de-las-americas
+tenerife restaurants costa adeje;590;0.27;0.51;0;navigational;restaurantes-comida:costa-adeje
+tenerife restaurants las americas;590;0.39;0.31;0;commercial;restaurantes-comida:playa-de-las-americas
+top restaurants in playa de las americas;590;0.52;0.17;0;informational;restaurantes-comida:playa-de-las-americas
+canarian food;480;0.64;0.06;0;informational;restaurantes-comida
+golf del sur restaurants;480;0.29;0.21;0;informational;restaurantes-comida:el-medano
+puerto de la cruz restaurants;480;0.13;0.36;0;commercial;restaurantes-comida:puerto-de-la-cruz
+restaurants golf del sur tenerife;480;0.29;0.21;0;commercial;restaurantes-comida:el-medano
+restaurants in golf del sur;480;0.29;0.21;0;informational;restaurantes-comida:el-medano
+restaurants in puerto de la cruz;480;0.13;0.36;0;commercial;restaurantes-comida:puerto-de-la-cruz
+tenerife golf del sur restaurants;480;0.29;0.21;0;navigational;restaurantes-comida:el-medano
+best restaurants adeje tenerife;390;0.23;0.28;1;commercial;restaurantes-comida
+best restaurants in adeje tenerife;390;0.23;0.28;2;commercial;restaurantes-comida
+restaurants in safari centre tenerife;390;0.65;0.14;5;commercial;restaurantes-comida
+restaurants los cristianos;390;0.37;0.48;0;commercial;restaurantes-comida:los-cristianos
+restaurants safari centre tenerife;390;0.65;0.14;7;navigational;restaurantes-comida
+safari centre restaurants tenerife;390;0.65;0.14;6;navigational;restaurantes-comida
+safari centre tenerife restaurants;390;0.65;0.14;5;navigational;restaurantes-comida
+adeje tenerife restaurants;320;0.19;0.47;0;navigational;restaurantes-comida
+best restaurants in puerto de la cruz;320;0.17;0.14;0;informational;restaurantes-comida:puerto-de-la-cruz
+best restaurants in puerto de la cruz tenerife;320;0.17;0.14;0;commercial;restaurantes-comida:puerto-de-la-cruz
+best restaurants in south tenerife;320;0.31;0.38;0;commercial;restaurantes-comida:sur
+best restaurants in tenerife south;320;0.31;0.38;0;commercial;restaurantes-comida:sur
+best restaurants puerto de la cruz;320;0.17;0.14;0;informational;restaurantes-comida:puerto-de-la-cruz
+best restaurants south tenerife;320;0.31;0.38;0;commercial;restaurantes-comida:sur
+best restaurants tenerife south;320;0.31;0.38;0;commercial;restaurantes-comida:sur
+costa adeje indian restaurants;320;0.24;0.09;3;navigational;restaurantes-comida:costa-adeje
+good restaurants puerto de la cruz;320;0.17;0.14;0;commercial;restaurantes-comida:puerto-de-la-cruz
+indian restaurants costa adeje;320;0.24;0.09;3;commercial;restaurantes-comida:costa-adeje
+indian restaurants costa adeje tenerife;320;0.24;0.09;0;navigational;restaurantes-comida:costa-adeje
+indian restaurants in costa adeje;320;0.24;0.09;0;commercial;restaurantes-comida:costa-adeje
+indian restaurants in tenerife;320;3.98;0.07;7;commercial;restaurantes-comida
+indian restaurants tenerife;320;3.98;0.07;6;commercial;restaurantes-comida
+la pepa food market tenerife;320;;0.03;0;navigational;restaurantes-comida
+michelin restaurants tenerife;320;1.14;0.14;0;navigational;restaurantes-comida
+michelin star restaurants in tenerife;320;1.14;0.14;0;informational;restaurantes-comida
+michelin star restaurants tenerife;320;1.14;0.14;0;navigational;restaurantes-comida
+puerto de la cruz best restaurants;320;0.17;0.14;0;informational;restaurantes-comida:puerto-de-la-cruz
+restaurants adeje tenerife;320;0.19;0.47;0;navigational;restaurantes-comida
+restaurants in adeje tenerife;320;0.19;0.47;0;commercial;restaurantes-comida
+steak restaurants costa adeje;320;0.27;0.18;3;commercial;restaurantes-comida:costa-adeje
+tenerife adeje restaurants;320;0.19;0.47;0;navigational;restaurantes-comida
+tenerife indian restaurants;320;3.98;0.07;7;commercial;restaurantes-comida
+tenerife michelin star restaurants;320;1.14;0.14;0;navigational;restaurantes-comida
+tenerife restaurants adeje;320;0.19;0.47;0;navigational;restaurantes-comida
+tenerife south best restaurants;320;0.31;0.38;0;commercial;restaurantes-comida:sur
+italian restaurants in tenerife;260;0.16;0.12;6;commercial;restaurantes-comida
+italian restaurants tenerife;260;0.16;0.12;6;commercial;restaurantes-comida
+los gigantes restaurants;260;0.88;0.34;0;commercial;restaurantes-comida:los-gigantes
+restaurants in la caleta tenerife;260;0.3;0.43;0;informational;restaurantes-comida:costa-adeje
+restaurants in san blas tenerife;260;0.13;0.06;0;commercial;restaurantes-comida
+restaurants la caleta tenerife;260;0.27;0.29;0;navigational;restaurantes-comida:costa-adeje
+restaurants san blas tenerife;260;0.13;0.06;0;commercial;restaurantes-comida
+san blas restaurants tenerife;260;0.13;0.06;0;commercial;restaurantes-comida
+san blas tenerife restaurants;260;0.13;0.06;0;commercial;restaurantes-comida
+callao salvaje restaurants;210;0.16;0.13;0;informational;restaurantes-comida:costa-adeje
+fanabe restaurants;210;0.23;0.35;0;commercial;restaurantes-comida:costa-adeje
+fanabe restaurants tenerife;210;0.23;0.35;0;navigational;restaurantes-comida:costa-adeje
+fanabe tenerife restaurants;210;0.23;0.35;0;navigational;restaurantes-comida:costa-adeje
+italian restaurants in los cristianos;210;0.3;0.13;0;commercial;restaurantes-comida:los-cristianos
+italian restaurants los cristianos;210;0.3;0.13;0;commercial;restaurantes-comida:los-cristianos
+los cristianos italian restaurants;210;0.3;0.13;0;commercial;restaurantes-comida:los-cristianos
+restaurants fanabe tenerife;210;0.23;0.35;0;commercial;restaurantes-comida:costa-adeje
+restaurants in fanabe;210;0.23;0.35;;informational;restaurantes-comida:costa-adeje
+restaurants in fanabe tenerife;210;0.23;0.35;0;commercial;restaurantes-comida:costa-adeje
+alcala restaurants tenerife;170;0.28;0.19;0;commercial;restaurantes-comida
+alcala tenerife restaurants;170;0.28;0.19;0;commercial;restaurantes-comida
+best restaurant los gigantes;170;0.24;0.14;0;informational;restaurantes-comida:los-gigantes
+best restaurants in la caleta tenerife;170;0.38;0.21;0;informational;restaurantes-comida:costa-adeje
+best restaurants in los gigantes;170;0.24;0.14;0;commercial;restaurantes-comida:los-gigantes
+best restaurants in los gigantes tenerife;170;0.24;0.14;0;commercial;restaurantes-comida:los-gigantes
+best restaurants la caleta tenerife;170;0.38;0.21;0;informational;restaurantes-comida:costa-adeje
+best restaurants los gigantes;170;0.24;0.14;0;commercial;restaurantes-comida:los-gigantes
+best restaurants tenerife las americas;170;0.41;0.22;0;commercial;restaurantes-comida:playa-de-las-americas
+best tenerife restaurants;170;0.61;0.24;0;informational;restaurantes-comida
+chinese restaurants costa adeje;170;0.51;0.11;0;commercial;restaurantes-comida:costa-adeje
+chinese restaurants in costa adeje;170;0.51;0.11;0;commercial;restaurantes-comida:costa-adeje
+chinese restaurants in tenerife;170;0.24;0.08;0;commercial;restaurantes-comida
+chinese restaurants tenerife;170;0.24;0.08;0;commercial;restaurantes-comida
+costa adeje chinese restaurants;170;0.51;0.11;0;navigational;restaurantes-comida:costa-adeje
+hard rock tenerife restaurants;170;1.29;0.12;0;navigational;restaurantes-comida
+indian restaurants in los cristianos;170;0.32;0.06;0;commercial;restaurantes-comida:los-cristianos
+indian restaurants in los cristianos tenerife;170;0.32;0.06;0;commercial;restaurantes-comida:los-cristianos
+indian restaurants los cristianos;170;0.32;0.06;0;commercial;restaurantes-comida:los-cristianos
+italian restaurants in costa adeje;170;0.28;0.18;0;commercial;restaurantes-comida:costa-adeje
+la caleta restaurants tenerife;170;0.48;0.39;0;navigational;restaurantes-comida:costa-adeje
+los cristianos indian restaurants;170;0.32;0.06;0;commercial;restaurantes-comida:los-cristianos
+playa del duque tenerife restaurants;170;0.22;0.17;0;informational;restaurantes-comida:costa-adeje
+playa paraiso restaurants;170;0.38;0.2;0;informational;restaurantes-comida
+restaurants alcala tenerife;170;0.28;0.19;0;commercial;restaurantes-comida
+restaurants playa del duque tenerife;170;0.22;0.17;0;informational;restaurantes-comida:costa-adeje
+tenerife best restaurants;170;0.61;0.24;0;informational;restaurantes-comida
+tenerife chinese restaurants;170;0.24;0.08;0;commercial;restaurantes-comida
+los gigantes restaurant;140;0.22;0.26;0;navigational;restaurantes-comida:los-gigantes
+palm mar tenerife restaurants;140;0.21;0.34;0;commercial;restaurantes-comida
+palm-mar tenerife restaurants;140;0.21;0.34;0;commercial;restaurantes-comida
+puerto de santiago tenerife restaurants;140;;0.2;0;navigational;restaurantes-comida
+restaurants in los cristianos tenerife;140;0.19;0.32;0;commercial;restaurantes-comida:los-cristianos
+restaurants in los gigantes;140;0.22;0.26;0;commercial;restaurantes-comida:los-gigantes
+restaurants in palm mar tenerife;140;0.21;0.34;0;commercial;restaurantes-comida
+restaurants in palm-mar tenerife;140;0.21;0.34;0;commercial;restaurantes-comida
+restaurants in puerto de santiago tenerife;140;;0.2;0;commercial;restaurantes-comida
+restaurants in tenerife south;140;0.64;0.23;0;commercial;restaurantes-comida:sur
+restaurants los gigantes;140;0.15;0.15;0;navigational;restaurantes-comida:los-gigantes
+restaurants puerto de la cruz;140;0.2;0.3;0;commercial;restaurantes-comida:puerto-de-la-cruz
+restaurants south tenerife;140;0.64;0.23;0;commercial;restaurantes-comida:sur
+restaurants tenerife south;140;0.64;0.23;0;commercial;restaurantes-comida:sur
+south tenerife restaurants;140;0.64;0.23;0;commercial;restaurantes-comida:sur
+tenerife south restaurants;140;0.64;0.23;0;commercial;restaurantes-comida:sur
+top 10 restaurants costa adeje tenerife;140;0.28;0.16;0;commercial;restaurantes-comida:costa-adeje
+best food in tenerife;110;0.63;0.19;0;informational;restaurantes-comida
+best food tenerife;110;0.63;0.19;0;informational;restaurantes-comida
+caleta restaurants tenerife;110;0.31;0.37;0;navigational;restaurantes-comida
+caleta tenerife restaurants;110;0.31;0.37;0;informational;restaurantes-comida
+chinese restaurants in los cristianos;110;0.27;0.02;0;commercial;restaurantes-comida:los-cristianos
+food and drink prices in tenerife;110;;0.01;0;informational;restaurantes-comida
+food and drink prices tenerife;110;;0.01;0;informational;restaurantes-comida
+golf del sur tenerife restaurants;110;0.17;0.14;0;navigational;restaurantes-comida:el-medano
+indian restaurants in playa de las americas;110;;0.04;0;commercial;restaurantes-comida:playa-de-las-americas
+indian restaurants playa de las americas;110;;0.04;0;navigational;restaurantes-comida:playa-de-las-americas
+los cristianos chinese restaurants;110;0.27;0.02;0;commercial;restaurantes-comida:los-cristianos
+playa paraiso tenerife restaurants;110;0.33;0.23;0;navigational;restaurantes-comida
+prices in tenerife for food and drink;110;;0.01;0;informational;restaurantes-comida
+restaurants in caleta tenerife;110;0.31;0.37;0;commercial;restaurantes-comida
+restaurants in golf del sur tenerife;110;0.17;0.14;0;commercial;restaurantes-comida:el-medano
+restaurants in playa paraiso tenerife;110;0.33;0.23;0;commercial;restaurantes-comida
+restaurants in santa cruz tenerife;110;0.41;0.2;0;commercial;restaurantes-comida:santa-cruz-de-tenerife
+restaurants santa cruz tenerife;110;0.41;0.2;0;commercial;restaurantes-comida:santa-cruz-de-tenerife
+santa cruz tenerife restaurants;110;0.41;0.2;0;commercial;restaurantes-comida:santa-cruz-de-tenerife
+seafood restaurants tenerife;110;0.4;0.19;0;commercial;restaurantes-comida
+tapas tenerife;110;2.11;0.18;0;informational;restaurantes-comida
+tenerife food and drink prices;110;;0.01;0;informational;restaurantes-comida
+tenerife prices for food and drink;110;;0.01;0;informational;restaurantes-comida
+tenerife seafood restaurants;110;0.4;0.19;0;commercial;restaurantes-comida
+tenerife traditional food;110;0.79;0.13;0;informational;restaurantes-comida
+traditional food in tenerife;110;0.79;0.13;0;informational;restaurantes-comida
+traditional food tenerife;110;0.79;0.13;0;informational;restaurantes-comida
+traditional tenerife food;110;0.79;0.13;0;informational;restaurantes-comida
+ventura restaurants tenerife;110;;0.01;88;navigational;restaurantes-comida
+best restaurants la caleta;90;0.32;0.19;0;commercial;restaurantes-comida:costa-adeje
+best restaurants tenerife costa adeje;90;0.74;0.21;0;commercial;restaurantes-comida:costa-adeje
+cost of food in tenerife;90;;0.01;0;informational;restaurantes-comida
+food delivery tenerife;90;2.67;0.32;0;commercial;restaurantes-comida
+food in tenerife price;90;;0.01;0;informational;restaurantes-comida
+food price in tenerife;90;;0.01;0;informational;restaurantes-comida
+food prices in tenerife;90;;0.01;0;informational;restaurantes-comida
+food prices tenerife;90;;0.01;0;informational;restaurantes-comida
+golden mile tenerife restaurants;90;0.11;0.13;4;commercial;restaurantes-comida
+los gigantes tenerife restaurants;90;0.19;0.43;0;navigational;restaurantes-comida:los-gigantes
+restaurants in callao salvaje;90;0.26;0.26;0;commercial;restaurantes-comida:costa-adeje
+restaurants los cristianos tenerife;90;0.33;0.46;0;commercial;restaurantes-comida:los-cristianos
+tenerife breakfast;90;;0.09;0;informational;restaurantes-comida
+tenerife food delivery;90;2.67;0.32;0;commercial;restaurantes-comida
+tenerife food prices;90;;0.01;0;informational;restaurantes-comida
+tenerife prices food;90;;0.01;0;informational;restaurantes-comida
+top 10 restaurants in la caleta tenerife;90;0.28;0.15;0;commercial;restaurantes-comida:costa-adeje
+arona tenerife restaurants;70;0.44;0.53;0;navigational;restaurantes-comida
+best fish restaurants in tenerife;70;0.46;0.28;0;informational;restaurantes-comida
+best fish restaurants tenerife;70;0.46;0.28;0;informational;restaurantes-comida
+best indian restaurants in tenerife;70;0.37;0.09;6;commercial;restaurantes-comida
+best restaurants in costa adeje santa cruz de tenerife spain;70;0.07;0.08;0;commercial;restaurantes-comida:costa-adeje
+best restaurants in costa adeje with a view;70;0.09;0.33;0;commercial;restaurantes-comida:costa-adeje
+best restaurants in santa cruz tenerife;70;0.33;0.18;0;commercial;restaurantes-comida:santa-cruz-de-tenerife
+best restaurants santa cruz tenerife;70;0.33;0.18;0;commercial;restaurantes-comida:santa-cruz-de-tenerife
+best seafood restaurants in tenerife;70;0.46;0.28;0;informational;restaurantes-comida
+best seafood restaurants tenerife;70;0.46;0.28;0;informational;restaurantes-comida
+chinese restaurants in playa de las americas;70;0.12;0.01;0;commercial;restaurantes-comida:playa-de-las-americas
+chinese restaurants playa de las americas;70;0.12;0.01;0;commercial;restaurantes-comida:playa-de-las-americas
+christmas dinner in tenerife;70;1;0.28;0;informational;restaurantes-comida
+christmas dinner tenerife;70;1;0.28;0;informational;restaurantes-comida
+del duque tenerife restaurants;70;0.19;0.14;0;commercial;restaurantes-comida
+el medano restaurants;70;0.1;0.07;0;commercial;restaurantes-comida:el-medano
+fish restaurants los cristianos;70;0.43;0.13;0;commercial;restaurantes-comida:los-cristianos
+garachico restaurants;70;0.16;0.19;0;commercial;restaurantes-comida:garachico
+good restaurants costa adeje;70;0.14;0.34;0;commercial;restaurantes-comida:costa-adeje
+good restaurants in costa adeje tenerife;70;0.14;0.34;0;commercial;restaurantes-comida:costa-adeje
+italian restaurants costa adeje;70;0.23;0.2;2;commercial;restaurantes-comida:costa-adeje
+italian restaurants playa de las americas;70;0.35;0.17;3;commercial;restaurantes-comida:playa-de-las-americas
+los cristianos steak restaurants;70;0.16;0.12;4;commercial;restaurantes-comida:los-cristianos
+mexican restaurants tenerife;70;;0.11;1;commercial;restaurantes-comida
+nice restaurants in costa adeje;70;0.14;0.34;0;commercial;restaurantes-comida:costa-adeje
+playa san juan tenerife restaurants;70;0.28;0.48;0;navigational;restaurantes-comida
+puerto santiago restaurants;70;0.15;0.25;0;commercial;restaurantes-comida:los-gigantes
+puerto santiago tenerife restaurants;70;0.15;0.25;0;commercial;restaurantes-comida:los-gigantes
+restaurants arona tenerife;70;0.44;0.53;0;commercial;restaurantes-comida
+restaurants del duque tenerife;70;0.19;0.14;0;informational;restaurantes-comida
+restaurants in arona tenerife;70;0.44;0.53;0;commercial;restaurantes-comida
+restaurants in del duque tenerife;70;0.19;0.14;0;commercial;restaurantes-comida
+restaurants in el medano;70;0.1;0.07;;commercial;restaurantes-comida:el-medano
+restaurants in garachico;70;0.16;0.19;;commercial;restaurantes-comida:garachico
+restaurants in los gigantes tenerife;70;0.29;0.11;0;commercial;restaurantes-comida:los-gigantes
+restaurants in playa de las americas tenerife;70;0.43;0.49;0;informational;restaurantes-comida:playa-de-las-americas
+restaurants in puerto santiago;70;0.15;0.25;;informational;restaurantes-comida:los-gigantes
+restaurants in san juan tenerife;70;0.18;0.1;0;commercial;restaurantes-comida
+restaurants in tenerife playa de las americas;70;0.43;0.49;0;informational;restaurantes-comida:playa-de-las-americas
+restaurants puerto santiago tenerife;70;0.15;0.25;0;commercial;restaurantes-comida:los-gigantes
+restaurants san juan tenerife;70;0.18;0.1;0;commercial;restaurantes-comida
+san juan tenerife restaurants;70;0.18;0.1;0;commercial;restaurantes-comida
+sol tenerife food;70;;0.02;0;commercial;restaurantes-comida
+steak restaurants los cristianos;70;0.16;0.12;9;commercial;restaurantes-comida:los-cristianos
+tenerife christmas dinner;70;1;0.28;0;informational;restaurantes-comida
+tenerife food and drink;70;;0.09;0;informational;restaurantes-comida
+tenerife restaurants playa de las americas;70;0.43;0.49;0;navigational;restaurantes-comida:playa-de-las-americas
+tenerife vegan restaurants;70;3.05;0.03;0;commercial;restaurantes-comida
+top 10 restaurants in los cristianos;70;0.13;0.2;0;commercial;restaurantes-comida:los-cristianos
+traditional canarian food;70;;0.03;0;informational;restaurantes-comida
+vegan restaurants in tenerife;70;3.05;0.03;0;commercial;restaurantes-comida
+vegan restaurants tenerife;70;3.05;0.03;0;commercial;restaurantes-comida
+vegetarian restaurants tenerife;70;3.05;0.03;0;commercial;restaurantes-comida
+best restaurants in golf del sur tenerife;50;0.17;0.08;0;commercial;restaurantes-comida:el-medano
+best steak restaurants costa adeje;50;0.2;0.31;;informational;restaurantes-comida:costa-adeje
+best steak restaurants tenerife;50;0.37;0.18;12;informational;restaurantes-comida
+chayofa tenerife restaurants;50;0.2;0.2;0;navigational;restaurantes-comida
+costa adeje italian restaurants;50;0.4;0.14;0;commercial;restaurantes-comida:costa-adeje
+costa adeje seafood restaurants;50;0.26;0.35;0;commercial;restaurantes-comida:costa-adeje
+el medano tenerife restaurants;50;0.22;0.22;0;navigational;restaurantes-comida:el-medano
+golden mile restaurants tenerife;50;0.16;0.14;0;commercial;restaurantes-comida
+restaurants chayofa tenerife;50;0.2;0.2;0;navigational;restaurantes-comida
+restaurants golden mile tenerife;50;0.14;0.12;0;commercial;restaurantes-comida
+restaurants in chayofa tenerife;50;0.2;0.2;0;commercial;restaurantes-comida
+restaurants in el medano tenerife;50;0.22;0.22;0;commercial;restaurantes-comida:el-medano
+restaurants in vilaflor tenerife;50;0.24;0.14;0;commercial;restaurantes-comida
+restaurants los gigantes tenerife;50;;0.4;0;navigational;restaurantes-comida:los-gigantes
+ritz carlton tenerife restaurants;50;3.09;0.1;1;navigational;restaurantes-comida
+ritz-carlton tenerife restaurants;50;3.09;0.1;4;navigational;restaurantes-comida
+seafood restaurants costa adeje;50;0.26;0.35;0;commercial;restaurantes-comida:costa-adeje
+top restaurants tenerife;50;0.56;0.38;0;informational;restaurantes-comida
+best family restaurants costa adeje;40;0.25;0.11;16;commercial;restaurantes-comida:costa-adeje
+callao salvaje tenerife restaurants;40;0.18;0.18;;informational;restaurantes-comida:costa-adeje
+costa adeje restaurants tenerife;40;0.39;0.16;0;informational;restaurantes-comida:costa-adeje
+costa adeje restaurants with a view;40;0.34;0.28;0;informational;restaurantes-comida:costa-adeje
+costa adeje steak restaurants;40;0.81;0.13;0;commercial;restaurantes-comida:costa-adeje
+fish restaurants in la caleta tenerife;40;;0.04;0;commercial;restaurantes-comida:costa-adeje
+fish restaurants la caleta tenerife;40;;0.04;0;navigational;restaurantes-comida:costa-adeje
+good restaurants playa de las americas;40;0.46;0.41;0;commercial;restaurantes-comida:playa-de-las-americas
+indian restaurants puerto de la cruz;40;;0.01;0;commercial;restaurantes-comida:puerto-de-la-cruz
+nice restaurants costa adeje;40;0.39;0.31;0;commercial;restaurantes-comida:costa-adeje
+nice restaurants in playa de las americas;40;0.46;0.41;0;commercial;restaurantes-comida:playa-de-las-americas
+nice restaurants in tenerife;40;0.5;0.5;0;informational;restaurantes-comida
+nice restaurants playa de las americas;40;0.46;0.41;0;commercial;restaurantes-comida:playa-de-las-americas
+nice restaurants tenerife;40;0.31;0.27;0;commercial;restaurantes-comida
+puerto de la cruz indian restaurants;40;;0.01;0;commercial;restaurantes-comida:puerto-de-la-cruz
+restaurants in alcala tenerife;40;0.49;0.11;0;commercial;restaurantes-comida
+restaurants in santa cruz de tenerife;40;0.18;0.41;0;commercial;restaurantes-comida:santa-cruz-de-tenerife
+restaurants on the golden mile tenerife;40;2.92;0.19;0;commercial;restaurantes-comida
+restaurants puerto de la cruz tenerife;40;0.21;0.47;0;commercial;restaurantes-comida:puerto-de-la-cruz
+safari restaurants tenerife;40;;0.13;0;commercial;restaurantes-comida
+santa cruz de tenerife restaurants;40;0.18;0.41;0;commercial;restaurantes-comida:santa-cruz-de-tenerife
+steak restaurants playa de las americas;40;0.25;0.17;0;commercial;restaurantes-comida:playa-de-las-americas
+tenerife fast food;40;;0.01;0;navigational;restaurantes-comida
+tenerife food poisoning;40;;0;;informational;restaurantes-comida
+top restaurants in la caleta tenerife;40;0.43;0.17;0;informational;restaurantes-comida:costa-adeje
+vegan food tenerife;40;;0.08;0;commercial;restaurantes-comida
+vegetarian food tenerife;40;;0.08;0;informational;restaurantes-comida
+where to eat in tenerife;40;0.11;0.3;0;informational;restaurantes-comida
+5 star restaurants costa adeje;30;0.58;0.4;;commercial;restaurantes-comida:costa-adeje
+5-star restaurants costa adeje;30;0.58;0.4;;commercial;restaurantes-comida:costa-adeje
+best restaurants in fanabe tenerife;30;0.25;0.2;;informational;restaurantes-comida:costa-adeje
+best restaurants tenerife los cristianos;30;0.25;0.38;0;commercial;restaurantes-comida:los-cristianos
+best steak restaurants in costa adeje;30;0.44;0.22;;commercial;restaurantes-comida:costa-adeje
+la orotava restaurants;30;0.7;0.26;0;informational;restaurantes-comida:la-orotava
+las piramides tenerife food;30;;0.05;0;navigational;restaurantes-comida
+local food tenerife;30;0.4;0.31;19;informational;restaurantes-comida
+los cristianos restaurants tenerife;30;0.11;0.35;0;commercial;restaurantes-comida:los-cristianos
+los cristianos restaurants with a view;30;;0.1;0;commercial;restaurantes-comida:los-cristianos
+los cristianos tenerife restaurants;30;1.07;0.46;0;commercial;restaurantes-comida:los-cristianos
+ole tropical tenerife food;30;;0.02;;informational;restaurantes-comida
+puerto de la cruz tenerife restaurants;30;0.15;0.11;0;navigational;restaurantes-comida:puerto-de-la-cruz
+restaurants in playa paraiso;30;0.13;0.23;0;commercial;restaurantes-comida
+restaurants in puerto de la cruz tenerife;30;0.07;0.38;0;commercial;restaurantes-comida:puerto-de-la-cruz
+tenerife food places;30;;0.06;0;commercial;restaurantes-comida
+tenerife local food;30;0.4;0.31;19;informational;restaurantes-comida
+tenerife playa de las americas restaurants;30;;0.23;0;navigational;restaurantes-comida:playa-de-las-americas
+top 10 restaurants costa adeje;30;0.07;0.16;;informational;restaurantes-comida:costa-adeje
+top 10 restaurants in costa adeje;30;0.07;0.16;;commercial;restaurantes-comida:costa-adeje
+top 10 restaurants in playa de las americas;30;0.41;0.3;;commercial;restaurantes-comida:playa-de-las-americas
+top 10 restaurants in tenerife playa de las americas;30;0.41;0.3;;commercial;restaurantes-comida:playa-de-las-americas
+top 10 restaurants playa de las americas;30;0.41;0.3;;informational;restaurantes-comida:playa-de-las-americas
+top rated costa adeje restaurants;30;0.38;0.19;;commercial;restaurantes-comida:costa-adeje
+5 star restaurants in playa de las americas;20;;;0;commercial;restaurantes-comida:playa-de-las-americas
+5-star restaurants in playa de las americas;20;;;0;commercial;restaurantes-comida:playa-de-las-americas
+best italian restaurants costa adeje;20;0.17;0.35;;commercial;restaurantes-comida:costa-adeje
+best italian restaurants tenerife;20;0.11;0.19;0;commercial;restaurantes-comida
+best restaurants fanabe tenerife;20;;0.09;;commercial;restaurantes-comida:costa-adeje
+best restaurants golden mile tenerife;20;1.09;0.22;;commercial;restaurantes-comida
+best restaurants golf del sur tenerife;20;;0.03;0;commercial;restaurantes-comida:el-medano
+best restaurants in callao salvaje tenerife;20;0.18;0.35;;commercial;restaurantes-comida:costa-adeje
+best restaurants in la laguna tenerife;20;0.36;0.17;;informational;restaurantes-comida:la-laguna
+best restaurants in puerto de santiago tenerife;20;;0.17;;commercial;restaurantes-comida
+best restaurants la laguna tenerife;20;0.36;0.17;;commercial;restaurantes-comida:la-laguna
+best restaurants los cristianos old town;20;;0.09;;commercial;restaurantes-comida:los-cristianos
+best restaurants los gigantes tenerife;20;1.03;0.19;0;commercial;restaurantes-comida:los-gigantes
+best restaurants near costa adeje;20;0.27;0.35;;commercial;restaurantes-comida:costa-adeje
+best restaurants safari centre tenerife;20;;0.06;;commercial;restaurantes-comida
+bitacora tenerife food;20;;0;;informational;restaurantes-comida
+brunch costa adeje;20;;0.03;;commercial;restaurantes-comida:costa-adeje
+brunch tenerife;20;;0.16;;informational;restaurantes-comida
+christmas dinner tenerife playa de las americas;20;0.82;0.19;;informational;restaurantes-comida:playa-de-las-americas
+costa adeje beach restaurants;20;0.11;0.18;;informational;restaurantes-comida:costa-adeje
+costa adeje tapas restaurants;20;;0.14;0;navigational;restaurantes-comida:costa-adeje
+food delivery app tenerife;20;;0.06;;navigational;restaurantes-comida
+food delivery apps tenerife;20;;0.06;;navigational;restaurantes-comida
+food tour tenerife;20;1.08;1;;informational;restaurantes-comida
+gf isabel tenerife food;20;;0.1;;informational;restaurantes-comida
+good restaurants in los cristianos tenerife;20;0.36;0.26;;commercial;restaurantes-comida:los-cristianos
+good restaurants in playa de las americas;20;0.14;0.12;0;commercial;restaurantes-comida:playa-de-las-americas
+hard rock tenerife food;20;;0.13;;informational;restaurantes-comida
+how much is food in tenerife;20;;0;;informational;restaurantes-comida
+italian restaurants in playa de las americas;20;0.2;0.23;0;commercial;restaurantes-comida:playa-de-las-americas
+mexican food tenerife;20;;0.67;;informational;restaurantes-comida
+michelin star restaurants costa adeje;20;0.12;0.21;;navigational;restaurantes-comida:costa-adeje
+restaurants costa adeje fanabe;20;0.12;0.06;;navigational;restaurantes-comida:costa-adeje
+restaurants in costa adeje overlooking the sea;20;;0.06;0;commercial;restaurantes-comida:costa-adeje
+restaurants in la caleta tenerife costa adeje;20;0.78;0.2;;commercial;restaurantes-comida:costa-adeje
+restaurants la caleta tenerife costa adeje;20;0.17;0.21;;informational;restaurantes-comida:costa-adeje
+restaurants near costa adeje;20;0.17;0.89;;commercial;restaurantes-comida:costa-adeje
+restaurants playa de las americas tenerife;20;0.2;0.13;0;navigational;restaurantes-comida:playa-de-las-americas
+restaurants tenerife los cristianos;20;;0.46;0;commercial;restaurantes-comida:los-cristianos
+romantic restaurants tenerife;20;;0.46;0;informational;restaurantes-comida
+sol arona tenerife food;20;;0.06;0;navigational;restaurantes-comida
+steak restaurants in costa adeje;20;0.16;0.12;0;commercial;restaurantes-comida:costa-adeje
+sunday roast tenerife;20;;0.01;;informational;restaurantes-comida
+tenerife food delivery app;20;4.98;0.39;;navigational;restaurantes-comida
+tenerife food specialities;20;0.09;0.18;;informational;restaurantes-comida
+tenerife food tour;20;1.08;1;;informational;restaurantes-comida
+tenerife ice cream;20;;0.02;;informational;restaurantes-comida
+tenerife los cristianos restaurants;20;0.1;0.22;0;commercial;restaurantes-comida:los-cristianos
+tenerife restaurants los cristianos;20;;0.19;0;commercial;restaurantes-comida:los-cristianos
+the best restaurants in tenerife;20;0.76;0.51;0;informational;restaurantes-comida
+top restaurants in los cristianos tenerife;20;0.21;0.25;;commercial;restaurantes-comida:los-cristianos
+top restaurants los cristianos;20;0.49;0.48;0;commercial;restaurantes-comida:los-cristianos
+what food is tenerife famous for;20;0.56;0.15;;informational;restaurantes-comida
+what is the food like in tenerife;20;;0.03;17;informational;restaurantes-comida
+10 best restaurants in costa adeje;10;0.14;0.26;;commercial;restaurantes-comida:costa-adeje
+10 best restaurants in los cristianos;10;;0.43;;commercial;restaurantes-comida:los-cristianos
+10 best restaurants in tenerife;10;;0.57;;commercial;restaurantes-comida
+10 best restaurants puerto de la cruz tenerife;10;0.16;0.43;;commercial;restaurantes-comida:puerto-de-la-cruz
+5 star restaurants in costa adeje;10;0.27;0.45;;commercial;restaurantes-comida:costa-adeje
+5-star restaurants in costa adeje;10;0.27;0.45;;commercial;restaurantes-comida:costa-adeje
+aqualand tenerife food;10;;0.14;;navigational;restaurantes-comida
+are restaurants open in costa adeje;10;;;;informational;restaurantes-comida:costa-adeje
+are restaurants open in playa de las americas;10;;;;informational;restaurantes-comida:playa-de-las-americas
+are restaurants open in tenerife on christmas day;10;;0;;informational;restaurantes-comida
+beach restaurants playa de las americas;10;0.26;0.16;;commercial;restaurantes-comida:playa-de-las-americas
+beachfront restaurants playa de las americas;10;;0.02;;navigational;restaurantes-comida:playa-de-las-americas
+best beach restaurants tenerife;10;;0.86;;informational;restaurantes-comida
+best canarian restaurants tenerife;10;;0.21;;informational;restaurantes-comida
+best chinese restaurants in costa adeje;10;;;;commercial;restaurantes-comida:costa-adeje
+best christmas dinner tenerife;10;0.53;0.27;;informational;restaurantes-comida
+best family restaurants playa de las americas;10;;0;;commercial;restaurantes-comida:playa-de-las-americas
+best family restaurants tenerife;10;;0.2;;informational;restaurantes-comida
+best fine dining restaurants in tenerife;10;0.74;0.63;;commercial;restaurantes-comida
+best fish restaurants costa adeje;10;0.21;0.4;;commercial;restaurantes-comida:costa-adeje
+best fish restaurants in los cristianos;10;;0.11;;commercial;restaurantes-comida:los-cristianos
+best fish restaurants los cristianos;10;;;;informational;restaurantes-comida:los-cristianos
+best fish restaurants puerto de la cruz;10;;0;;informational;restaurantes-comida:puerto-de-la-cruz
+best food in tenerife south;10;0.56;0.4;;informational;restaurantes-comida:sur
+best food places in tenerife;10;0.14;0.2;;informational;restaurantes-comida
+best food places tenerife;10;;0.11;;informational;restaurantes-comida
+best indian restaurants in playa de las americas;10;;0.01;;commercial;restaurantes-comida:playa-de-las-americas
+best italian restaurants in costa adeje;10;0.02;0.29;;commercial;restaurantes-comida:costa-adeje
+best italian restaurants in tenerife south;10;;;;commercial;restaurantes-comida:sur
+best italian restaurants los cristianos;10;0.19;0.13;;commercial;restaurantes-comida:los-cristianos
+best local food tenerife;10;;0.07;;commercial;restaurantes-comida
+best local restaurants tenerife;10;;0;;commercial;restaurantes-comida
+best los cristianos restaurants;10;0.12;0.2;0;commercial;restaurantes-comida:los-cristianos
+best restaurants alcala tenerife;10;0.28;0.09;;informational;restaurantes-comida
+best restaurants arona tenerife;10;;0.43;;commercial;restaurantes-comida
+best restaurants costa adeje with a view;10;0.89;0.57;0;commercial;restaurantes-comida:costa-adeje
+best restaurants el medano tenerife;10;0.98;0.06;;commercial;restaurantes-comida:el-medano
+best restaurants garachico tenerife;10;0.15;0.21;;commercial;restaurantes-comida:garachico
+best restaurants in alcala tenerife;10;0.14;0.11;;informational;restaurantes-comida
+best restaurants in arona tenerife;10;;0.27;;informational;restaurantes-comida
+best restaurants in caleta tenerife;10;0.22;0.25;;informational;restaurantes-comida
+best restaurants in el medano tenerife;10;;0.05;;informational;restaurantes-comida:el-medano
+best restaurants in la caleta costa adeje;10;;0.08;;commercial;restaurantes-comida:costa-adeje
+best restaurants in las galletas tenerife;10;0.28;0.09;;commercial;restaurantes-comida
+best restaurants in los abrigos tenerife;10;;0.06;;commercial;restaurantes-comida
+best restaurants in los americas tenerife;10;0.2;0.31;;commercial;restaurantes-comida:playa-de-las-americas
+best restaurants in los cristianos with a view;10;;0.36;;commercial;restaurantes-comida:los-cristianos
+best restaurants in palm mar tenerife;10;0.13;0.86;;informational;restaurantes-comida
+best restaurants in playa de la arena tenerife;10;;0;;commercial;restaurantes-comida
+best restaurants in playa fanabe tenerife;10;;0.18;;commercial;restaurantes-comida:costa-adeje
+best restaurants in playa paraiso tenerife;10;0.39;0.13;;commercial;restaurantes-comida
+best restaurants in san blas tenerife;10;0.18;0.19;;commercial;restaurantes-comida
+best restaurants in santa cruz de tenerife;10;;0.16;;commercial;restaurantes-comida:santa-cruz-de-tenerife
+best restaurants in tenerife adeje;10;0.13;0.86;0;informational;restaurantes-comida
+best restaurants in tenerife with a view;10;;0.14;11;commercial;restaurantes-comida
+best restaurants in torviscas tenerife;10;;;;commercial;restaurantes-comida
+best restaurants la orotava tenerife;10;0.1;0.04;;commercial;restaurantes-comida:la-orotava
+best restaurants near adeje tenerife;10;0.76;0.43;;commercial;restaurantes-comida
+best restaurants north tenerife;10;0.22;0.26;;commercial;restaurantes-comida:norte
+best restaurants playa san juan tenerife;10;;0.12;;informational;restaurantes-comida
+best restaurants puerto de la cruz old town;10;;0.09;;commercial;restaurantes-comida:puerto-de-la-cruz
+best restaurants puerto de la cruz tenerife;10;0.23;0.14;0;commercial;restaurantes-comida:puerto-de-la-cruz
+best restaurants puerto santiago tenerife;10;;0.08;;commercial;restaurantes-comida:los-gigantes
+best restaurants san blas tenerife;10;0.16;0.07;;commercial;restaurantes-comida
+best restaurants santa cruz de tenerife;10;;0.03;;commercial;restaurantes-comida:santa-cruz-de-tenerife
+best restaurants tenerife adeje;10;0.17;0.64;0;commercial;restaurantes-comida
+best restaurants tenerife michelin;10;;0.05;;informational;restaurantes-comida
+best restaurants tenerife north;10;;0;;commercial;restaurantes-comida:norte
+best restaurants tenerife playa de las americas;10;;;0;commercial;restaurantes-comida:playa-de-las-americas
+best restaurants tenerife puerto de la cruz;10;0.02;0.21;0;commercial;restaurantes-comida:puerto-de-la-cruz
+best restaurants tenerife reddit;10;;;;informational;restaurantes-comida
+best restaurants tenerife santa cruz;10;;0.71;0;commercial;restaurantes-comida:santa-cruz-de-tenerife
+best seafood restaurants costa adeje;10;0.27;0.16;;informational;restaurantes-comida:costa-adeje
+best spanish restaurants costa adeje;10;;0.19;;commercial;restaurantes-comida:costa-adeje
+best spanish restaurants in playa de las americas;10;;0;;commercial;restaurantes-comida:playa-de-las-americas
+best steak restaurants in los cristianos;10;;0.1;;commercial;restaurantes-comida:los-cristianos
+best steak restaurants playa de las americas;10;;0.19;;commercial;restaurantes-comida:playa-de-las-americas
+best tapas restaurants in los cristianos;10;;0.08;;commercial;restaurantes-comida:los-cristianos
+best tapas restaurants in playa de las americas;10;;0.21;;commercial;restaurantes-comida:playa-de-las-americas
+best vegan restaurants tenerife;10;;;;informational;restaurantes-comida
+best vegetarian restaurants tenerife;10;;0.05;;commercial;restaurantes-comida
+beste restaurants costa adeje;10;;;0;informational;restaurantes-comida:costa-adeje
+british food tenerife;10;;0.04;;informational;restaurantes-comida
+can you take food in your suitcase to tenerife;10;;0;26;informational;restaurantes-comida
+canarian food in tenerife;10;;;;informational;restaurantes-comida
+canarian food tenerife;10;;0.23;;informational;restaurantes-comida
+caribbean food tenerife;10;;0;;informational;restaurantes-comida
+chinese restaurants costa adeje tenerife;10;;0;;navigational;restaurantes-comida:costa-adeje
+chinese restaurants in costa adeje tenerife;10;;0;;commercial;restaurantes-comida:costa-adeje
+christmas day lunch tenerife;10;0.11;0.31;;informational;restaurantes-comida
+christmas day restaurants tenerife;10;;0.27;;commercial;restaurantes-comida
+christmas dinner in costa adeje tenerife;10;0.62;0.1;;transactional;restaurantes-comida:costa-adeje
+christmas dinner tenerife costa adeje;10;0.48;0.3;;informational;restaurantes-comida:costa-adeje
+christmas dinner tenerife los cristianos;10;0.16;0.11;;informational;restaurantes-comida:los-cristianos
+cost of food and drink in tenerife;10;;0.02;;informational;restaurantes-comida
+costa adeje old town restaurants;10;;0.05;;informational;restaurantes-comida:costa-adeje
+costa adeje promenade restaurants;10;;0;;navigational;restaurantes-comida:costa-adeje
+costa adeje restaurants prices;10;;0.11;;informational;restaurantes-comida:costa-adeje
+costa adeje restaurants tapas;10;;0;0;navigational;restaurantes-comida:costa-adeje
+costa adeje shops and restaurants;10;;0.08;;navigational;restaurantes-comida:costa-adeje
+costa adeje vegan restaurants;10;;0.07;;informational;restaurantes-comida:costa-adeje
+costa adeje vegetarian restaurants;10;2.86;0.23;;commercial;restaurantes-comida:costa-adeje
+delivery food tenerife;10;;0.5;0;commercial;restaurantes-comida
+empire restaurant tenerife christmas menu;10;;0;;informational;restaurantes-comida
+family restaurants costa adeje;10;0.06;0.09;;commercial;restaurantes-comida:costa-adeje
+famous food tenerife;10;;0;;informational;restaurantes-comida
+food and drink in tenerife;10;;0;0;informational;restaurantes-comida
+food challenges tenerife;10;;0.05;;informational;restaurantes-comida
+food delivery in tenerife;10;2.76;0.29;0;commercial;restaurantes-comida
+food delivery tenerife las americas;10;;0.29;;navigational;restaurantes-comida:playa-de-las-americas
+food delivery tenerife south;10;2.74;0.45;;commercial;restaurantes-comida:sur
+food market santa cruz tenerife;10;;0.02;;navigational;restaurantes-comida:santa-cruz-de-tenerife
+food market tenerife;10;;0.05;;navigational;restaurantes-comida
+food near me tenerife;10;;0.59;;commercial;restaurantes-comida
+food prices in tenerife supermarkets;10;;0;0;informational;restaurantes-comida
+food restrictions into tenerife;10;;;;informational;restaurantes-comida
+food to eat in tenerife;10;;0.07;;informational;restaurantes-comida
+good food tenerife;10;0.09;0.25;;informational;restaurantes-comida
+good restaurants costa adeje tenerife;10;;0.33;0;commercial;restaurantes-comida:costa-adeje
+good restaurants in playa de las americas tenerife;10;;;;commercial;restaurantes-comida:playa-de-las-americas
+good restaurants in puerto de la cruz;10;;0.25;0;commercial;restaurantes-comida:puerto-de-la-cruz
+good restaurants los cristianos;10;1.51;0.19;0;commercial;restaurantes-comida:los-cristianos
+granada park tenerife food;10;;0;;commercial;restaurantes-comida
+hard rock cafe tenerife food;10;;0.03;;navigational;restaurantes-comida
+healthy food tenerife;10;;0;;informational;restaurantes-comida
+hidden gem restaurants costa adeje;10;;;;commercial;restaurantes-comida:costa-adeje
+hong kong food city tenerife;10;;0;;navigational;restaurantes-comida
+is food expensive in tenerife;10;;0;;informational;restaurantes-comida
+italian food factory tenerife;10;;0;;navigational;restaurantes-comida
+italian restaurants puerto de la cruz;10;0.2;0.05;;commercial;restaurantes-comida:puerto-de-la-cruz
+kosher food tenerife;10;;0;;commercial;restaurantes-comida
+la caleta costa adeje restaurants;10;0.16;0.29;;commercial;restaurantes-comida:costa-adeje
+la caleta costa adeje tenerife restaurants;10;;0.48;;informational;restaurantes-comida:costa-adeje
+la caleta tenerife best restaurants;10;;0.17;0;informational;restaurantes-comida:costa-adeje
+la laguna tenerife best restaurants;10;;0.14;;commercial;restaurantes-comida:la-laguna
+la laguna tenerife restaurants;10;;0.09;;;restaurantes-comida:la-laguna
+la siesta tenerife food;10;;0;;navigational;restaurantes-comida
+local food in tenerife;10;0.29;0.2;;commercial;restaurantes-comida
+los cristianos harbour restaurants;10;0.77;0.12;0;commercial;restaurantes-comida:los-cristianos
+los cristianos old town restaurants;10;0.28;0.15;;commercial;restaurantes-comida:los-cristianos
+mel vegan fast food tenerife;10;;;;navigational;restaurantes-comida
+michelin star restaurants in costa adeje;10;0.23;0.1;;navigational;restaurantes-comida:costa-adeje
+michelin star restaurants los cristianos;10;;0;11;commercial;restaurantes-comida:los-cristianos
+michelin star restaurants puerto de la cruz;10;0.44;0.33;;navigational;restaurantes-comida:puerto-de-la-cruz
+mirador costa adeje restaurants;10;;0.21;0;commercial;restaurantes-comida:costa-adeje
+nice restaurants puerto de la cruz;10;0.2;0.36;;informational;restaurantes-comida:puerto-de-la-cruz
+order food online tenerife;10;;;;transactional;restaurantes-comida
+order food tenerife;10;0.97;0.47;;transactional;restaurantes-comida
+organic food tenerife;10;;0;;commercial;restaurantes-comida
+passarella centre los cristianos restaurants;10;;0;;navigational;restaurantes-comida:los-cristianos
+playa de las americas chinese restaurants;10;;0;0;navigational;restaurantes-comida:playa-de-las-americas
+playa de las americas indian restaurants;10;;0;0;navigational;restaurantes-comida:playa-de-las-americas
+playa de las americas italian restaurants;10;;0.24;0;commercial;restaurantes-comida:playa-de-las-americas
+playa de las americas restaurants with a view;10;;;;commercial;restaurantes-comida:playa-de-las-americas
+playa de las americas tenerife restaurants;10;;0.36;0;navigational;restaurantes-comida:playa-de-las-americas
+posh restaurants costa adeje;10;;0.24;;commercial;restaurantes-comida:costa-adeje
+pubs and restaurants in los cristianos;10;;0;;commercial;restaurantes-comida:los-cristianos
+puerto de la cruz old town restaurants;10;;0;;commercial;restaurantes-comida:puerto-de-la-cruz
+puerto de la cruz restaurants tenerife;10;;0.14;0;navigational;restaurantes-comida:puerto-de-la-cruz
+puerto de la cruz restaurants with a view;10;;0;;commercial;restaurantes-comida:puerto-de-la-cruz
+puerto de la cruz tapas restaurants;10;;0.07;;commercial;restaurantes-comida:puerto-de-la-cruz
+puerto de la cruz vegetarian restaurants;10;;0.03;;commercial;restaurantes-comida:puerto-de-la-cruz
+restaurants apollo centre los cristianos;10;;0;;commercial;restaurantes-comida:los-cristianos
+restaurants costa adeje beach;10;;0.06;;navigational;restaurantes-comida:costa-adeje
+restaurants costa adeje michelin;10;;;16;informational;restaurantes-comida:costa-adeje
+restaurants fanabe costa adeje;10;;0.09;;navigational;restaurantes-comida:costa-adeje
+restaurants in costa adeje spain;10;;0.22;;commercial;restaurantes-comida:costa-adeje
+restaurants in costa adeje with a view;10;0.1;0.3;;commercial;restaurantes-comida:costa-adeje
+restaurants in fanabe costa adeje;10;0.32;0.1;;commercial;restaurantes-comida:costa-adeje
+restaurants in la laguna tenerife;10;;0.02;;;restaurantes-comida:la-laguna
+restaurants in la orotava;10;;0.0;;;restaurantes-comida:la-orotava
+restaurants in puerto de la cruz spain;10;;;;commercial;restaurantes-comida:puerto-de-la-cruz
+restaurants in safari centre playa de las americas;10;;0.02;;commercial;restaurantes-comida:playa-de-las-americas
+restaurants in tenerife los cristianos;10;0.18;0.29;0;commercial;restaurantes-comida:los-cristianos
+restaurants la caleta costa adeje;10;;0;;navigational;restaurantes-comida:costa-adeje
+restaurants la paz puerto de la cruz tenerife;10;;0;;navigational;restaurantes-comida:puerto-de-la-cruz
+restaurants los cristianos harbour;10;0.77;0.12;0;commercial;restaurantes-comida:los-cristianos
+restaurants near costa adeje spain;10;0.23;0.39;;commercial;restaurantes-comida:costa-adeje
+restaurants near los cristianos;10;;0.39;;commercial;restaurantes-comida:los-cristianos
+restaurants near los cristianos spain;10;;0.57;;commercial;restaurantes-comida:los-cristianos
+restaurants near me costa adeje;10;;0.63;;commercial;restaurantes-comida:costa-adeje
+restaurants near puerto de la cruz;10;;;;commercial;restaurantes-comida:puerto-de-la-cruz
+restaurants near ramada residences by wyndham costa adeje;10;0.11;0.1;;commercial;restaurantes-comida:costa-adeje
+restaurants playa del duque costa adeje;10;;0.11;;commercial;restaurantes-comida:costa-adeje
+restaurants tenerife playa de las americas;10;0.15;0.67;0;navigational;restaurantes-comida:playa-de-las-americas
+restaurants with a view tenerife;10;;0.48;;;restaurantes-comida
+romantic restaurants costa adeje;10;0.28;0.59;0;informational;restaurantes-comida:costa-adeje
+romantic restaurants in tenerife playa de las americas;10;0.4;0.46;;commercial;restaurantes-comida:playa-de-las-americas
+romantic restaurants los cristianos;10;0.3;0.43;;commercial;restaurantes-comida:los-cristianos
+romantic restaurants playa de las americas;10;;;42;commercial;restaurantes-comida:playa-de-las-americas
+san eugenio restaurants;10;0.11;0.07;;;restaurantes-comida:costa-adeje
+santa cruz de tenerife best restaurants;10;0.7;0.19;;commercial;restaurantes-comida:santa-cruz-de-tenerife
+siam park tenerife food;10;;0.26;;navigational;restaurantes-comida
+siam park tenerife food menu;10;;0.14;;informational;restaurantes-comida
+sol tenerife food times;10;;0.18;;informational;restaurantes-comida
+soul food tenerife;10;;0;;informational;restaurantes-comida
+spanish food tenerife;10;;;;informational;restaurantes-comida
+spanish restaurants playa de las americas;10;;0.29;;commercial;restaurantes-comida:playa-de-las-americas
+steak restaurants puerto de la cruz;10;;0.21;;commercial;restaurantes-comida:puerto-de-la-cruz
+street food gourmet tenerife;10;;;;navigational;restaurantes-comida
+street food tenerife;10;0.28;0.17;;navigational;restaurantes-comida
+tapas restaurants playa de las americas;10;;0.06;;navigational;restaurantes-comida:playa-de-las-americas
+tapas restaurants puerto de la cruz;10;;0.06;;commercial;restaurantes-comida:puerto-de-la-cruz
+tenerife best food;10;;0.1;0;informational;restaurantes-comida
+tenerife best restaurants michelin;10;;;;informational;restaurantes-comida
+tenerife cost of food and drink;10;;0.02;;informational;restaurantes-comida
+tenerife delivery food;10;;0.14;0;commercial;restaurantes-comida
+tenerife food blog;10;;;;informational;restaurantes-comida
+tenerife food guide;10;;;;informational;restaurantes-comida
+tenerife food market;10;0.28;0.05;;informational;restaurantes-comida
+tenerife food markets;10;;0.05;;informational;restaurantes-comida
+tenerife food prices 2024;10;;;;commercial;restaurantes-comida
+tenerife puerto de la cruz restaurants;10;0.11;0.17;0;informational;restaurantes-comida:puerto-de-la-cruz
+tenerife south departures food;10;;0;;navigational;restaurantes-comida:sur
+tenerife south food;10;;0;;informational;restaurantes-comida:sur
+tenerife street food;10;0.23;0.03;;informational;restaurantes-comida
+tenerife vegan food;10;;0;0;commercial;restaurantes-comida
+tenerife vegetarian food;10;;0.01;0;informational;restaurantes-comida
+thai food tenerife;10;;0.12;;commercial;restaurantes-comida
+thai restaurants los cristianos;10;;0.02;0;commercial;restaurantes-comida:los-cristianos
+the best restaurants in costa adeje;10;0.09;0.36;0;informational;restaurantes-comida:costa-adeje
+the dubliner tenerife food;10;;0;;commercial;restaurantes-comida
+the food co tenerife;10;;0;;informational;restaurantes-comida
+tigotan tenerife food;10;;0;;commercial;restaurantes-comida
+top 10 restaurants in puerto de la cruz;10;0.02;0.29;;commercial;restaurantes-comida:puerto-de-la-cruz
+top 5 restaurants in costa adeje;10;0.08;0.12;;commercial;restaurantes-comida:costa-adeje
+top restaurants costa adeje tenerife;10;;;;informational;restaurantes-comida:costa-adeje
+top restaurants in costa adeje tenerife;10;0.15;0.21;;commercial;restaurantes-comida:costa-adeje
+top restaurants in puerto de la cruz;10;;0.24;;commercial;restaurantes-comida:puerto-de-la-cruz
+top restaurants in puerto de la cruz tenerife;10;0.14;0.21;;commercial;restaurantes-comida:puerto-de-la-cruz
+top restaurants los cristianos tenerife;10;;;;informational;restaurantes-comida:los-cristianos
+top restaurants puerto de la cruz;10;;;;commercial;restaurantes-comida:puerto-de-la-cruz
+top ten restaurants in los cristianos;10;0.12;0.43;;commercial;restaurantes-comida:los-cristianos
+traditional restaurants costa adeje;10;;;;navigational;restaurantes-comida:costa-adeje
+typical tenerife food;10;0.23;0.14;;informational;restaurantes-comida
+umami good food tenerife;10;;;;commercial;restaurantes-comida
+vegan food in tenerife;10;2.74;0.18;0;commercial;restaurantes-comida
+vegan restaurants costa adeje;10;;0;;informational;restaurantes-comida:costa-adeje
+vegan restaurants los cristianos;10;;0.05;;commercial;restaurantes-comida:los-cristianos
+vegan restaurants playa de las americas;10;;0;;informational;restaurantes-comida:playa-de-las-americas
+what food can i take to tenerife;10;;0;;informational;restaurantes-comida
+what food do they eat in tenerife;10;;0.05;;informational;restaurantes-comida
+what food is tenerife known for;10;;0.05;;informational;restaurantes-comida
+what is the traditional food in tenerife;10;;0.14;;informational;restaurantes-comida
+yim siam thai food tenerife;10;;0;;navigational;restaurantes-comida
+tenerife hiking;1300;1.5;0.92;0;informational;senderismo
+masca gorge;320;1.29;0.07;0;informational;senderismo
+masca restaurants tenerife;50;0.09;0.02;0;navigational;senderismo
+masca tenerife restaurants;50;0.09;0.02;0;navigational;senderismo
+anaga hiking;30;0.53;0.24;;informational;senderismo:anaga
+best restaurants in 38489 masca santa cruz de tenerife spain;10;;;;commercial;senderismo:santa-cruz-de-tenerife
+masca excursions tenerife;10;1.51;1;;commercial;senderismo
+things to do in masca tenerife;10;;1;;informational;senderismo
+massage tenerife;720;0.27;0.01;0;commercial;spa-masaje
+tenerife massage;720;0.27;0.01;0;commercial;spa-masaje
+spa en tenerife;480;0.91;0.93;7;commercial;spa-masaje
+spa in tenerife;480;0.91;0.93;7;commercial;spa-masaje
+spa tenerife;480;0.91;0.93;7;commercial;spa-masaje
+tenerife spa;480;0.91;0.93;7;commercial;spa-masaje
+massage costa adeje;390;0.66;0.19;0;commercial;spa-masaje:costa-adeje
+massage in costa adeje tenerife;390;0.66;0.19;0;commercial;spa-masaje:costa-adeje
+tenerife massage costa adeje;390;0.66;0.19;0;commercial;spa-masaje:costa-adeje
+spa costa adeje tenerife;210;0.96;0.94;0;commercial;spa-masaje:costa-adeje
+spa in costa adeje tenerife;210;0.96;0.94;0;commercial;spa-masaje:costa-adeje
+spa tenerife costa adeje;210;0.96;0.94;0;commercial;spa-masaje:costa-adeje
+tenerife massage thai;170;;0;0;commercial;spa-masaje
+tenerife thai massage;170;;0;0;commercial;spa-masaje
+thai massage in tenerife;170;;0;0;commercial;spa-masaje
+thai massage tenerife;170;;0.0;0;commercial;spa-masaje
+arenas del mar beach and spa tenerife;110;1.42;0.62;0;transactional;spa-masaje
+day spa tenerife;110;0.72;0.91;7;commercial;spa-masaje
+massage las americas tenerife;110;0.75;0.18;0;commercial;spa-masaje:playa-de-las-americas
+massage tenerife las americas;110;0.75;0.18;0;commercial;spa-masaje:playa-de-las-americas
+spa day tenerife;110;0.72;0.91;0;commercial;spa-masaje
+spa days in tenerife;110;0.72;0.91;0;commercial;spa-masaje
+tenerife day spa;110;0.72;0.91;0;commercial;spa-masaje
+tenerife massage las americas;110;0.75;0.18;0;commercial;spa-masaje:playa-de-las-americas
+tenerife spa day;110;0.72;0.91;0;commercial;spa-masaje
+massage los cristianos;90;0.47;0.23;0;informational;spa-masaje:los-cristianos
+massage playa de las americas;90;0.59;0.17;;commercial;spa-masaje:playa-de-las-americas
+massage playa de las americas tenerife;90;0.59;0.17;0;informational;spa-masaje:playa-de-las-americas
+aqua spa tenerife;50;1.8;0.28;0;commercial;spa-masaje
+best spa in tenerife;50;0.95;0.55;0;commercial;spa-masaje
+best spa tenerife;50;0.95;0.55;0;commercial;spa-masaje
+gara golf and spa tenerife;50;1.35;0.93;0;commercial;spa-masaje
+massage los cristianos tenerife;50;0.5;0.17;0;commercial;spa-masaje:los-cristianos
+massage tenerife costa adeje;50;0.77;0.26;0;commercial;spa-masaje:costa-adeje
+spa in tenerife south;40;1.3;0.58;0;commercial;spa-masaje:sur
+spa tenerife south;40;1.3;0.58;0;commercial;spa-masaje:sur
+tenerife thermal spa;40;2.18;0.81;0;commercial;spa-masaje
+thermal spa tenerife;40;2.18;0.81;0;commercial;spa-masaje
+arenas del mar beach and spa el medano tenerife spain;30;2.74;0.85;;navigational;spa-masaje:el-medano
+japanese massage tenerife;30;;0.1;;informational;spa-masaje
+kundalini massage tenerife;30;;0;0;commercial;spa-masaje
+massage costa adeje tenerife;30;0.21;0.25;0;commercial;spa-masaje:costa-adeje
+massage in tenerife south;30;;0.03;0;commercial;spa-masaje:sur
+massage tenerife south;30;;0.03;0;commercial;spa-masaje:sur
+spa break tenerife;30;1.08;0.97;0;commercial;spa-masaje
+spa breaks tenerife;30;1.08;0.97;0;commercial;spa-masaje
+spa vitanova tenerife;30;0.8;0.19;0;navigational;spa-masaje
+tenerife spa break;30;1.08;0.97;0;commercial;spa-masaje
+tenerife spa breaks;30;1.08;0.97;0;commercial;spa-masaje
+vitanova spa tenerife;30;0.8;0.19;0;navigational;spa-masaje
+bai boon thai massage tenerife;20;;0;;commercial;spa-masaje
+best massage in tenerife;20;;0;;commercial;spa-masaje
+best massage tenerife;20;;0;;commercial;spa-masaje
+chinese massage tenerife;20;;0;;commercial;spa-masaje
+couples massage tenerife;20;0.85;0.18;;commercial;spa-masaje
+hard rock tenerife spa;20;4.24;0.33;;navigational;spa-masaje
+los cristianos massage tenerife;20;;0.21;;commercial;spa-masaje:los-cristianos
+massage adeje tenerife;20;0.65;0.29;;commercial;spa-masaje
+massage tenerife los cristianos;20;1.65;0.4;;commercial;spa-masaje:los-cristianos
+quinta park spa tenerife;20;1.39;0.54;;informational;spa-masaje
+spa in tenerife las americas;20;1.08;0.52;;commercial;spa-masaje:playa-de-las-americas
+titinan thai massage tenerife;20;;0;2;transactional;spa-masaje
+wellness tenerife massage;20;;0;;commercial;spa-masaje
+absolute thai massage tenerife;10;;0;;commercial;spa-masaje
+aequor spa tenerife;10;3.77;0.26;;navigational;spa-masaje
+aqua spa tenerife las americas;10;;0.57;;navigational;spa-masaje:playa-de-las-americas
+aranya bua thai massage costa adeje tenerife;10;;;;transactional;spa-masaje:costa-adeje
+aranya thai massage tenerife;10;;0.09;;commercial;spa-masaje
+aroma thai massage spa tenerife;10;;;;commercial;spa-masaje
+aroma thai massage tenerife;10;;;;commercial;spa-masaje
+asian massage tenerife;10;;0;;commercial;spa-masaje
+bangkok thai massage tenerife;10;;;;navigational;spa-masaje
+best spa tenerife south;10;;0.86;;commercial;spa-masaje:sur
+best tenerife spa;10;2.23;0.41;0;commercial;spa-masaje
+bio spa tenerife;10;;0.05;;commercial;spa-masaje
+chang thai massage tenerife;10;;0.07;;transactional;spa-masaje
+chinese relax massage tenerife;10;;0.05;;commercial;spa-masaje
+cleopatra palace tenerife spa;10;4.7;1;;navigational;spa-masaje
+foot massage tenerife;10;;0.2;;commercial;spa-masaje
+full body massage tenerife;10;;0;;commercial;spa-masaje
+gf victoria tenerife spa;10;0.26;0.33;;navigational;spa-masaje
+groupon spa tenerife;10;;;;commercial;spa-masaje
+hammam tenerife;10;;0.64;;;spa-masaje
+hard rock spa tenerife;10;2.61;0.23;;navigational;spa-masaje
+hard rock tenerife spa prices;10;;0;;commercial;spa-masaje
+healthy point tenerife massage;10;;0;;commercial;spa-masaje
+hit global massage tenerife;10;;0;0;commercial;spa-masaje
+hollywood mirage tenerife spa;10;;0.57;;navigational;spa-masaje
+imperial zen massage tenerife;10;;;;commercial;spa-masaje
+la quinta spa tenerife;10;1.97;0.23;;navigational;spa-masaje
+luxury spa tenerife;10;0.78;1;;commercial;spa-masaje
+luxury thai massage tenerife;10;;0;;commercial;spa-masaje
+lymphatic drainage massage tenerife;10;0.26;0.11;;informational;spa-masaje
+massage fanabe tenerife;10;1.38;0.38;;commercial;spa-masaje:costa-adeje
+massage ilona tenerife;10;;;;commercial;spa-masaje
+massage in tenerife las americas;10;;0.14;0;commercial;spa-masaje:playa-de-las-americas
+massage los gigantes tenerife;10;0.24;1;;commercial;spa-masaje:los-gigantes
+massage namaste tenerife;10;;0;;commercial;spa-masaje
+massage tenerife adeje;10;;0.14;;commercial;spa-masaje
+massage tenerife near me;10;;;;commercial;spa-masaje
+massage tenerife playa de las americas;10;;0.2;0;informational;spa-masaje:playa-de-las-americas
+massage tenerife playa de las américas;10;;;;informational;spa-masaje:playa-de-las-americas
+massage tenerife sud;10;;0;;commercial;spa-masaje:sur
+massage therapy tenerife;10;;;;commercial;spa-masaje
+mencey spa tenerife;10;;0.43;;navigational;spa-masaje
+mobile massage tenerife;10;;0.36;;commercial;spa-masaje
+nam thai massage santa cruz de tenerife;10;;;;navigational;spa-masaje:santa-cruz-de-tenerife
+nature fish spa tenerife;10;;;;commercial;spa-masaje
+night spa tenerife;10;2.67;0.43;0;commercial;spa-masaje
+oasis massage tenerife;10;;0.07;;informational;spa-masaje
+riu palace tenerife spa;10;1.97;0.29;;navigational;spa-masaje
+rock spa tenerife;10;;0.38;;navigational;spa-masaje
+royal river spa tenerife;10;3.11;0.71;;navigational;spa-masaje
+royal thai massage tenerife;10;;0.04;;commercial;spa-masaje
+sak thong thai massage tenerife;10;;;;commercial;spa-masaje
+santa cruz de tenerife massage;10;;0;;commercial;spa-masaje:santa-cruz-de-tenerife
+spa columbus tenerife;10;;;;commercial;spa-masaje
+spa day costa adeje;10;0.64;0.88;;;spa-masaje:costa-adeje
+spa days in tenerife south;10;;;;commercial;spa-masaje:sur
+spa en tenerife norte;10;;;;commercial;spa-masaje:norte
+spa golf del sur tenerife;10;1.17;0.75;;navigational;spa-masaje:el-medano
+spa in adeje tenerife;10;;0.29;;commercial;spa-masaje
+spa los cristianos tenerife;10;;0.29;;commercial;spa-masaje:los-cristianos
+spa massage tenerife;10;;0;;commercial;spa-masaje
+spa puerto de la cruz tenerife;10;0.76;0.3;;commercial;spa-masaje:puerto-de-la-cruz
+spa tenerife puerto de la cruz;10;0.76;0.3;;transactional;spa-masaje:puerto-de-la-cruz
+spa tenerife santa cruz;10;;0;;commercial;spa-masaje:santa-cruz-de-tenerife
+spa thermal tenerife;10;;0.43;0;commercial;spa-masaje
+sports massage tenerife;10;0.6;0.4;;commercial;spa-masaje
+tenerife massage price;10;;;;commercial;spa-masaje
+tenerife massage spa;10;;0;;commercial;spa-masaje
+thai massage las americas tenerife;10;0.15;0.15;;transactional;spa-masaje:playa-de-las-americas
+thai massage los cristianos tenerife;10;;0;;informational;spa-masaje:los-cristianos
+thai massage tenerife las americas;10;;0.09;;informational;spa-masaje:playa-de-las-americas
+thai massage tenerife los cristianos;10;;0;;navigational;spa-masaje:los-cristianos
+thai relax massage tenerife;10;0.29;0.2;;commercial;spa-masaje
+thermal pool & spa entrance in tenerife;10;;;;transactional;spa-masaje
+tigotan tenerife spa;10;;0.43;;navigational;spa-masaje
+vitanova tenerife spa;10;;0.29;0;navigational;spa-masaje
+wellness spa tenerife;10;;0.4;;commercial;spa-masaje
+mount teide excursions tenerife;590;1.46;1;5;informational;teide
+mount teide tour;590;1.46;1;2;informational;teide
+mount teide tour tenerife;590;1.46;1;5;informational;teide
+teide excursions tenerife;590;1.46;1;4;commercial;teide
+teide tenerife tour;590;1.46;1;2;commercial;teide
+teide volcano tour;590;1.46;1;2;commercial;teide
+tenerife excursions teide;590;1.46;1;2;commercial;teide
+tenerife teide tour;590;1.46;1;6;informational;teide
+tour teide;590;1.46;1;2;informational;teide
+teide cable car tickets;390;1.18;0.93;22;commercial;teide
+mount teide stargazing tour;140;2.26;0.87;5;commercial;teide
+teide stargazing tour;140;2.26;0.87;5;commercial;teide
+mount teide night tour;110;2.14;0.75;0;informational;teide
+teide at night tour;110;2.14;0.75;0;informational;teide
+teide by night tour;110;2.14;0.75;0;informational;teide
+teide stargazing;110;1.91;0.63;0;informational;teide
+mount teide buggy tour;50;1.64;0.74;0;commercial;teide
+mount teide sunset tour;50;1.78;0.94;0;informational;teide
+mount teide tour with cable car;50;1.3;0.69;4;transactional;teide
+teide tour;50;1.82;1.0;5;informational;teide
+tenerife mount teide tour;50;1.93;1;7;commercial;teide
+mount teide quad bike tour;40;2.14;0.68;;informational;teide
+teide national park tour;30;2.63;1;16;informational;teide
+teide night tour;30;2.33;0.81;0;commercial;teide
+teide observatory tour;30;1.61;0.72;;informational;teide
+mount teide half day tour;20;1.15;0.93;;commercial;teide
+mount teide sunset buggy tour;20;2.4;0.65;;transactional;teide
+sunset tour teide;20;1.58;0.98;;informational;teide
+teide buggy tour;20;2.01;0.6;;commercial;teide
+teide half day tour;20;1.15;0.93;;commercial;teide
+teide sunset tour;20;1.58;0.98;;informational;teide
+viajes teide tenerife excursions;20;3.1;0.95;;commercial;teide
+astronomic tour teide;10;;;;informational;teide
+best mount teide tour;10;0.98;0.82;;informational;teide
+buggy tour teide;10;2.66;0.86;;commercial;teide
+buggy tour tenerife teide;10;0.93;0.71;;commercial;teide
+el teide buggy tour;10;;;;informational;teide
+el teide tour;10;2.36;0.79;;informational;teide
+free tour teide;10;;;;commercial;teide
+half day mount teide tour including cable car;10;;;;commercial;teide
+jeep safari mount teide tenerife;10;0.88;0.68;;commercial;teide
+mount teide at night tour;10;2.44;0.69;0;informational;teide
+mount teide buggy tour sunset;10;2.4;0.92;;transactional;teide
+mount teide by night tour;10;1.72;0.69;;informational;teide
+mount teide cable car tour;10;1.41;0.76;0;commercial;teide
+mount teide guided hiking tour;10;1.73;0.71;;informational;teide
+mount teide hike tour;10;1.67;0.96;;informational;teide
+mount teide hiking tour;10;1.67;0.96;;transactional;teide
+mount teide observatory tour;10;1.48;0.69;;informational;teide
+mount teide private tour;10;3.27;0.86;;commercial;teide
+mount teide quad tour;10;1.4;0.64;;transactional;teide
+mount teide summit tour;10;1.47;0.96;;informational;teide
+mount teide tour by night;10;;;0;informational;teide
+mount teide tour from puerto de la cruz;10;1.72;0.47;;transactional;teide:puerto-de-la-cruz
+mount teide tour from santa cruz;10;1.21;0.74;;commercial;teide:santa-cruz-de-tenerife
+mount teide tour with cable car tickets;10;1.44;0.7;;transactional;teide
+mt teide and masca valley tour in tenerife;10;2.68;0.79;;transactional;teide
+nere teide mountain tour;10;1.13;0.71;;informational;teide
+puerto de la cruz teide tour;10;;;;commercial;teide:puerto-de-la-cruz
+quad adventure teide tour;10;;;;commercial;teide
+quad bike tenerife mount teide;10;1.42;0.93;;transactional;teide
+quad teide tenerife;10;4.03;0.86;;informational;teide
+quad tenerife teide;10;;;;commercial;teide
+quad tour teide;10;;0.86;;transactional;teide
+quad tour tenerife teide;10;1.45;0.79;;transactional;teide
+stargazing teide tour;10;0.83;0.8;0;commercial;teide
+teide and masca tour;10;3.28;0.57;;commercial;teide
+teide astronomical tour;10;;;;commercial;teide
+teide cable car tour;10;1.33;0.86;;commercial;teide
+teide crater tour;10;;;;informational;teide
+teide guided tour;10;0.99;1;;informational;teide
+teide hike tour;10;1.25;1;;informational;teide
+teide hiking tour;10;1.25;1;;informational;teide
+teide jeep tour;10;;;;commercial;teide
+teide legend tour;10;1.63;0.36;;informational;teide
+teide masca garachico grand tour;10;;;;transactional;teide:garachico
+teide masca grand tour;10;2.28;0.86;;transactional;teide
+teide masca tour;10;0.77;0.57;;commercial;teide
+teide observatory night tour;10;1.26;0.65;;informational;teide
+teide peak tour;10;0.36;0.86;;informational;teide
+teide quad bike tour;10;2.49;0.79;;commercial;teide
+teide quad tour;10;1.94;0.67;;commercial;teide
+teide summit tour;10;1.57;1;;informational;teide
+teide tour by night;10;;;0;informational;teide
+teide tour costa adeje;10;;;;commercial;teide:costa-adeje
+teide tour from santa cruz;10;1.37;0.94;;commercial;teide:santa-cruz-de-tenerife
+teide tour puerto de la cruz;10;;;40;commercial;teide:puerto-de-la-cruz
+teide tour tenerife;10;2.2;0.99;7;informational;teide
+teide tour with cable car;10;1.49;0.84;;commercial;teide
+tenerife mount teide tour with cable car ticket & transfer;10;1.68;0.37;;commercial;teide
+tenerife quad adventure teide tour;10;;;;commercial;teide
+tenerife quad teide;10;;0.86;;informational;teide
+tenerife tour with teide national park and lunch;10;;;;commercial;teide
+tenerife: quad adventure teide tour;10;;;;commercial;teide
+tour el teide;10;;;;informational;teide
+tour teide tenerife;10;1.62;1;7;informational;teide
+january in tenerife;1300;1.74;0.47;0;informational;temporada-invierno
+tenerife in december;1300;1.84;0.45;0;informational;temporada-invierno
+tenerife in february;1300;2.01;0.47;0;informational;temporada-invierno
+tenerife in january;1300;1.74;0.47;0;informational;temporada-invierno
+christmas day in tenerife;880;1.7;0.65;0;informational;temporada-invierno
+christmas day tenerife;880;1.7;0.65;0;informational;temporada-invierno
+christmas in tenerife;880;1.7;0.65;0;informational;temporada-invierno
+christmas tenerife;880;1.7;0.65;0;informational;temporada-invierno
+tenerife at christmas;880;1.7;0.65;0;informational;temporada-invierno
+tenerife christmas;880;1.7;0.65;0;informational;temporada-invierno
+tenerife for christmas;880;1.7;0.65;0;informational;temporada-invierno
+tenerife in christmas;880;1.7;0.65;0;informational;temporada-invierno
+christmas breaks tenerife;480;1.86;0.81;13;informational;temporada-invierno
+tenerife christmas breaks;480;1.86;0.81;16;informational;temporada-invierno
+is tenerife hot in january;390;3.67;0.12;0;informational;temporada-invierno
+is tenerife warm in january;390;3.67;0.12;0;informational;temporada-invierno
+how hot in tenerife in january;320;1.51;0.11;0;informational;temporada-invierno
+how hot is tenerife in january;320;1.51;0.11;0;informational;temporada-invierno
+how warm is tenerife in january;320;1.51;0.11;0;informational;temporada-invierno
+tenerife christmas 2026;170;2.15;0.73;23;informational;temporada-invierno
+winter breaks in tenerife;140;2.37;0.77;23;informational;temporada-invierno
+tenerife in the winter;110;2.21;0.29;0;informational;temporada-invierno
+tenerife in winter;110;2.21;0.29;0;informational;temporada-invierno
+winter in tenerife;110;2.21;0.29;0;informational;temporada-invierno
+christmas in tenerife 2026;90;1.73;0.77;22;informational;temporada-invierno
+christmas market tenerife;90;0.19;0.23;0;informational;temporada-invierno
+christmas markets tenerife;90;0.19;0.23;0;informational;temporada-invierno
+tenerife christmas market;90;0.19;0.23;0;informational;temporada-invierno
+tenerife christmas markets;90;0.19;0.23;0;informational;temporada-invierno
+christmas breaks in tenerife;70;2.01;0.8;25;informational;temporada-invierno
+how hot is it in tenerife in january;70;3.03;0.1;0;informational;temporada-invierno
+how warm is it in tenerife in january;70;3.03;0.1;0;informational;temporada-invierno
+is it warm in tenerife in january;70;2.46;0.14;0;informational;temporada-invierno
+new year's eve tenerife;70;1.44;0.85;0;informational;temporada-invierno
+tenerife winter sun;70;2.41;0.58;3;informational;temporada-invierno
+things to do in tenerife december;70;0.49;1;0;informational;temporada-invierno
+things to do in tenerife in december;70;0.49;1.0;0;informational;temporada-invierno
+winter sun in tenerife;70;2.41;0.58;4;informational;temporada-invierno
+3 month winter rentals in tenerife south;50;1.04;0.69;;commercial;temporada-invierno:sur
+christmas in costa adeje tenerife;50;2.04;0.45;0;informational;temporada-invierno:costa-adeje
+hottest part of tenerife in january;50;2;0.14;0;informational;temporada-invierno
+hottest place in tenerife in january;50;2;0.14;0;informational;temporada-invierno
+tenerife christmas 2025;50;;0.86;22;informational;temporada-invierno
+things to do in tenerife february;50;0.88;1;0;informational;temporada-invierno
+things to do in tenerife in february;50;0.88;1.0;0;informational;temporada-invierno
+things to do in tenerife in january;50;0.46;1.0;0;informational;temporada-invierno
+things to do in tenerife in november;50;0.59;1.0;0;informational;temporada-invierno
+things to do in tenerife january;50;0.46;1;0;informational;temporada-invierno
+things to do in tenerife november;50;0.59;1;0;informational;temporada-invierno
+what clothes to wear in tenerife in january;50;2.99;0.94;0;informational;temporada-invierno
+what to do in tenerife in january;50;1.06;1;0;informational;temporada-invierno
+what to do in tenerife january;50;1.06;1;0;informational;temporada-invierno
+what to wear in tenerife in january;50;2.99;0.94;0;informational;temporada-invierno
+3 month winter rentals in tenerife;40;1.13;0.75;7;transactional;temporada-invierno
+is tenerife busy in january;40;;0.05;0;informational;temporada-invierno
+warmest part of tenerife in january;40;3.72;0.17;0;informational;temporada-invierno
+warmest place in tenerife in january;40;3.72;0.17;0;informational;temporada-invierno
+can you sunbathe in tenerife in january;30;;0.03;;informational;temporada-invierno
+can you swim in tenerife in january;30;;0.04;32;informational;temporada-invierno
+christmas in tenerife 2025;30;1.84;0.69;9;informational;temporada-invierno
+is tenerife hot at christmas;30;2.3;0.19;;informational;temporada-invierno
+what is tenerife like in january;30;2.62;0.06;;informational;temporada-invierno
+when is winter in tenerife;30;;0.04;;informational;temporada-invierno
+where to stay in tenerife in january;30;1.5;0.61;33;informational;temporada-invierno
+are there mosquitoes in tenerife in january;20;;0;;informational;temporada-invierno
+best place to stay in tenerife in january;20;1.64;0.64;;commercial;temporada-invierno
+best places to stay in tenerife in january;20;1.64;0.64;;commercial;temporada-invierno
+how hot is tenerife at christmas;20;;0.14;;informational;temporada-invierno
+is tenerife good in january;20;2.09;0.27;;informational;temporada-invierno
+is tenerife warm at christmas;20;2.55;0.17;;informational;temporada-invierno
+rentals in tenerife for the winter;20;0.57;0.71;0;commercial;temporada-invierno
+tenerife christmas bauble;20;0.15;1;;commercial;temporada-invierno
+tenerife christmas day;20;1.42;0.4;0;informational;temporada-invierno
+what time does it get dark in tenerife in january;20;;0;;informational;temporada-invierno
+whats tenerife like in january;20;1.34;0.23;;informational;temporada-invierno
+winter rentals in tenerife;20;0.57;0.71;0;commercial;temporada-invierno
+a place in the sun winter sun tenerife;10;;;48;informational;temporada-invierno
+are shops open on christmas day in tenerife;10;;0;;informational;temporada-invierno
+best area to stay in tenerife in january;10;;0.43;;informational;temporada-invierno
+best part of tenerife in january;10;;0.3;;informational;temporada-invierno
+best place in tenerife for christmas;10;1.19;0.77;;informational;temporada-invierno
+best place in tenerife for winter sun;10;3.67;0.86;;informational;temporada-invierno
+best place in tenerife in january;10;;0.81;;informational;temporada-invierno
+best place to go in tenerife in january;10;1.69;0.79;;informational;temporada-invierno
+best place to stay in tenerife at christmas;10;5.82;0.68;0;commercial;temporada-invierno
+best places to stay in tenerife in winter;10;2.09;0.79;;commercial;temporada-invierno
+best things to do in tenerife in december;10;;1;;commercial;temporada-invierno
+best things to do in tenerife in january;10;0.87;0.95;;commercial;temporada-invierno
+can i go to tenerife in january;10;;;;informational;temporada-invierno
+can i swim in tenerife in january;10;;0;;informational;temporada-invierno
+can you swim in the sea in tenerife in january;10;;0.02;;informational;temporada-invierno
+christmas and new year in tenerife;10;2.06;0.86;17;informational;temporada-invierno
+christmas celebrations in tenerife;10;;;;informational;temporada-invierno
+christmas events tenerife;10;;0;;informational;temporada-invierno
+christmas in los cristianos tenerife;10;2.12;0.66;;informational;temporada-invierno:los-cristianos
+christmas in tenerife 2018;10;;;;informational;temporada-invierno
+christmas in tenerife 2021;10;;;53;informational;temporada-invierno
+christmas in tenerife 2022;10;;;49;informational;temporada-invierno
+christmas in tenerife 2023;10;;;13;informational;temporada-invierno
+christmas in tenerife 2024;10;;;17;informational;temporada-invierno
+christmas market la laguna tenerife;10;;1;;informational;temporada-invierno:la-laguna
+christmas market santa cruz tenerife;10;;0;;navigational;temporada-invierno:santa-cruz-de-tenerife
+christmas markets in tenerife;10;;0.35;0;informational;temporada-invierno
+christmas shop tenerife;10;;0;;navigational;temporada-invierno
+do they celebrate christmas in tenerife;10;;0.14;;informational;temporada-invierno
+does tenerife celebrate christmas;10;;0.12;;informational;temporada-invierno
+egypt or tenerife in january;10;;0.2;;informational;temporada-invierno
+events in tenerife january 2025;10;;;;informational;temporada-invierno
+how busy is tenerife in january;10;;0.02;;informational;temporada-invierno
+how hot is tenerife south in january;10;;0.71;;informational;temporada-invierno:sur
+is it warm enough to swim in tenerife in january;10;;0;;informational;temporada-invierno
+is tenerife busy at christmas;10;;0.07;;informational;temporada-invierno
+is tenerife good at christmas;10;;0.29;;informational;temporada-invierno
+is tenerife hotter in january or february;10;;0.04;;informational;temporada-invierno
+is tenerife open over christmas;10;;0.07;;informational;temporada-invierno
+is tenerife sunny in january;10;9.01;0.17;;informational;temporada-invierno
+is tenerife warm in winter;10;;0.05;;informational;temporada-invierno
+is tenerife windy in january;10;;0.1;;informational;temporada-invierno
+long term winter lets in tenerife;10;2.29;0.86;;commercial;temporada-invierno
+long term winter rentals in tenerife;10;0.7;0.65;28;commercial;temporada-invierno
+north or south tenerife in january;10;0.42;0.5;;informational;temporada-invierno:sur
+santa cruz de tenerife christmas market;10;;0.07;;commercial;temporada-invierno:santa-cruz-de-tenerife
+santa cruz tenerife christmas;10;;0.05;;informational;temporada-invierno:santa-cruz-de-tenerife
+santa cruz tenerife christmas market;10;;0.19;;informational;temporada-invierno:santa-cruz-de-tenerife
+siam park tenerife christmas opening;10;;0.09;;informational;temporada-invierno
+siam park tenerife open in january;10;;0.17;;informational;temporada-invierno
+sibaris tenerife christmas market;10;;;;commercial;temporada-invierno
+sunset in tenerife in january;10;;0.05;;informational;temporada-invierno
+tenerife canary islands in january;10;;;;informational;temporada-invierno
+tenerife christmas 2018;10;;;;informational;temporada-invierno
+tenerife christmas 2021;10;;;53;informational;temporada-invierno
+tenerife christmas 2023;10;;0;13;informational;temporada-invierno
+tenerife christmas 2024;10;;;17;informational;temporada-invierno
+tenerife christmas decorations;10;0.22;1;;commercial;temporada-invierno
+tenerife christmas events;10;1.41;0.19;;informational;temporada-invierno
+tenerife christmas lights 2025;10;;;;navigational;temporada-invierno
+tenerife christmas market 2022;10;;;;navigational;temporada-invierno
+tenerife christmas market 2025;10;;;;informational;temporada-invierno
+tenerife christmas market 2026;10;;0.09;;informational;temporada-invierno
+tenerife christmas traditions;10;;;;informational;temporada-invierno
+tenerife for christmas and new year;10;1.31;0.71;17;informational;temporada-invierno
+tenerife in december things to do;10;0.23;1;0;informational;temporada-invierno
+tenerife in january 2022;10;;;65;informational;temporada-invierno
+tenerife in january 2024;10;;;50;informational;temporada-invierno
+tenerife in january what to do;10;0.28;0.97;0;informational;temporada-invierno
+tenerife in november things to do;10;;0.75;2;informational;temporada-invierno
+tenerife south in january;10;7.73;0.39;;informational;temporada-invierno:sur
+tenerife spain in january;10;;0.71;;informational;temporada-invierno
+tenerife things to do in december;10;0.03;1;0;informational;temporada-invierno
+tenerife things to do in february;10;0.08;1;0;informational;temporada-invierno
+tenerife things to do in january;10;0.69;0.98;0;informational;temporada-invierno
+tenerife things to do in november;10;0.49;1;2;informational;temporada-invierno
+tenerife what to do in january;10;0.12;0.91;0;informational;temporada-invierno
+tenerife where to stay in winter;10;0.44;0.71;38;informational;temporada-invierno
+things to do in costa adeje at christmas;10;0.39;1;;informational;temporada-invierno:costa-adeje
+things to do in costa adeje in december;10;1.76;0.92;;informational;temporada-invierno:costa-adeje
+things to do in costa adeje in january;10;0.25;1;;informational;temporada-invierno:costa-adeje
+things to do in costa adeje in november;10;0.25;0.97;;informational;temporada-invierno:costa-adeje
+things to do in tenerife at christmas;10;1.08;0.86;;informational;temporada-invierno
+things to do in tenerife at new year;10;0.57;0.81;;informational;temporada-invierno
+things to do in tenerife in winter;10;0.73;0.71;;informational;temporada-invierno
+things to do in tenerife south in february;10;0.32;0.68;;informational;temporada-invierno:sur
+things to do in tenerife south in january;10;0.63;0.57;;informational;temporada-invierno:sur
+time difference between uk and tenerife in january;10;;0;;informational;temporada-invierno
+visit tenerife in january;10;0.38;0.93;;informational;temporada-invierno
+warmest place in tenerife january;10;;0.43;0;informational;temporada-invierno
+what is tenerife like at christmas;10;8.14;0.15;;informational;temporada-invierno
+what is the hottest part of tenerife in january;10;;0;;informational;temporada-invierno
+what time is sunset in tenerife in january;10;;0;;informational;temporada-invierno
+what to do in tenerife at christmas;10;0.94;1;;informational;temporada-invierno
+what to do in tenerife in winter;10;0.19;0.86;;informational;temporada-invierno
+what to pack for tenerife in january;10;;0;;informational;temporada-invierno
+what's on in tenerife in january;10;;0.67;;informational;temporada-invierno
+whats tenerife like at christmas;10;;0.32;;informational;temporada-invierno
+when is christmas day in tenerife;10;;0;;informational;temporada-invierno
+when is christmas in tenerife;10;;0;;informational;temporada-invierno
+where is hot in tenerife in january;10;;0.14;;informational;temporada-invierno
+where to go in tenerife in january;10;2.42;0.9;;informational;temporada-invierno
+where to stay in tenerife at christmas;10;;0.86;;transactional;temporada-invierno
+where to stay in tenerife in winter;10;0.6;0.43;38;informational;temporada-invierno
+which is the hottest canary island in january tenerife;10;4.15;0.26;;informational;temporada-invierno
+which is the warmest part of tenerife in winter;10;2.73;0.2;;informational;temporada-invierno
+which part of tenerife is hottest in january;10;2.74;0.27;;informational;temporada-invierno
+winter lets in tenerife;10;0.71;0.86;32;commercial;temporada-invierno
+tenerife wine tasting;170;1.22;1.0;0;informational;vino
+tenerife wine tour;110;1.2;1.0;0;commercial;vino
+canarian wine;40;0.13;0.55;22;informational;vino

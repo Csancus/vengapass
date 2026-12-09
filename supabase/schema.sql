@@ -367,3 +367,22 @@ drop policy if exists "owner updates offers" on offers;
 insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
 values ('media', 'media', true, 10485760, array['image/jpeg', 'image/png', 'image/webp', 'image/gif', 'image/avif'])
 on conflict (id) do nothing;
+
+-- ---------------------------------------------------------------- email log (2026-12-09)
+-- Automatic emails (sign-in links via Resend, notifications): Admin › Emails + sign-in rate limit.
+-- No bodies or links stored. Service role only (RLS on, no policies).
+create table if not exists email_log (
+  id bigserial primary key,
+  created_at timestamptz not null default now(),
+  to_email text not null,
+  kind text not null check (kind in ('acceso', 'aviso')),
+  subject text,
+  status text not null check (status in ('enviado', 'fallido', 'simulado')),
+  error text,
+  lang text,
+  ip_hash text
+);
+create index if not exists email_log_to on email_log (to_email, created_at desc);
+create index if not exists email_log_ip on email_log (ip_hash, created_at desc);
+create index if not exists email_log_recent on email_log (created_at desc);
+alter table email_log enable row level security;

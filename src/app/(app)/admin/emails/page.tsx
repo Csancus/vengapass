@@ -3,17 +3,19 @@ import { campaignHistory } from "@/app/actions/email";
 import { CATEGORY_LABEL, getAudience, ZONE_LABEL } from "@/lib/email/audience";
 import { EMAIL_FROM, emailEnabled } from "@/lib/email/send";
 import { outbox } from "@/lib/email/notify";
+import { recentEmails } from "@/lib/email/log";
 import { TEMPLATES } from "@/lib/email/templates";
 import { SITE } from "@/lib/queries";
 import { adminOnly } from "../guard";
 import { Composer } from "./composer";
+import { LoginPreview } from "./login-preview";
 
 export const metadata = { title: "Emails" };
 export const dynamic = "force-dynamic";
 
 export default async function Emails() {
   await adminOnly("/admin/emails");
-  const [contacts, history] = await Promise.all([getAudience(), campaignHistory()]);
+  const [contacts, history, log] = await Promise.all([getAudience(), campaignHistory(), recentEmails(60)]);
   return (
     <>
       <PageHead
@@ -21,6 +23,29 @@ export default async function Emails() {
         sub={emailEnabled ? `Remitente: ${EMAIL_FROM}` : "Vista previa: el envío se simula hasta conectar Resend (RESEND_API_KEY)."}
       />
       <Composer contacts={contacts} categories={CATEGORY_LABEL} zones={ZONE_LABEL} siteUrl={SITE.url} live={emailEnabled} />
+      <Panel title="Email de acceso (enlace para entrar)" className="mt-6">
+        <p className="mb-3 text-xs text-black/50">
+          Se envía por Resend desde {EMAIL_FROM} con este diseño, en el idioma de la página donde se pidió. El enlace sirve una vez y caduca en 1 hora.
+          Las cuentas nuevas reciben la versión de bienvenida.
+        </p>
+        <LoginPreview siteUrl={SITE.url} />
+      </Panel>
+      {log.length > 0 && (
+        <Panel title="Registro de emails automáticos" className="mt-6">
+          <p className="mb-3 text-xs text-black/50">Últimos envíos (accesos y avisos). Por seguridad no se guardan el contenido ni los enlaces.</p>
+          <Table head={["Fecha", "Tipo", "Para", "Asunto", "Estado"]}>
+            {log.map((m, i) => (
+              <tr key={i} data-email-log={m.kind}>
+                <td className="px-5 py-2.5 text-xs whitespace-nowrap">{new Date(m.created_at).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short", timeZone: "Atlantic/Canary" })}</td>
+                <td className="px-5 py-2.5 text-xs">{m.kind === "acceso" ? "Acceso" : "Aviso"}{m.lang ? ` · ${m.lang.toUpperCase()}` : ""}</td>
+                <td className="px-5 py-2.5 text-xs">{m.to_email}</td>
+                <td className="px-5 py-2.5">{m.subject}</td>
+                <td className={`px-5 py-2.5 text-xs ${m.status === "fallido" ? "font-semibold text-red-700" : m.status === "simulado" ? "text-amber-700" : "text-emerald-700"}`} title={m.error ?? undefined}>{m.status}</td>
+              </tr>
+            ))}
+          </Table>
+        </Panel>
+      )}
       <Panel title="Emails automáticos recientes" className="mt-6">
         <p className="mb-3 text-xs text-black/50">
           Solicitudes, aprobaciones, contratos, revisión de ofertas, opiniones y bonos.{" "}

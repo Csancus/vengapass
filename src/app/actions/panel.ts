@@ -2,6 +2,7 @@
 
 import { randomBytes } from "node:crypto";
 import { revalidatePath } from "next/cache";
+import { LANGS } from "@/lib/i18n/config";
 import { logActivity } from "@/lib/activity";
 import { getUser } from "@/lib/auth";
 import { zones } from "@/lib/data/catalog";
@@ -81,6 +82,8 @@ export async function saveBusiness(_p: FormState, fd: FormData): Promise<FormSta
   revalidatePath("/panel/negocio");
   revalidatePath("/[lang]/vendors/[slug]", "page");
   revalidatePath("/[lang]/producto/[slug]", "page");
+  // The concrete page of every language too (ISR entries are stored per internal path).
+  for (const l of LANGS) revalidatePath(`/${l}/vendors/${v.slug}`);
   return { status: "ok", message: "Datos guardados. Ya se ven en tu página pública." };
 }
 

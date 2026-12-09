@@ -1,0 +1,776 @@
+keyword;volume;cpc;competition;kd;intent;cluster
+тенерифе серфинг;60;4.43;0.82;;informational;acuaticos
+дайвинг тенерифе;50;2.66;1.0;;informational;acuaticos
+тенерифе дайвинг;50;0.28;0.86;;informational;acuaticos
+тенерифе снорклинг;40;;0.79;;informational;acuaticos
+серфинг канарские острова;10;;;44;informational;acuaticos
+серфинг канары;10;;;43;informational;acuaticos
+киты тенерифе;50;2.3;0.71;;informational;ballenas-delfines
+аренда яхты тенерифе;40;1.18;0.96;;transactional;barco
+морская прогулка тенерифе;30;2.4;0.81;;informational;barco
+карнавал тенерифе;60;;0.05;;informational;carnaval
+карнавал санта крус де тенерифе;40;;0.03;;informational;carnaval:santa-cruz-de-tenerife
+карнавал в санта-крус-де-тенерифе;10;;0;;informational;carnaval
+карнавал санта-крус-де-тенерифе;10;;;;informational;carnaval
+экскурсии на тенерифе;80;2.08;0.97;47;informational;excursiones
+тенерифе экскурсии;70;1.97;1.0;;informational;excursiones
+экскурсии тенерифе цены;50;;;;commercial;excursiones
+тенерифе гид;40;0.27;0.86;;informational;excursiones
+тенерифе экскурсии на русском;30;2.57;0.71;;informational;excursiones
+экскурсии тенерифе;30;0.81;0.96;52;informational;excursiones
+тенерифе;37780;1.13;0.15;12;informational;general
+канарские острова;9790;3.26;0.13;0;informational;general
+лос кристианос;3940;1.09;0.19;;informational;general:los-cristianos
+санта крус де тенерифе;3550;1.4;0.11;0;informational;general:santa-cruz-de-tenerife
+гарачико;3110;1.1;0.04;;informational;general:garachico
+коста адехе;2980;1;0.2;;informational;general:costa-adeje
+пуэрто де ла крус;2850;1.3;0.12;;informational;general:puerto-de-la-cruz
+канары;2760;5.88;0.12;0;informational;general
+ла оротава;1420;0.47;0.06;;informational;general:la-orotava
+тенерифе на карти;1000;0.21;0.16;0;informational;general
+эль медано;950;1.52;0.12;;informational;general:el-medano
+остров тенерифе;940;2.19;0.23;6;informational;general
+лос гигантес;620;0.78;0.21;;informational;general:los-gigantes
+тенерифе испания;600;0.59;0.07;2;informational;general
+о тенерифе;590;0.33;0.23;0;informational;general
+плайя де лас америкас;560;0.33;0.21;;informational;general:playa-de-las-americas
+тенерифе тур;490;1.74;0.49;;informational;general
+тенерифе туры;490;1.74;0.49;43;informational;general
+тенерифе это где;480;0.43;0.01;7;informational;general
+санта крус-де-тенерифе;460;0.38;0.04;3;informational;general:santa-cruz-de-tenerife
+санта-крус-де-тенерифе;460;0.38;0.04;0;informational;general
+коста-адехе;390;0.44;0.18;0;informational;general:costa-adeje
+тенерифе время;340;;0;;informational;general
+тенерифе отдых;340;0.37;0.55;;informational;general
+тури на тенерифе;320;0.18;0.57;0;informational;general
+туры на тенерифе;320;0.18;0.57;0;commercial;general
+время тенерифе;280;;0;;informational;general
+варшава тенерифе;260;0.17;0.58;0;informational;general
+канарские острова тенерифе;240;0.74;0.26;43;informational;general
+ла лагуна;240;0.54;0.09;;informational;general:la-laguna
+тенерифе фото;220;0.98;0.04;44;informational;general
+канарские острова испания;210;0.29;0.01;0;informational;general
+тенерифе фотографии;210;1.23;0.04;0;informational;general
+где находятся канарские острова;190;;0.02;44;informational;general
+аквапарк тенерифе;180;;;44;informational;general
+аквапарки тенерифе;170;0.47;0.36;0;informational;general
+испания тенерифе;170;0.7;0.3;0;informational;general
+тенерифе какая страна;170;;0.03;6;informational;general
+тенерифе пляжи;170;0.41;0.06;0;informational;general
+тенерифе природа;170;;0;7;informational;general
+тенерифе южный;170;0.74;0.08;0;informational;general
+тур тенерифе;170;0.16;0.59;0;informational;general
+туры тенерифе;170;0.16;0.59;0;informational;general
+тенерифе отели;150;0.67;0.57;49;commercial;general
+аренда авто тенерифе;140;1.33;0.81;0;transactional;general
+время на тенерифе;140;;0;0;informational;general
+где находится канарские острова;140;0.15;0.08;0;informational;general
+где находится тенерифе;140;;0.03;6;informational;general
+отдых на тенерифе;140;0.51;0.71;43;informational;general
+тенерифе отель;140;0.33;0.91;0;informational;general
+тенерифе где это;130;0.41;0.07;43;informational;general
+тенерифе букинг;120;;;;navigational;general
+тенерифе вулкан;120;;0;;informational;general
+канарские острова где находятся;100;0.15;0.03;44;informational;general
+канарские острова: где находятся;100;0.15;0.03;44;informational;general
+тенерифе аквапарк;100;;;44;informational;general
+тенерифе температура воды;100;;0;47;informational;general
+тенерифе фк;100;;0;12;informational;general
+время на тенерифе сейчас;90;;0;0;informational;general
+вулкан на тенерифе;90;;0.07;2;informational;general
+вулкан тенерифе;90;0.7;0.12;6;informational;general
+вулканы тенерифе;90;0.7;0.12;1;informational;general
+лас америкас тенерифе;90;0.23;0.27;0;informational;general:playa-de-las-americas
+лас-америкас тенерифе;90;0.23;0.27;0;informational;general:playa-de-las-americas
+отели тенерифе;90;0.34;0.99;0;commercial;general
+отель тенерифе;90;0.34;0.99;0;commercial;general
+пляжи тенерифе;90;0.19;0.3;0;informational;general
+тенерифе океан;90;;0.04;0;informational;general
+тенерифе цены;90;0.17;0.41;0;commercial;general
+туры на тенерифе из кишинева;90;0.14;0.56;0;commercial;general
+канары это;80;;0.01;;informational;general
+тенерифе города;80;;0.07;39;informational;general
+тенерифе страна;80;;0;43;informational;general
+тенерифе туры все включено;80;;0.52;44;commercial;general
+букинг тенерифе;70;0.24;0.54;0;transactional;general
+варшава тенерифе авиа;70;0.21;0.65;0;informational;general
+варшава тенерифе авиабилеты;70;0.21;0.65;0;navigational;general
+варшава тенерифе самолет;70;0.12;0.61;0;informational;general
+канарские острова флаг;70;;0;;informational;general
+канарские острова фото;70;;0.04;44;informational;general
+новости тенерифе;70;;0;44;informational;general
+парк сантьяго 3 тенерифе;70;0.15;0.77;0;informational;general
+тенерифе время сейчас;70;;0;0;informational;general
+тенерифе город;70;;0.07;5;informational;general
+тенерифе остров;70;0.97;0.18;11;informational;general
+тенерифе туры из украины;70;0.26;0.52;0;commercial;general
+тенерифе черный пляж;70;;0.05;0;informational;general
+что посетить на тенерифе;70;0.33;0.79;0;informational;general
+что смотреть на тенерифе;70;0.33;0.79;0;informational;general
+канарские острова какая страна;60;;0.01;;informational;general
+канарские острова тур;60;0.42;0.43;40;commercial;general
+канарские острова туры;60;0.42;0.43;40;commercial;general
+канары тенерифе;60;;0;43;informational;general
+обсерватория тенерифе;60;2.45;0.53;;informational;general
+столица тенерифе;60;;0;42;informational;general
+тенерифе какой океан;60;;0;40;informational;general
+тенерифе юг;60;1.31;0.38;;informational;general:sur
+фк тенерифе;60;;0;;informational;general
+адехе тенерифе;50;0.09;0.2;0;informational;general:costa-adeje
+аренда машин тенерифе;50;1.34;0.74;0;commercial;general
+аренда машины тенерифе;50;1.34;0.74;0;commercial;general
+варшава тенерифе сколько лететь;50;;0.1;0;commercial;general
+где находится остров тенерифе;50;;0.01;;informational;general
+жизнь на тенерифе;50;;0.0;;informational;general
+зоопарк тенерифе;50;0.39;0.47;0;informational;general
+канарские острова время;50;;0;;informational;general
+канарские острова туризм;50;0.12;0.51;0;informational;general
+канары отдых;50;0.74;0.79;40;informational;general
+краков тенерифе;50;0.21;0.58;0;informational;general
+лос гигантес тенерифе;50;0.4;0.26;0;informational;general:los-gigantes
+лос-гигантес тенерифе;50;0.4;0.26;0;informational;general:los-gigantes
+лучшие пляжи тенерифе;50;;;40;informational;general
+оренда авто тенерифе;50;1.38;0.85;2;transactional;general
+парк сантьяго тенерифе;50;0.32;0.69;0;informational;general
+переезд на тенерифе;50;;0.71;;transactional;general
+рейсы тенерифе;50;0.06;0.27;;informational;general
+русские на тенерифе;50;;0.14;;informational;general
+тенерифе где находится;50;1.02;0.07;;informational;general
+тенерифе на машине;50;;0.36;;informational;general
+тенерифе отзывы туристов;50;;0.0;;informational;general
+тенерифе температура;50;;0.01;0;informational;general
+туры на канары;50;0.1;0.41;0;commercial;general
+флаг тенерифе;50;;0;1;informational;general
+черный пляж тенерифе;50;;0;;informational;general
+варшава тенерифе прямой рейс;40;0.19;0.54;0;transactional;general
+время в тенерифе;40;;0;0;informational;general
+испания остров тенерифе;40;0.27;0.23;7;informational;general
+испания острова тенерифе;40;0.27;0.23;8;informational;general
+канарские острова отдых;40;0.12;0.11;40;informational;general
+канары это где;40;;0;;informational;general
+кастельон тенерифе;40;;0;;informational;general
+пляж абама тенерифе;40;;0.1;;informational;general
+санта-крус-де-тенерифе испания;40;;0.01;0;informational;general
+синоптик тенерифе;40;;0.01;0;informational;general
+тенерифе аренда авто;40;0.9;0.86;0;transactional;general
+тенерифе аренда квартиры;40;0.1;0.76;;transactional;general
+тенерифе жизнь;40;;0.0;;informational;general
+тенерифе жирона статистика;40;;0;;informational;general
+тенерифе канарские острова;40;0.3;0.23;1;informational;general
+тенерифе когда лучше ехать;40;;0;;informational;general
+тенерифе лас америкас;40;0.26;0.32;0;informational;general:playa-de-las-americas
+тенерифе лас-америкас;40;0.26;0.32;0;informational;general:playa-de-las-americas
+тенерифе север или юг;40;;0.0;;informational;general:sur
+тенерифе флаг;40;;0;;informational;general
+тенерифе это испания;40;;0;;informational;general
+черные пляжи тенерифе;40;;0.1;0;informational;general
+юг тенерифе;40;0.21;0.47;47;informational;general:sur
+аквапарк на тенерифе;30;0.27;0.34;0;informational;general
+аквапарки на тенерифе;30;0.27;0.34;0;informational;general
+аренда авто на тенерифе;30;0.88;0.86;0;transactional;general
+арона тенерифе;30;0.92;0.18;;informational;general
+где находятся канары;30;;0.04;51;informational;general
+добро пожаловать на канары;30;;0;0;informational;general
+дом на тенерифе;30;;0;;informational;general
+испания канарские острова;30;0.44;0.22;0;informational;general
+как добраться до тенерифе из украины;30;;0.26;51;informational;general
+канары где находятся;30;;0.02;;informational;general
+канары тур;30;;;42;informational;general
+канары туры;30;;;;informational;general
+катастрофа на тенерифе;30;;0;51;informational;general
+кому принадлежат канарские острова;30;;0;;informational;general
+коста адехе тенерифе;30;0.35;0.31;44;informational;general:costa-adeje
+ла лагуна тенерифе;30;0.46;0.17;48;informational;general:la-laguna
+лос кристианос тенерифе;30;0.17;0.24;0;informational;general:los-cristianos
+лос-кристианос тенерифе;30;0.17;0.24;;informational;general:los-cristianos
+отдых тенерифе;30;0.12;0.7;0;informational;general
+прокат авто тенерифе;30;1.51;0.95;0;transactional;general
+такси тенерифе;30;;0.32;0;informational;general
+температура воды тенерифе;30;;0;0;informational;general
+температура тенерифе;30;;0.02;0;informational;general
+тенерифе 1977;30;;0;;informational;general
+тенерифе апартаменты;30;0.29;0.47;55;commercial;general
+тенерифе варшава;30;0.73;0.53;0;informational;general
+тенерифе где;30;0.14;0.07;59;informational;general
+тенерифе жилье;30;0.29;0.64;57;informational;general
+тенерифе интересные места;30;0.1;0.66;4;informational;general
+тенерифе коста адехе;30;0.33;0.2;;informational;general:costa-adeje
+тенерифе море или океан;30;;0;0;informational;general
+тенерифе площадь;30;;0;5;informational;general
+тенерифе поехали с нами;30;0.07;0.39;;informational;general
+тенерифе север;30;;0.18;;informational;general:norte
+тенерифе сезон;30;0.44;0.08;0;informational;general
+тенерифе температура воды сейчас;30;;0.04;0;informational;general
+тенерифе це;30;;0.02;;informational;general
+тенерифе это канарские острова;30;;0.01;;informational;general
+туры на канарские острова;30;0.12;0.61;0;commercial;general
+где расположены канарские острова;20;;0;;informational;general
+добро пожаловать на канары актеры;20;;;;informational;general
+канарские и балеарские острова;20;;;;informational;general
+канарские острова в мае;20;;;;informational;general
+канарские острова википедия;20;;0;;informational;general
+канарские острова гран-канария;20;;;;informational;general
+канарские острова интересные места;20;;0;;informational;general
+канарские острова какой остров выбрать;20;;;;informational;general
+канарские острова климат;20;;0.05;47;informational;general
+канарские острова когда лучше ехать;20;;0;;informational;general
+канарские острова кому принадлежат;20;;0;;informational;general
+канарские острова курорты;20;;;39;informational;general
+канарские острова на английском;20;;0;43;informational;general
+канарские острова названия;20;;;;informational;general
+канарские острова новости;20;;;;informational;general
+канарские острова океан;20;;;40;informational;general
+канарские острова отели;20;;0;;commercial;general
+канарские острова отзывы;20;;0;;informational;general
+канарские острова пляжи;20;;0;;informational;general
+канарские острова температура воды;20;;;45;informational;general
+канарские острова фото туристов;20;0.25;0.36;44;navigational;general
+канарские острова цены;20;;0.21;40;commercial;general
+канарские острова это испания;20;;0;;informational;general
+канары в августе;20;;;;informational;general
+канары википедия;20;;0;;informational;general
+канары время;20;;0;0;informational;general
+канары или мальдивы;20;;;;informational;general
+канары испания;20;;0.02;;informational;general
+канары как добраться;20;;;;informational;general
+канары какое море;20;;0;;informational;general
+канары летом;20;;;;informational;general
+канары новости;20;;;;informational;general
+канары острова;20;;0;;informational;general
+канары сезон;20;;;;informational;general
+канары страна;20;;;;informational;general
+канары температура;20;;0;45;informational;general
+канары температура воды;20;;;44;informational;general
+канары тюрьма;20;;;;informational;general
+канары флаг;20;;0;;informational;general
+канары фото;20;;0;44;informational;general
+канары это испания;20;;0;;informational;general
+канары это страна;20;;;;informational;general
+кто открыл канарские острова;20;;0;;informational;general
+малиновая лада малиновый закат хотела на канары;20;;;;navigational;general
+остров пальма канары;20;;0;;informational;general
+тенерифе авиакатастрофа;20;;0;47;informational;general
+тенерифе канарские острова туры цены;20;0.12;0.29;0;commercial;general
+хотела на канары а везу тебя за мкад;20;;0;;transactional;general
+авиабилет на канарские острова;10;0.14;0.6;;transactional;general
+авиакатастрофа на тенерифе выжившие;10;;;;informational;general
+аквапарк канары;10;0.39;0.71;;informational;general
+аквапарк коста адехе;10;;0.86;;informational;general:costa-adeje
+алматы тенерифе;10;0.39;0.36;;informational;general
+алматы тенерифе авиабилеты;10;0.35;0.62;;transactional;general
+алматы-тенерифе авиабилеты;10;0.35;0.62;;informational;general
+апартаменты тенерифе;10;;;;commercial;general
+апартаменты тенерифе коста адехе;10;0.02;0.36;;commercial;general:costa-adeje
+аренда дома в тенерифе;10;;;49;transactional;general
+аренда жилья на тенерифе форум;10;;;;navigational;general
+билет на канарские острова цена;10;;0;;commercial;general
+в честь кого названы канарские острова;10;;;;informational;general
+варшава канары;10;0.03;0.25;;informational;general
+веб камера канарские острова;10;;0;;navigational;general
+веб камера тенерифе коста адехе;10;;0.06;;navigational;general:costa-adeje
+веб камеры канарские острова;10;;0;;informational;general
+веб камеры канары;10;;0;;navigational;general
+веб-камера канарские острова;10;;0;;navigational;general
+веб-камера тенерифе коста адехе;10;;0.06;;navigational;general:costa-adeje
+виза на канарские острова для украинцев;10;;;;informational;general
+вильнюс канарские острова;10;;;;informational;general
+время в испании тенерифе;10;;;;informational;general
+все о тенерифе;10;0.37;0.71;;informational;general
+вязание на тенерифе;10;;0;;informational;general
+где находится канарские острова на контурной карте;10;;0.5;;informational;general
+где находятся канарские острова в какой стране;10;;0.04;;informational;general
+где находятся канарские острова на физической карте полушарий;10;;;;informational;general
+гисметео канарские острова;10;;;;informational;general
+гисметео канары;10;;;;informational;general
+гисметео тенерифе;10;;;;informational;general
+город на тенерифе 5 букв;10;;0;;informational;general
+города тенерифе;10;;0.1;39;informational;general
+горящие туры канарские острова;10;;;;commercial;general
+горящие туры канары;10;;;48;informational;general
+горящие туры на канарские острова из варшавы;10;0.03;0.86;;commercial;general
+горящие туры на канары;10;;;48;commercial;general
+гранада тенерифе прогноз;10;;;;informational;general
+гранд канары;10;;0.11;;informational;general
+гуанчи канарские острова;10;;0;;informational;general
+добро пожаловать на канары 1 серия;10;;;50;navigational;general
+добро пожаловать на канары 3 4 серия;10;;;;informational;general
+добро пожаловать на канары 3 серия;10;;;51;informational;general
+добро пожаловать на канары 3-4 серия;10;;;43;informational;general
+добро пожаловать на канары 4 серия;10;;;47;informational;general
+добро пожаловать на канары все серии;10;;;43;informational;general
+добро пожаловать на канары все серии ютуб;10;;;0;navigational;general
+добро пожаловать на канары смотреть;10;;;45;transactional;general
+добро пожаловать на канары смотреть в хорошем качестве;10;;;;informational;general
+добро пожаловать на канары смотреть все серии;10;;0;;navigational;general
+добро пожаловать на канары смотреть онлайн;10;;0;45;navigational;general
+добро пожаловать на канары фильм;10;;0;0;informational;general
+жирона тенерифе;10;;0;;informational;general
+иммиграция на канарские острова;10;;;;informational;general
+испания канарские острова туры;10;;;;commercial;general
+испания острова канарские;10;;;;informational;general
+йерро канары;10;;;;informational;general
+как добраться на канарские острова;10;;0.07;;informational;general
+как попасть на канарские острова;10;;;;informational;general
+канарские острова беженцы из украины;10;;;;informational;general
+канарские острова в августе;10;;;;informational;general
+канарские острова в апреле;10;;;;informational;general
+канарские острова в испании;10;;0;;informational;general
+канарские острова в июле;10;;;;informational;general
+канарские острова в июне;10;;;;informational;general
+канарские острова в конце октября;10;;;;informational;general
+канарские острова в марте;10;;0;;informational;general
+канарские острова в октябре;10;;;;informational;general
+канарские острова в сентябре;10;;;;informational;general
+канарские острова в честь кого названы;10;;0;45;informational;general
+канарские острова виза;10;;;;informational;general
+канарские острова вулкан;10;;;;informational;general
+канарские острова где лучше отдохнуть;10;;0.86;;commercial;general
+канарские острова где лучше отдыхать;10;;0.86;;informational;general
+канарские острова где это;10;;0.07;;informational;general
+канарские острова география;10;;0;;informational;general
+канарские острова для туристов;10;;;;informational;general
+канарские острова для украинцев;10;3.34;0.29;0;commercial;general
+канарские острова из киева;10;;;;informational;general
+канарские острова из кишинева;10;0.05;0.43;;commercial;general
+канарские острова как добраться;10;;0;;informational;general
+канарские острова какой выбрать;10;;;;commercial;general
+канарские острова какой океан;10;;;40;informational;general
+канарские острова координаты;10;;;;informational;general
+канарские острова куда лучше ехать;10;;;;commercial;general
+канарские острова ла-гомера;10;;;;informational;general
+канарские острова лансароте;10;0.03;0.2;;informational;general
+канарские острова лансароте фото;10;;0;;navigational;general
+канарские острова лучшие пляжи;10;;;;informational;general
+канарские острова майорка;10;;0.05;;informational;general
+канарские острова на контурной карте;10;;0;;informational;general
+канарские острова на физической карте мира;10;;0;;informational;general
+канарские острова на физической карте полушарий;10;;;;navigational;general
+канарские острова название;10;;;45;informational;general
+канарские острова названы в честь;10;;;;informational;general
+канарские острова население;10;;0;;informational;general
+канарские острова недвижимость;10;0.32;0.29;;commercial;general
+канарские острова от какого животного;10;;;;informational;general
+канарские острова отдых отзывы;10;;0.29;;informational;general
+канарские острова отдых цены;10;;0.71;;commercial;general
+канарские острова пальма;10;;;;informational;general
+канарские острова почему так называются;10;;;;informational;general
+канарские острова природа;10;;0.01;;informational;general
+канарские острова происхождение названия;10;;;;informational;general
+канарские острова путеводитель;10;;;;informational;general
+канарские острова работа;10;;0;;informational;general
+канарские острова сейчас;10;;;;informational;general
+канарские острова сколько лететь;10;;0;;informational;general
+канарские острова стоимость;10;;;;commercial;general
+канарские острова столица;10;;0;40;informational;general
+канарские острова столицы;10;;0;;informational;general
+канарские острова страна;10;;;;informational;general
+канарские острова температура;10;;0.1;;informational;general
+канарские острова температура воды по месяцам;10;;;;informational;general
+канарские острова температура воды сейчас;10;;;;informational;general
+канарские острова температура по месяцам;10;;0.14;;informational;general
+канарские острова тенерифе фото;10;;;50;informational;general
+канарские острова тур цена;10;;0.57;;commercial;general
+канарские острова цены на еду;10;;;;informational;general
+канарские острова черный песок;10;;0;;informational;general
+канарские острова язык;10;;0;;informational;general
+канарские острова: отели;10;;0;44;commercial;general
+канары #вулкан;10;;;30;informational;general
+канары билеты;10;0.39;0.71;;informational;general
+канары в апреле;10;;;;informational;general
+канары в марте;10;;0;;informational;general
+канары в октябре;10;;0.29;;informational;general
+канары в сентябре;10;;;;informational;general
+канары видео;10;;0;;informational;general
+канары все включено;10;0.12;0.71;;informational;general
+канары вулкан;10;;;30;informational;general
+канары горящие туры;10;;;48;informational;general
+канары для украинцев;10;;;;informational;general
+канары из польши;10;;;;informational;general
+канары какой океан;10;;0;;informational;general
+канары кому принадлежат;10;;0;;informational;general
+канары лансароте;10;;0;;informational;general
+канары лас пальмас;10;;0.5;;informational;general
+канары май;10;;;;informational;general
+канары море;10;;;;informational;general
+канары океан;10;;0.17;;informational;general
+канары отдых цена;10;0.04;0.71;;commercial;general
+канары отели все включено;10;0.32;1;;commercial;general
+канары отзывы;10;;;;informational;general
+канары пальма;10;0.13;0.57;;informational;general
+канары песня;10;;;;informational;general
+канары пляжи;10;;0;;informational;general
+канары пожар;10;;;;informational;general
+канары сколько лететь;10;;;;informational;general
+канары стоимость;10;;;;commercial;general
+канары температура воды по месяцам;10;;;;informational;general
+канары тенериф;10;;;;informational;general
+канары тенерифе фото;10;;;;navigational;general
+канары туры из киева;10;;;;informational;general
+канары туры цены;10;0.02;0.64;;commercial;general
+канары фото пляжей;10;;0;;informational;general
+канары фуэртевентура;10;;;;informational;general
+канары цены;10;;0.71;;commercial;general
+канары что это;10;;;;informational;general
+канары шторм;10;;;;informational;general
+канары это где находится;10;;;;informational;general
+канары это какая страна;10;;0.09;;informational;general
+картинки канарские острова;10;;;;informational;general
+квартиры тенерифе;10;;;44;informational;general
+киев канарские острова;10;;0.36;26;informational;general
+кино добро пожаловать на канары;10;;;;informational;general
+когда лучше ехать на канарские острова;10;;0.05;;commercial;general
+когда лучше ехать на канары;10;;0.29;;commercial;general
+когда лучше лететь на канарские острова;10;;0;;commercial;general
+коста адехе апартаменты;10;0.72;0.81;;commercial;general:costa-adeje
+коста адехе веб камера;10;;0;;navigational;general:costa-adeje
+коста адехе википедия;10;;;;informational;general:costa-adeje
+коста адехе или лас америкас;10;;;;informational;general:costa-adeje
+коста адехе отели;10;0.65;1;;commercial;general:costa-adeje
+коста адехе отзывы;10;;0.37;;informational;general:costa-adeje
+коста адехе пляжи;10;0.16;0.25;;informational;general:costa-adeje
+коста адехе температура воды;10;;0.02;50;informational;general:costa-adeje
+коста адехе фото;10;;0.09;;informational;general:costa-adeje
+коста адехе шопинг;10;;;;commercial;general:costa-adeje
+коста адехе: отзывы;10;;0.37;;informational;general:costa-adeje
+коста-адехе отели;10;0.65;1;;informational;general:costa-adeje
+коста-адехе отзывы;10;;0.37;;informational;general:costa-adeje
+коста-адехе пляжи;10;0.16;0.25;;informational;general:costa-adeje
+коста-адехе: отели;10;0.65;1;;commercial;general:costa-adeje
+криминальные новости тенерифе;10;;;45;informational;general
+купить виллу на тенерифе;10;;0.14;;transactional;general
+купить квартиру в коста адехе;10;;0.14;;transactional;general:costa-adeje
+купить квартиру канарские острова;10;;0.29;;transactional;general
+купить квартиру на тенерифе недорого;10;;;;transactional;general
+купить квартиру на тенерифе от банка;10;;;44;transactional;general
+купить недвижимость на тенерифе форум;10;;0;;transactional;general
+ла пальма канары;10;0.07;0.11;;informational;general
+ла-пальма канарские острова;10;;0.14;;informational;general
+лес эсперанса тенерифе;10;;;39;informational;general
+майорка или канары;10;;;;informational;general
+майорка это канарские острова;10;;;;informational;general
+мальдивы или канары;10;;0;;informational;general
+мелодрама добро пожаловать на канары;10;;;;informational;general
+москва канарские острова;10;;;;informational;general
+население тенерифе;10;;0;;informational;general
+недвижимость на тенерифе;10;;0;44;informational;general
+недорогая недвижимость на тенерифе;10;;;43;commercial;general
+новости канарские острова сегодня;10;;;;informational;general
+новости тенерифе сегодня;10;;0;45;informational;general
+нужна ли виза на канарские острова;10;;0;;informational;general
+орел и решка канары;10;;0;50;informational;general
+орел и решка перезагрузка канары;10;;;;informational;general
+орел и решка семья тенерифе;10;;;52;informational;general
+остров в испании тенерифе;10;;;43;informational;general
+остров ла пальма канарские острова;10;;0;52;informational;general
+остров лансароте канары;10;;;;informational;general
+остров пальма канарские острова;10;;;;informational;general
+остров пальма канары вулкан;10;;;;informational;general
+остров тенерифе википедия;10;;;;informational;general
+остров тенерифе канарские острова;10;;;;informational;general
+остров тенерифе отдых цены;10;;;;commercial;general
+остров тенерифе туры;10;;;;commercial;general
+остров тенерифе фото;10;;0.1;44;informational;general
+отдых канарские острова;10;0.01;0.67;0;informational;general
+отдых канары;10;0.14;0.86;50;informational;general
+отдых канары цены;10;;;;commercial;general
+отдых на тенерифе в октябре;10;;0;;transactional;general
+отель коста адехе тенерифе;10;;1;;commercial;general:costa-adeje
+отель обама тенерифе;10;;;49;commercial;general
+отпуск канары;10;;;;informational;general
+паром канарские острова;10;;;;informational;general
+паром на канарские острова;10;;0;;informational;general
+паром тенерифе гран-канария;10;;;;informational;general
+паром тенерифе марокко;10;;;;informational;general
+перелет на канарские острова;10;;;;informational;general
+перелет на канары;10;;;;informational;general
+плитка тенерифе в интерьере;10;;;38;navigational;general
+площадь испании санта крус де тенерифе;10;;0;;informational;general:santa-cruz-de-tenerife
+площадь испании санта-крус-де-тенерифе;10;;0;;informational;general
+площадь тенерифе;10;;0;;informational;general
+пляжи коста адехе;10;;;;informational;general:costa-adeje
+пляжи коста адехе тенерифе;10;0.1;0.43;;informational;general:costa-adeje
+пляжи тенерифе без волн;10;;;;informational;general
+поездка на канарские острова;10;0.2;0.71;;informational;general
+польша канарские острова;10;;0;;informational;general
+порт санта крус де тенерифе;10;;0;;informational;general:santa-cruz-de-tenerife
+порт санта-крус-де-тенерифе;10;;0;;informational;general
+путеводитель канарские острова;10;;;;informational;general
+пуэрто рико канары;10;;0.14;;informational;general:puerto-de-la-cruz
+рыбалка с берега канарские острова;10;;;;informational;general
+рынок в коста адехе;10;;;;commercial;general:costa-adeje
+санта крус де тенерифе время;10;;;;informational;general:santa-cruz-de-tenerife
+санта крус де тенерифе население;10;;;;informational;general:santa-cruz-de-tenerife
+санта крус де тенерифе фото;10;;0;44;informational;general:santa-cruz-de-tenerife
+санта-крус-де-тенерифе как добраться;10;0.19;0.26;;informational;general
+санта-крус-де-тенерифе население;10;;;;informational;general
+санта-крус-де-тенерифе пляжи;10;0.22;0.14;;informational;general
+санта-крус-де-тенерифе фото;10;;0;44;informational;general
+сарагоса тенерифе;10;;;;informational;general
+секретные места тенерифе;10;;0;43;informational;general
+скачать фильм добро пожаловать на канары;10;;;40;transactional;general
+сколько лететь на канарские острова;10;;0;43;informational;general
+сколько лететь на канары;10;;;;commercial;general
+сколько стоит билет на канарские острова;10;;0;47;commercial;general
+смотреть фильм добро пожаловать на канары;10;;0;50;informational;general
+снять квартиру на тенерифе долгосрочно;10;;;42;transactional;general
+спортинг хихон тенерифе;10;;;;informational;general
+стадион тенерифе;10;;0;;informational;general
+статуя нептуна канарские острова;10;;;;informational;general
+температура воды в коста адехе;10;;;50;informational;general:costa-adeje
+температура воды коста адехе;10;;0.21;50;informational;general:costa-adeje
+температура воды на тенерифе в июле;10;;;;informational;general
+температура воды на тенерифе в октябре;10;;;;informational;general
+тенерифе аквапарк самая высокая горка;10;;;38;informational;general
+тенерифе баскетбол;10;;0;;informational;general
+тенерифе билеты;10;;;44;transactional;general
+тенерифе в апреле отзывы;10;;0;42;informational;general
+тенерифе виза;10;;0;;informational;general
+тенерифе википедия;10;;0;43;navigational;general
+тенерифе гора;10;;;44;informational;general
+тенерифе гранада прогноз;10;;;;informational;general
+тенерифе как добраться;10;;0;;informational;general
+тенерифе какое море;10;;0;;informational;general
+тенерифе канарские острова фото;10;;;50;informational;general
+тенерифе климат;10;;0;45;informational;general
+тенерифе курорт;10;0.02;0.38;39;informational;general
+тенерифе леганес;10;;0;;informational;general
+тенерифе население;10;;0;42;informational;general
+тенерифе обзор;10;0.27;0.14;44;informational;general
+тенерифе опасности;10;;;;informational;general
+тенерифе отзывы;10;;;44;informational;general
+тенерифе плитка;10;;;39;informational;general
+тенерифе по русски форум;10;;;;navigational;general
+тенерифе по-русски форум;10;;;;navigational;general
+тенерифе сарагоса;10;;;;informational;general
+тенерифе сейчас;10;;0;53;informational;general
+тенерифе столица;10;;0;42;informational;general
+тенерифе температура воды по месяцам;10;;0;;informational;general
+тенерифе форум;10;;;42;navigational;general
+тенерифе фото города;10;;0;;informational;general
+тенерифе фото пляжей;10;;0;40;informational;general
+тенерифе цены на жилье;10;;0;44;commercial;general
+тенерифе цены на туры;10;;;44;commercial;general
+тенерифе что за страна;10;;0.04;;informational;general
+тенерифе это какая страна;10;;0;;informational;general
+тенерифе язык;10;;;;informational;general
+точное время тенерифе;10;;;44;informational;general
+туры на канарские острова из украины;10;0.02;0.57;48;commercial;general
+ты хотела на канары;10;;;6;informational;general
+ураган на тенерифе сегодня;10;;0;;informational;general
+фильм добро пожаловать на канары;10;;0;0;informational;general
+фильм добро пожаловать на канары 1 серия;10;;;47;navigational;general
+фильм добро пожаловать на канары все серии подряд;10;;;45;informational;general
+форум винского канары;10;;;47;navigational;general
+фото канары;10;;;50;informational;general
+фуэртевентура канары;10;;0.21;47;informational;general
+хайкинг тенерифе;10;;;;informational;general
+хотела на канары а везу тебя за мкад скачать;10;;;;transactional;general
+хотела на канары песня;10;;;10;transactional;general
+хочу на канары;10;;0;52;transactional;general
+часовой пояс канарские острова;10;;0;;informational;general
+чем заняться на тенерифе;10;;;;informational;general
+шторм на тенерифе;10;;;;informational;general
+я в майами укачу на канары полечу;10;;0;;transactional;general
+аренда мотоцикла тенерифе;40;0.31;1.0;;transactional;moto-quad
+аренда скутера тенерифе;40;0.57;0.86;;transactional;moto-quad
+тенерифе с детьми;50;0.73;0.62;;informational;ninos-familia
+отдых на тенерифе с детьми;20;;0.29;;commercial;ninos-familia
+канарские острова с детьми;10;;;;informational;ninos-familia
+барсело тенерифе;90;0.51;0.38;0;informational;noche-fiesta
+клубы тенерифе;40;0.47;0.29;;informational;noche-fiesta
+ночная жизнь тенерифе;40;;0.0;;informational;noche-fiesta
+тенерифе ночная жизнь;30;;0.0;;informational;noche-fiesta
+тенерифе дискотеки;20;;;;informational;noche-fiesta
+добро пожаловать на канары смотреть онлайн бесплатно;10;;;;navigational;ofertas-bonos
+параглайдинг тенерифе;30;3.33;1.0;;informational;parapente
+тенерифе параплан;30;;1.0;;informational;parapente
+сиам парк;3160;1.55;1.0;;informational;parques-tematicos
+лоро парк;2970;1.82;0.57;;informational;parques-tematicos
+лоро парк тенерифе;500;1.92;1.0;45;informational;parques-tematicos
+сиам парк тенерифе;280;1.37;0.86;44;informational;parques-tematicos
+лоро парк билеты;90;2.53;0.75;;transactional;parques-tematicos
+сиам парк билеты;90;1.84;0.68;;transactional;parques-tematicos
+аквапарк тенерифе сиам парк;30;0.34;0.45;0;informational;parques-tematicos
+лоро парк тенерифе цена;10;;;;commercial;parques-tematicos
+что посмотреть на тенерифе;350;0.84;0.99;42;informational;que-hacer
+тенерифе что посмотреть;320;0.71;1.0;0;informational;que-hacer
+достопримечательности тенерифе;170;0.57;1.0;44;informational;que-hacer
+тенерифе достопримечательности;170;0.48;0.94;44;informational;que-hacer
+санта крус де тенерифе что посмотреть;70;0.67;0.74;;informational;que-hacer:santa-cruz-de-tenerife
+гарачико что посмотреть;60;;0.77;;informational;que-hacer:garachico
+коста адехе что посмотреть;60;0.15;1.0;;informational;que-hacer:costa-adeje
+пуэрто де ла крус что посмотреть;60;1.15;0.99;;informational;que-hacer:puerto-de-la-cruz
+ла оротава что посмотреть;50;;1.0;;informational;que-hacer:la-orotava
+лос гигантес что посмотреть;50;;1.0;;informational;que-hacer:los-gigantes
+лос кристианос что посмотреть;50;4.83;1.0;;informational;que-hacer:los-cristianos
+плайя де лас америкас что посмотреть;50;;0.19;;informational;que-hacer:playa-de-las-americas
+что делать на тенерифе;50;4.66;1.0;;informational;que-hacer
+ла лагуна что посмотреть;40;0.03;1.0;;informational;que-hacer:la-laguna
+эль медано что посмотреть;30;;;;informational;que-hacer:el-medano
+канарские острова достопримечательности;20;;0.14;44;informational;que-hacer
+канарские острова что посмотреть;10;;0.07;;informational;que-hacer
+канары достопримечательности;10;;0;;informational;que-hacer
+канары что посмотреть;10;;;;informational;que-hacer
+коста адехе достопримечательности;10;;;;informational;que-hacer:costa-adeje
+коста адехе: что посмотреть;10;;0.14;;informational;que-hacer:costa-adeje
+коста-адехе что посмотреть;10;;0.14;;informational;que-hacer:costa-adeje
+санта-крус-де-тенерифе достопримечательности;10;;;;informational;que-hacer
+санта-крус-де-тенерифе что посмотреть;10;;;;informational;que-hacer
+тенерифе коста адехе достопримечательности;10;;;;informational;que-hacer:costa-adeje
+тенерифе что посмотреть за неделю;10;;;;informational;que-hacer
+мохо;6760;0.27;0.64;;informational;restaurantes-comida
+рестораны тенерифе;60;0.26;0.8;;informational;restaurantes-comida
+соус мохо;60;;0.05;;informational;restaurantes-comida
+канарская кухня;50;;0.14;;informational;restaurantes-comida
+пуэрто де ла крус рестораны;50;;1.0;;informational;restaurantes-comida:puerto-de-la-cruz
+тенерифе рестораны;50;;0.61;;informational;restaurantes-comida
+что попробовать на тенерифе;50;0.98;0.29;;informational;restaurantes-comida
+где поесть на тенерифе;30;;;;informational;restaurantes-comida
+лучшие рестораны тенерифе;30;;0.43;;informational;restaurantes-comida
+тенерифе кухня;30;;0.0;;informational;restaurantes-comida
+рестораны коста адехе;20;0.35;0.57;;informational;restaurantes-comida:costa-adeje
+анага;550;2.64;0.06;3;informational;senderismo:anaga
+ущелье маска;180;0.93;0.09;;informational;senderismo
+маска тенерифе;110;0.58;0.1;0;informational;senderismo
+анага тенерифе;40;0.2;0.07;48;informational;senderismo:anaga
+ущелье маска тенерифе;30;0.19;0.25;0;informational;senderismo
+массаж тенерифе;30;0.73;1.0;;informational;spa-masaje
+тейде;6540;0.51;0.29;27;informational;teide
+вулкан тейде;1350;3.88;0.67;;informational;teide
+тейде вулкан;110;0.53;0.36;2;informational;teide
+канатная дорога тейде;90;2.54;0.89;0;informational;teide
+тейде канатная дорога;60;1.5;1.0;;informational;teide
+национальный парк тейде;50;0.91;0.45;0;informational;teide
+сантьяго-дель-тейде;50;0.5;0.15;0;informational;teide
+тейде тенерифе;50;;0;;informational;teide
+гора тейде;40;;1;;informational;teide
+парк тейде;40;2.09;0.38;52;informational;teide
+подъем на тейде;40;0.99;0.43;;informational;teide
+тейде экскурсия;40;1.74;0.61;50;informational;teide
+вулкан тейде тенерифе;30;0.17;0.65;;informational;teide
+тейде как добраться;30;;;50;informational;teide
+вид с вулкана тейде;20;;0;;informational;teide
+вулкан тейде где находится;20;;0;;informational;teide
+вулкан тейде действующий;20;;;;informational;teide
+вулкан тейде когда проснется;20;;;;informational;teide
+вулкан тейде новости;20;;;;informational;teide
+вулкан тейде отзывы;20;;;;informational;teide
+вулкан тейде фото;20;;;;informational;teide
+канатная дорога на тейде;20;;0.03;0;informational;teide
+тенерифе вулкан тейде;20;;0.26;;informational;teide
+альтависта тейде;10;;;;informational;teide
+билет на канатную дорогу тейде;10;;;;navigational;teide
+веб камеры тенерифе тейде;10;;;;navigational;teide
+восхождение на тейде;10;;;;informational;teide
+восхождение на тейде пешком;10;;;;informational;teide
+вулкан тейде билеты;10;;0.64;;transactional;teide
+вулкан тейде действующий или нет;10;;0;;informational;teide
+вулкан тейде извержение;10;;0;48;informational;teide
+вулкан тейде интересные факты;10;;;;informational;teide
+вулкан тейде история;10;;;;informational;teide
+вулкан тейде как добраться;10;0.42;0.29;;informational;teide
+вулкан тейде как одеваться;10;;;;informational;teide
+вулкан тейде канатная дорога;10;0.13;0.24;;navigational;teide
+вулкан тейде купить билеты;10;;0.29;;transactional;teide
+вулкан тейде маршрут;10;;;;informational;teide
+вулкан тейде на машине;10;;;;informational;teide
+вулкан тейде официальный сайт;10;0.56;0.43;;navigational;teide
+вулкан тейде последнее извержение;10;;;;informational;teide
+вулкан тейде регистрация;10;;;;navigational;teide
+вулкан тейде сайт;10;;0.43;;navigational;teide
+вулкан тейде самостоятельно;10;;;;informational;teide
+вулкан тейде температура;10;;;;informational;teide
+вулкан тейде фуникулер;10;;0;;informational;teide
+вулкан тейде экскурсия;10;;;45;informational;teide
+вулкан тейде: как добраться;10;0.42;0.29;;informational;teide
+где находится вулкан тейде;10;;0.07;;informational;teide
+дорога на вулкан тейде;10;;0.1;;informational;teide
+дорога на тейде;10;;;;informational;teide
+закат на тейде;10;;;;informational;teide
+извержение вулкана тейде;10;;;;informational;teide
+извержение тейде 1909;10;;;;informational;teide
+как добраться до тейде на автобусе;10;;;;informational;teide
+как добраться на вулкан тейде из пуэрто-де-ла-крус;10;;;;informational;teide:puerto-de-la-cruz
+как одеваться на вулкан тейде;10;;0;;informational;teide
+как подняться на тейде;10;0.31;0.39;;informational;teide
+как попасть на вулкан тейде;10;;;;informational;teide
+кальдера тейде;10;;;;informational;teide
+канатна дорога тейде квитки;10;0.31;0.43;;navigational;teide
+канатная дорога на тейде билеты;10;;0.33;;transactional;teide
+канатная дорога тейде билеты;10;0.36;0.71;;transactional;teide
+кратер вулкана тейде;10;;0.2;;informational;teide
+кратер тейде;10;;0;50;informational;teide
+купить билет на подъемник тейде;10;;;;transactional;teide
+национальный парк тейде билеты;10;0.15;0.36;;transactional;teide
+национальный парк тейде как добраться;10;;;;informational;teide
+национальный парк тейде маршруты;10;;;;informational;teide
+национальный парк тейде отзывы;10;;;;informational;teide
+национальный парк тейде тенерифе;10;;;;informational;teide
+национальный парк тейде что посмотреть;10;;;;informational;teide
+обсерватория тейде;10;;0.6;;informational;teide
+пик де тейде;10;;;;informational;teide
+пик тейде;10;;;;informational;teide
+пико дель тейде;10;;0.93;;informational;teide
+подняться на тейде;10;;;;transactional;teide
+подъем на вулкан тейде;10;;;;informational;teide
+подъем на тейде пешком;10;;;;informational;teide
+разрешение на вулкан тейде;10;0.56;0.29;;transactional;teide
+разрешение на подъем к пику тейде;10;;;;transactional;teide
+разрешение на подъем на тейде;10;;;;transactional;teide
+рассвет на тейде;10;;0.24;;informational;teide
+спуск с тейде пешком;10;;;;transactional;teide
+тейде билеты;10;;;;transactional;teide
+тейде восхождение;10;;;48;informational;teide
+тейде вулкан разрешение;10;;;;transactional;teide
+тейде действующий вулкан;10;;;;informational;teide
+тейде извержение;10;;0.29;;informational;teide
+тейде извержение 2021;10;;;;informational;teide
+тейде калининград;10;;;44;informational;teide
+тейде кратер;10;;0;50;informational;teide
+тейде крюинг;10;;;;informational;teide
+тейде на машине;10;;;;informational;teide
+тейде национальный парк;10;;0.67;7;informational;teide
+тейде отзывы;10;;;;informational;teide
+тейде парк;10;;0.71;52;informational;teide
+тейде подъем на вершину;10;0.38;0.79;50;informational;teide
+тейде подъемник;10;;0.43;;informational;teide
+тейде последнее извержение;10;;0;;informational;teide
+тейде проснулся;10;;;;informational;teide
+тейде разрешение;10;;;;informational;teide
+тейде фото;10;;0.02;54;informational;teide
+тейде фуникулер;10;;0;51;informational;teide
+тейде фуникулер цена;10;;;51;commercial;teide
+тейде что посмотреть;10;;;;informational;teide
+температура на тейде;10;;;;informational;teide
+тенерифе вулкан тейде фото;10;;;;navigational;teide
+фиалка тейде;10;;0;;informational;teide
+экскурсии на тейде;10;1.96;0.82;;informational;teide
+экскурсия на вулкан тейде;10;0.9;0.64;45;informational;teide
+экскурсия на вулкан тейде цена;10;;;50;commercial;teide
+экскурсия на тейде;10;1.96;0.82;50;informational;teide
+экскурсия на тейде самостоятельно;10;;;;informational;teide
+экскурсия на тейде цена;10;0.15;0.71;;commercial;teide
+тенерифе в январе;80;0.58;0.3;0;informational;temporada-invierno
+тенерифе в декабре;70;1.23;0.34;;informational;temporada-invierno
+тенерифе зимой;70;0.27;0.22;;informational;temporada-invierno
+тенерифе в ноябре;60;0.87;0.86;;informational;temporada-invierno
+тенерифе в феврале;60;;0.23;42;informational;temporada-invierno
+новый год на тенерифе;50;0.44;0.43;;informational;temporada-invierno
+тенерифе новый год;30;1.06;0.86;;informational;temporada-invierno
+канарские острова в декабре;10;;0.1;;informational;temporada-invierno
+канарские острова в ноябре;10;;0.29;;informational;temporada-invierno
+канарские острова в январе;10;;0.04;;informational;temporada-invierno
+канарские острова где теплее зимой;10;;;;informational;temporada-invierno
+канарские острова зимой отзывы;10;;;;informational;temporada-invierno
+канарские острова отдых зимой;10;;;;commercial;temporada-invierno
+канарские острова температура в январе;10;;0;;informational;temporada-invierno
+канарские острова февраль;10;;;;informational;temporada-invierno
+канары в декабре;10;;0.14;;informational;temporada-invierno
+канары в ноябре;10;;0.09;;informational;temporada-invierno
+канары в ноябре отзывы;10;;;;informational;temporada-invierno
+канары в ноябре цены;10;;;;commercial;temporada-invierno
+канары в феврале;10;;0.57;;informational;temporada-invierno
+отдых на тенерифе в ноябре;10;;0;;transactional;temporada-invierno
+тенерифе в конце ноября;10;;;;informational;temporada-invierno
+вино тенерифе;50;0.5;1.0;;informational;vino
+канарское вино;50;;0.79;;informational;vino

@@ -1,12 +1,16 @@
 "use server";
 
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { SESSION_COOKIE, homeFor } from "@/lib/auth";
 import { users } from "@/lib/data/ops";
 import { isLang, langOfPath } from "@/lib/i18n/config";
 import { SITE } from "@/lib/queries";
-import { createClient, supabaseEnabled } from "@/lib/supabase/server";
+import { createAdminClient, createClient, supabaseEnabled } from "@/lib/supabase/server";
+import { renderLoginEmail } from "@/lib/email/login-email";
+import { countLogins, ipHash, logEmail } from "@/lib/email/log";
+import { emailEnabled, sendMany } from "@/lib/email/send";
+import type { Lang } from "@/lib/i18n/config";
 
 const opts = { path: "/", sameSite: "lax" as const, maxAge: 60 * 60 * 24 * 7 };
 const safeNext = (next?: string | null) => (next && next.startsWith("/") && !next.startsWith("//") ? next : null);
@@ -46,17 +50,45 @@ export async function sendLoginLink(_prev: LoginState, formData: FormData): Prom
     return { status: "idle" };
   }
 
-  const supabase = await createClient();
   // Without a requested page, /auth/confirm sends each role to its own home (admin, panel, account).
   const formLang = String(formData.get("lang") ?? "");
   const lang = next ? langOf(next) : isLang(formLang) ? formLang : "es";
-  const confirm = `${SITE.url}/auth/confirm?${next ? `next=${encodeURIComponent(next)}` : `lang=${lang}`}`;
+  const target = next ? `next=${encodeURIComponent(next)}` : `lang=${lang}`;
+  const confirm = `${SITE.url}/auth/confirm?${target}`;
+
+  // Our own email through Resend: the link is generated server-side (no email from Supabase) and
+  // sent in our design, in the visitor's language. Falls back to Supabase's mailer if that fails.
+  if (emailEnabled && process.env.SUPABASE_SERVICE_ROLE_KEY) {
+    const h = await headers();
+    const ip = (h.get("x-forwarded-for") ?? "").split(",")[0].trim() || h.get("x-real-ip") || "unknown";
+    const iph = ipHash(ip);
+    if ((await countLogins({ email }, 60)) >= 1 || (await countLogins({ email }, 3600)) >= 6 || (await countLogins({ ip_hash: iph }, 600)) >= 10)
+      return { status: "error", email, code: "rate" };
+    const r = await sendOwnLoginEmail(email, lang, target, iph);
+    if (r === "sent") return { status: "sent", email };
+  }
+
+  const supabase = await createClient();
   const { error } = await supabase.auth.signInWithOtp({
     email,
     options: { shouldCreateUser: true, emailRedirectTo: confirm, data: { locale: lang } },
   });
   if (error) return { status: "error", email, code: /rate|seconds/i.test(error.message) ? "rate" : "failed" };
   return { status: "sent", email };
+}
+
+/** Creates the account if needed, makes a one-time token and sends our sign-in email. */
+async function sendOwnLoginEmail(email: string, lang: Lang, target: string, iph: string): Promise<"sent" | "failed"> {
+  const { data, error } = await createAdminClient().auth.admin.generateLink({ type: "magiclink", email, options: { data: { locale: lang } } });
+  const token = data?.properties?.hashed_token;
+  if (error || !token) return "failed";
+  const type = data.properties.verification_type === "signup" ? "signup" : "magiclink";
+  const url = `${SITE.url}/auth/confirm?token_hash=${encodeURIComponent(token)}&type=${type}&${target}`;
+  const mail = renderLoginEmail({ lang, url, siteUrl: SITE.url, isNew: type === "signup" });
+  const res = await sendMany([{ to: email, subject: mail.subject, html: mail.html, text: mail.text }]);
+  const ok = res.sent === 1;
+  await logEmail({ to_email: email, kind: "acceso", subject: mail.subject, status: ok ? "enviado" : "fallido", error: ok ? null : (res.error ?? "send failed"), lang, ip_hash: iph });
+  return ok ? "sent" : "failed";
 }
 
 export async function logout() {

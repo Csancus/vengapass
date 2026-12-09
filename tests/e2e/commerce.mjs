@@ -324,8 +324,14 @@ await step("business details, team, photo hint (memory)", async () => {
   await partner.getByRole("button", { name: "Guardar", exact: true }).click();
   await partner.waitForSelector("text=Datos guardados");
   const pub = await (await b.newContext()).newPage();
-  await pub.goto(base + "/vendors/teide-moto-experience");
-  ok((await pub.locator("main").textContent()).includes("paradas para fotos"), "public business page shows the saved description");
+  // ISR: the first visit after the save may still be the regeneration in flight; a real visitor sees it on reload.
+  let shown = false;
+  for (let i = 0; i < 4 && !shown; i++) {
+    await pub.goto(base + "/vendors/teide-moto-experience");
+    shown = (await pub.locator("main").textContent()).includes("paradas para fotos");
+    if (!shown) await pub.waitForTimeout(1000);
+  }
+  ok(shown, "public business page shows the saved description");
   await pub.context().close();
   await partner.goto(base + "/panel/equipo");
   await partner.fill("#inv-name", "Pepe Taller");
