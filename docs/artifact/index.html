@@ -56,6 +56,7 @@ html{scroll-padding-top:64px}
 .card{background:var(--pan);border:1px solid var(--line);border-radius:16px;padding:18px}
 .card p{margin:0;color:var(--mut);font-size:15px}
 .card ul{margin:6px 0 0;padding-left:18px;font-size:15px}
+.card.login{margin:0 0 18px;border-width:2px}
 .card li{margin:4px 0}
 .tag{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:99px;background:color-mix(in srgb,var(--brand) 14%,transparent);color:var(--brand);margin:0 4px 4px 0}
 :root[data-theme=dark] .tag{color:#b9a8ff}
@@ -87,6 +88,7 @@ footer{color:var(--mut);font-size:13.5px;border-top:1px solid var(--line)}
 const C=s=>`<code>${s}</code>`;
 const T={
 hu:{
+ loginH:"Belépés a teszt-oldalra",login:["<b>Admin-fiók: hola@vengapass.com</b> (az /admin felület).", "Jelszó nincs. Nyisd meg a vengapass.vercel.app/acceder oldalt, írd be az e-mail-címet, és kattints a „Enviarme el enlace” gombra.", "A hola@vengapass.com postafiókba levél jön „Tu enlace de acceso a VengaPass” tárggyal. A benne lévő gomb belépteti a fiókot és az adminra visz. A link 1 óráig él, egyszer használható, telefonról is működik.", "Bármilyen más e-mail-cím ugyanígy belép, és vevői fiókot kap. Partnerfiók a jelentkezés és a szerződés aláírása után jön létre; további admint az Admin › Usuarios oldalon lehet kinevezni."],
  title:"Vengapass újraépítés: élesben fut a Supabase, jöhet a domain",
  intro:"A vengapass.com (WordPress + WooCommerce + WC Vendors) Next.js-es újraírása szebb felülettel, admin- és partnerpanellel, öt szerepkörrel és SEO-, illetve hirdetési landingekkel. Frissítve: 2026-12-09.",
  links:["Teszt-oldal: vengapass.vercel.app", "Belépés e-mailes linkkel"],
@@ -140,6 +142,7 @@ hu:{
  foot:"Ezt az oldalt minden kutatási és fejlesztési kör után frissítjük."
 },
 en:{
+ loginH:"Signing in to the test site",login:["<b>Admin account: hola@vengapass.com</b> (the /admin area).", "There is no password. Open vengapass.vercel.app/acceder, enter the email address and click “Enviarme el enlace”.", "An email titled “Tu enlace de acceso a VengaPass” arrives in the hola@vengapass.com mailbox. Its button signs the account in and opens the admin. The link works for 1 hour, once, and also from a phone.", "Any other email address signs in the same way and gets a customer account. A partner account is created after the application and the signed agreement; more admins can be appointed under Admin › Usuarios."],
  title:"Vengapass rebuild: Supabase is live, the domain is next",
  intro:"A Next.js rewrite of vengapass.com (WordPress + WooCommerce + WC Vendors) with a nicer design, admin and partner dashboards, five user roles, and SEO and ad landing pages. Updated: 2026-12-09.",
  links:["Test site: vengapass.vercel.app", "Sign in with an email link"],
@@ -193,6 +196,7 @@ en:{
  foot:"This page is updated after every research and development round."
 },
 es:{
+ loginH:"Acceso a la web de pruebas",login:["<b>Cuenta de administrador: hola@vengapass.com</b> (el área /admin).", "No hay contraseña. Abre vengapass.vercel.app/acceder, escribe el email y pulsa «Enviarme el enlace».", "Al buzón hola@vengapass.com llega un correo «Tu enlace de acceso a VengaPass». Su botón inicia la sesión y abre el admin. El enlace vale 1 hora, una sola vez, y también funciona desde el móvil.", "Cualquier otro email entra igual y obtiene una cuenta de cliente. La cuenta de negocio se crea tras la solicitud y la firma del contrato; se pueden nombrar más administradores en Admin › Usuarios."],
  title:"Nuevo Vengapass: Supabase ya funciona, ahora el dominio",
  intro:"Rehacemos vengapass.com (WordPress + WooCommerce + WC Vendors) en Next.js con un diseño mejor, paneles de administración y de colaborador, cinco roles de usuario y páginas SEO y de anuncios. Actualizado: 2026-12-09.",
  links:["Web de pruebas: vengapass.vercel.app", "Acceso con enlace por email"],
@@ -286,6 +290,7 @@ function render(l){
 
 <section class="band" id="${IDS[0]}"><div class="wrap">
  <h2>${t.s1h}</h2><p class="lead">${t.s1p}</p>
+ <div class="card login">${`<h3>${t.loginH}</h3>`}${ul(t.login)}</div>
  <div class="grid2">${card(t.doneH,ul(t.done),"ok")}${card(t.demoH,ul(t.demo),"warn")}</div>
  <h3 class="mt">${t.cmpH}</h3><div class="grid3">${card(t.cmpSameH,ul(t.cmpSame),"ok")}${card(t.cmpDiffH,ul(t.cmpDiff),"warn")}${card(t.cmpNewH,ul(t.cmpNew))}</div>
 </div></section>
