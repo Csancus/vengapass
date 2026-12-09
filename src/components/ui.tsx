@@ -8,12 +8,13 @@ import { COMMON } from "@/lib/i18n/common";
 export function Logo({ className, white }: { className?: string; white?: boolean }) {
   return (
     <Image
-      src="/logo.png"
+      src={white ? "/logo-white.svg" : "/logo.svg"}
       alt="Vengapass"
-      width={926}
-      height={264}
+      width={769}
+      height={222}
       priority
-      className={clsx("h-9 w-auto", white && "brightness-0 invert", className)}
+      unoptimized
+      className={clsx("h-9 w-auto", className)}
     />
   );
 }

@@ -128,7 +128,7 @@ export function renderLoginEmail({ lang, url, siteUrl, isNew }: LoginEmailInput)
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f1fe;"><tr><td align="center" style="padding:32px 12px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;">
 <tr><td style="background:linear-gradient(135deg,${BRAND},${PINK});background-color:${BRAND};border-radius:24px 24px 0 0;padding:28px 32px 26px;" align="center">
-<img src="${site}/logo.png" width="150" alt="Vengapass" style="display:block;border:0;width:150px;height:auto;filter:brightness(0) invert(1);">
+<img src="${site}/logo-white.png" width="150" alt="Vengapass" style="display:block;border:0;width:150px;height:auto;">
 </td></tr>
 <tr><td style="background:#ffffff;border-radius:0 0 24px 24px;padding:36px 32px 30px;" align="center">
 <div style="width:56px;height:56px;line-height:56px;border-radius:999px;background:#f1ecff;font-size:26px;margin:0 auto 18px;">&#128273;</div>

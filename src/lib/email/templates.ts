@@ -101,7 +101,7 @@ function shell(c: EmailContent, inner: string, bg = "#f4f1fe") {
 }
 
 const logo = (o: RenderOpts, light = false) =>
-  `<img src="${esc(o.siteUrl)}/logo.png" width="140" alt="Vengapass" style="display:block;border:0;width:140px;height:auto;${light ? "filter:brightness(0) invert(1);" : ""}">`;
+  `<img src="${esc(o.siteUrl)}/${light ? "logo-white" : "logo"}.png" width="140" alt="Vengapass" style="display:block;border:0;width:140px;height:auto;">`;
 
 const langOf = (l?: string): Lang => (l && l in FT ? (l as Lang) : "es");
 
