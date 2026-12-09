@@ -18,6 +18,9 @@ const T = {
     sector: "Sector de tu empresa", pick: "Selecciona un sector", address: "Dirección", city: "Municipio", state: "Provincia", zip: "Código postal", facebook: "Facebook", fbPh: "URL de tu página de Facebook",
     invalid: "Revisa los campos obligatorios: nombre, empresa, email, teléfono, sector, municipio y una descripción de al menos 10 caracteres.", rate: "Demasiados intentos. Prueba de nuevo en un rato.", sending: "Enviando…",
     web: "Página web", instagram: "Instagram", igPh: "@tunegocio", description: "Descripción breve del negocio",
+    firstNamePh: "Ana", lastNamePh: "García Pérez", companyPh: "Restaurante El Guanche", emailPh: "info@tunegocio.es", phonePh: "+34 600 123 456",
+    addressPh: "Calle La Marina, 12", cityPh: "Puerto de la Cruz", statePh: "Santa Cruz de Tenerife", zipPh: "38400",
+    descriptionPh: "Qué ofreces, dónde estás y qué te hace especial…",
     accept1: "Acepto las ", terms: "condiciones generales", accept2: " y la ", privacy: "política de privacidad", accept3: ".",
     submit: "Solicitar alta",
   },
@@ -31,6 +34,9 @@ const T = {
     sector: "Your business sector", pick: "Select a sector", address: "Address", city: "Town", state: "Province", zip: "Postcode", facebook: "Facebook", fbPh: "Your Facebook page URL",
     invalid: "Check the required fields: name, business, email, phone, sector, town and a description of at least 10 characters.", rate: "Too many attempts. Please try again later.", sending: "Sending…",
     web: "Website", instagram: "Instagram", igPh: "@yourbusiness", description: "Short description of the business",
+    firstNamePh: "Jane", lastNamePh: "Smith", companyPh: "El Guanche Restaurant", emailPh: "info@yourbusiness.com", phonePh: "+34 600 123 456",
+    addressPh: "Calle La Marina, 12", cityPh: "Puerto de la Cruz", statePh: "Santa Cruz de Tenerife", zipPh: "38400",
+    descriptionPh: "What you offer, where you are and what makes you special…",
     accept1: "I accept the ", terms: "terms and conditions", accept2: " and the ", privacy: "privacy policy", accept3: ".",
     submit: "Apply to join",
   },
@@ -52,11 +58,11 @@ export function VendorSignupForm({ categories = allCats }: { categories?: { slug
       <input type="hidden" name="lang" value={lang} />
       <input type="hidden" name="country" value="España" />
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
-      <Field name="firstName" label={t.firstName} required defaultValue={v.firstName} />
-      <Field name="lastName" label={t.lastName} required defaultValue={v.lastName} />
-      <Field name="company" label={t.company} required className="sm:col-span-2" defaultValue={v.company} />
-      <Field name="email" label={t.email} type="email" required defaultValue={v.email} />
-      <Field name="phone" label={t.phone} type="tel" required defaultValue={v.phone} />
+      <Field name="firstName" label={t.firstName} placeholder={t.firstNamePh} required defaultValue={v.firstName} />
+      <Field name="lastName" label={t.lastName} placeholder={t.lastNamePh} required defaultValue={v.lastName} />
+      <Field name="company" label={t.company} placeholder={t.companyPh} required className="sm:col-span-2" defaultValue={v.company} />
+      <Field name="email" label={t.email} type="email" placeholder={t.emailPh} required defaultValue={v.email} />
+      <Field name="phone" label={t.phone} type="tel" placeholder={t.phonePh} required defaultValue={v.phone} />
       <div className="sm:col-span-2">
         <label className="label" htmlFor="sector">{t.sector}</label>
         <select id="sector" name="sector" required className="input" defaultValue={v.sector ?? ""}>
@@ -66,16 +72,16 @@ export function VendorSignupForm({ categories = allCats }: { categories?: { slug
           ))}
         </select>
       </div>
-      <Field name="address" label={t.address} className="sm:col-span-2" defaultValue={v.address} />
-      <Field name="city" label={t.city} required defaultValue={v.city} />
-      <Field name="state" label={t.state} defaultValue={v.state ?? "Santa Cruz de Tenerife"} />
-      <Field name="zip" label={t.zip} defaultValue={v.zip} />
+      <Field name="address" label={t.address} placeholder={t.addressPh} className="sm:col-span-2" defaultValue={v.address} />
+      <Field name="city" label={t.city} placeholder={t.cityPh} required defaultValue={v.city} />
+      <Field name="state" label={t.state} placeholder={t.statePh} defaultValue={v.state ?? "Santa Cruz de Tenerife"} />
+      <Field name="zip" label={t.zip} placeholder={t.zipPh} defaultValue={v.zip} />
       <Field name="web" label={t.web} placeholder="https://" defaultValue={v.web} />
       <Field name="instagram" label={t.instagram} placeholder={t.igPh} defaultValue={v.instagram} />
       <Field name="facebook" label={t.facebook} placeholder={t.fbPh} defaultValue={v.facebook} />
       <div className="sm:col-span-2">
         <label className="label" htmlFor="description">{t.description}</label>
-        <textarea id="description" name="description" rows={3} required minLength={10} className="input" defaultValue={v.description} />
+        <textarea id="description" name="description" rows={3} required minLength={10} className="input" placeholder={t.descriptionPh} defaultValue={v.description} />
       </div>
       <label className="flex items-start gap-2 text-xs text-black/60 sm:col-span-2">
         <input type="checkbox" required className="mt-0.5" /> {t.accept1}<Link href={href("/condiciones-generales")} className="underline">{t.terms}</Link>{t.accept2}<Link href={href("/politica-de-privacidad")} className="underline">{t.privacy}</Link>{t.accept3}

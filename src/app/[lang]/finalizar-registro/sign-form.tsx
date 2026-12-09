@@ -15,6 +15,7 @@ const T = {
     data: "Datos de facturación",
     legalName: "Razón social o nombre del titular", taxId: "CIF / NIF", fiscalAddress: "Domicilio fiscal completo",
     signerName: "Nombre y apellidos de quien firma", signerId: "DNI / NIE de quien firma", iban: "IBAN para recibir los pagos (opcional)",
+    legalNamePh: "Aventuras Teide S.L.", fiscalAddressPh: "Calle Castillo, 25, 38003 Santa Cruz de Tenerife", signerNamePh: "Ana García Pérez",
     ibanHint: "Puedes añadirlo ahora o más tarde desde tu panel (Pagos). Lo necesitamos para la liquidación mensual.",
     contract: "Contrato de colaboración", sign: "Firma", signHint: "Firma con el dedo o con el ratón dentro del recuadro.", clear: "Borrar",
     accept: "He leído el contrato y lo acepto. Firmo en nombre del negocio indicado.",
@@ -33,6 +34,7 @@ const T = {
     data: "Billing details",
     legalName: "Legal name of the business or owner", taxId: "Tax ID (CIF / NIF)", fiscalAddress: "Full registered address",
     signerName: "Full name of the signatory", signerId: "Signatory's ID (DNI / NIE)", iban: "IBAN for your payouts (optional)",
+    legalNamePh: "Aventuras Teide S.L.", fiscalAddressPh: "Calle Castillo, 25, 38003 Santa Cruz de Tenerife", signerNamePh: "Jane Smith",
     ibanHint: "Add it now or later from your dashboard (Payouts). We need it for the monthly payout.",
     contract: "Partnership agreement (Spanish)", sign: "Signature", signHint: "Sign with your finger or mouse inside the box.", clear: "Clear",
     accept: "I have read and accept the agreement. I sign on behalf of the business above.",
@@ -140,11 +142,11 @@ export function SignForm({ token, template, initial, company, email }: { token: 
         <p className="mt-2 text-black/60">{t.intro(company)}</p>
         <div className="card mt-6 grid gap-4 p-6">
           <h2 className="font-display text-lg font-bold">{t.data}</h2>
-          {input("legalName", t.legalName)}
+          {input("legalName", t.legalName, { placeholder: t.legalNamePh })}
           {input("taxId", t.taxId, { placeholder: "B12345678", autoCapitalize: "characters" })}
-          {input("fiscalAddress", t.fiscalAddress)}
+          {input("fiscalAddress", t.fiscalAddress, { placeholder: t.fiscalAddressPh })}
           <div className="grid gap-4 sm:grid-cols-2">
-            {input("signerName", t.signerName)}
+            {input("signerName", t.signerName, { placeholder: t.signerNamePh })}
             {input("signerId", t.signerId, { placeholder: "12345678Z", autoCapitalize: "characters" })}
           </div>
           <div>

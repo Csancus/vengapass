@@ -114,11 +114,11 @@ function BlockView({ node, updateAttributes, deleteNode, extension, selected }: 
           )}
           {a.block === "promo" && (
             <>
-              <label className="sm:col-span-2"><span className="label">Título</span><input className="input" value={a.title} onChange={set("title")} /></label>
-              <label className="sm:col-span-2"><span className="label">Texto</span><textarea className="input" rows={2} value={a.text} onChange={set("text")} /></label>
+              <label className="sm:col-span-2"><span className="label">Título</span><input className="input" value={a.title} onChange={set("title")} placeholder="Ofertas de verano en Tenerife" /></label>
+              <label className="sm:col-span-2"><span className="label">Texto</span><textarea className="input" rows={2} value={a.text} onChange={set("text")} placeholder="Hasta un 40 % de descuento en excursiones, spa y restaurantes." /></label>
               <label><span className="label">Imagen (URL https)</span><input className="input" value={a.image} onChange={set("image")} placeholder="https://…" /></label>
-              <label><span className="label">Texto alternativo de la imagen</span><input className="input" value={a.alt} onChange={set("alt")} /></label>
-              <label><span className="label">Texto del botón</span><input className="input" value={a.ctaLabel} onChange={set("ctaLabel")} /></label>
+              <label><span className="label">Texto alternativo de la imagen</span><input className="input" value={a.alt} onChange={set("alt")} placeholder="Playa de Benijo al atardecer" /></label>
+              <label><span className="label">Texto del botón</span><input className="input" value={a.ctaLabel} onChange={set("ctaLabel")} placeholder="Ver ofertas" /></label>
               <label><span className="label">Enlace del botón</span><input className="input" value={a.ctaHref} onChange={set("ctaHref")} placeholder="/tienda o https://…" /></label>
             </>
           )}

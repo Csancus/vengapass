@@ -17,7 +17,7 @@ export function CommissionForm({ save, value, locked, isDefault }: { save: (p: F
     <form action={action} className="grid gap-2">
       <label className="label" htmlFor="commission">Comisión para este negocio (%)</label>
       <div className="flex items-center gap-2">
-        <input id="commission" name="commission" type="number" min={0} max={100} step={0.5} value={v} onChange={(e) => setV(e.target.value)} className="input w-28" required />
+        <input id="commission" name="commission" type="number" min={0} max={100} step={0.5} value={v} onChange={(e) => setV(e.target.value)} placeholder="30" className="input w-28" required />
         <button disabled={pending} className="btn-primary btn-sm">{pending ? "Guardando…" : "Guardar"}</button>
       </div>
       <p className="text-xs text-black/50">

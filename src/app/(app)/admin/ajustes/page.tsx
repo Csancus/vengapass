@@ -22,12 +22,12 @@ export default async function Settings() {
       <div className="grid gap-6 lg:grid-cols-2">
         <Panel title="Comercial">
           <div className="grid gap-4 sm:grid-cols-2">
-            <div><label className="label">Comisión por defecto (%)</label><input className="input" defaultValue={12} type="number" /></div>
+            <div><label className="label">Comisión por defecto (%)</label><input className="input" defaultValue={12} type="number" placeholder="12" /></div>
             <div><label className="label">Promo 0 % hasta</label><input className="input" type="date" defaultValue={SITE.launchPromoUntil} /></div>
-            <div><label className="label">Validez por defecto (días)</label><input className="input" defaultValue={90} type="number" /></div>
-            <div><label className="label">Crédito por reembolso (meses)</label><input className="input" defaultValue={12} type="number" /></div>
-            <div><label className="label">Día de liquidación</label><input className="input" defaultValue={10} type="number" /></div>
-            <div><label className="label">IGIC</label><input className="input" defaultValue="7 % (incluido en precio)" /></div>
+            <div><label className="label">Validez por defecto (días)</label><input className="input" defaultValue={90} type="number" placeholder="90" /></div>
+            <div><label className="label">Crédito por reembolso (meses)</label><input className="input" defaultValue={12} type="number" placeholder="12" /></div>
+            <div><label className="label">Día de liquidación</label><input className="input" defaultValue={10} type="number" placeholder="10" /></div>
+            <div><label className="label">IGIC</label><input className="input" defaultValue="7 % (incluido en precio)" placeholder="7 %" /></div>
           </div>
           <div className="mt-4"><DemoButton label="Guardar ajustes" /></div>
         </Panel>

@@ -231,21 +231,21 @@ export function Composer({ contacts, categories, zones, siteUrl, live }: { conta
               ? "Lleva enlace de baja y solo llega a clientes que han aceptado recibir ofertas."
               : "Sin publicidad: solo información necesaria sobre el servicio. Llega a todos los seleccionados."}
           </p>
-          <div className="sm:col-span-2"><label className="label" htmlFor="subject">Asunto</label><input id="subject" name="subject" className="input" value={c.subject} onChange={set("subject")} required maxLength={150} /></div>
-          <div className="sm:col-span-2"><label className="label" htmlFor="preheader">Texto de vista previa (lo que se ve tras el asunto)</label><input id="preheader" name="preheader" className="input" value={c.preheader ?? ""} onChange={set("preheader")} maxLength={150} /></div>
-          <div className="sm:col-span-2"><label className="label" htmlFor="heading">Título</label><input id="heading" name="heading" className="input" value={c.heading} onChange={set("heading")} maxLength={200} /></div>
+          <div className="sm:col-span-2"><label className="label" htmlFor="subject">Asunto</label><input id="subject" name="subject" className="input" value={c.subject} onChange={set("subject")} placeholder="Nuevas experiencias en Tenerife con hasta un 40 % de descuento" required maxLength={150} /></div>
+          <div className="sm:col-span-2"><label className="label" htmlFor="preheader">Texto de vista previa (lo que se ve tras el asunto)</label><input id="preheader" name="preheader" className="input" value={c.preheader ?? ""} onChange={set("preheader")} placeholder="Solo esta semana: Teide, avistamiento de cetáceos y más" maxLength={150} /></div>
+          <div className="sm:col-span-2"><label className="label" htmlFor="heading">Título</label><input id="heading" name="heading" className="input" value={c.heading} onChange={set("heading")} placeholder="Este verano, vive Tenerife" maxLength={200} /></div>
           <div className="sm:col-span-2">
             <label className="label" htmlFor="body">Texto · {"{{nombre}}"} se cambia por el nombre de cada persona{template === "boletin" ? " · “---” en una línea separa secciones" : ""}</label>
-            <textarea id="body" name="body" className="input min-h-44" value={c.body} onChange={set("body")} required />
+            <textarea id="body" name="body" className="input min-h-44" value={c.body} onChange={set("body")} placeholder={"Hola {{nombre}}:\n\nTe traemos las ofertas de la semana…"} required />
           </div>
           {tpl.fields.includes("image") && <div className="sm:col-span-2"><label className="label" htmlFor="image">Imagen (URL)</label><input id="image" name="image" className="input" value={c.image ?? ""} onChange={set("image")} placeholder="https://…" /></div>}
           {tpl.fields.includes("price") && (
             <>
-              <div><label className="label" htmlFor="price">Precio</label><input id="price" name="price" className="input" value={c.price ?? ""} onChange={set("price")} /></div>
-              <div><label className="label" htmlFor="oldPrice">Precio anterior</label><input id="oldPrice" name="oldPrice" className="input" value={c.oldPrice ?? ""} onChange={set("oldPrice")} /></div>
+              <div><label className="label" htmlFor="price">Precio</label><input id="price" name="price" className="input" value={c.price ?? ""} onChange={set("price")} placeholder="29 €" /></div>
+              <div><label className="label" htmlFor="oldPrice">Precio anterior</label><input id="oldPrice" name="oldPrice" className="input" value={c.oldPrice ?? ""} onChange={set("oldPrice")} placeholder="45 €" /></div>
             </>
           )}
-          <div><label className="label" htmlFor="ctaLabel">Texto del botón</label><input id="ctaLabel" name="ctaLabel" className="input" value={c.ctaLabel ?? ""} onChange={set("ctaLabel")} /></div>
+          <div><label className="label" htmlFor="ctaLabel">Texto del botón</label><input id="ctaLabel" name="ctaLabel" className="input" value={c.ctaLabel ?? ""} onChange={set("ctaLabel")} placeholder="Ver ofertas" /></div>
           <div><label className="label" htmlFor="ctaUrl">Enlace del botón</label><input id="ctaUrl" name="ctaUrl" className="input" value={c.ctaUrl ?? ""} onChange={set("ctaUrl")} placeholder="https://…" /></div>
         </div>
 

@@ -15,6 +15,7 @@ const T = {
     nothing: "No hay nada que pagar", seeDeals: "Ver ofertas", title: "Finalizar pedido", yourData: "Tus datos",
     name: "Nombre y apellidos", email: "Email (aquí llega el bono)", phone: "Teléfono (opcional)", nif: "NIF para factura (opcional)",
     gift: "Es un regalo (bono sin precio)", giftName: "Nombre de quien lo recibe", giftMsg: "Mensaje (opcional)", giftPh: "¡Feliz cumpleaños!",
+    namePh: "Ana García Pérez", emailPh: "ana@ejemplo.com", phonePh: "+34 600 123 456", nifPh: "12345678Z", giftNamePh: "Laura",
     pay: "Pago", payText: "Al pulsar «Pagar» se abre la pasarela segura de Stripe (tarjeta, Apple Pay, Google Pay).",
     demo: "Vista previa: el pago está simulado y no se cobra nada.",
     accept1: "He leído y acepto las ", terms: "condiciones generales de contratación", accept2: " y la ", privacy: "política de privacidad", accept3: ".",
@@ -33,6 +34,7 @@ const T = {
     nothing: "Nothing to pay for", seeDeals: "See deals", title: "Checkout", yourData: "Your details",
     name: "Full name", email: "Email (your voucher is sent here)", phone: "Phone (optional)", nif: "Tax ID for invoice (optional)",
     gift: "This is a gift (voucher without price)", giftName: "Recipient's name", giftMsg: "Message (optional)", giftPh: "Happy birthday!",
+    namePh: "Jane Smith", emailPh: "jane@example.com", phonePh: "+44 7700 900123", nifPh: "12345678Z", giftNamePh: "Sarah",
     pay: "Payment", payText: "When you click “Pay”, the secure Stripe checkout opens (card, Apple Pay, Google Pay).",
     demo: "Preview: payment is simulated and nothing is charged.",
     accept1: "I have read and accept the ", terms: "general terms and conditions", accept2: " and the ", privacy: "privacy policy", accept3: ".",
@@ -147,17 +149,17 @@ function Checkout() {
         {cancelled && <p className="rounded-2xl bg-amber-50 px-4 py-3 text-sm text-amber-800">{t.cancelled}</p>}
         <section className="card grid gap-4 p-6 sm:grid-cols-2">
           <h2 className="font-bold sm:col-span-2">{t.yourData}</h2>
-          <div><label className="label" htmlFor="name">{t.name}</label><input id="name" name="name" required className="input" autoComplete="name" /></div>
-          <div><label className="label" htmlFor="email">{t.email}</label><input id="email" name="email" type="email" required className="input" autoComplete="email" /></div>
-          <div><label className="label" htmlFor="phone">{t.phone}</label><input id="phone" name="phone" type="tel" className="input" autoComplete="tel" /></div>
-          <div><label className="label" htmlFor="nif">{t.nif}</label><input id="nif" name="nif" className="input" /></div>
+          <div><label className="label" htmlFor="name">{t.name}</label><input id="name" name="name" required className="input" autoComplete="name" placeholder={t.namePh} /></div>
+          <div><label className="label" htmlFor="email">{t.email}</label><input id="email" name="email" type="email" required className="input" autoComplete="email" placeholder={t.emailPh} /></div>
+          <div><label className="label" htmlFor="phone">{t.phone}</label><input id="phone" name="phone" type="tel" className="input" autoComplete="tel" placeholder={t.phonePh} /></div>
+          <div><label className="label" htmlFor="nif">{t.nif}</label><input id="nif" name="nif" className="input" placeholder={t.nifPh} /></div>
           <label className="flex items-center gap-3 rounded-2xl bg-mist p-4 text-sm font-semibold sm:col-span-2">
             <input type="checkbox" checked={gift} onChange={(e) => setGift(e.target.checked)} className="size-4 accent-brand-600" />
             <Gift className="size-4 text-magenta-500" /> {t.gift}
           </label>
           {gift && (
             <>
-              <div><label className="label" htmlFor="giftName">{t.giftName}</label><input id="giftName" name="giftName" className="input" /></div>
+              <div><label className="label" htmlFor="giftName">{t.giftName}</label><input id="giftName" name="giftName" className="input" placeholder={t.giftNamePh} /></div>
               <div><label className="label" htmlFor="giftMsg">{t.giftMsg}</label><input id="giftMsg" name="giftMsg" className="input" placeholder={t.giftPh} /></div>
             </>
           )}

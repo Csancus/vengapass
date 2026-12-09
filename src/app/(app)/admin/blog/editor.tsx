@@ -97,7 +97,7 @@ function Toolbar({ editor }: { editor: Editor }) {
           {panel === "image" && (
             <label className="min-w-60 flex-1">
               <span className="label">Texto alternativo (qué se ve)</span>
-              <input className="input" value={alt} onChange={(e) => setAlt(e.target.value)} />
+              <input className="input" value={alt} onChange={(e) => setAlt(e.target.value)} placeholder="Atardecer en el Teide con el mar de nubes" />
             </label>
           )}
           <button type="button" onClick={apply} className="btn-primary btn-sm">Aplicar</button>
@@ -175,6 +175,7 @@ export function PostEditor({
         <Field label="Título (H1)" error={errors.title}>
           <input
             className="input text-lg font-bold"
+            placeholder="10 planes imprescindibles en Tenerife este verano"
             value={d.title}
             onChange={(e) => {
               set("title", e.target.value);
@@ -185,6 +186,7 @@ export function PostEditor({
         <Field label="Slug (URL)" error={errors.slug} hint={<>vengapass.com{path}</>}>
           <input
             className="input font-mono text-xs"
+            placeholder="planes-imprescindibles-tenerife"
             value={d.slug}
             onChange={(e) => {
               setSlugEdited(true);
@@ -193,7 +195,7 @@ export function PostEditor({
           />
         </Field>
         <Field label="Entradilla (resumen en la lista y en Google si no hay meta descripción)">
-          <textarea className="input" rows={2} value={d.excerpt} onChange={(e) => set("excerpt", e.target.value)} />
+          <textarea className="input" rows={2} value={d.excerpt} onChange={(e) => set("excerpt", e.target.value)} placeholder="Del Teide a los charcos de Garachico: ideas para disfrutar la isla…" />
         </Field>
         <div>
           <span className="label">Contenido</span>
@@ -241,10 +243,10 @@ export function PostEditor({
             </select>
           </Field>
           <Field label="Etiquetas" hint="Separadas por comas">
-            <input className="input" value={d.tags} onChange={(e) => set("tags", e.target.value)} />
+            <input className="input" value={d.tags} onChange={(e) => set("tags", e.target.value)} placeholder="teide, excursiones, sur de tenerife" />
           </Field>
           <Field label="Autor">
-            <input className="input" value={d.author} onChange={(e) => set("author", e.target.value)} />
+            <input className="input" value={d.author} onChange={(e) => set("author", e.target.value)} placeholder="Equipo Vengapass" />
           </Field>
         </div>
 
@@ -257,17 +259,17 @@ export function PostEditor({
             <img src={d.coverUrl} alt="" className="aspect-[16/9] w-full rounded-xl object-cover" />
           )}
           <Field label="Texto alternativo de la portada" error={errors.coverAlt} hint="Describe lo que se ve, no repitas el título.">
-            <input className="input" value={d.coverAlt} onChange={(e) => set("coverAlt", e.target.value)} />
+            <input className="input" value={d.coverAlt} onChange={(e) => set("coverAlt", e.target.value)} placeholder="Grupo de amigos en kayak frente a Los Gigantes" />
           </Field>
         </div>
 
         <div className="space-y-3 rounded-2xl bg-white p-4 ring-1 ring-black/5">
           <p className="text-xs font-bold uppercase tracking-wider text-black/45">SEO</p>
           <Field label={`Meta título (${metaTitle.length}/60)`} error={errors.metaTitle} hint="Vacío = título del artículo">
-            <input className="input" value={d.metaTitle} onChange={(e) => set("metaTitle", e.target.value)} />
+            <input className="input" value={d.metaTitle} onChange={(e) => set("metaTitle", e.target.value)} placeholder={d.title || "Qué hacer en Tenerife: 10 planes"} />
           </Field>
           <Field label={`Meta descripción (${metaDesc.length}/155)`} error={errors.metaDescription} hint="Vacío = entradilla">
-            <textarea className="input" rows={3} value={d.metaDescription} onChange={(e) => set("metaDescription", e.target.value)} />
+            <textarea className="input" rows={3} value={d.metaDescription} onChange={(e) => set("metaDescription", e.target.value)} placeholder={d.excerpt || "Descubre los mejores planes en Tenerife con descuento…"} />
           </Field>
           <div className="rounded-xl bg-mist p-3">
             <p className="truncate text-xs text-black/50">{SITE}{path}</p>

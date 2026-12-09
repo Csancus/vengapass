@@ -9,6 +9,7 @@ import { useLang } from "@/components/lang";
 const T = {
   es: {
     email: "Tu email",
+    emailPh: "ana@ejemplo.com",
     send: "Enviarme el enlace",
     sending: "Enviando…",
     hint: "Sin contraseña: te enviamos un enlace para entrar. Si es tu primera vez, la cuenta se crea sola.",
@@ -25,6 +26,7 @@ const T = {
   },
   en: {
     email: "Your email",
+    emailPh: "jane@example.com",
     send: "Email me a login link",
     sending: "Sending…",
     hint: "No password: we email you a link to log in. If it is your first time, your account is created automatically.",
@@ -66,7 +68,7 @@ export function LoginForm({ next, linkError }: { next: string; linkError?: boole
       <input type="hidden" name="lang" value={lang} />
       <div>
         <label className="label" htmlFor="email">{t.email}</label>
-        <input id="email" name="email" type="email" required className="input" autoComplete="email" defaultValue={state.email} />
+        <input id="email" name="email" type="email" required className="input" autoComplete="email" placeholder={t.emailPh} defaultValue={state.email} />
       </div>
       {err && (
         <p className="rounded-xl bg-red-50 px-3 py-2 text-sm text-red-700" role="alert">

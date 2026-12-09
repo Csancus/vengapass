@@ -41,7 +41,7 @@ export function CouponForm({
       </div>
       <div>
         <label className="label" htmlFor="cp-min">Compra mínima (€, opcional)</label>
-        <input id="cp-min" name="minAmount" inputMode="decimal" defaultValue={c?.minAmount} className="input" />
+        <input id="cp-min" name="minAmount" inputMode="decimal" defaultValue={c?.minAmount} placeholder="30" className="input" />
       </div>
       <div>
         <label className="label" htmlFor="cp-from">Válido desde</label>
@@ -53,7 +53,7 @@ export function CouponForm({
       </div>
       <div>
         <label className="label" htmlFor="cp-max">Usos máximos (opcional)</label>
-        <input id="cp-max" name="maxUses" inputMode="numeric" defaultValue={c?.maxUses} className="input" />
+        <input id="cp-max" name="maxUses" inputMode="numeric" defaultValue={c?.maxUses} placeholder="100" className="input" />
       </div>
       {c && (
         <label className="flex items-center gap-2 self-end pb-3 text-sm font-semibold">

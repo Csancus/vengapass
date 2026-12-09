@@ -11,8 +11,11 @@ const T = {
     kind: "¿Quién eres?",
     kinds: { cliente: "Cliente o comprador", negocio: "Negocio interesado", otro: "Otro" },
     name: "Nombre",
+    namePh: "Ana García",
     email: "Email",
+    emailPh: "ana@ejemplo.com",
     phone: "Teléfono (opcional)",
+    phonePh: "+34 600 123 456",
     message: "Mensaje",
     messagePh: "Cuéntanos en qué te podemos ayudar. Si es sobre un pedido, añade el número.",
     privacy: "Usaremos tus datos solo para responderte. Más información en la",
@@ -29,8 +32,11 @@ const T = {
     kind: "Who are you?",
     kinds: { cliente: "Customer or buyer", negocio: "Interested business", otro: "Other" },
     name: "Name",
+    namePh: "Jane Smith",
     email: "Email",
+    emailPh: "jane@example.com",
     phone: "Phone (optional)",
+    phonePh: "+44 7700 900123",
     message: "Message",
     messagePh: "Tell us how we can help. If it is about an order, add the order number.",
     privacy: "We only use your details to reply to you. More in our",
@@ -83,16 +89,16 @@ export function ContactForm({ defaultKind }: { defaultKind?: string }) {
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
           <label className="label" htmlFor="c-name">{t.name}</label>
-          <input id="c-name" name="name" required minLength={2} className="input" autoComplete="name" defaultValue={v.name} />
+          <input id="c-name" name="name" required minLength={2} className="input" autoComplete="name" placeholder={t.namePh} defaultValue={v.name} />
         </div>
         <div>
           <label className="label" htmlFor="c-email">{t.email}</label>
-          <input id="c-email" name="email" type="email" required className="input" autoComplete="email" defaultValue={v.email} />
+          <input id="c-email" name="email" type="email" required className="input" autoComplete="email" placeholder={t.emailPh} defaultValue={v.email} />
         </div>
       </div>
       <div>
         <label className="label" htmlFor="c-phone">{t.phone}</label>
-        <input id="c-phone" name="phone" type="tel" className="input" autoComplete="tel" defaultValue={v.phone} />
+        <input id="c-phone" name="phone" type="tel" className="input" autoComplete="tel" placeholder={t.phonePh} defaultValue={v.phone} />
       </div>
       <div>
         <label className="label" htmlFor="c-msg">{t.message}</label>
