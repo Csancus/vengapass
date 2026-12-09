@@ -1,8 +1,8 @@
 import "server-only";
-import { users } from "@/lib/data/ops";
 import { notify } from "@/lib/email/notify";
 import { firstName } from "@/lib/email/templates";
 import { list as listRecords } from "@/lib/partners/store";
+import { vendorOwner } from "@/lib/partners/lifecycle";
 import { SITE, getOfferById, getVendor } from "@/lib/queries";
 import type { Order, Voucher } from "@/lib/types";
 import { invoicePdfPath, voucherPdfPath } from "./access";
@@ -44,10 +44,10 @@ export async function sendVoucherEmail(order: Order, list: Voucher[], previewOnl
   );
 }
 
-/** Email of the business owner: the signed partner application, else the demo owner account. */
+/** Email of the business owner: the signed partner application, else the owner account (profiles in database mode). */
 export async function vendorOwnerEmail(slug: string): Promise<string | undefined> {
   const app = (await listRecords("application")).find((a) => a.vendorSlug === slug && a.status === "firmada");
-  return app?.email ?? users.find((u) => u.role === "colaborador" && u.vendor === slug)?.email;
+  return app?.email ?? (await vendorOwner(slug))?.email;
 }
 
 /** "New sale" email to each business in the order (buyer's first name only). */

@@ -37,11 +37,29 @@ export interface PartnerContact {
   app?: PartnerApplication;
 }
 
+/**
+ * Owner account of a business: in database mode the `colaborador` profile linked to the vendor
+ * (also for businesses migrated from WordPress, which have no online application); in the preview the demo users.
+ */
+export async function vendorOwner(vendorSlug: string): Promise<{ email: string; name: string } | undefined> {
+  if (!dbMode()) {
+    const u = users.find((x) => x.vendor === vendorSlug && x.role === "colaborador");
+    return u && { email: u.email, name: u.name };
+  }
+  const db = createAdminClient();
+  const { data: v } = await db.from("vendors").select("id").eq("slug", vendorSlug).maybeSingle();
+  if (!v) return undefined;
+  const { data: p } = await db.from("profiles").select("id, name").eq("vendor_id", v.id).eq("role", "colaborador").order("created_at").limit(1).maybeSingle();
+  if (!p) return undefined;
+  const { data: au } = await db.auth.admin.getUserById(p.id);
+  return au?.user?.email ? { email: au.user.email, name: (p.name as string) || au.user.email.split("@")[0] } : undefined;
+}
+
 /** Owner email, first name and language of a business (application if signed online, else the owner account). */
 export async function partnerContact(vendorSlug: string): Promise<PartnerContact | undefined> {
   const app = (await list("application")).find((a) => a.vendorSlug === vendorSlug);
   if (app) return { email: app.email, name: app.firstName, lang: app.lang, app };
-  const owner = users.find((u) => u.vendor === vendorSlug && u.role === "colaborador");
+  const owner = await vendorOwner(vendorSlug);
   return owner ? { email: owner.email, name: owner.name.split(" ")[0], lang: "es" } : undefined;
 }
 

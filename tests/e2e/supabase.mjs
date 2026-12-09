@@ -14,7 +14,6 @@ const step = async (n, f) => { try { await f(); } catch (e) { ok(false, `${n}: $
 const db = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.SUPABASE_SERVICE_ROLE_KEY, { auth: { persistSession: false } });
 const b = await chromium.launch();
 const ADMIN = "e2e-admin@vengapass.test";
-const MARK = ` [db ${Date.now() % 100000}]`;
 let target, page;
 
 await step("catalogue in the database", async () => {
@@ -45,21 +44,6 @@ await step("test admin + login link", async () => {
   page = await (await b.newContext()).newPage();
   await page.goto(`${base}/auth/confirm?token_hash=${data.properties.hashed_token}&type=magiclink`);
   ok(new URL(page.url()).pathname.startsWith("/admin"), `magic link logs the admin in (${new URL(page.url()).pathname})`);
-});
-
-await step("dashboard reads catalogue changes from the database", async () => {
-  await db.from("offers").update({ title: target.title + MARK, short_title: target.short_title + MARK }).eq("id", target.id);
-  // The catalogue refreshes at most every 60 s (src/lib/data/catalog-db.ts).
-  await new Promise((r) => setTimeout(r, 62_000));
-  await page.goto(`${base}/admin/ofertas`);
-  await page.waitForLoadState("networkidle");
-  await page.goto(`${base}/admin/ofertas`); // the first request after the TTL triggers the reload
-  ok((await page.content()).includes(MARK.trim()), "changed title visible in Admin › Ofertas");
-});
-
-await step("cleanup", async () => {
-  await db.from("offers").update({ title: target.title, short_title: target.short_title }).eq("id", target.id);
-  ok(true, "title restored");
 });
 
 // ---------- full partner + commerce flow, everything written to the database ----------
@@ -199,6 +183,39 @@ await step("db: partner coupon → checkout → atomic use counter", async () =>
   const v = vs?.find((x) => Number(x.data.offerId) === Number(offerId));
   cpCode = v?.id; cpOrder = v?.data.orderId;
   ok(Number(v?.data.paid) < 29, `discounted voucher (paid ${v?.data.paid})`);
+});
+
+await step("db: sale e-mail reaches the owner of a business without online application", async () => {
+  // Like a vendor migrated from WordPress: vendor + offer rows written directly, owner = a colaborador profile, no application.
+  const OWNER = `owner${N}@vengapass.test`, VSLUG = `migrado-${N}`, OSLUG = `oferta-migrada-${N}`;
+  const { data: v, error: ve } = await db.from("vendors").insert({ slug: VSLUG, name: `Negocio Migrado ${N}`, category: "restaurantes", zone: "costa-adeje", status: "activo", description: "Migrado de WP (test)." }).select("id").single();
+  if (ve) throw ve;
+  const { data: o, error: oe } = await db.from("offers").insert({ slug: OSLUG, vendor_id: v.id, category: "restaurantes", zones: ["costa-adeje"], title: `Oferta migrada ${N}`, short_title: `Oferta migrada ${N}`, summary: "Test", images: ["https://images.unsplash.com/photo-1519046904884-53103b34b206?w=1200"], price: 20, original_price: 30, status: "publicada" }).select("id").single();
+  if (oe) throw oe;
+  const uid = (await db.auth.admin.createUser({ email: OWNER, email_confirm: true })).data.user.id;
+  const { error: pe } = await db.from("profiles").upsert({ id: uid, name: "Dueño Migrado", role: "colaborador", vendor_id: v.id });
+  if (pe) throw pe;
+  await new Promise((r) => setTimeout(r, 62_000)); // catalogue refresh (60 s TTL)
+  await page.goto(base + "/admin"); // first request after the TTL reloads the catalogue
+  const p = await (await b.newContext()).newPage();
+  const r = await p.goto(`${base}/producto/${OSLUG}`);
+  ok(r.status() === 200, "offer written straight to the database is live after the refresh");
+  await page.goto(base + "/admin/ofertas");
+  ok((await page.content()).includes(`Oferta migrada ${N}`), "and listed in Admin › Ofertas (catalogue reloaded from the database)");
+  await p.getByRole("button", { name: "Comprar ahora" }).click();
+  await p.waitForURL("**/finalizar-pedido", { waitUntil: "commit" });
+  await p.fill("#name", "Venta Migrado"); await p.fill("#email", `venta${N}@example.com`);
+  await p.locator("input[type=checkbox][required]").check();
+  await p.getByRole("button", { name: /Pagar/ }).click();
+  await p.waitForURL("**/pedido-confirmado**", { timeout: 15000 });
+  await page.goto(base + "/admin/emails");
+  const li = page.locator("[data-testid=outbox] li").filter({ hasText: "Nueva venta" }).filter({ hasText: OWNER });
+  ok((await li.count()) >= 1, "new-sale e-mail addressed to the profile owner");
+  const { data: vs } = await db.from("commerce_records").select("id, data").eq("kind", "voucher").eq("data->>offerId", String(o.id));
+  for (const x of vs ?? []) { await db.from("commerce_records").delete().eq("kind", "voucher").eq("id", x.id); await db.from("commerce_records").delete().eq("kind", "order").eq("id", x.data.orderId); }
+  await db.auth.admin.deleteUser(uid);
+  await db.from("offers").delete().eq("id", o.id);
+  await db.from("vendors").delete().eq("id", v.id);
 });
 
 await step("db: contact form → contact_messages", async () => {
