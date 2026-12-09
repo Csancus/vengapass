@@ -94,6 +94,29 @@ export async function createCheckoutSession(o: {
   return { id: s.id, url: s.url };
 }
 
+/**
+ * Real Stripe fee (in €) of a paid Checkout Session, from its charge's balance transaction.
+ * Undefined when it is not available yet (then payouts use the contract's estimate).
+ */
+export async function sessionStripeFee(sessionId: string): Promise<number | undefined> {
+  if (!KEY) return undefined;
+  try {
+    const res = await fetch(
+      `https://api.stripe.com/v1/checkout/sessions/${encodeURIComponent(sessionId)}?expand[]=payment_intent.latest_charge.balance_transaction`,
+      { headers: { Authorization: `Bearer ${KEY}` }, cache: "no-store" },
+    );
+    if (!res.ok) return undefined;
+    const s = (await res.json()) as { payment_intent?: { latest_charge?: { balance_transaction?: { fee?: number; currency?: string } | string } | string } | string };
+    const pi = typeof s.payment_intent === "object" ? s.payment_intent : undefined;
+    const ch = pi && typeof pi.latest_charge === "object" ? pi.latest_charge : undefined;
+    const bt = ch && typeof ch.balance_transaction === "object" ? ch.balance_transaction : undefined;
+    if (!bt || typeof bt.fee !== "number" || (bt.currency && bt.currency !== "eur")) return undefined;
+    return Math.round(bt.fee) / 100;
+  } catch {
+    return undefined;
+  }
+}
+
 export interface StripeEvent {
   id: string;
   type: string;

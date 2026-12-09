@@ -75,7 +75,12 @@ export interface OfferSubmission {
   validityDays: number;
   category: CategorySlug;
   zone: string;
+  /** Cover photo (= images[0]); kept for older records. */
   image: string;
+  /** Gallery, up to 10 photo links; the first one is the cover. */
+  images?: string[];
+  /** Scheduled publication day (YYYY-MM-DD, Canary time). Empty = as soon as it is approved. */
+  publishAt?: string;
   includes: string[];
   conditions: string[];
   days: string[];
@@ -92,7 +97,7 @@ export interface OfferSubmission {
 }
 
 /** The fields a partner edits in the offer editor (compared in the admin diff). */
-export type OfferFields = Pick<OfferSubmission, "title" | "summary" | "price" | "originalPrice" | "validityDays" | "category" | "zone" | "image" | "includes" | "conditions" | "days" | "stock">;
+export type OfferFields = Pick<OfferSubmission, "title" | "summary" | "price" | "originalPrice" | "validityDays" | "category" | "zone" | "image" | "images" | "publishAt" | "includes" | "conditions" | "days" | "stock">;
 
 export interface Feedback {
   id: string;

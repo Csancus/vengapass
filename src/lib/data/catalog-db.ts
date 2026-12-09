@@ -26,6 +26,7 @@ type OfferRow = {
   summary: string | null; sections: OfferSection[]; conditions: string[] | null; tags: string[] | null; images: string[]; price: number;
   original_price: number; validity_days: number; duration: string | null; stock: number | null; featured: boolean | null; status: Offer["status"];
   sold: number; rating: number; reviews: number; demo: boolean; created_at: string | null;
+  publish_at?: string | null; // supabase/schema.sql "scheduled offers" (absent until that migration runs)
 };
 
 const toVendor = (r: VendorRow): Vendor => ({
@@ -41,13 +42,15 @@ const toOffer = (r: OfferRow): Offer => ({
   ...(r.duration ? { duration: r.duration } : {}), summary: r.summary ?? "", sections: r.sections ?? [], conditions: r.conditions ?? [],
   tags: r.tags ?? [], sold: r.sold ?? 0, rating: Number(r.rating) || 0, reviews: r.reviews ?? 0, ...(r.stock != null ? { stock: r.stock } : {}),
   status: r.status, ...(r.featured ? { featured: true } : {}), ...(r.demo ? { demo: true } : {}), createdAt: day(r.created_at),
+  ...(r.publish_at ? { publishAt: String(r.publish_at).slice(0, 10) } : {}),
 });
 
 async function load() {
   const db = createAdminClient();
   const [v, o] = await Promise.all([
     db.from("vendors").select("slug, name, category, zone, address, phone, web, instagram, facebook, description, hours, languages, status, commission, rating, reviews, demo, created_at").order("created_at"),
-    db.from("offers").select("id, slug, vendors(slug), category, zones, title, short_title, summary, sections, conditions, tags, images, price, original_price, validity_days, duration, stock, featured, status, sold, rating, reviews, demo, created_at").order("id"),
+    // "*" so publish_at is read once its migration has run, without breaking a database that does not have it yet.
+    db.from("offers").select("*, vendors(slug)").order("id"),
   ]);
   if (v.error) throw new Error(`catalogue vendors: ${v.error.message}`);
   if (o.error) throw new Error(`catalogue offers: ${o.error.message}`);

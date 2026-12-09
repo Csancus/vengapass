@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { unoptimizedSrc } from "@/lib/format";
 import Link from "next/link";
 import { MapPin } from "lucide-react";
 import type { Offer } from "@/lib/types";
@@ -23,6 +24,7 @@ export function OfferCard({ offer: raw, priority, lang = "es" }: { offer: Offer;
       <Link href={url} className="relative block aspect-[4/3] overflow-hidden bg-mist">
         <Image
           src={offer.images[0]}
+          unoptimized={unoptimizedSrc(offer.images[0])}
           alt={offer.shortTitle}
           fill
           priority={priority}

@@ -16,7 +16,7 @@ import type { Lang } from "@/lib/i18n/config";
 import { catalogLangs } from "@/lib/i18n/localize";
 import { lp } from "@/lib/i18n/paths";
 import { categoryLinks, zoneCatIndexable, zoneLinks } from "@/lib/links";
-import { SITE, discount, eur, getCategory, getOffer, getVendor, getZone, live } from "@/lib/queries";
+import { SITE, discount, eur, fmtDate, getCategory, getOffer, getVendor, getZone, isScheduled, live, onSale } from "@/lib/queries";
 import { applyRatings, hasRealRating } from "@/lib/reviews";
 
 const T = {
@@ -31,6 +31,7 @@ const T = {
     generalTerms: "Condiciones generales de Vengapass",
     save: (x: string) => `Ahorras ${x} · IGIC incluido`,
     notPublished: "Esta oferta todavía no está publicada.",
+    scheduled: (d: string) => `Esta oferta estará disponible a partir del ${d}.`,
     secure: "Pago seguro con Stripe",
     instant: "Código único y QR al instante por email",
     gift: "Puedes regalarlo (bono sin precio)",
@@ -50,6 +51,7 @@ const T = {
     generalTerms: "Vengapass terms and conditions",
     save: (x: string) => `You save ${x} · IGIC included`,
     notPublished: "This deal is not published yet.",
+    scheduled: (d: string) => `This deal will be available from ${d}.`,
     secure: "Secure payment with Stripe",
     instant: "Unique code and QR emailed instantly",
     gift: "You can give it as a gift (voucher without a price)",
@@ -69,6 +71,7 @@ const T = {
     generalTerms: "Conditions générales de Vengapass",
     save: (x: string) => `Vous économisez ${x} · IGIC inclus`,
     notPublished: "Cette offre n’est pas encore en ligne.",
+    scheduled: (d: string) => `Cette offre sera disponible à partir du ${d}.`,
     secure: "Paiement sécurisé avec Stripe",
     instant: "Code unique et QR envoyés instantanément par e-mail",
     gift: "Idéal à offrir (bon sans prix affiché)",
@@ -88,6 +91,7 @@ const T = {
     generalTerms: "AGB von Vengapass",
     save: (x: string) => `Du sparst ${x} · inkl. IGIC`,
     notPublished: "Dieses Angebot ist noch nicht veröffentlicht.",
+    scheduled: (d: string) => `Dieses Angebot ist ab dem ${d} erhältlich.`,
     secure: "Sichere Zahlung mit Stripe",
     instant: "Persönlicher Code und QR-Code sofort per E-Mail",
     gift: "Auch als Geschenk möglich (Gutschein ohne Preis)",
@@ -107,6 +111,7 @@ const T = {
     generalTerms: "Condizioni generali di Vengapass",
     save: (x: string) => `Risparmi ${x} · IGIC inclusa`,
     notPublished: "Questa offerta non è ancora pubblicata.",
+    scheduled: (d: string) => `Questa offerta sarà disponibile dal ${d}.`,
     secure: "Pagamento sicuro con Stripe",
     instant: "Codice unico e QR via email in pochi secondi",
     gift: "Puoi regalarlo (buono senza prezzo indicato)",
@@ -126,6 +131,7 @@ const T = {
     generalTerms: "Общие условия Vengapass",
     save: (x: string) => `Вы экономите ${x} · IGIC включён`,
     notPublished: "Это предложение ещё не опубликовано.",
+    scheduled: (d: string) => `Это предложение будет доступно с ${d}.`,
     secure: "Безопасная оплата через Stripe",
     instant: "Уникальный код и QR сразу на e-mail",
     gift: "Можно подарить (купон без указания цены)",
@@ -158,7 +164,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/producto/[
     title: t.metaTitle(o.shortTitle, eur(o.price, lang), discount(o)),
     description: clip(t.metaDesc(o.summary, eur(o.originalPrice, lang), eur(o.price, lang))),
     image: o.images[0],
-    ...(o.status !== "publicada" ? { robots: { index: false } } : {}),
+    ...(!onSale(o) ? { robots: { index: false } } : {}),
   });
 }
 
@@ -202,7 +208,7 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/product
             "@type": "Offer",
             price: o.price,
             priceCurrency: "EUR",
-            availability: o.status === "publicada" ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
+            availability: onSale(o) ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
             url: `${SITE.url}${lp(lang, `/producto/${o.slug}`)}`,
             seller: { "@type": "Organization", name: "Vengapass" },
           },
@@ -300,10 +306,10 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/product
             </div>
             <p className="mt-2 text-sm font-semibold text-emerald-700">{t.save(eur(o.originalPrice - o.price, lang))}</p>
             <div className="mt-6">
-              {o.status === "publicada" ? (
+              {onSale(o) ? (
                 <AddToCartButton offer={o} vendorName={v.name} />
               ) : (
-                <p className="rounded-2xl bg-mist p-4 text-sm">{t.notPublished}</p>
+                <p className="rounded-2xl bg-mist p-4 text-sm">{o.status === "publicada" && isScheduled(o) ? t.scheduled(fmtDate(o.publishAt!, lang)) : t.notPublished}</p>
               )}
             </div>
             <ul className="mt-6 space-y-2.5 text-sm text-black/65">
@@ -347,7 +353,7 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/product
       )}
 
       {/* mobile sticky buy bar */}
-      {o.status === "publicada" && (
+      {onSale(o) && (
         <div className="fixed inset-x-0 bottom-0 z-40 flex items-center justify-between gap-4 border-t border-black/5 bg-white/95 px-4 py-3 backdrop-blur lg:hidden">
           <div>
             <span className="text-xs text-black/45 line-through">{eur(o.originalPrice, lang)}</span>

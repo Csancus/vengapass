@@ -64,6 +64,7 @@ create table offers (
   duration text, stock int, featured boolean default false,
   status offer_status not null default 'pendiente',
   i18n jsonb default '{}', -- { en: {title,summary,...}, de: {...} }
+  publish_at date, -- scheduled publication day (Canary time); null = on sale once published
   created_at timestamptz default now(), updated_at timestamptz default now()
 );
 create index on offers (status, category);
@@ -413,3 +414,7 @@ alter table voucher_reviews enable row level security;
 -- Review-request emails are logged as kind 'resena'.
 alter table email_log drop constraint if exists email_log_kind_check;
 alter table email_log add constraint email_log_kind_check check (kind in ('acceso', 'aviso', 'resena'));
+
+-- ---------- scheduled offers — 2026-12-09 ----------
+-- Offer publication day (Panel › Nueva oferta › Fecha de publicación). Safe to run more than once.
+alter table offers add column if not exists publish_at date;

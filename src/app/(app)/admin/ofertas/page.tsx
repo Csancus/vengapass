@@ -3,9 +3,10 @@ import Link from "next/link";
 import { PageHead, Panel, StatusPill, Table } from "@/components/dash";
 import { DemoBadge } from "@/components/ui";
 import { offers } from "@/lib/data/catalog";
-import { discount, eur, getCategory, getVendor, getZone } from "@/lib/queries";
+import { discount, eur, fmtDate, getCategory, getVendor, getZone, isScheduled } from "@/lib/queries";
+import { unoptimizedSrc } from "@/lib/format";
 import { reviewOffer, setOfferStatus } from "@/app/actions/partners";
-import { findOffer, offerFields } from "@/lib/partners/lifecycle";
+import { findOffer, offerFields, offerImages } from "@/lib/partners/lifecycle";
 import { list as listRecords, type OfferFields, type OfferSubmission } from "@/lib/partners/store";
 import { ReviewActions } from "../review-actions";
 import { staff } from "../guard";
@@ -15,13 +16,15 @@ export const dynamic = "force-dynamic";
 
 const LABEL: Record<keyof OfferFields, string> = {
   title: "Título", summary: "Resumen", price: "Precio Vengapass", originalPrice: "Precio normal", validityDays: "Validez (días)", category: "Categoría",
-  zone: "Zona", image: "Foto", includes: "Incluye", conditions: "Condiciones", days: "Días válidos", stock: "Límite de bonos",
+  zone: "Zona", image: "Portada", images: "Galería", publishAt: "Publicación programada", includes: "Incluye", conditions: "Condiciones", days: "Días válidos", stock: "Límite de bonos",
 };
 function show(k: keyof OfferFields, v: OfferFields[keyof OfferFields]) {
   if (v === undefined || v === "" || (Array.isArray(v) && !v.length)) return "—";
   if (k === "price" || k === "originalPrice") return eur(Number(v));
   if (k === "category") return getCategory(String(v))?.name ?? String(v);
   if (k === "zone") return getZone(String(v))?.name ?? String(v);
+  if (k === "images" && Array.isArray(v)) return `${v.length} foto${v.length === 1 ? "" : "s"}`;
+  if (k === "publishAt") return fmtDate(String(v));
   if (Array.isArray(v)) return v.join(" · ");
   return String(v);
 }
@@ -94,7 +97,7 @@ export default async function AdminOffers() {
                 <div className="flex min-w-0 gap-3">
                   {o.image && (
                     <span className="relative size-16 shrink-0 overflow-hidden rounded-xl">
-                      <Image src={o.image} alt="" fill sizes="64px" className="object-cover" />
+                      <Image src={o.image} alt="" fill sizes="64px" unoptimized={unoptimizedSrc(o.image)} className="object-cover" />
                     </span>
                   )}
                   <div className="min-w-0">
@@ -103,6 +106,16 @@ export default async function AdminOffers() {
                     <p className="mt-1 max-w-2xl text-sm text-black/70">{o.summary}</p>
                     {o.includes.length > 0 && <p className="mt-1 text-xs text-black/50">Incluye: {o.includes.join(" · ")}</p>}
                     {o.conditions.length > 0 && <p className="text-xs text-black/50">Condiciones: {o.conditions.join(" · ")}</p>}
+                    {o.publishAt && <p className="mt-1 text-xs font-semibold text-brand-700">Programada: se publicará el {fmtDate(o.publishAt)} (si la apruebas antes)</p>}
+                    {offerImages(o).length > 1 && (
+                      <div className="mt-2 flex gap-1.5 overflow-x-auto" data-testid="submission-gallery">
+                        {offerImages(o).map((src) => (
+                          <a key={src} href={src} target="_blank" rel="noopener" className="relative h-10 w-14 shrink-0 overflow-hidden rounded-lg ring-1 ring-black/10">
+                            <Image src={src} alt="" fill sizes="56px" unoptimized={unoptimizedSrc(src)} className="object-cover" />
+                          </a>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 </div>
                 <ReviewActions
@@ -123,7 +136,7 @@ export default async function AdminOffers() {
               <td className="px-5 py-3">
                 <div className="flex items-center gap-3">
                   <span className="relative size-11 shrink-0 overflow-hidden rounded-xl">
-                    <Image src={o.images[0]} alt="" fill sizes="44px" className="object-cover" />
+                    <Image src={o.images[0]} alt="" fill sizes="44px" unoptimized={unoptimizedSrc(o.images[0])} className="object-cover" />
                   </span>
                   <span>
                     {o.status === "archivada" ? <span className="font-medium">{o.shortTitle}</span> : <Link href={`/producto/${o.slug}`} target="_blank" className="font-medium hover:text-brand-600">{o.shortTitle}</Link>}
@@ -141,6 +154,7 @@ export default async function AdminOffers() {
               <td className="px-5 py-3">
                 <div className="flex items-center justify-end gap-2">
                   <StatusPill s={o.status} />
+                  {o.status === "publicada" && isScheduled(o) && <span className="chip bg-brand-50 px-2 py-0.5 text-[11px] text-brand-700">Programada · {fmtDate(o.publishAt!)}</span>}
                   <ReviewActions
                     actions={[
                       ...(["pendiente", "pausada", "borrador"].includes(o.status) ? [{ label: "Publicar", run: setOfferStatus.bind(null, o.id, "publicada") }] : []),

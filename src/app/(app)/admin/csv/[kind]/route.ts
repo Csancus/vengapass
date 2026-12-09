@@ -26,7 +26,7 @@ export async function GET(_req: Request, ctx: RouteContext<"/admin/csv/[kind]">)
 
   if (kind === "pagos") {
     const pos = await payoutsWithState();
-    return csvResponse(`vengapass-pagos-${date}.csv`, ["id", "periodo", "negocio", "bonos_canjeados", "bruto", "comision", "neto", "estado", "motivo_retencion", "pagado"], pos.map((p) => [p.id, p.period, vendorName(p.vendor), p.vouchers, p.gross, p.commission, p.net, p.status, p.holdReason ?? "", csvDate(p.paidAt)]));
+    return csvResponse(`vengapass-pagos-${date}.csv`, ["id", "periodo", "negocio", "bonos_canjeados", "bruto", "comision_stripe", "comision", "neto", "estado", "motivo_retencion", "pagado"], pos.map((p) => [p.id, p.period, vendorName(p.vendor), p.vouchers, p.gross, p.stripeFee ?? 0, p.commission, p.net, p.status, p.holdReason ?? "", csvDate(p.paidAt)]));
   }
 
   if (kind === "negocios") {

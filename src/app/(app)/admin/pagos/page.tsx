@@ -21,7 +21,7 @@ export default async function AdminPayouts() {
     <>
       <PageHead
         title="Pagos a negocios"
-        sub="Liquidación mensual de bonos canjeados (solo canjeados). Retén un pago si hay una disputa, un contracargo o una revisión antifraude (cláusula 5)."
+        sub="Liquidación mensual de bonos canjeados (solo canjeados). Primero se descuenta la comisión de Stripe y la comisión se aplica sobre el resto (cláusula 5). Retén un pago si hay una disputa, un contracargo o una revisión antifraude (cláusula 5)."
         action={
           <div className="flex flex-wrap gap-2">
             <CsvLink href="/admin/csv/pagos">Exportar CSV</CsvLink>
@@ -56,13 +56,14 @@ export default async function AdminPayouts() {
         </div>
       </Panel>
       <Panel className="mt-6">
-        <Table head={["Periodo", "Negocio", "Bonos", "Bruto", "Comisión", "Neto", "Estado"]}>
+        <Table head={["Periodo", "Negocio", "Bonos", "Bruto", "Stripe", "Comisión", "Neto", "Estado"]}>
           {payouts.map((p) => (
             <tr key={p.id} data-payout={p.id}>
               <td className="px-5 py-2.5 font-semibold">{p.period}</td>
               <td className="px-5 py-2.5">{getVendor(p.vendor)?.name}</td>
               <td className="px-5 py-2.5">{p.vouchers}</td>
               <td className="px-5 py-2.5">{eur(p.gross)}</td>
+              <td className="px-5 py-2.5 text-black/50">{eur(p.stripeFee ?? 0)}</td>
               <td className="px-5 py-2.5 text-black/50">{eur(p.commission)}</td>
               <td className="px-5 py-2.5 font-bold">{eur(p.net)}</td>
               <td className="px-5 py-2.5">

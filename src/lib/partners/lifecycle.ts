@@ -2,10 +2,11 @@ import "server-only";
 import type { Lang } from "@/lib/i18n/config";
 import { offers, vendors } from "@/lib/data/catalog";
 import { users } from "@/lib/data/ops";
-import { livePayouts } from "@/lib/commerce/payouts";
+import { livePayouts, redeemedSplits } from "@/lib/commerce/payouts";
 import { allVouchers } from "@/lib/commerce/store";
 import { createAdminClient, supabaseEnabled } from "@/lib/supabase/server";
 import type { Offer, Payout, Vendor } from "@/lib/types";
+import { todayCanary } from "@/lib/format";
 import { list, type ExitReport, type OfferFields, type PartnerApplication } from "./store";
 
 // Shared helpers of the partner lifecycle: contacts, live offer/vendor changes, payouts with admin state,
@@ -80,11 +81,21 @@ export function offerFields(o: Offer): OfferFields {
     category: o.category,
     zone: o.zones[0] ?? "",
     image: o.images[0] ?? "",
+    images: o.images,
+    publishAt: o.publishAt && o.publishAt > todayCanary() ? o.publishAt : undefined,
     includes: o.sections.find((s) => s.list)?.list ?? [],
     conditions: o.conditions,
     days: daysSection ? daysSection.split(",").map((d) => d.trim()).filter(Boolean) : ["L", "M", "X", "J", "V", "S", "D"],
     stock: o.stock,
   };
+}
+
+export const MAX_OFFER_IMAGES = 10;
+
+/** The offer's gallery from editor fields (older records only have the cover in `image`). */
+export function offerImages(f: Pick<OfferFields, "image" | "images">, fallback: string[] = []): string[] {
+  const list = f.images?.length ? f.images : f.image ? [f.image, ...fallback.filter((x) => x !== f.image)] : fallback;
+  return [...new Set(list.filter(Boolean))].slice(0, MAX_OFFER_IMAGES);
 }
 
 export function offerSections(f: Pick<OfferFields, "summary" | "includes" | "days">) {
@@ -97,16 +108,15 @@ export function offerSections(f: Pick<OfferFields, "summary" | "includes" | "day
 
 /** Apply approved changes to a live offer. Status, slug, sales and ratings stay as they are. */
 export async function applyOfferFields(o: Offer, f: OfferFields) {
-  const image = f.image || o.images[0];
-  const images = [image, ...o.images.filter((x) => x !== image && x !== o.images[0])];
+  const images = offerImages(f, o.images);
   const patch = {
     title: f.title, shortTitle: f.title.slice(0, 60), summary: f.summary, price: f.price, originalPrice: f.originalPrice, validityDays: f.validityDays,
-    category: f.category, zones: [f.zone, ...o.zones.slice(1).filter((z) => z !== f.zone)], images, sections: offerSections(f), conditions: f.conditions, stock: f.stock,
+    category: f.category, zones: [f.zone, ...o.zones.slice(1).filter((z) => z !== f.zone)], images, sections: offerSections(f), conditions: f.conditions, stock: f.stock, publishAt: f.publishAt,
   };
   if (dbMode()) {
     const { error } = await createAdminClient()
       .from("offers")
-      .update({ title: patch.title, short_title: patch.shortTitle, summary: patch.summary, price: patch.price, original_price: patch.originalPrice, validity_days: patch.validityDays, category: patch.category, zones: patch.zones, images: patch.images, sections: patch.sections, conditions: patch.conditions, stock: patch.stock ?? null })
+      .update({ title: patch.title, short_title: patch.shortTitle, summary: patch.summary, price: patch.price, original_price: patch.originalPrice, validity_days: patch.validityDays, category: patch.category, zones: patch.zones, images: patch.images, sections: patch.sections, conditions: patch.conditions, stock: patch.stock ?? null, ...(patch.publishAt || o.publishAt ? { publish_at: patch.publishAt ?? null } : {}) }) // publish_at: supabase/schema.sql "scheduled offers"
       .eq("slug", o.slug);
     if (error) throw new Error(error.message);
   }
@@ -153,17 +163,14 @@ export const payoutsFor = async (vendorSlug: string) => (await payoutsWithState(
 // ---------------------------------------------------------------- exit report (contract clause 9)
 
 export async function exitReport(vendorSlug: string): Promise<ExitReport> {
-  const v = findVendor(vendorSlug);
   const mine = new Map(offers.filter((o) => o.vendor === vendorSlug).map((o) => [o.id, o]));
   const vs = (await allVouchers()).filter((x) => mine.has(x.offerId));
   const active = vs.filter((x) => x.status === "activo");
   const pos = await payoutsFor(vendorSlug);
   // Redeemed vouchers whose monthly payout is not paid yet (pending or on hold).
   const paidPeriods = new Set(pos.filter((p) => p.status === "pagado").map((p) => p.period));
-  const unsettled = vs.filter((x) => x.status === "canjeado" && x.redeemedAt && !paidPeriods.has(x.redeemedAt.slice(0, 7)));
+  const unsettled = (await redeemedSplits(vendorSlug)).filter((x) => !paidPeriods.has(x.period));
   const price = (x: (typeof vs)[number]) => x.paid ?? mine.get(x.offerId)?.price ?? 0;
-  const gross = unsettled.reduce((s, x) => s + price(x), 0);
-  const commission = Math.round(gross * (v?.commission ?? 0)) / 100;
   return {
     activeVouchers: active.length,
     activeValue: Math.round(active.reduce((s, x) => s + price(x), 0) * 100) / 100,
@@ -171,7 +178,7 @@ export async function exitReport(vendorSlug: string): Promise<ExitReport> {
     lastExpiry: active.map((x) => x.expiresAt).sort().at(-1),
     pendingPayouts: pos.filter((p) => p.status !== "pagado").map((p) => ({ id: p.id, period: p.period, net: p.net, status: p.status })),
     unsettledRedeemed: unsettled.length,
-    unsettledNet: Math.round((gross - commission) * 100) / 100,
+    unsettledNet: Math.round(unsettled.reduce((s, x) => s + x.split.net, 0) * 100) / 100,
     generatedAt: new Date().toISOString(),
   };
 }

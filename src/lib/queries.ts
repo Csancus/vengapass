@@ -2,6 +2,7 @@ import { categories, offers, vendors, zones } from "./data/catalog";
 import type { CategorySlug, Offer } from "./types";
 import type { Lang } from "./i18n/config";
 import { locCategory, locOffer, locVendor, locZone } from "./i18n/localize";
+import { todayCanary } from "./format";
 export { eur, fmtDate } from "./format";
 
 export const SITE = {
@@ -23,7 +24,12 @@ export const SITE = {
 
 const opt = <T, R>(x: T | undefined, f: (x: T) => R) => (x ? f(x) : undefined);
 
-export const live = (lang: Lang = "es") => offers.filter((o) => o.status === "publicada").map((o) => locOffer(o, lang));
+/** Scheduled for a later day (publishAt in the future): not shown or sold yet. */
+export const isScheduled = (o: Pick<Offer, "publishAt">, today = todayCanary()) => !!o.publishAt && o.publishAt > today;
+/** Published and its scheduled date (if any) has arrived: visible and buyable. */
+export const onSale = (o: Pick<Offer, "status" | "publishAt">) => o.status === "publicada" && !isScheduled(o);
+
+export const live = (lang: Lang = "es") => offers.filter(onSale).map((o) => locOffer(o, lang));
 export const getOffer = (slug: string, lang: Lang = "es") => opt(offers.find((o) => o.slug === slug), (o) => locOffer(o, lang));
 export const getOfferById = (id: number, lang: Lang = "es") => opt(offers.find((o) => o.id === id), (o) => locOffer(o, lang));
 export const getVendor = (slug: string, lang: Lang = "es") => opt(vendors.find((v) => v.slug === slug), (v) => locVendor(v, lang));

@@ -1,4 +1,7 @@
 import { timingSafeEqual } from "node:crypto";
+import { revalidatePath } from "next/cache";
+import { offers } from "@/lib/data/catalog";
+import { todayCanary } from "@/lib/format";
 import { sendExpiryReminder, sendReviewRequest } from "@/lib/commerce/emails";
 import { getOrder, isLiveOrder, rawVouchers, save } from "@/lib/commerce/store";
 import { stripeEnabled } from "@/lib/commerce/stripe";
@@ -26,6 +29,7 @@ function authorized(req: Request) {
  * 3. review request to the buyer at least a day after a voucher was redeemed, once per voucher
  *    (reviewRequestedAt, written before sending so a retry can never email twice). Only vouchers redeemed in
  *    the last REVIEW_WINDOW days (no backlog of old redemptions), never no-shows, never suppressed addresses.
+ * 4. offers scheduled for today (publishAt) go live: the static listings are refreshed.
  */
 export async function GET(req: Request) {
   if (!authorized(req)) return new Response("Unauthorized", { status: 401 });
@@ -49,7 +53,10 @@ export async function GET(req: Request) {
     }
   }
   const reviews = await reviewRequests(now);
-  return Response.json({ ok: true, expired, reminded, ...reviews, at: new Date(now).toISOString() });
+  const today = todayCanary(new Date(now));
+  const scheduled = offers.filter((o) => o.status === "publicada" && o.publishAt === today).length;
+  if (scheduled) revalidatePath("/[lang]", "layout"); // shop, category, zone and home listings
+  return Response.json({ ok: true, expired, reminded, ...reviews, scheduled, at: new Date(now).toISOString() });
 }
 
 async function reviewRequests(now: number) {

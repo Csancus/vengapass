@@ -1,7 +1,8 @@
 import { redirect } from "next/navigation";
 import { PageHead } from "@/components/dash";
 import { categories, zones } from "@/lib/data/catalog";
-import { findOffer, offerFields, vendorCanSell } from "@/lib/partners/lifecycle";
+import { findOffer, offerFields, offerImages, vendorCanSell } from "@/lib/partners/lifecycle";
+import { onSale } from "@/lib/queries";
 import { list, type OfferFields } from "@/lib/partners/store";
 import { supabaseEnabled } from "@/lib/supabase/server";
 import { vendorContext } from "../../data";
@@ -12,7 +13,7 @@ export const dynamic = "force-dynamic";
 
 const toDraft = (f: OfferFields) => ({
   title: f.title, summary: f.summary, price: f.price, originalPrice: f.originalPrice, validityDays: f.validityDays, category: f.category, zone: f.zone,
-  image: f.image || "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=1200&q=75&auto=format&fit=crop", includes: f.includes.join("\n"), conditions: f.conditions.join("\n"), days: f.days, stock: f.stock,
+  images: offerImages(f), publishAt: f.publishAt, includes: f.includes.join("\n"), conditions: f.conditions.join("\n"), days: f.days, stock: f.stock,
 });
 
 export default async function NewOffer({ searchParams }: PageProps<"/panel/ofertas/nueva">) {
@@ -28,6 +29,7 @@ export default async function NewOffer({ searchParams }: PageProps<"/panel/ofert
   // ?reenviar=<submission id>: fix a rejected submission and send it again.
   const rejected = typeof sp.reenviar === "string" ? subs.find((o) => o.id === sp.reenviar && o.status === "rechazada") : undefined;
 
+  const rejectedLive = rejected?.revisionOf ? findOffer(rejected.revisionOf) : undefined;
   const initial = openRevision ? toDraft(openRevision) : editing ? toDraft(offerFields(editing)) : rejected ? toDraft(rejected) : undefined;
   const title = editing ? "Editar oferta publicada" : rejected ? "Corregir y reenviar" : "Nueva oferta";
   const sub = editing
@@ -49,6 +51,7 @@ export default async function NewOffer({ searchParams }: PageProps<"/panel/ofert
         revisionOf={editing?.id}
         resubmit={rejected?.id}
         uploads={supabaseEnabled && !!process.env.SUPABASE_SERVICE_ROLE_KEY}
+        canSchedule={!(editing && onSale(editing)) && !(rejectedLive && onSale(rejectedLive))}
       />
     </>
   );

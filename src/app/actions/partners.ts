@@ -9,11 +9,12 @@ import { users } from "@/lib/data/ops";
 import { notify, notifyAdmin } from "@/lib/email/notify";
 import { contractText, CONTRACT_VERSION, DEFAULT_COMMISSION, hashText, maskIban, normalizeIban, validIban, validTaxId } from "@/lib/partners/contract";
 import { findApplicationByToken, get, insert, list, newId, newToken, update, type Feedback, type OfferFields, type OfferSubmission, type PartnerApplication } from "@/lib/partners/store";
-import { applyOfferFields, findOffer, findVendor, linkExpired, offerFields, offerSections, partnerContact, setOfferLiveStatus, vendorCanSell } from "@/lib/partners/lifecycle";
+import { MAX_OFFER_IMAGES, applyOfferFields, findOffer, findVendor, linkExpired, offerFields, offerImages, offerSections, partnerContact, setOfferLiveStatus, vendorCanSell } from "@/lib/partners/lifecycle";
+import { fmtDate, todayCanary } from "@/lib/format";
 import { logActivity } from "@/lib/activity";
 import { isLang, pickLang, type Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
-import { SITE } from "@/lib/queries";
+import { SITE, onSale } from "@/lib/queries";
 import { applyRatings } from "@/lib/reviews";
 import { createAdminClient, supabaseEnabled } from "@/lib/supabase/server";
 import type { CategorySlug, Offer, Vendor } from "@/lib/types";
@@ -343,7 +344,7 @@ const guessZone = (city: string) => ZONE_BY_CITY.find(([re]) => re.test(city))?.
 
 // ---------------------------------------------------------------- 4. offers
 
-const FIELD_KEYS = ["title", "summary", "price", "originalPrice", "validityDays", "category", "zone", "image", "includes", "conditions", "days", "stock"] as const;
+const FIELD_KEYS = ["title", "summary", "price", "originalPrice", "validityDays", "category", "zone", "image", "images", "publishAt", "includes", "conditions", "days", "stock"] as const;
 const pickFields = (o: OfferFields): OfferFields => Object.fromEntries(FIELD_KEYS.map((k) => [k, o[k]])) as unknown as OfferFields;
 
 /**
@@ -356,10 +357,18 @@ export async function submitOffer(_p: FormState, fd: FormData): Promise<FormStat
   const vendor = vendors.find((v) => v.slug === u.vendor);
   if (!vendorCanSell(vendor)) return { status: "error", message: "Tu negocio está dado de baja: no se pueden enviar ofertas. Escríbenos a info@vengapass.com para reactivarlo." };
   const lines = (k: string) => s(fd, k, 3000).split("\n").map((x) => x.trim()).filter(Boolean).slice(0, 20);
+  const rawImages = fd.getAll("images").map((x) => String(x).trim()).filter(Boolean);
+  if (rawImages.length > MAX_OFFER_IMAGES) return { status: "error", message: `Máximo ${MAX_OFFER_IMAGES} fotos por oferta.` };
+  if (rawImages.some((x) => x.length > 500 || !/^https:\/\/\S+$/.test(x))) return { status: "error", message: "Cada foto debe ser un enlace que empiece por https://" };
+  const images = [...new Set(rawImages)];
+  const publishRaw = s(fd, "publishAt", 10);
+  const today = todayCanary();
+  if (publishRaw && (!/^\d{4}-\d{2}-\d{2}$/.test(publishRaw) || Number.isNaN(Date.parse(publishRaw)))) return { status: "error", message: "La fecha de publicación no es válida." };
+  if (publishRaw && publishRaw > todayCanary(new Date(Date.now() + 365 * 86_400_000))) return { status: "error", message: "Puedes programar una oferta como máximo con un año de antelación." };
   const f: OfferFields = {
     title: s(fd, "title", 110), summary: s(fd, "summary", 400), price: Number(fd.get("price")), originalPrice: Number(fd.get("originalPrice")),
     validityDays: Math.min(90, Math.max(7, Number(fd.get("validityDays")) || 90)) /* contract 3.2: max 3 months */, category: s(fd, "category", 30) as CategorySlug, zone: s(fd, "zone", 60),
-    image: s(fd, "image", 500), includes: lines("includes"), conditions: lines("conditions"), days: fd.getAll("days").map(String).slice(0, 7),
+    image: images[0] ?? "", images, publishAt: publishRaw && publishRaw > today ? publishRaw : undefined, includes: lines("includes"), conditions: lines("conditions"), days: fd.getAll("days").map(String).slice(0, 7),
     stock: Number(fd.get("stock")) > 0 ? Number(fd.get("stock")) : undefined,
   };
   if (f.title.length < 8 || f.summary.length < 10) return { status: "error", message: "Completa el título y el resumen." };
@@ -376,8 +385,10 @@ export async function submitOffer(_p: FormState, fd: FormData): Promise<FormStat
     const live = findOffer(revisionOf);
     if (!live || live.vendor !== u.vendor) return { status: "error", message: "No encontramos esa oferta." };
     if (live.status === "archivada") return { status: "error", message: "La oferta está archivada y no se puede editar." };
+    // An offer that is already on sale cannot be pushed back to a later date (only offers not live yet are scheduled).
+    if (f.publishAt && onSale(live)) return { status: "error", message: "Esta oferta ya está a la venta: no se puede programar para otra fecha. Si quieres retirarla, páusala." };
     const previous = offerFields(live);
-    if (!f.image) f.image = previous.image; // the editor leaves the photo field empty for the placeholder
+    if (!f.images?.length) { f.images = previous.images; f.image = previous.image; } // no photos sent: keep the current ones
     if (FIELD_KEYS.every((k) => JSON.stringify(previous[k]) === JSON.stringify(f[k]))) return { status: "error", message: "No has cambiado nada." };
     // One open revision per offer: a new edit replaces the pending one.
     const open = all.find((x) => x.revisionOf === revisionOf && x.status === "pendiente");
@@ -462,8 +473,14 @@ export async function reviewOffer(id: string, decision: "publicada" | "rechazada
   const noteEn = n ? `\n\nNote from the team: ${n}` : "";
   const why = n ? `\n\nMotivo: ${n}` : "";
   const whyEn = n ? `\n\nReason: ${n}` : "";
+  const scheduled = decision === "publicada" && !!o.publishAt && o.publishAt > todayCanary();
   const m =
-    decision === "publicada"
+    scheduled
+      ? {
+          es: { subject: `Oferta aprobada y programada: ${o.title}`, heading: "Tu oferta está aprobada y programada 🗓️", body: `Hemos revisado «${o.title}» y queda programada: se publicará en VENGA!PASS el ${fmtDate(o.publishAt!)} (hora de Canarias). Hasta ese día no se ve ni se puede comprar.${noteEs}`, ctaLabel: "Ver mis ofertas" },
+          en: { subject: `Offer approved and scheduled: ${o.title}`, heading: "Your offer is approved and scheduled 🗓️", body: `We have reviewed “${o.title}” and it is scheduled: it goes live on VENGA!PASS on ${fmtDate(o.publishAt!, "en")} (Canary time). Until then it is not shown or sold.${noteEn}`, ctaLabel: "See my offers" },
+        }
+      : decision === "publicada"
       ? isChange
         ? {
             es: { subject: `Cambios publicados: ${o.title}`, heading: "Los cambios de tu oferta ya están publicados", body: `Hemos revisado los cambios de «${o.title}» y ya se ven en VENGA!PASS. Los bonos ya vendidos mantienen sus condiciones.${noteEs}`, ctaLabel: "Ver la oferta" },
@@ -482,11 +499,12 @@ export async function reviewOffer(id: string, decision: "publicada" | "rechazada
             es: { subject: `Tu oferta necesita cambios: ${o.title}`, heading: "Revisa tu oferta", body: `Hemos revisado «${o.title}» y por ahora no podemos publicarla.${why}\n\nPuedes corregirla y reenviarla desde tu panel (Mis ofertas › Corregir y reenviar).`, ctaLabel: "Ir a mis ofertas" },
             en: { subject: `Your offer needs changes: ${o.title}`, heading: "Please review your offer", body: `We have reviewed “${o.title}” and cannot publish it for now.${whyEn}\n\nYou can fix it and send it again from your dashboard (My offers › Fix and resend).`, ctaLabel: "Go to my offers" },
           };
-  await mailPartner(o.vendorSlug, m, decision === "publicada" ? `/producto/${publishedSlug}` : "/panel/ofertas", o.ownerEmail);
+  await mailPartner(o.vendorSlug, m, decision === "publicada" && !scheduled ? `/producto/${publishedSlug}` : "/panel/ofertas", o.ownerEmail);
   revalidatePath("/admin/ofertas");
   revalidatePath("/panel/ofertas");
   if (decision === "publicada") revalidatePath("/[lang]", "layout"); // shop, category and zone listings
   const what = isChange ? "Cambios" : "Oferta";
+  if (scheduled) return { status: "ok", message: `${what} aprobad${isChange ? "os" : "a"} y programad${isChange ? "os" : "a"} para el ${fmtDate(o.publishAt!)}. Negocio avisado.` };
   return { status: "ok", message: decision === "publicada" ? `${what} publicad${isChange ? "os" : "a"} y negocio avisado.` : `${what} rechazad${isChange ? "os" : "a"} y negocio avisado.` };
 }
 
@@ -494,13 +512,15 @@ async function publishOffer(o: OfferSubmission): Promise<string> {
   let slug = slugify(o.title);
   if (offers.some((x) => x.slug === slug)) slug = `${slug}-${o.id.slice(-4)}`;
   const sections = offerSections(o);
-  const image = o.image || "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=1200&q=75&auto=format&fit=crop";
+  const gallery = offerImages(o);
+  const images = gallery.length ? gallery : ["https://images.unsplash.com/photo-1519046904884-53103b34b206?w=1200&q=75&auto=format&fit=crop"];
+  const publishAt = o.publishAt && o.publishAt > todayCanary() ? o.publishAt : undefined;
   if (supabaseEnabled && process.env.SUPABASE_SERVICE_ROLE_KEY) {
     const db = createAdminClient();
     const { data: v, error: vErr } = await db.from("vendors").select("id").eq("slug", o.vendorSlug).maybeSingle();
     if (vErr) throw new Error(vErr.message);
     if (!v?.id) throw new Error(`el negocio ${o.vendorSlug} no existe en la base de datos`);
-    const row = { vendor_id: v.id, category: o.category, zones: [o.zone], title: o.title, short_title: o.title.slice(0, 60), summary: o.summary, sections, conditions: o.conditions, images: [image], price: o.price, original_price: o.originalPrice, validity_days: o.validityDays, stock: o.stock ?? null, status: "publicada" };
+    const row = { vendor_id: v.id, category: o.category, zones: [o.zone], title: o.title, short_title: o.title.slice(0, 60), summary: o.summary, sections, conditions: o.conditions, images, price: o.price, original_price: o.originalPrice, validity_days: o.validityDays, stock: o.stock ?? null, status: "publicada", ...(publishAt ? { publish_at: publishAt } : {}) };
     // The slug may already be taken by an offer that only exists in the database: retry with a suffix.
     for (const candidate of [slug, `${slugify(o.title)}-${o.id.slice(-4)}`, `${slugify(o.title)}-${Date.now().toString(36)}`]) {
       const { error } = await db.from("offers").insert({ ...row, slug: candidate });
@@ -514,8 +534,8 @@ async function publishOffer(o: OfferSubmission): Promise<string> {
   }
   const offer: Offer = {
     id: Math.max(...offers.map((x) => x.id)) + 1, slug, title: o.title, shortTitle: o.title.slice(0, 60), vendor: o.vendorSlug, category: o.category, zones: [o.zone],
-    images: [image], price: o.price, originalPrice: o.originalPrice, validityDays: o.validityDays, summary: o.summary, sections, conditions: o.conditions,
-    tags: [], sold: 0, rating: 0, reviews: 0, stock: o.stock, status: "publicada", createdAt: new Date().toISOString().slice(0, 10),
+    images, price: o.price, originalPrice: o.originalPrice, validityDays: o.validityDays, summary: o.summary, sections, conditions: o.conditions,
+    tags: [], sold: 0, rating: 0, reviews: 0, stock: o.stock, status: "publicada", createdAt: new Date().toISOString().slice(0, 10), publishAt,
   };
   offers.push(offer);
   return slug;
