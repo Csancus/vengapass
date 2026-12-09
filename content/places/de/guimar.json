@@ -1,0 +1,111 @@
+{
+  "name": "Güímar",
+  "hub": {
+    "metaTitle": "Güímar, Teneriffa: Pyramiden, Malpaís & Sehenswürdigkeiten",
+    "metaDescription": "Güímar, Teneriffa: die Pyramiden, das Malpaís, El Puertito, der Strand El Socorro, die Romería im September und die Anreise über die TF-1.",
+    "h1": "Güímar, Teneriffa: Reiseführer für den Ort",
+    "h2": "Güímar Sehenswürdigkeiten und was dich erwartet",
+    "intro": "Güímar an der Ostküste Teneriffas gibt dem großen Tal seinen Namen, das sich zwischen Gipfel und Meer öffnet, einer der markantesten Landschaften der Insel. Hier findest du Weinberge am Hang, ein fast unberührtes Lavafeld (Malpaís) an der Küste und die berühmten Pyramiden von Güímar. Der Überlieferung nach erschien hier die Virgen de Candelaria den Guanchen, und diese Geschichte wird jeden September bei der Romería del Socorro lebendig. Ein Pflichtbesuch, um den [Süden Teneriffas](/tenerife/sur) jenseits der Touristenstrände zu verstehen.",
+    "sections": [
+      {
+        "h2": "Wo liegt Güímar und wie kommst du hin?",
+        "md": "Güímar liegt auf halbem Weg zwischen Santa Cruz und dem Süden, zwischen den Gemeinden [Arafo](/tenerife/arafo) und [Fasnia](/tenerife/fasnia), mit [Candelaria](/tenerife/candelaria) ganz in der Nähe. Du erreichst es über die **TF-1** (Autopista del Sur), mit Ausfahrten nach Güímar, El Puertito und an die Küste, in etwa 25 bis 30 Minuten von der Hauptstadt. Die alte Landstraße des Südens, die **TF-28**, führt durch den Ortskern und steigt mit spektakulären Ausblicken den Hang hinauf.\n\nEs gibt „Guaguas“ (Busse) von TITSA ab Santa Cruz und von anderen Orten im Süden. Um zwischen Ortskern, Küste und Aussichtspunkten unterwegs zu sein, bist du mit dem Auto viel freier."
+      },
+      {
+        "h2": "Ortsteile und Gegenden",
+        "md": "- **Güímar Ortskern**: die Kirche San Pedro, das ehemalige Dominikanerkloster und Gassen mit traditionellen Häusern.\n- **El Puertito de Güímar**: kleiner Fischerort mit Strand, Promenade und Küstendorf-Flair.\n- **El Socorro**: Strand mit schwarzem Sand und Kapelle, Schauplatz der Romería.\n- **Mittellagen und Höhen**: bäuerliche Ortsteile, Weinberge auf Terrassen und der Zugang zu den Kiefernwäldern der Corona Forestal."
+      },
+      {
+        "h2": "Natur und Strände",
+        "md": "Der große Naturschatz ist das **Malpaís de Güímar**, ein Naturschutzgebiet (Reserva Natural Especial) an der Küste: Lavaströme, der Kegel der Montaña Grande und eine Vegetation aus Kandelaber-Wolfsmilch (Cardón) und Tabaiba, angepasst an die Trockenheit. Ein Wanderweg führt von El Puertito hindurch.\n\nAn der Küste liegen der **Strand von El Socorro**, mit schwarzem Sand und bei Surfern beliebt, und der Strand von **El Puertito**. Im Landesinneren ist der **Barranco de Badajoz** eine der bekanntesten Schluchten der Insel, wobei der Zugang wegen Steinschlag eingeschränkt sein kann. Von der TF-28 bietet der **Mirador de Don Martín** das beste Panorama über das Tal und zählt zu den umfassendsten [Aussichtspunkten auf Teneriffa](/tenerife/top-10/miradores-de-tenerife)."
+      },
+      {
+        "h2": "Küche und Produkte",
+        "md": "Das Tal hat eine eigene Herkunftsbezeichnung, die **DO Valle de Güímar**, mit Weinbergen am Hang, die vor allem Weißweine hervorbringen. An der Küste gibt es frischen Fisch mit Papas arrugadas und Mojo; in den Mittellagen deftige Eintöpfe, Ziegenfleisch und Kaninchen in Salmorejo-Marinade. Wenn du essen oder etwas trinken gehst, schau dir die [Angebote für Getränke und Weinproben auf Teneriffa](/categoria-producto/bebidas) an."
+      },
+      {
+        "h2": "Kultur und Feste",
+        "md": "Güímar war eines der Guanchen-Königreiche (Menceyatos) Teneriffas. Der **Ethnografische Park Pirámides de Güímar** zeigt stufenförmige Bauten aus Trockenmauerwerk, über die viel diskutiert wurde: Der Forscher Thor Heyerdahl vertrat einen antiken Ursprung, während die archäologische Forschung auf landwirtschaftliche Bauten aus historischer Zeit hinweist. Zum Park gehören ein Museum und Gärten.\n\nDas Fest schlechthin ist die **Romería del Socorro** am **7. September**: Die Marienfigur wird vom Ortskern hinunter zur Kapelle am Meer getragen, und man stellt die Erscheinung der Jungfrau vor den Guanchen-Hirten nach."
+      },
+      {
+        "h2": "Beste Reisezeit und Unterkunft",
+        "md": "Güímar kannst du das ganze Jahr genießen: Das Tal hat ein mildes Klima, in den Mittellagen etwas kühler. Der September ist wegen der Romería der Monat mit dem meisten Charakter. Zum Übernachten gibt es Landhäuser in den Mittellagen und Unterkünfte am Meer in El Puertito; viele Besucher wohnen in Candelaria oder im Süden und kommen als Tagesausflug. Zur Planung deines Besuchs schau dir die [Unternehmungen in Güímar](/tenerife/guimar/que-hacer) an."
+      }
+    ],
+    "facts": [
+      { "label": "Region", "value": "Süden Teneriffas (Valle de Güímar)" },
+      { "label": "Anreise", "value": "TF-1 oder TF-28, etwa 25–30 Min. von Santa Cruz" },
+      { "label": "Nicht verpassen", "value": "Pyramiden von Güímar und Malpaís de Güímar" },
+      { "label": "Wichtigstes Fest", "value": "Romería del Socorro (7. September)" },
+      { "label": "Beste Reisezeit", "value": "Ganzjährig; September für die Romería" }
+    ],
+    "faq": [
+      { "q": "Was sind die Pyramiden von Güímar?", "a": "Es sind stufenförmige Bauten aus Trockenmauerwerk in einem ethnografischen Park mit Museum und Garten. Über ihren Ursprung wurde viel diskutiert; die am meisten anerkannte Erklärung ist eine landwirtschaftliche." },
+      { "q": "Kann man durch das Malpaís de Güímar wandern?", "a": "Ja, es gibt einen markierten Wanderweg ab El Puertito. Es ist Lavagelände ohne Schatten: Nimm Wasser, eine Kappe und feste Schuhe mit." },
+      { "q": "Wann findet die Romería del Socorro statt?", "a": "Am 7. September. Die Marienfigur wird vom Ortskern von Güímar bis zur Kapelle von El Socorro am Meer getragen." }
+    ]
+  },
+  "todo": {
+    "metaTitle": "Unternehmungen in Güímar (Teneriffa): 10 Tipps",
+    "metaDescription": "Unternehmungen in Güímar, Teneriffa: Pyramiden, Malpaís, El Puertito, Strand El Socorro, Mirador de Don Martín, Weine aus dem Tal und die Romería.",
+    "h1": "Unternehmungen in Güímar (Teneriffa): 10 Tipps",
+    "h2": "Unternehmungen in Güímar: Geschichte, Vulkan und Meer",
+    "intro": "Wenn du nach Unternehmungen in Güímar suchst, findest du hier die Tipps, die dir jemand aus dem Tal geben würde: ein einzigartiger ethnografischer Park, ein Lavafeld direkt am Meer, Strände mit schwarzem Sand, Aussichtspunkte und Wein vom Hang. Alles passt in einen Tag, ob vom [Süden Teneriffas](/tenerife/sur) oder von Santa Cruz aus. Den ganzen Überblick bekommst du vorab im [Reiseführer für Güímar](/tenerife/guimar).",
+    "items": [
+      {
+        "title": "Ethnografischer Park Pirámides de Güímar",
+        "md": "Der bekannteste Besuch der Gemeinde. Der Park vereint mehrere stufenförmige Bauten aus Vulkanstein, ein Museum, das die Theorien zu ihrem Ursprung erklärt, und Gärten mit einheimischen Pflanzen. Thor Heyerdahl, der Forscher der Kon-Tiki, brachte sie mit alten Kulturen des Atlantiks in Verbindung; die Archäologen schreiben sie dagegen der Landwirtschaft in historischer Zeit zu. Abgesehen von der Debatte ist der Rundgang gut gemacht und eine gute Idee mit Kindern oder an Calima-Tagen.",
+        "image": "guimar-piramides"
+      },
+      {
+        "title": "Wanderweg durch das Malpaís de Güímar",
+        "md": "Eine kurze und sehr fotogene Wanderung durch ein Naturschutzgebiet (Reserva Natural Especial). Der Weg beginnt nahe El Puertito und führt über Lavaströme, an Lavaröhren vorbei und durch eine Landschaft aus Cardón und Tabaiba bis zum Fuß der Montaña Grande, des Kegels, der die Gegend beherrscht. Es gibt Abschnitte am Meer mit steinigen Buchten. Schatten gibt es keinen: Geh früh los, mit Wasser und festen Schuhen, und bleib auf dem Weg, um die Vegetation zu schützen.",
+        "image": "guimar-malpais"
+      },
+      {
+        "title": "El Puertito de Güímar",
+        "md": "Der Küstenort der Gemeinde hat sein Fischerdorf-Flair bewahrt: Boote, eine Promenade und ein kleiner Strand, an dem vor allem die Familien aus dem Tal baden. Der perfekte Ort, um die Malpaís-Wanderung mit einem Bad oder einem Teller Fisch abzuschließen. Nachmittags ist das Licht über der Küste und der Montaña Grande sehr schön. Außerhalb des Sommers ist es fast zu jeder Tageszeit ruhig.",
+        "image": "guimar-el-puertito"
+      },
+      {
+        "title": "Strand und Kapelle von El Socorro",
+        "md": "Ein offener Strand aus schwarzem Sand und Kieseln, bei lokalen Surfern bekannt, wenn Dünung kommt. Daneben steht die Kapelle von El Socorro, der Ort, an dem der Überlieferung nach die Virgen de Candelaria den Guanchen-Hirten vor der Eroberung erschien. Ein Fleck mit großer Bedeutung für die Menschen auf Teneriffa und ein guter Ort, um den Sonnenaufgang über dem Meer zu erleben. Wenn du baden gehst, achte auf Wellen und Strömungen.",
+        "image": "guimar-playa-del-socorro"
+      },
+      {
+        "title": "Romería del Socorro (7. September)",
+        "md": "Wenn du Anfang September auf der Insel bist, lass sie dir nicht entgehen. Am 7. September verlässt die Marienfigur den Ortskern von Güímar und wird in einer Wallfahrt bis zur Kapelle von El Socorro getragen, begleitet von einer Menschenmenge zu Fuß. Dort wird die Erscheinung der Jungfrau vor den Guanchen nachgestellt, eine der einzigartigsten Feiern der Kanaren. Komm mit bequemen Schuhen, Wasser und Geduld: Es ist ein langer und sehr voller Tag.",
+        "image": "guimar-romeria-socorro"
+      },
+      {
+        "title": "Mirador de Don Martín",
+        "md": "An der TF-28, oberhalb des Ortskerns, bietet dieser Aussichtspunkt den umfassendsten Blick über das Valle de Güímar: den Hang, den Ortskern, das Malpaís, die Küste und an klaren Tagen Gran Canaria im Hintergrund. Ein Pflichtstopp, wenn du die alte Landstraße des Südens mit dem Auto oder Motorrad fährst. Bei Sonnenuntergang ist das Licht besonders schön. Es gibt Platz, um ein paar Minuten anzuhalten und Fotos zu machen. Weitere solcher Stopps findest du bei den [Aussichtspunkten auf Teneriffa](/tenerife/top-10/miradores-de-tenerife).",
+        "image": "guimar-mirador-don-martin"
+      },
+      {
+        "title": "Ortskern von Güímar",
+        "md": "Er verdient einen gemütlichen Spaziergang. Die Kirche San Pedro beherrscht das Zentrum, und das ehemalige Dominikanerkloster ist eines der bedeutendsten historischen Gebäude der Gemeinde. Dazwischen liegen Gassen mit traditionellen kanarischen Häusern, Balkonen und Plätzen, auf denen sich die Leute aus dem Ort treffen. Ein authentischer, wenig touristischer Ortskern, ideal für einen Kaffee und um das Leben im Tal zu beobachten.",
+        "image": "guimar-casco"
+      },
+      {
+        "title": "Barranco de Badajoz",
+        "md": "Eine der spektakulärsten Schluchten Teneriffas, mit senkrechten Wänden, Vegetation in den feuchten Abschnitten und vielen Volkslegenden ringsum. Sie war ein Wanderklassiker im Tal, doch der Zugang war zu verschiedenen Zeiten wegen Steinschlaggefahr gesperrt oder eingeschränkt. Informier dich vorher über den offiziellen Zustand des Weges und geh nicht hinein, wenn er gesperrt ist: Die Gefahr ist real.",
+        "image": "guimar-barranco-de-badajoz"
+      },
+      {
+        "title": "Weine der DO Valle de Güímar",
+        "md": "Das Tal hat seine eigene Herkunftsbezeichnung, mit Weinbergen auf Terrassen, die den Hang hinaufklettern. Es dominieren frische, aromatische Weißweine, stark geprägt von der Höhenlage und den vulkanischen Böden. Halte Ausschau nach Wein aus dem Tal auf der Karte, wenn du in der Gegend isst, oder in Läden mit lokalen Produkten. Wenn du Lust auf eine Weinprobe in einem anderen Teil der Insel hast, wirf einen Blick auf die [Angebote für Getränke und Weinproben auf Teneriffa](/categoria-producto/bebidas).",
+        "image": "guimar-vinedos"
+      },
+      {
+        "title": "Tour durch die Nachbarorte",
+        "md": "Güímar passt sehr gut in eine Tour entlang der Ostküste. Im Norden liegen Candelaria mit seiner Basilika und Arafo, ein Dorf am Hang mit Blick über das Tal; im Süden Fasnia mit seinem Vulkan von 1705. An einem Tag kannst du Wallfahrtsort, Vulkangeschichte und Agrarlandschaft verbinden. Lass dich von den [Unternehmungen in Candelaria](/tenerife/candelaria/que-hacer), den [Unternehmungen in Arafo](/tenerife/arafo/que-hacer) und den [Unternehmungen in Fasnia](/tenerife/fasnia/que-hacer) inspirieren.",
+        "image": null
+      }
+    ],
+    "faq": [
+      { "q": "Wie viel Zeit braucht man für Güímar?", "a": "An einem ganzen Tag kannst du die Pyramiden besuchen, durch das Malpaís wandern, in El Puertito baden und zum Mirador de Don Martín hinauffahren." },
+      { "q": "Was kann man in Güímar mit Kindern unternehmen?", "a": "Der Park der Pyramiden und El Puertito sind am bequemsten. Der Malpaís-Weg eignet sich für Kinder, die ans Wandern gewöhnt sind, und immer am frühen Morgen." }
+    ]
+  }
+}
