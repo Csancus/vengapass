@@ -206,6 +206,17 @@ export async function markPayoutPaid(id: string): Promise<FormState> {
   return { status: "ok", message: "Pago marcado como pagado." };
 }
 
+/** Marks paid every payout of the current SEPA batch (closed months, pending, with IBAN), after the bank ran it. */
+export async function markSepaBatchPaid(): Promise<FormState> {
+  await requireAdmin();
+  const { sepaPlan } = await import("@/lib/commerce/sepa");
+  const { ready } = await sepaPlan();
+  if (!ready.length) return { status: "error", message: "No hay liquidaciones en el lote SEPA." };
+  let ok = 0;
+  for (const l of ready) if ((await markPayoutPaid(l.payout.id)).status === "ok") ok++;
+  return { status: ok ? "ok" : "error", message: `${ok} de ${ready.length} liquidaciones marcadas como pagadas.` };
+}
+
 // ---------------------------------------------------------------- user roles (Admin › Usuarios)
 
 const ROLES: Role[] = ["admin", "editor", "colaborador", "empleado", "cliente"];

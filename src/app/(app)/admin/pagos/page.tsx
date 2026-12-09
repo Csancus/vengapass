@@ -1,9 +1,9 @@
 import { PageHead, Panel, Stat, StatusPill, Table } from "@/components/dash";
 import { CsvLink } from "@/components/csv-link";
-import { holdPayout, markPayoutPaid, releasePayout } from "@/app/actions/lifecycle";
+import { holdPayout, markPayoutPaid, markSepaBatchPaid, releasePayout } from "@/app/actions/lifecycle";
+import { sepaPlan } from "@/lib/commerce/sepa";
 import { payoutsWithState } from "@/lib/partners/lifecycle";
 import { eur, getVendor } from "@/lib/queries";
-import { DemoButton } from "../actions";
 import { adminOnly } from "../guard";
 import { ReviewActions } from "../review-actions";
 
@@ -13,6 +13,8 @@ export const dynamic = "force-dynamic";
 export default async function AdminPayouts() {
   await adminOnly("/admin/pagos");
   const payouts = await payoutsWithState();
+  const sepa = await sepaPlan();
+  const sepaTotal = sepa.ready.reduce((s, l) => s + l.payout.net, 0);
   const pend = payouts.filter((p) => p.status === "pendiente");
   const held = payouts.filter((p) => p.status === "retenido");
   return (
@@ -23,7 +25,6 @@ export default async function AdminPayouts() {
         action={
           <div className="flex flex-wrap gap-2">
             <CsvLink href="/admin/csv/pagos">Exportar CSV</CsvLink>
-            <DemoButton label="Pagar todo lo pendiente" />
           </div>
         }
       />
@@ -33,6 +34,27 @@ export default async function AdminPayouts() {
         <Stat label="Comisión retenida (total)" value={eur(payouts.reduce((s, p) => s + p.commission, 0))} tone="green" />
         <Stat label="Pagado (total)" value={eur(payouts.filter((p) => p.status === "pagado").reduce((s, p) => s + p.net, 0))} />
       </div>
+      <Panel className="mt-6" title="Transferencia SEPA (lote mensual)">
+        <div data-testid="sepa">
+        <p className="text-sm text-black/60">
+          Fichero XML (pain.001) con las liquidaciones pendientes de meses cerrados que tienen IBAN, para importarlo en la banca online.
+          Cuando el banco haya ejecutado las transferencias, márcalas como pagadas.
+        </p>
+        {!sepa.debtorIban && <p className="mt-3 rounded-xl bg-amber-50 px-3 py-2 text-sm text-amber-900">Falta la cuenta de cargo: configura <code>SEPA_DEBTOR_IBAN</code> (y opcionalmente <code>SEPA_DEBTOR_BIC</code>, <code>SEPA_DEBTOR_NAME</code>).</p>}
+        {sepa.missingIban.length > 0 && (
+          <p className="mt-3 rounded-xl bg-orange-50 px-3 py-2 text-sm text-orange-900">
+            Sin IBAN (no entran en el fichero): {sepa.missingIban.map((p) => `${getVendor(p.vendor)?.name ?? p.vendor} ${p.period} (${eur(p.net)})`).join(" · ")}
+          </p>
+        )}
+        <div className="mt-4 flex flex-wrap items-center gap-3">
+          <span className="text-sm"><b>{sepa.ready.length}</b> transferencias · <b>{eur(sepaTotal)}</b></span>
+          {sepa.ready.length > 0 && sepa.debtorIban && (
+            <a href="/admin/sepa" className="btn btn-primary text-sm" download>Descargar fichero SEPA</a>
+          )}
+          {sepa.ready.length > 0 && <ReviewActions actions={[{ label: `Marcar el lote como pagado (${sepa.ready.length})`, run: markSepaBatchPaid }]} />}
+        </div>
+        </div>
+      </Panel>
       <Panel className="mt-6">
         <Table head={["Periodo", "Negocio", "Bonos", "Bruto", "Comisión", "Neto", "Estado"]}>
           {payouts.map((p) => (

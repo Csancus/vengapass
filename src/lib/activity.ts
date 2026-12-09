@@ -28,6 +28,7 @@ export const ACTION_LABEL: Record<string, string> = {
   "pago.retener": "Pago retenido",
   "pago.liberar": "Pago liberado",
   "pago.pagar": "Pago marcado como pagado",
+  "pago.sepa": "Fichero SEPA de pagos descargado",
   "usuario.rol": "Rol de usuario cambiado",
   "bono.canjear": "Bono canjeado",
   "pedido.reembolsar": "Pedido reembolsado",
