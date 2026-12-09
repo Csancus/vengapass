@@ -199,7 +199,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             <form action={lp(lang, "/tienda")} className="mt-8 flex max-w-xl items-center gap-2 rounded-full bg-white p-2 shadow-lift ring-1 ring-black/5">
               <Search className="ml-3 size-5 shrink-0 text-black/40" />
               <input name="q" placeholder={t.searchPh} className="min-w-0 flex-1 bg-transparent py-2 text-base outline-none" aria-label={t.searchAria} />
-              <button className="btn py-3 bg-green-600 text-white shadow-lg shadow-green-600/25 hover:bg-green-700">{t.search}</button>
+              <button className="btn-primary py-3">{t.search}</button>
             </form>
             <div className="mt-6 flex flex-wrap gap-2">
               {categories.map((c) => (

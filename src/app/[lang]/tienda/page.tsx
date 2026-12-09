@@ -95,7 +95,7 @@ export default async function Shop({ params, searchParams }: PageProps<"/[lang]/
           {f.categoria && <input type="hidden" name="categoria" value={f.categoria} />}
           {f.zona && <input type="hidden" name="zona" value={f.zona} />}
           <input name="q" defaultValue={f.q} placeholder={t.searchPh} className="input rounded-full" />
-          <button className="btn bg-green-600 text-white hover:bg-green-700">{t.search}</button>
+          <button className="btn-dark">{t.search}</button>
         </form>
       </div>
 
