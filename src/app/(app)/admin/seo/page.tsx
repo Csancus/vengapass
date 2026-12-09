@@ -75,7 +75,7 @@ export default async function Seo() {
         <ul className="space-y-2 text-sm">
           {adminLps.map((l) => (
             <li key={l.slug} className="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-mist px-4 py-3">
-              <span><b>{l.name}</b> <span className="text-black/50">· {l.audience}</span></span>
+              <span><span className="mr-2 rounded-full bg-white px-2 py-0.5 text-xs font-semibold">{l.kind === "b2b" ? "Negocios" : "Compradores"} · {l.lang.toUpperCase()}</span><b>{l.name}</b> <span className="text-black/50">· {l.audience}</span></span>
               <Link href={`/lp/${l.slug}?utm_source=google&utm_medium=cpc&utm_campaign=demo`} target="_blank" className="font-mono text-xs text-brand-600 hover:underline">/lp/{l.slug}</Link>
             </li>
           ))}

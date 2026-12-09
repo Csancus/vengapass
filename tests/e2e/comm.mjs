@@ -84,4 +84,22 @@ await step("SEPA payout file", async () => {
   ok(anon.status() !== 200, "SEPA file not available without admin session");
 });
 
+await step("ad landings: buyers + businesses in 6 languages", async () => {
+  const LPS = { es: ["ofertas-tenerife", "negocios-tenerife"], en: ["tenerife-deals", "tenerife-business"], fr: ["bons-plans-tenerife", "professionnels-tenerife"], de: ["teneriffa-angebote", "partner-teneriffa"], it: ["offerte-tenerife", "aziende-tenerife"], ru: ["skidki-tenerife", "biznes-tenerife"] };
+  const p = await (await b.newContext()).newPage();
+  const bad = [];
+  for (const [lang, [b2c, b2b]] of Object.entries(LPS)) {
+    for (const slug of [b2c, b2b]) {
+      const r = await p.goto(`${base}/lp/${slug}`);
+      const h1 = await p.locator("h1").count();
+      const robots = await p.locator('meta[name="robots"]').getAttribute("content");
+      const htmlLang = await p.locator("div[lang]").first().getAttribute("lang");
+      const ok1 = r.status() === 200 && h1 === 1 && /noindex/.test(robots ?? "") && htmlLang === lang;
+      const ok2 = slug === b2c ? (await p.locator("#ofertas a[href*='/']").count()) > 0 : (await p.locator("#alta form").count()) === 1;
+      if (!ok1 || !ok2) bad.push(`${slug} (${r.status()}, h1 ${h1}, ${robots}, ${htmlLang})`);
+    }
+  }
+  ok(!bad.length, `12 ad landings (offers / signup form, noindex, right language)${bad.length ? `: ${bad.join(", ")}` : ""}`);
+});
+
 await b.close();
