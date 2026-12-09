@@ -8,6 +8,10 @@ import { LANGS, type Lang } from "@/lib/i18n/config";
 import { catalogLangs, hasCatalogText, landingLangs } from "@/lib/i18n/localize";
 import { lp } from "@/lib/i18n/paths";
 import { MIN_OFFERS_INDEX, SITE, filterOffers } from "@/lib/queries";
+import {
+  ISLAND, hubPath, islandLangs, newest, placeLangs, placeModified, places, placesWithText, todoLangs, todoPath, top10IndexLangs, topicLangs,
+  topicModified, topics, topicsWithText,
+} from "@/lib/places/data";
 
 type Freq = MetadataRoute.Sitemap[number]["changeFrequency"];
 type Entry = MetadataRoute.Sitemap[number];
@@ -26,7 +30,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const live = (await allPosts()).filter((p) => p.status === "publicado" && !p.deletedAt && p.publishedAt <= today);
   const blogLangs = LANGS.filter((l) => live.some((p) => p.lang === l));
 
-  type Page = [string, number, Freq, string?, (readonly Lang[])?];
+  // lastModified per language (content file mtimes) for the Places & Top 10 pages; other pages use one date.
+  type Page = [string, number, Freq, (string | ((l: Lang) => string | undefined))?, (readonly Lang[])?];
+  const isZone = (slug: string) => zones.some((z) => z.slug === slug);
+  const placeMod = (slug: string) => (l: Lang) => placeModified(slug, l);
   const pages: Page[] = [
     ["/", 1, "daily"],
     ["/tienda", 0.8, "daily"],
@@ -45,6 +52,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         .filter((c) => filterOffers({ zona: z.slug, categoria: c.slug }).length >= MIN_OFFERS_INDEX)
         .map((c): Page => [`/tenerife/${z.slug}/${c.slug}`, 0.7, "weekly", undefined, catalogLangs("categories", c.slug)]),
     ),
+    // Places & Top 10 (docs/places-spec.md): only the languages with their own content file.
+    // Place slugs that are also zones are already listed above (the zone page doubles as the place hub).
+    ["/tenerife", 0.8, "weekly", (l) => newest([placeModified(ISLAND, l), ...places().filter((p) => p.type === "region").map((p) => placeModified(p.slug, l))]), islandLangs()],
+    ...placesWithText().filter((p) => !isZone(p.slug)).map((p): Page => [hubPath(p.slug), 0.8, "weekly", placeMod(p.slug), placeLangs(p.slug)]),
+    ...placesWithText().map((p): Page => [todoPath(p.slug), 0.7, "weekly", placeMod(p.slug), todoLangs(p.slug)]),
+    ["/tenerife/top-10", 0.7, "weekly", (l) => newest(topics().map((t) => topicModified(t.key, l))), top10IndexLangs()],
+    ...topicsWithText().map((t): Page => [`/tenerife/top-10/${t.slugs.es}`, 0.7, "weekly", (l) => topicModified(t.key, l), topicLangs(t.key)]),
     ...landings.map((l): Page => [`/${l.slug}`, l.kind === "negocio" ? 0.6 : 0.8, "weekly", undefined, landingLangs(l.slug)]),
     ...offers.filter((o) => o.status === "publicada").map((o): Page => [`/producto/${o.slug}`, 0.7, "daily", o.createdAt, catalogLangs("offers", o.id)]),
     ...vendors.filter((v) => v.status === "activo").map((v): Page => [`/vendors/${v.slug}`, 0.5, "weekly", undefined, catalogLangs("vendors", v.slug)]),
@@ -56,7 +70,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     languages["x-default"] = languages.en ?? languages.es ?? abs(lp(langs[0], esPath));
     return langs.map((l) => ({
       url: abs(lp(l, esPath)),
-      lastModified: modified ? new Date(modified) : now,
+      lastModified: (() => {
+        const m = typeof modified === "function" ? modified(l) : modified;
+        return m ? new Date(m) : now;
+      })(),
       changeFrequency,
       priority: l === "es" ? priority : Math.round(priority * 0.9 * 10) / 10,
       alternates: { languages },

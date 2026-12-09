@@ -5,7 +5,8 @@ import { COMMON } from "@/lib/i18n/common";
 import { lp } from "@/lib/i18n/paths";
 import { SITE } from "@/lib/queries";
 import { footerPosts } from "@/lib/blog/footer";
-import { categoryLinks, landingLinks, topZones, zoneLinks, type NavLink } from "@/lib/links";
+import { categoryLinks, landingLinks, tenerifeLinks, topZones, zoneLinks, type NavLink } from "@/lib/links";
+import { PT } from "@/lib/places/i18n";
 import { CookieSettingsLink } from "./consent";
 import { Logo } from "./ui";
 
@@ -35,6 +36,8 @@ export async function Footer({ lang }: { lang: Lang }) {
   const L = (p: string) => lp(lang, p);
   const posts = await footerPosts(lang, 5);
   const cols: { title: string; links: NavLink[]; testId?: string }[] = [
+    // Places hub: island guide, the six regions and the top-10 index (indexable in this language only).
+    { title: PT[lang].tenerife, links: tenerifeLinks(lang), testId: "footer-tenerife" },
     { title: t.zonesTitle, links: zoneLinks(lang, topZones(lang, 6), 6) },
     { title: t.categories, links: categoryLinks(lang, undefined, 6) },
     { title: t.footerIdeas, links: landingLinks(lang, ["que-hacer-en-tenerife", "ofertas-tenerife", "planes-en-pareja-tenerife", "regalos-tenerife", "tarjeta-regalo-tenerife"], 5) },
@@ -54,7 +57,7 @@ export async function Footer({ lang }: { lang: Lang }) {
   ];
   return (
     <footer className="mt-24 bg-ink text-white/70">
-      <div className="container-x grid grid-cols-2 gap-x-6 gap-y-10 py-14 md:grid-cols-3 lg:grid-cols-[1.3fr_repeat(5,1fr)]">
+      <div className="container-x grid grid-cols-2 gap-x-6 gap-y-10 py-14 md:grid-cols-3 lg:grid-cols-[1.3fr_repeat(6,1fr)]">
         <div className="col-span-2 md:col-span-3 lg:col-span-1">
           <Logo white className="h-9" />
           <p className="mt-4 max-w-sm text-sm leading-relaxed">
