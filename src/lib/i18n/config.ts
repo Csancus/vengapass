@@ -91,6 +91,12 @@ export const SEGMENTS: Record<PrefixedLang, Record<SegmentEs, string>> = {
   },
 };
 
+/**
+ * "Things to do" sub-page of a place: /tenerife/<place>/que-hacer and /tenerife/que-hacer (the island).
+ * next.config rewrites the localized segment to que-hacer and redirects /<lang>/…/que-hacer to it.
+ */
+export const TODO_SEGMENT: Record<Lang, string> = { es: "que-hacer", en: "things-to-do", fr: "que-faire", de: "unternehmungen", it: "cosa-fare", ru: "chem-zanyatsya" };
+
 /** Second-level segments under /mi-cuenta. */
 export type AccountSegmentEs = "bonos" | "pedidos" | "perfil";
 export const ACCOUNT_SEGMENTS: Record<PrefixedLang, Record<AccountSegmentEs, string>> = {

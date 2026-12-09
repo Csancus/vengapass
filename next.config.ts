@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
-import { ACCOUNT_SEGMENTS, LANGS, PREFIXED_LANGS, SEGMENTS } from "./src/lib/i18n/config";
+import { ACCOUNT_SEGMENTS, LANGS, PREFIXED_LANGS, SEGMENTS, TODO_SEGMENT } from "./src/lib/i18n/config";
+import { LANDING_SLUGS } from "./src/lib/i18n/slugs";
 
 // Paths that live outside the public [lang] tree.
 const NOT_PUBLIC = `${LANGS.join("|")}|admin|panel|lp|baja|auth|api|_next|favicon\\.ico|logo\\.png|robots\\.txt|sitemap\\.xml|opengraph-image|icon|apple-icon`;
@@ -13,6 +14,24 @@ const segmentPairs = PREFIXED_LANGS.flatMap((lang) =>
 // A localized segment must never shadow a Spanish one in the same language (the redirect would loop).
 for (const { lang, loc } of segmentPairs)
   if (Object.hasOwn(SEGMENTS[lang], loc)) throw new Error(`i18n: /${lang}/${loc} is also a Spanish segment`);
+
+// Places: the "things to do" segment of /tenerife/<place>/que-hacer per prefixed language (public source →
+// internal destination with the Spanish segments).
+const todoPaths = PREFIXED_LANGS.map((lang) => ({ loc: `/${lang}/${SEGMENTS[lang].tenerife}/:place/${TODO_SEGMENT[lang]}`, es: `/${lang}/tenerife/:place/que-hacer` }));
+const tenerifeSegs = (lang: (typeof PREFIXED_LANGS)[number]) => [...new Set(["tenerife", SEGMENTS[lang].tenerife])];
+const todoRedirects = [
+  // The island has no things-to-do page of its own: the landing /que-hacer-en-tenerife owns that keyword (301).
+  { source: "/tenerife/que-hacer", destination: "/que-hacer-en-tenerife", statusCode: 301 as const },
+  ...PREFIXED_LANGS.flatMap((lang) =>
+    tenerifeSegs(lang).flatMap((seg) => [...new Set(["que-hacer", TODO_SEGMENT[lang]])].map((todo) => ({
+      source: `/${lang}/${seg}/${todo}`, destination: `/${lang}/${LANDING_SLUGS[lang]["que-hacer-en-tenerife"]}`, statusCode: 301 as const,
+    }))),
+  ),
+  // Spanish "que-hacer" under a prefixed language → the localized segment (both tenerife spellings).
+  ...PREFIXED_LANGS.flatMap((lang) =>
+    tenerifeSegs(lang).map((seg) => ({ source: `/${lang}/${seg}/:place/que-hacer`, destination: `/${lang}/${SEGMENTS[lang].tenerife}/:place/${TODO_SEGMENT[lang]}`, permanent: true })),
+  ),
+];
 
 const nextConfig: NextConfig = {
   images: {
@@ -38,6 +57,7 @@ const nextConfig: NextConfig = {
       { source: "/es", destination: "/", permanent: true },
       // …except the generated share image, which only exists at /es/opengraph-image.
       { source: "/es/:path((?!opengraph-image).*)", destination: "/:path", permanent: true },
+      ...todoRedirects,
       // Prefixed languages use localized segments; the Spanish segment under /<lang> is not public.
       ...segmentPairs.map(({ lang, es, loc }) => ({ source: `/${lang}/${es}/:path*`, destination: `/${lang}/${loc}/:path*`, permanent: true })),
       ...segmentPairs.map(({ lang, es, loc }) => ({ source: `/${lang}/${es}`, destination: `/${lang}/${loc}`, permanent: true })),
@@ -52,6 +72,8 @@ const nextConfig: NextConfig = {
         ...PREFIXED_LANGS.flatMap((lang) =>
           Object.entries(ACCOUNT_SEGMENTS[lang]).map(([es, loc]) => ({ source: `/${lang}/${SEGMENTS[lang]["mi-cuenta"]}/${loc}`, destination: `/${lang}/mi-cuenta/${es}` })),
         ),
+        // Before the generic segment rewrites: these need the full Spanish internal path in one step.
+        ...todoPaths.map(({ loc, es }) => ({ source: loc, destination: es })),
         ...segmentPairs.map(({ lang, es, loc }) => ({ source: `/${lang}/${loc}/:path*`, destination: `/${lang}/${es}/:path*` })),
         ...segmentPairs.map(({ lang, es, loc }) => ({ source: `/${lang}/${loc}`, destination: `/${lang}/${es}` })),
       ],

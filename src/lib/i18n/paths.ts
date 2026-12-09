@@ -1,11 +1,13 @@
-import { ACCOUNT_SEGMENTS, LANGS, PREFIXED_LANGS, SEGMENTS, isLang, type Lang, type PrefixedLang } from "./config";
+import { ACCOUNT_SEGMENTS, LANGS, PREFIXED_LANGS, SEGMENTS, TODO_SEGMENT, isLang, type Lang, type PrefixedLang } from "./config";
 import { LANDING_SLUGS } from "./slugs";
+import { TOP10_SLUGS } from "./top10-slugs";
 
 const invert = (o: Record<string, string>) => Object.fromEntries(Object.entries(o).map(([k, v]) => [v, k]));
 const per = <T,>(f: (l: PrefixedLang) => T) => Object.fromEntries(PREFIXED_LANGS.map((l) => [l, f(l)])) as Record<PrefixedLang, T>;
 const SEG_ES = per((l) => invert(SEGMENTS[l]));
 const ACC_ES = per((l) => invert(ACCOUNT_SEGMENTS[l]));
 const LANDING_ES = per((l) => invert(LANDING_SLUGS[l]));
+const TOP10_ES = per((l) => invert(TOP10_SLUGS[l]));
 
 function split(href: string) {
   const i = href.search(/[?#]/);
@@ -23,6 +25,7 @@ export function lp(lang: Lang, href: string): string {
   const [first, second] = segs;
   if (first === "mi-cuenta" && second) segs[1] = get(ACCOUNT_SEGMENTS[lang], second) ?? second;
   segs[0] = get(SEGMENTS[lang], first) ?? get(LANDING_SLUGS[lang], first) ?? first;
+  if (first === "tenerife") placeSegs(segs, (s) => (s === "que-hacer" ? TODO_SEGMENT[lang] : s), (s) => get(TOP10_SLUGS[lang], s) ?? s);
   return `/${lang}/${segs.join("/")}${rest}`;
 }
 
@@ -38,7 +41,19 @@ export function toEs(href: string): string {
   const [first, second] = segs;
   segs[0] = get(SEG_ES[lang], first) ?? get(LANDING_ES[lang], first) ?? first;
   if (segs[0] === "mi-cuenta" && second) segs[1] = get(ACC_ES[lang], second) ?? second;
+  if (segs[0] === "tenerife") placeSegs(segs, (s) => (s === TODO_SEGMENT[lang] ? "que-hacer" : s), (s) => get(TOP10_ES[lang], s) ?? s);
   return `/${segs.join("/")}${rest}`;
+}
+
+/**
+ * Places section below /tenerife: the "things to do" segment (/tenerife/que-hacer, /tenerife/<place>/que-hacer)
+ * and the translated top-10 slug (/tenerife/top-10/<slug>). Mutates segs (already split, first = tenerife segment).
+ */
+function placeSegs(segs: string[], todo: (s: string) => string, top10: (s: string) => string) {
+  if (segs[1] === "top-10") {
+    if (segs.length === 3) segs[2] = top10(segs[2]);
+  } else if (segs.length === 2) segs[1] = todo(segs[1]);
+  else if (segs.length === 3) segs[2] = todo(segs[2]);
 }
 
 /**
