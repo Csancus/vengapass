@@ -1,11 +1,11 @@
 {
   "name": "Westen und Isla Baja",
   "hub": {
-    "metaTitle": "Teneriffa Westen Sehenswürdigkeiten: Guide zur Isla Baja",
-    "metaDescription": "Sehenswürdigkeiten im Westen Teneriffas: Garachico, Masca, Teno, Los Gigantes und Playa San Juan. Anreise, Essen und wo du übernachtest.",
-    "h1": "Teneriffa Westen und Isla Baja: Sehenswürdigkeiten und Reiseführer",
-    "h2": "Sehenswürdigkeiten im Westen Teneriffas und warum sich die Reise lohnt",
-    "intro": "Die Sehenswürdigkeiten im Westen Teneriffas liegen im wildesten und am wenigsten bebauten Teil der [Insel Teneriffa](/tenerife): die grüne, landwirtschaftlich geprägte Isla Baja rund um Garachico; das Teno-Gebirge mit Masca und seinen Schluchten; und eine Steilküste, die in Los Gigantes gipfelt, bevor sie sich zu den Fischerdörfern von Guía de Isora öffnet. Sechs Gemeinden mit eigenem Charakter, gutem Fisch, Ziegenkäse und einigen der meistfotografierten Landschaften der Kanaren. So erkundest du den Westen und die Isla Baja.",
+    "metaTitle": "Teneriffa Westen Reiseführer: Isla Baja, Teno und Masca",
+    "metaDescription": "Der wilde Westen Teneriffas: Klippen von Los Gigantes, Masca und die Isla Baja. Entdecke ruhige Dörfer, Felsbecken und die besten Standorte.",
+    "h1": "Teneriffa Westen und Isla Baja: Reiseführer zu Klippen und Dörfern",
+    "h2": "Warum sich der Westen Teneriffas lohnt",
+    "intro": "Der Westen Teneriffas ist der wildeste und am wenigsten bebaute Teil der [Insel Teneriffa](/tenerife): die grüne, landwirtschaftlich geprägte Isla Baja rund um Garachico; das Teno-Gebirge mit Masca und seinen Schluchten; und eine Steilküste, die in Los Gigantes gipfelt, bevor sie sich zu den Fischerdörfern von Guía de Isora öffnet. Sechs Gemeinden mit eigenem Charakter, gutem Fisch, Ziegenkäse und einigen der meistfotografierten Landschaften der Kanaren. So erkundest du den Westen und die Isla Baja.",
     "sections": [
       {
         "h2": "Wo der Westen liegt und wie du hinkommst",
@@ -51,10 +51,10 @@
   },
   "todo": {
     "metaTitle": "Unternehmungen im Westen Teneriffas: 11 Tipps",
-    "metaDescription": "Unternehmungen im Westen Teneriffas: Masca, Los Gigantes, Garachico, El Caletón, Teno und der Chinyero. 11 Tipps für Meer, Vulkane und Dörfer.",
-    "h1": "Unternehmungen im Westen Teneriffas: 11 Tipps",
-    "h2": "Unternehmungen im Westen Teneriffas und in der Isla Baja",
-    "intro": "Wenn du dich fragst, welche Unternehmungen im Westen Teneriffas sich lohnen, lautet die Antwort: Klippen, Schluchten und Dörfer, in denen die Zeit langsamer vergeht. Diese 11 Tipps führen von Nord nach Süd durch die Region, von Garachico bis Playa San Juan, mit Wanderungen, Bädern in Felsbecken, Bootstouren und Straßen, die du nicht vergisst. Zur Orientierung lies vorher den [Reiseführer für den Westen und die Isla Baja](/tenerife/oeste).",
+    "metaDescription": "Was tun im Westen Teneriffas? Wandere nach Masca, bade in Felsbecken, fahr unter die Klippen von Los Gigantes. 11 Tipps für den wilden Westen.",
+    "h1": "Was tun im Westen Teneriffas? 11 Tipps",
+    "h2": "Klippen, Schluchten und Dörfer im Westen Teneriffas",
+    "intro": "Klippen, Schluchten und Dörfer, in denen die Zeit langsamer vergeht: Das sind die lohnendsten Unternehmungen im Westen Teneriffas. Diese 11 Tipps führen von Nord nach Süd durch die Region, von Garachico bis Playa San Juan, mit Wanderungen, Bädern in Felsbecken, Bootstouren und Straßen, die du nicht vergisst. Zur Orientierung lies vorher den [Reiseführer für den Westen und die Isla Baja](/tenerife/oeste).",
     "items": [
       {
         "title": "Durch die Altstadt von Garachico bummeln",
@@ -68,7 +68,7 @@
       },
       {
         "title": "Masca und seine Schlucht",
-        "md": "Der Weiler Masca, hoch auf Felsgraten mitten im Teno-Gebirge, ist eines der berühmtesten Bilder Teneriffas. Schon die TF-436 mit ihren Haarnadelkurven und Aussichtspunkten wie dem Mirador de Cherfe lohnt die Fahrt. Der Weg durch die Schlucht hinunter zum Meer ist zugangsbeschränkt und muss vorher reserviert werden, prüf also seinen Status, bevor du planst. Wenn du ihn nicht gehst, reicht auch ein Spaziergang durch den Weiler und seinen Palmenhain. Masca gehört zu Buenavista del Norte: mehr unter [Unternehmungen in Buenavista del Norte](/tenerife/buenavista-del-norte/que-hacer).",
+        "md": "Der Weiler Masca, hoch auf Felsgraten mitten im Teno-Gebirge, ist eines der berühmtesten Bilder Teneriffas. Schon die TF-436 mit ihren Haarnadelkurven und Aussichtspunkten wie dem Mirador de Cherfe lohnt die Fahrt. Der Weg durch die Schlucht hinunter zum Meer ist zugangsbeschränkt und muss vorher reserviert werden, prüf also seinen Status, bevor du planst. Wenn du ihn nicht gehst, reicht auch ein Spaziergang durch den Weiler und seinen Palmenhain. Masca gehört zu Buenavista del Norte; weitere Ideen findest du unter [Was tun in Buenavista del Norte](/tenerife/buenavista-del-norte/que-hacer).",
         "image": "oeste-masca"
       },
       {

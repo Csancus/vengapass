@@ -74,7 +74,7 @@ Paragliding auf Teneriffa ist eines der spektakulärsten Erlebnisse überhaupt. 
 
 Für Familien gehören die großen Parks zu den Klassikern. Der **Siam Park** bei Costa Adeje ist ein Wasserpark im Thai-Stil mit Rutschen für Mutige und ruhigen Bereichen für Kinder. **Aqualand** in San Eugenio ist kleiner und etwas entspannter. Im Norden liegt der **Loro Parque** in Puerto de la Cruz, ein großer Tier- und Pflanzenpark.
 
-Plan für jeden dieser Parks einen ganzen Tag ein, kauf die Tickets online und sei früh da, dann sparst du dir die Schlangen. Mehr Familienideen findest du in unserem Artikel [Teneriffa mit Kindern](/de/blog/teneriffa-mit-kindern).
+Plan für jeden dieser Parks einen ganzen Tag ein, kauf die Tickets online und sei früh da, dann sparst du dir die Schlangen. Wie ihr Region, Strände und Budget für die Familie plant, steht in unserem Artikel zum [Familienurlaub auf Teneriffa](/de/blog/teneriffa-mit-kindern).
 
 ## Wann welcher Ausflug?
 
@@ -104,7 +104,7 @@ Nicht jeder Ausflug braucht einen Guide. Viele Ziele erreichst du problemlos mit
 - Motorradtouren, wenn du die Strecken nicht kennst
 - anspruchsvolle Wanderungen wie Masca oder der Teide-Gipfel
 
-Mehr zum Wandern findest du in unserem Artikel [Wandern auf Teneriffa](/de/blog/wandern-teneriffa-schoenste-routen), mehr zu den Orten unter [Sehenswürdigkeiten auf Teneriffa](/de/blog/teneriffa-sehenswuerdigkeiten-geheimtipps).
+Mehr zum Wandern findest du in unserem Artikel [Wandern auf Teneriffa](/de/blog/wandern-teneriffa-schoenste-routen), fertige Rundreisen in unseren [Geheimtipps und Routen für Teneriffa](/de/blog/teneriffa-sehenswuerdigkeiten-geheimtipps).
 
 ## Aktivitäten auf Teneriffa: Preise im Überblick
 

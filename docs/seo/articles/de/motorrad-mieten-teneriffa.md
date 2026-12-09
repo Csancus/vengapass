@@ -80,7 +80,7 @@ Und Quads? Eine Quad-Tour auf Teneriffa ist ein ganz anderes Erlebnis, meist gef
 - **TF-24 über La Esperanza:** von La Laguna über den Bergrücken, lang und wenig befahren.
 - **TF-38 nach Chío:** breit, kurvig, mit Blick auf den Pico Viejo und das Meer.
 
-Am schönsten ist eine Runde: auf einer Straße hoch, auf einer anderen wieder runter. Alles Wichtige zum Vulkan steht auf unserer Seite zum [Teide-Nationalpark](/de/teneriffa/teide), weitere Ziele im Artikel über [Sehenswürdigkeiten auf Teneriffa](/de/blog/teneriffa-sehenswuerdigkeiten-geheimtipps).
+Am schönsten ist eine Runde: auf einer Straße hoch, auf einer anderen wieder runter. Alles Wichtige zum Vulkan steht auf unserer Seite zum [Teide-Nationalpark](/de/teneriffa/teide), weitere Ziele in unseren [Geheimtipps und Routen für Teneriffa](/de/blog/teneriffa-sehenswuerdigkeiten-geheimtipps).
 
 <figure><img src="/blog/g-d-moto/tf21-teide-road.webp" alt="Die TF-21 führt schnurgerade durch den Teide-Nationalpark auf den Vulkankegel zu" width="1200" height="800"><figcaption>Auf der TF-21 durch Las Cañadas, mit dem Teide immer im Blick. Foto: <a href="https://commons.wikimedia.org/wiki/File:Tenerife_2018_26.jpg">Mike Peel</a> · CC BY-SA 4.0</figcaption></figure>
 

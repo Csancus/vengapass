@@ -1,11 +1,11 @@
 {
   "name": "Teneriffa",
   "hub": {
-    "metaTitle": "Teneriffa Sehenswürdigkeiten: Inselguide nach Regionen",
-    "metaDescription": "Teneriffa Sehenswürdigkeiten, von der Insel aus erklärt: sechs Regionen, Anreise, Klima, Essen, Feste und die beste Reisezeit.",
-    "h1": "Teneriffa Sehenswürdigkeiten: Inselguide nach Regionen und Orten",
-    "h2": "Teneriffa Sehenswürdigkeiten und Unternehmungen: die Insel auf einen Blick",
-    "intro": "Teneriffa Sehenswürdigkeiten gibt es auf der größten Kanareninsel mehr als genug, und für uns, die hier leben, ist sie auch die abwechslungsreichste: In einer Stunde Autofahrt kommst du vom schwarzen Sandstrand in den Lorbeerwald oder in eine Vulkanlandschaft auf über 2.000 Metern. Dieser Teneriffa-Guide teilt die Insel in sechs Regionen ein und erklärt, wie du dich fortbewegst, welches Wetter dich wo erwartet, was du sehen und essen solltest und welche Feste eine Reise wert sind. Von hier aus geht es weiter zum Guide jeder Region und jeder ihrer 31 Gemeinden.",
+    "metaTitle": "Teneriffa Reiseführer: die Insel nach Regionen und Orten",
+    "metaDescription": "Dein Teneriffa Reiseführer: sechs Regionen und 31 Orte, Anreise, Klima, Essen und Feste. Finde heraus, wo du wohnen willst, und plane deine Reise.",
+    "h1": "Teneriffa Reiseführer: die Insel nach Regionen und Orten",
+    "h2": "Teneriffa auf einen Blick: Regionen, Klima und Reisezeit",
+    "intro": "Teneriffa ist die größte Kanareninsel und für uns, die hier leben, auch die abwechslungsreichste: In einer Stunde Autofahrt kommst du vom schwarzen Sandstrand in den Lorbeerwald oder in eine Vulkanlandschaft auf über 2.000 Metern. Dieser Teneriffa Reiseführer teilt die Insel in sechs Regionen ein und erklärt, wie du dich fortbewegst, welches Wetter dich wo erwartet, was du sehen und essen solltest und welche Feste eine Reise wert sind. Von hier aus geht es weiter zum Guide jeder Region und jeder ihrer 31 Gemeinden.",
     "sections": [
       {
         "h2": "Geografie Teneriffas: eine Insel in Vulkanform",
@@ -24,7 +24,7 @@
         "md": "Teneriffa gilt als Insel des ewigen Frühlings, aber das Wetter ändert sich von Gegend zu Gegend stark. Die **Passatwinde** drücken die Wolken gegen die Nordseite und bilden in den mittleren Höhenlagen das berühmte **Wolkenmeer**: Deshalb ist der Norden grüner, kühler und feuchter, während der Süden, vom Gebirge geschützt, fast das ganze Jahr über trocken und sonnig ist.\n\nAn der Südküste liegen die Temperaturen meist zwischen etwa 18 °C im Winter und etwa 28 °C im Sommer, das Meer hat rund 19–23 °C. Im Norden solltest du immer eine leichte Jacke dabeihaben. Oben am **Teide** herrscht Hochgebirgsklima: tagsüber kräftige Sonne, nachts Kälte und in manchen Wintern Schnee, wenn die Straße auch mal für ein paar Stunden gesperrt wird. Ab und zu kommt **Calima**, warme Luft mit Saharastaub, die für einige Tage die Temperaturen steigen lässt und den Himmel trübt."
       },
       {
-        "h2": "Die wichtigsten Sehenswürdigkeiten auf Teneriffa",
+        "h2": "Was du auf Teneriffa nicht verpassen solltest",
         "md": "Wenn du zum ersten Mal hier bist, solltest du diese Orte nicht verpassen: den **Teide** und die Roques de García; die **Masca-Schlucht** und die Klippen von **Los Gigantes**; die Altstadt von **La Laguna**; die Wanderwege von **Anaga** und die Cruz del Carmen; das Städtchen **La Orotava** mit seinen Holzbalkonen; **Garachico** und seine Naturschwimmbecken El Caletón; den **Drago Milenario** in Icod de los Vinos; den Strand **Las Teresitas**; die **Basílica de Candelaria**, Heiligtum der Schutzpatronin der Kanaren; und die **Pirámides de Güímar**.\n\nFür Familien sind der Loro Parque in Puerto de la Cruz und der Siam Park in Adeje Klassiker. Und wer etwas anderes sucht: Grindwal- und Delfinbeobachtung vor der Südwestküste, Kitesurfen in El Médano oder eine Motorradtour über die Bergstraßen. Unter [Erlebnisse und Aktivitäten auf Teneriffa](/categoria-producto/experiencias) findest du einige dieser Ideen."
       },
       {
@@ -70,9 +70,9 @@
   "todo": {
     "metaTitle": "Unternehmungen auf Teneriffa: 15 Tipps, die du kennen musst",
     "metaDescription": "Unternehmungen auf Teneriffa vom Einheimischen: Teide, Masca, Los Gigantes, La Laguna, Anaga, Garachico, Strände, Wale und Feste. 15 echte Tipps.",
-    "h1": "Unternehmungen auf Teneriffa: 15 Tipps, die du nicht verpassen solltest",
+    "h1": "Was tun auf Teneriffa? 15 Tipps",
     "h2": "Unternehmungen auf Teneriffa von Nord bis Süd",
-    "intro": "Wenn du dich fragst, welche Unternehmungen auf Teneriffa sich lohnen, lautet die kurze Antwort: viel mehr als Strand. Diese Liste versammelt die 15 Tipps, die wir Inselbewohner empfehlen, verteilt auf Vulkan, Küste, historische Orte und die Natur von Anaga und Teno. Jeder Tipp verlinkt auf den Guide seiner Gegend, damit du deine Route Tag für Tag planen kannst.",
+    "intro": "Viel mehr als Strand: So lautet die kurze Antwort auf die Frage, welche Unternehmungen auf Teneriffa sich lohnen. Diese Liste versammelt die 15 Tipps, die wir Inselbewohner empfehlen, verteilt auf Vulkan, Küste, historische Orte und die Natur von Anaga und Teno. Jeder Tipp verlinkt auf den Guide seiner Gegend, damit du deine Route Tag für Tag planen kannst.",
     "items": [
       {
         "title": "Mit der Seilbahn oder zu Fuß auf den Teide",

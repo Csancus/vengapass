@@ -2,10 +2,10 @@
   "name": "San Cristóbal de La Laguna",
   "hub": {
     "metaTitle": "La Laguna, Teneriffa: Sehenswürdigkeiten der Welterbestadt",
-    "metaDescription": "La Laguna auf Teneriffa: UNESCO-Altstadt, Anreise, Anaga, Naturpools von Punta del Hidalgo, typisches Essen und Feste im Überblick.",
-    "h1": "San Cristóbal de La Laguna, Teneriffa: Reiseführer für die Stadt",
-    "h2": "La Laguna Sehenswürdigkeiten und was dich erwartet",
-    "intro": "San Cristóbal de La Laguna auf Teneriffa ist die geschichtsträchtigste Stadt der Kanaren: Ende des 15. Jahrhunderts gegründet, gehört ihre Altstadt seit 1999 zum UNESCO-Weltkulturerbe und diente als Vorbild für viele Kolonialstädte in Amerika. Heute ist sie auch Universitätsstadt, mit jungem Flair, Tapas-Bars und Fußgängerstraßen, in denen man sich gern verliert. Die Gemeinde mit rund 160.000 Einwohnern reicht hinunter bis an die Küste von Bajamar und Punta del Hidalgo und hinauf in den Lorbeerwald von Anaga – sie bietet also weit mehr als einen Stadtbummel.",
+    "metaDescription": "La Laguna, ein Welterbe zum Flanieren: Altstadt, Tapas und Anaga um die Ecke. Lies, wie du hinkommst, was du isst und wann die Stadt am schönsten ist.",
+    "h1": "San Cristóbal de La Laguna: die Welterbestadt, die Amerika prägte",
+    "h2": "Was La Laguna sehenswert macht",
+    "intro": "San Cristóbal de La Laguna auf Teneriffa gehört zu den geschichtsträchtigsten Städten der Kanaren: Ende des 15. Jahrhunderts gegründet, gehört ihre Altstadt seit 1999 zum UNESCO-Weltkulturerbe und diente als Vorbild für viele Kolonialstädte in Amerika. Heute ist sie auch Universitätsstadt, mit jungem Flair, Tapas-Bars und Fußgängerstraßen, in denen man sich gern verliert. Die Gemeinde mit rund 160.000 Einwohnern reicht hinunter bis an die Küste von Bajamar und Punta del Hidalgo und hinauf in den Lorbeerwald von Anaga – sie bietet also weit mehr als einen Stadtbummel.",
     "sections": [
       {
         "h2": "Lage und Anreise",
@@ -40,17 +40,17 @@
       { "label": "Ideal für", "value": "Kultur, Tapas, Wandern in Anaga" }
     ],
     "faq": [
-      { "q": "Warum ist La Laguna Weltkulturerbe?", "a": "Ihr schachbrettartiger Grundriss ohne Stadtmauern war das erste Beispiel einer geplanten Kolonialstadt und wurde nach Amerika exportiert." },
+      { "q": "Warum ist La Laguna Weltkulturerbe?", "a": "Sie gilt als erste unbefestigte Kolonialstadt: Ihr schachbrettartiger Grundriss ohne Stadtmauern wurde zum Vorbild für viele Städte in Amerika." },
       { "q": "Ist es in La Laguna kalt?", "a": "Es ist kühler als an der Küste und morgens oft bewölkt, aber nie extrem kalt." },
       { "q": "Wie lange braucht man von Santa Cruz nach La Laguna?", "a": "Je nach Verkehr rund 35 Minuten mit der Straßenbahn oder zehn mit dem Auto über die TF-5." }
     ]
   },
   "todo": {
     "metaTitle": "Unternehmungen in La Laguna (Teneriffa): 13 Tipps",
-    "metaDescription": "Unternehmungen in La Laguna: UNESCO-Altstadt, Kathedrale, Museen, Tapas, Cruz del Carmen, Chinamada und Pools von Punta del Hidalgo. 13 Tipps.",
-    "h1": "Unternehmungen in La Laguna (Teneriffa): 13 Tipps",
-    "h2": "Unternehmungen in La Laguna je nach Reiseart",
-    "intro": "Unternehmungen in La Laguna auf Teneriffa lassen sich in drei Worten zusammenfassen: Geschichte, Tapas und Berge. Vormittags die Altstadt, die zum Weltkulturerbe gehört, mittags die Markthalle und eine Tasca, nachmittags der Lorbeerwald von Anaga oder ein Bad in den Pools von Punta del Hidalgo. Diese 13 Tipps zeigen das Beste der Gemeinde, vom Zentrum bis zur Küste, damit du deinen Tag je nach Lust auf Kultur, Natur oder Atmosphäre planen kannst. Bevor du losgehst, wirf zur Orientierung einen Blick in den [Reiseführer für La Laguna](/tenerife/la-laguna).",
+    "metaDescription": "Was tun in La Laguna? Bummle durch die Welterbe-Altstadt, iss Tapas und wandere in Anaga. 13 Tipps für einen perfekten Tag in der Stadt.",
+    "h1": "Was tun in La Laguna? 13 Tipps",
+    "h2": "La Laguna an einem Tag: Altstadt, Tapas und Lorbeerwald",
+    "intro": "Geschichte, Tapas und Berge: Mit diesen drei Worten lassen sich die Unternehmungen in La Laguna auf Teneriffa zusammenfassen. Vormittags die Altstadt, die zum Weltkulturerbe gehört, mittags die Markthalle und eine Tasca, nachmittags der Lorbeerwald von Anaga oder ein Bad in den Pools von Punta del Hidalgo. Diese 13 Tipps zeigen das Beste der Gemeinde, vom Zentrum bis zur Küste, damit du deinen Tag je nach Lust auf Kultur, Natur oder Atmosphäre planen kannst. Bevor du losgehst, wirf zur Orientierung einen Blick in den [Reiseführer für La Laguna](/tenerife/la-laguna).",
     "items": [
       {
         "title": "Durch die Altstadt bummeln",

@@ -100,7 +100,7 @@ Die meisten Guachinches liegen zwischen Tacoronte, El Sauzal, La Matanza, La Oro
 - **In La Laguna und Santa Cruz:** Tapasbars und Restaurants mit moderner kanarischer Küche. Auf dem Mercado de Nuestra Señora de África in [Santa Cruz de Tenerife](/de/teneriffa/santa-cruz-de-tenerife) kaufst du Käse, Obst und Mojo.
 - **Im Süden:** Fischerorte wie La Caleta, Los Abrigos oder Las Galletas für frischen Fisch. In den Bergdörfern oberhalb der Küste isst du oft bodenständiger als an der Promenade.
 
-Mehr Ideen findest du unter [Essen gehen auf Teneriffa](/de/essen-gehen-teneriffa) und in unseren Tipps für [Puerto de la Cruz auf Teneriffa](/de/blog/puerto-de-la-cruz-tipps).
+Mehr Ideen findest du unter [Essen gehen auf Teneriffa](/de/essen-gehen-teneriffa) und in unseren praktischen Tipps zum [Essen gehen in Puerto de la Cruz](/de/blog/puerto-de-la-cruz-tipps).
 
 ## Preise
 

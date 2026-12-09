@@ -2,10 +2,10 @@
 group: g-g-north
 lang: de
 slug: puerto-de-la-cruz-tipps
-title: "Puerto de la Cruz auf Teneriffa: Tipps für Altstadt, Strände und Restaurants"
-metaTitle: "Puerto de la Cruz auf Teneriffa: Altstadt, Strände, Essen"
-metaDescription: "Puerto de la Cruz auf Teneriffa: Altstadt und Hafen, Lago Martiánez, Playa Jardín, kanarisch essen, Ausflüge nach La Orotava und Tipps für den Winter."
-excerpt: "Der Klassiker im Norden Teneriffas: was du in Puerto de la Cruz sehen solltest, wo du badest, was du isst und warum so viele hier überwintern."
+title: "Puerto de la Cruz praktisch: Essen gehen, Baden und Überwintern"
+metaTitle: "Puerto de la Cruz: Essen gehen, Baden, Überwintern"
+metaDescription: "Wo du in Puerto de la Cruz frischen Fisch isst, wo du trotz Brandung sicher badest und was du fürs Überwintern wissen musst: Tipps von Einheimischen."
+excerpt: "Der Klassiker im Norden Teneriffas, praktisch erklärt: wo du gut isst, wo du sicher badest, wie du ohne Auto auskommst und warum so viele hier überwintern."
 coverKey: streetCafe
 cover: /blog/g-g-north/puerto-de-la-cruz-aerial.webp
 coverAlt: "Luftaufnahme der schwarzen Playa Jardín und von Puerto de la Cruz auf Teneriffa, dahinter das Orotava-Tal"
@@ -14,17 +14,29 @@ tags: ["Puerto de la Cruz", "Norden", "Altstadt", "Strände", "Winter"]
 publishedAt: 2026-12-09
 relatedOffers:
   - tour-guiado-en-moto-a-icod-de-los-vinos-y-garachico-la-ruta-mas-autentica-de-tenerife
-primaryKeyword: "teneriffa puerto de la cruz"
-secondaryKeywords: ["puerto de la cruz altstadt", "puerto de la cruz sehenswürdigkeiten", "puerto de la cruz strand", "lago martianez", "puerto de la cruz restaurants", "karneval teneriffa puerto de la cruz"]
+primaryKeyword: "puerto de la cruz tipps"
+secondaryKeywords: ["puerto de la cruz altstadt", "puerto de la cruz essen gehen", "puerto de la cruz überwintern", "puerto de la cruz strand", "lago martianez", "puerto de la cruz restaurants", "karneval teneriffa puerto de la cruz"]
 ---
 
-Puerto de la Cruz war einer der ersten Urlaubsorte der Kanaren. Schon im 19. Jahrhundert kamen Briten und Deutsche wegen des milden Klimas, und bis heute fühlen sich viele Deutsche hier wie zu Hause. Wer an **Puerto de la Cruz auf Teneriffa** denkt, hat eine lebendige Altstadt vor Augen, Meerwasserbecken, schwarze Strände und den Teide im Hintergrund. Hier sind unsere Tipps: was du sehen solltest, wo du badest, was du isst und welche Ausflüge sich von hier aus lohnen.
+Puerto de la Cruz war einer der ersten Urlaubsorte der Kanaren. Schon im 19. Jahrhundert kamen Briten und Deutsche wegen des milden Klimas, und bis heute fühlen sich viele Deutsche hier wie zu Hause. Wer an **Puerto de la Cruz auf Teneriffa** denkt, hat eine lebendige Altstadt vor Augen, Meerwasserbecken, schwarze Strände und den Teide im Hintergrund. Hier geht es ums Praktische: wo du gut isst, wo du sicher badest, wie du ohne Auto zurechtkommst und was du im Winter wissen musst. Alle Sehenswürdigkeiten und Ausflüge im Überblick findest du bei unseren [Unternehmungen in Puerto de la Cruz](/de/teneriffa/puerto-de-la-cruz/unternehmungen).
+
+## Essen gehen in Puerto de la Cruz: kanarisch und am Meer
+
+Restaurants gibt es in Puerto de la Cruz für jeden Geschmack. Statt einzelne Lokale aufzuzählen, hier ein paar Hinweise, wo du was bekommst.
+
+**Rund um den Hafen und in La Ranilla** findest du einfache Lokale mit frischem Fisch. Frag nach dem Fisch des Tages, oft Vieja (Papageifisch), Cherne oder Sama, dazu Papas arrugadas mit Mojo. Als Vorspeise typisch: Lapas (Napfschnecken) mit grüner Sauce.
+
+**In der Altstadt** gibt es Restaurants mit kanarischer Küche, Tapasbars und internationale Küche. Kaninchen in Salmorejo, Ziegenfleisch und gegrillter Käse mit Mojo stehen auf vielen Karten.
+
+**In den Hügeln oberhalb**, Richtung La Orotava und Los Realejos, warten die Guachinches mit Hauswein und deftigen Gerichten zu kleinen Preisen. Was du dort bestellst, verrät unser Guide zur [kanarischen Küche](/de/blog/kanarische-kueche-teneriffa-essen).
+
+Zum Kaffee probier einen Barraquito: Espresso mit Kondensmilch, Likör, Milchschaum und Zimt, ein Klassiker auf Teneriffa. Die Preise liegen meist etwas unter denen im Süden; ein Hauptgericht in einem einfachen Lokal kostet oft um 10–18 €, je nach Lage und Gericht. Mehr Ideen findest du unter [Essen gehen auf Teneriffa](/de/essen-gehen-teneriffa).
 
 ## Puerto de la Cruz auf Teneriffa: Altstadt und Hafen
 
 Die Altstadt von Puerto de la Cruz ist kompakt und lässt sich bequem zu Fuß erkunden. Ihr Herz ist die Plaza del Charco mit großen Lorbeerbäumen, Cafés und spielenden Kindern. Ein paar Schritte weiter liegt der kleine Fischerhafen, wo noch bunte Boote dümpeln und die Wellen gegen die Mole schlagen.
 
-Die wichtigsten Sehenswürdigkeiten von Puerto de la Cruz in der Altstadt:
+Bei einem Bummel durch die Altstadt kommst du hier vorbei:
 
 - **Iglesia de Nuestra Señora de la Peña de Francia:** die Hauptkirche mit schönem Holzaltar und einem ruhigen Platz davor.
 - **Casa de la Aduana:** das alte Zollhaus am Hafen, eines der ältesten Gebäude der Stadt.
@@ -57,18 +69,6 @@ Neben Strand und Altstadt gibt es ein paar Klassiker:
 
 <figure><img src="/blog/g-g-north/botanical-garden.webp" alt="Wege zwischen Palmfarnen, Palmen und tropischen Bäumen im Botanischen Garten von Puerto de la Cruz" width="1200" height="1011"><figcaption>Grüne Oase seit dem 18. Jahrhundert: der Botanische Garten. Foto: <a href="https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_Bot%C3%A1nico_de_Puerto_de_la_Cruz_%E2%80%93_Encephalartos_laurentianus.jpg">Cayambe</a> · CC BY-SA 4.0</figcaption></figure>
 
-## Essen gehen: kanarisch und am Meer
-
-Restaurants gibt es in Puerto de la Cruz für jeden Geschmack. Statt einzelne Lokale aufzuzählen, hier ein paar Hinweise, wo du was bekommst.
-
-**Rund um den Hafen und in La Ranilla** findest du einfache Lokale mit frischem Fisch. Frag nach dem Fisch des Tages, oft Vieja (Papageifisch), Cherne oder Sama, dazu Papas arrugadas mit Mojo. Als Vorspeise typisch: Lapas (Napfschnecken) mit grüner Sauce.
-
-**In der Altstadt** gibt es Restaurants mit kanarischer Küche, Tapasbars und internationale Küche. Kaninchen in Salmorejo, Ziegenfleisch und gegrillter Käse mit Mojo stehen auf vielen Karten.
-
-**In den Hügeln oberhalb**, Richtung La Orotava und Los Realejos, warten die Guachinches mit Hauswein und deftigen Gerichten zu kleinen Preisen. Was du dort bestellst, verrät unser Guide zur [kanarischen Küche](/de/blog/kanarische-kueche-teneriffa-essen).
-
-Zum Kaffee probier einen Barraquito: Espresso mit Kondensmilch, Likör, Milchschaum und Zimt, ein Klassiker auf Teneriffa. Die Preise liegen meist etwas unter denen im Süden; ein Hauptgericht in einem einfachen Lokal kostet oft um 10–18 €, je nach Lage und Gericht. Mehr Ideen findest du unter [Essen gehen auf Teneriffa](/de/essen-gehen-teneriffa).
-
 ## Massage und Wellness
 
 Puerto de la Cruz hat eine lange Tradition als Kurort. Heute bieten viele Hotels und kleinere Studios Massagen, Spa-Bereiche und Anwendungen an – genau richtig nach einem Tag am Teide oder einer Wanderung in Anaga. Gutscheine für Massagen und Spa findest du unter [Wellness in Puerto de la Cruz](/de/teneriffa/puerto-de-la-cruz/bienestar).
@@ -86,7 +86,7 @@ Wer Lust auf Kurven hat, fährt die Strecke nach Icod und Garachico auch als gef
 
 <div data-block="offer-card" data-slug="tour-guiado-en-moto-a-icod-de-los-vinos-y-garachico-la-ruta-mas-autentica-de-tenerife"></div>
 
-Weitere Ziele findest du in unserem Artikel über [Sehenswürdigkeiten auf Teneriffa](/de/blog/teneriffa-sehenswuerdigkeiten-geheimtipps).
+Weitere Ziele findest du in unseren [Geheimtipps und Routen für Teneriffa](/de/blog/teneriffa-sehenswuerdigkeiten-geheimtipps).
 
 <figure><img src="/blog/g-g-north/garachico-natural-pools.webp" alt="Naturschwimmbecken El Caletón im Lavagestein an der Küste von Garachico, an denen sich die Wellen brechen" width="1200" height="800"><figcaption>Lohnendes Ausflugsziel im Westen: die Lavabecken von Garachico. Foto: <a href="https://commons.wikimedia.org/wiki/File:Garachico_vista_parcial.jpg">Txo</a> · CC BY-SA 4.0</figcaption></figure>
 
