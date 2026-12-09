@@ -11,7 +11,7 @@ export default async function Unsubscribe({ searchParams }: { searchParams: Prom
     <main className="grid min-h-dvh place-items-center bg-mist px-4">
       <div className="card max-w-md p-8 text-center">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/logo.png" alt="Vengapass" className="mx-auto h-10 w-auto" />
+        <img src="/logo.svg" alt="Vengapass" className="mx-auto h-10 w-auto" />
         {!valid ? (
           <>
             <h1 className="mt-6 font-display text-2xl font-bold">Enlace no válido</h1>

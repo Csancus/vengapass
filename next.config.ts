@@ -3,7 +3,7 @@ import { ACCOUNT_SEGMENTS, LANGS, PREFIXED_LANGS, SEGMENTS, TODO_SEGMENT } from 
 import { LANDING_SLUGS } from "./src/lib/i18n/slugs";
 
 // Paths that live outside the public [lang] tree.
-const NOT_PUBLIC = `${LANGS.join("|")}|admin|panel|lp|baja|auth|api|_next|favicon\\.ico|logo\\.png|robots\\.txt|sitemap\\.xml|opengraph-image|icon|apple-icon`;
+const NOT_PUBLIC = `${LANGS.join("|")}|admin|panel|lp|baja|auth|api|_next|favicon\\.ico|logo\\.png|logo\\.svg|logo-white\\.png|logo-white\\.svg|robots\\.txt|sitemap\\.xml|opengraph-image|icon|apple-icon`;
 
 // Per prefixed language: [spanish, localized] first segments that differ.
 const segmentPairs = PREFIXED_LANGS.flatMap((lang) =>
