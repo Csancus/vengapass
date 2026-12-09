@@ -13,6 +13,7 @@ import { SITE } from "@/lib/queries";
 import { createAdminClient, supabaseEnabled } from "@/lib/supabase/server";
 import type { Role, User } from "@/lib/types";
 import type { FormState } from "./partners";
+import { pickLang } from "@/lib/i18n/config";
 
 async function requireRoleIn(roles: string[]) {
   const u = await getUser();
@@ -26,7 +27,8 @@ type Mail = { subject: string; heading: string; body: string; ctaLabel?: string 
 async function mailPartner(vendorSlug: string, m: { es: Mail; en: Mail }, ctaPath?: string) {
   const c = await partnerContact(vendorSlug);
   if (!c) return;
-  await notify(c.email, "negocios", { lang: c.lang, ...m[c.lang], ctaUrl: ctaPath ? `${SITE.url}${ctaPath}` : undefined }, c.name);
+  // Partner mails exist in ES/EN (Spanish-only dashboard); other languages get English.
+  await notify(c.email, "negocios", { lang: c.lang, ...pickLang(m, c.lang), ctaUrl: ctaPath ? `${SITE.url}${ctaPath}` : undefined }, c.name);
 }
 
 // ---------------------------------------------------------------- partner exit (contract clause 9)

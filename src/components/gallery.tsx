@@ -32,7 +32,7 @@ export function Gallery({ images, alt }: { images: string[]; alt: string }) {
 }
 
 export function ShareButton({ title }: { title: string }) {
-  const { lang, t } = useLang();
+  const { t } = useLang();
   return (
     <button
       className="text-sm font-semibold text-brand-600 hover:underline"
@@ -46,7 +46,7 @@ export function ShareButton({ title }: { title: string }) {
         }
       }}
     >
-      {lang === "en" ? "Share this deal" : "Compartir esta oferta"}
+      {t.shareDeal}
     </button>
   );
 }

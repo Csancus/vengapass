@@ -13,6 +13,7 @@ import { Breadcrumbs, DemoBadge, JsonLd, Stars } from "@/components/ui";
 import { offers } from "@/lib/data/catalog";
 import { COMMON } from "@/lib/i18n/common";
 import type { Lang } from "@/lib/i18n/config";
+import { catalogLangs } from "@/lib/i18n/localize";
 import { lp } from "@/lib/i18n/paths";
 import { SITE, discount, eur, getCategory, getOffer, getVendor, getZone, live } from "@/lib/queries";
 
@@ -53,7 +54,83 @@ const T = {
     directions: "Get directions",
     alsoLike: "You may also like",
   },
+  fr: {
+    home: "Accueil",
+    metaTitle: (t: string, price: string, d: number) => `${t} à ${price} (-${d} %)`,
+    metaDesc: (s: string, was: string, now: string) => `${s} Avant ${was}, maintenant ${now} avec Vengapass.`,
+    flexible: "Flexible",
+    valid: (n: number) => `Valable ${n} jours`,
+    conditions: "Conditions du bon",
+    generalTerms: "Conditions générales de Vengapass",
+    save: (x: string) => `Vous économisez ${x} · IGIC inclus`,
+    notPublished: "Cette offre n'est pas encore publiée.",
+    secure: "Paiement sécurisé avec Stripe",
+    instant: "Code unique et QR envoyés instantanément par e-mail",
+    gift: "Vous pouvez l'offrir (bon sans prix affiché)",
+    theBusiness: "L'établissement",
+    visitWeb: "Voir son site web",
+    directions: "Itinéraire",
+    alsoLike: "Vous aimerez aussi",
+  },
+  de: {
+    home: "Startseite",
+    metaTitle: (t: string, price: string, d: number) => `${t} für ${price} (-${d} %)`,
+    metaDesc: (s: string, was: string, now: string) => `${s} Statt ${was} jetzt nur ${now} mit Vengapass.`,
+    flexible: "Flexibel",
+    valid: (n: number) => `${n} Tage gültig`,
+    conditions: "Gutscheinbedingungen",
+    generalTerms: "AGB von Vengapass",
+    save: (x: string) => `Sie sparen ${x} · inkl. IGIC`,
+    notPublished: "Dieses Angebot ist noch nicht veröffentlicht.",
+    secure: "Sichere Zahlung mit Stripe",
+    instant: "Einmaliger Code und QR sofort per E-Mail",
+    gift: "Auch als Geschenk möglich (Gutschein ohne Preis)",
+    theBusiness: "Der Anbieter",
+    visitWeb: "Zur Website",
+    directions: "Route planen",
+    alsoLike: "Das könnte Ihnen auch gefallen",
+  },
+  it: {
+    home: "Home",
+    metaTitle: (t: string, price: string, d: number) => `${t} a ${price} (-${d}%)`,
+    metaDesc: (s: string, was: string, now: string) => `${s} Prima ${was}, ora ${now} con Vengapass.`,
+    flexible: "Flessibile",
+    valid: (n: number) => `Valido ${n} giorni`,
+    conditions: "Condizioni del buono",
+    generalTerms: "Condizioni generali di Vengapass",
+    save: (x: string) => `Risparmi ${x} · IGIC inclusa`,
+    notPublished: "Questa offerta non è ancora pubblicata.",
+    secure: "Pagamento sicuro con Stripe",
+    instant: "Codice unico e QR subito via email",
+    gift: "Puoi regalarlo (buono senza prezzo)",
+    theBusiness: "Il locale",
+    visitWeb: "Visita il sito web",
+    directions: "Come arrivare",
+    alsoLike: "Potrebbe piacerti anche",
+  },
+  ru: {
+    home: "Главная",
+    metaTitle: (t: string, price: string, d: number) => `${t} за ${price} (-${d}%)`,
+    metaDesc: (s: string, was: string, now: string) => `${s} Было ${was}, теперь ${now} с Vengapass.`,
+    flexible: "Гибко",
+    valid: (n: number) => `Действует ${n} ${ruPl(n, "день", "дня", "дней")}`,
+    conditions: "Условия купона",
+    generalTerms: "Общие условия Vengapass",
+    save: (x: string) => `Вы экономите ${x} · IGIC включён`,
+    notPublished: "Это предложение ещё не опубликовано.",
+    secure: "Безопасная оплата через Stripe",
+    instant: "Уникальный код и QR сразу на e-mail",
+    gift: "Можно подарить (купон без указания цены)",
+    theBusiness: "Заведение",
+    visitWeb: "Сайт заведения",
+    directions: "Как добраться",
+    alsoLike: "Вам также может понравиться",
+  },
 };
+
+function ruPl(n: number, one: string, few: string, many: string) {
+  return n % 10 === 1 && n % 100 !== 11 ? one : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? few : many;
+}
 
 // New partners and approved offers appear without a rebuild; unknown slugs still 404 (notFound()).
 export const dynamicParams = true;
@@ -69,6 +146,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/producto/[
   return pageMeta({
     lang,
     esPath: `/producto/${o.slug}`,
+    langs: catalogLangs("offers", o.id),
     title: t.metaTitle(o.shortTitle, eur(o.price, lang), discount(o)),
     description: clip(t.metaDesc(o.summary, eur(o.originalPrice, lang), eur(o.price, lang))),
     image: o.images[0],

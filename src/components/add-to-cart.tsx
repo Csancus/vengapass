@@ -71,6 +71,7 @@ export function BuyNowButton({ offer, vendorName }: { offer: Offer; vendorName: 
   return (
     <button
       className="btn-primary"
+      data-testid="buy-now"
       onClick={() => {
         add({ offerId: offer.id, slug: offer.slug, title: offer.shortTitle, vendor: vendorName, image: offer.images[0], price: offer.price });
         router.push(href("/finalizar-pedido"));

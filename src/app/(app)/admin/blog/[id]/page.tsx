@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { PageHead } from "@/components/dash";
 import { allPosts, getPostById } from "@/lib/blog/store";
 import { postPath } from "@/lib/blog/types";
+import { LANGS, LANG_NAMES } from "@/lib/i18n/config";
 import { staff } from "../../guard";
 import { PostEditor } from "../editor";
 import { blockOptions, linkableGroups, toInitial } from "../editor-data";
@@ -15,20 +16,22 @@ export default async function EditPost({ params }: { params: Promise<{ id: strin
   await staff(`/admin/blog/${id}`);
   const p = await getPostById(id);
   if (!p) notFound();
-  const tr = (await allPosts()).find((x) => x.group === p.group && x.id !== p.id && !x.deletedAt);
+  const trs = (await allPosts()).filter((x) => x.group === p.group && x.id !== p.id && !x.deletedAt);
+  const missing = LANGS.filter((l) => l !== p.lang && !trs.some((x) => x.lang === l));
   const publicUrl = postPath(p);
   return (
     <>
       <PageHead
         title={p.title}
-        sub={p.deletedAt ? "Este artículo está en la papelera. Restáuralo desde la lista para volver a usarlo." : `${p.lang === "es" ? "Español" : "English"} · ${publicUrl}`}
+        sub={p.deletedAt ? "Este artículo está en la papelera. Restáuralo desde la lista para volver a usarlo." : `${LANG_NAMES[p.lang]} · ${publicUrl}`}
         action={
-          <div className="flex gap-2">
-            {tr ? (
-              <Link href={`/admin/blog/${tr.id}`} className="btn-ghost btn-sm">Versión {tr.lang.toUpperCase()}</Link>
-            ) : (
-              <Link href={`/admin/blog/nuevo?de=${p.id}`} className="btn-ghost btn-sm">+ Crear versión {p.lang === "es" ? "EN" : "ES"}</Link>
-            )}
+          <div className="flex flex-wrap gap-2">
+            {trs.map((tr) => (
+              <Link key={tr.id} href={`/admin/blog/${tr.id}`} className="btn-ghost btn-sm">Versión {tr.lang.toUpperCase()}</Link>
+            ))}
+            {missing.map((l) => (
+              <Link key={l} href={`/admin/blog/nuevo?de=${p.id}&lang=${l}`} className="btn-ghost btn-sm">+ {l.toUpperCase()}</Link>
+            ))}
             <Link href="/admin/blog" className="btn-ghost btn-sm">← Volver</Link>
           </div>
         }

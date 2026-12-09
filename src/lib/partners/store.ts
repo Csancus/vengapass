@@ -1,4 +1,5 @@
 import "server-only";
+import type { Lang } from "@/lib/i18n/config";
 import { randomBytes } from "node:crypto";
 import { applications as seedApps } from "@/lib/data/ops";
 import { createAdminClient, supabaseEnabled } from "@/lib/supabase/server";
@@ -45,7 +46,7 @@ export interface PartnerApplication {
   instagram?: string;
   facebook?: string;
   description: string;
-  lang: "es" | "en";
+  lang: Lang;
   token?: string; // contract link token, set on approval
   /** When the current token was issued; links expire CONTRACT_LINK_TTL_DAYS later. Falls back to approvedAt. */
   tokenIssuedAt?: string;
@@ -103,7 +104,7 @@ export interface Feedback {
   comment: string;
   name: string;
   email: string;
-  lang: "es" | "en";
+  lang: Lang;
 }
 
 /** Audit trail entry (src/lib/activity.ts). status = action, so it can be filtered in SQL too. */

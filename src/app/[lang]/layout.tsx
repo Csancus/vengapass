@@ -7,7 +7,8 @@ import { LangProvider } from "@/components/lang";
 import { Toaster } from "@/components/toast";
 import { WhatsAppButton } from "@/components/whatsapp";
 import { ConsentBanner } from "@/components/consent";
-import { LANGS, OG_LOCALE, isLang } from "@/lib/i18n/config";
+import { LangSuggest } from "@/components/lang-suggest";
+import { LANGS, OG_LOCALE, isLang, type Lang } from "@/lib/i18n/config";
 import { SITE } from "@/lib/queries";
 import { refreshCatalog } from "@/lib/data/catalog-db";
 import { bricolage, inter } from "../fonts";
@@ -16,7 +17,7 @@ import "../globals.css";
 // No dynamicParams=false here: it would also block new product/partner slugs below. Unknown langs 404 via isLang().
 export const generateStaticParams = () => LANGS.map((lang) => ({ lang }));
 
-const META = {
+const META: Record<Lang, { title: string; description: string }> = {
   es: {
     title: "Vengapass · Bonos y descuentos en Tenerife",
     description:
@@ -26,6 +27,26 @@ const META = {
     title: "Vengapass · Tenerife deals and discount vouchers",
     description:
       "Discount vouchers for restaurants, cocktails, spas, activities and nightlife in Tenerife. Buy online, get your code instantly and pay less.",
+  },
+  fr: {
+    title: "Vengapass · Bons plans et bons de réduction à Tenerife",
+    description:
+      "Bons de réduction pour restaurants, cocktails, spa, activités et soirées à Tenerife. Achetez en ligne, recevez votre code aussitôt et payez moins.",
+  },
+  de: {
+    title: "Vengapass · Gutscheine und Rabatte auf Teneriffa",
+    description:
+      "Rabattgutscheine für Restaurants, Cocktails, Spa, Aktivitäten und Nachtleben auf Teneriffa. Online kaufen, Code sofort erhalten, weniger zahlen.",
+  },
+  it: {
+    title: "Vengapass · Buoni e sconti a Tenerife",
+    description:
+      "Buoni sconto per ristoranti, cocktail, spa, attività e vita notturna a Tenerife. Compra online, ricevi subito il codice e paga meno.",
+  },
+  ru: {
+    title: "Vengapass · Купоны и скидки на Тенерифе",
+    description:
+      "Купоны со скидкой в рестораны, коктейль-бары, спа, на экскурсии и вечеринки на Тенерифе. Покупайте онлайн, получайте код сразу и платите меньше.",
   },
 };
 
@@ -56,6 +77,7 @@ export default async function SiteLayout({ children, params }: LayoutProps<"/[la
         <LangProvider lang={lang}>
           <CartProvider>
             <PreviewBanner lang={lang} />
+            <LangSuggest />
             <Header />
             <main className="flex-1">{children}</main>
             <Footer lang={lang} />

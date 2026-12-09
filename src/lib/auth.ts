@@ -1,4 +1,6 @@
 import "server-only";
+import { langOfPath, type Lang } from "@/lib/i18n/config";
+import { lp } from "@/lib/i18n/paths";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { users } from "./data/ops";
@@ -32,16 +34,16 @@ export async function getUser(): Promise<User | null> {
   return users.find((u) => u.id === id) ?? null;
 }
 
-export const loginPath = (next: string) => `${next.startsWith("/en") ? "/en/login" : "/acceder"}?next=${encodeURIComponent(next)}`;
+export const loginPath = (next: string) => `${lp(langOfPath(next), "/acceder")}?next=${encodeURIComponent(next)}`;
 
 export async function requireRole(roles: Role[], next: string): Promise<User> {
   const user = await getUser();
   if (!user) redirect(loginPath(next));
-  if (!roles.includes(user.role)) redirect(homeFor(user.role, next.startsWith("/en") ? "en" : "es"));
+  if (!roles.includes(user.role)) redirect(homeFor(user.role, langOfPath(next)));
   return user;
 }
 
-export function homeFor(role: Role, lang: "es" | "en" = "es") {
+export function homeFor(role: Role, lang: Lang = "es") {
   switch (role) {
     case "admin":
     case "editor":
@@ -51,7 +53,7 @@ export function homeFor(role: Role, lang: "es" | "en" = "es") {
     case "empleado":
       return "/panel/canjear";
     default:
-      return lang === "en" ? "/en/account" : "/mi-cuenta";
+      return lp(lang, "/mi-cuenta");
   }
 }
 

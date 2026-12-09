@@ -1,6 +1,7 @@
 import "server-only";
 import QRCode from "qrcode";
 import { PDFDocument, StandardFonts, rgb, type PDFFont, type PDFPage } from "pdf-lib";
+import { LOCALE, type Lang } from "@/lib/i18n/config";
 import { SELLER } from "./seller";
 
 // Server-side PDFs (pure JS, runs on Vercel serverless): voucher and simplified invoice.
@@ -107,8 +108,15 @@ function drawQr(p: PDFPage, text: string, x: number, y: number, size: number) {
       if (qr.modules.get(r, c)) p.drawRectangle({ x: x + (c + 1) * cell, y: y + size - (r + 2) * cell, width: cell + 0.2, height: cell + 0.2, color: INK });
 }
 
-const fmtD = (iso: string, lang: "es" | "en") => new Date(iso).toLocaleDateString(lang === "en" ? "en-GB" : "es-ES", { day: "numeric", month: "long", year: "numeric", timeZone: "Atlantic/Canary" });
-const money = (n: number, lang: "es" | "en") => new Intl.NumberFormat(lang === "en" ? "en-GB" : "es-ES", { style: "currency", currency: "EUR" }).format(n);
+/**
+ * Languages the PDFs are written in. The standard PDF fonts (WinAnsi) have no Cyrillic, so Russian
+ * documents use English; callers should load offer texts with pdfLang() too.
+ */
+export type PdfLang = Exclude<Lang, "ru">;
+export const pdfLang = (lang: Lang): PdfLang => (lang === "ru" ? "en" : lang);
+
+const fmtD = (iso: string, lang: PdfLang) => new Date(iso).toLocaleDateString(LOCALE[lang], { day: "numeric", month: "long", year: "numeric", timeZone: "Atlantic/Canary" });
+const money = (n: number, lang: PdfLang) => new Intl.NumberFormat(LOCALE[lang], { style: "currency", currency: "EUR" }).format(n);
 
 export interface VoucherPdfData {
   code: string;
@@ -126,7 +134,10 @@ export interface VoucherPdfData {
   conditions: string[];
 }
 
-const VT = {
+const VT: Record<PdfLang, {
+  title: string; offer: string; business: string; address: string; phone: string; holder: string; order: string; date: string; code: string; valid: string;
+  gift: string; conditions: string; how: string; howText: string[]; status: Record<string, string>; foot: string;
+}> = {
   es: {
     title: "Tu bono VENGA!PASS",
     offer: "Oferta", business: "Establecimiento", address: "Dirección", phone: "Teléfono", holder: "A nombre de",
@@ -139,7 +150,7 @@ const VT = {
       "Entrega el código de canje únicamente al establecimiento en el momento de usar tu Vengapass.",
       "Si reservas y no acudes sin cancelar con al menos 24 horas de antelación, el bono se considera canjeado.",
     ],
-    status: { canjeado: "CANJEADO", caducado: "CADUCADO", reembolsado: "REEMBOLSADO" } as Record<string, string>,
+    status: { canjeado: "CANJEADO", caducado: "CADUCADO", reembolsado: "REEMBOLSADO" },
     foot: "Bono no reembolsable salvo en los casos previstos en las condiciones generales.",
   },
   en: {
@@ -154,12 +165,58 @@ const VT = {
       "Give the redemption code only to the business when you use your Vengapass.",
       "If you book and do not show up without cancelling at least 24 hours in advance, the voucher counts as redeemed.",
     ],
-    status: { canjeado: "REDEEMED", caducado: "EXPIRED", reembolsado: "REFUNDED" } as Record<string, string>,
+    status: { canjeado: "REDEEMED", caducado: "EXPIRED", reembolsado: "REFUNDED" },
     foot: "Non-refundable except in the cases set out in the general terms.",
+  },
+  fr: {
+    title: "Votre bon VENGA!PASS",
+    offer: "Offre", business: "Établissement", address: "Adresse", phone: "Téléphone", holder: "Au nom de",
+    order: "N° DE COMMANDE", date: "DATE D'ACHAT", code: "CODE D'UTILISATION", valid: "Valable jusqu'au",
+    gift: "Bon cadeau", conditions: "Conditions",
+    how: "MODE D'EMPLOI",
+    howText: [
+      "Pour réserver auprès de l'établissement, indiquez seulement le numéro et la date de commande.",
+      "Sur place, présentez ce bon, imprimé ou sur votre téléphone.",
+      "Ne donnez le code d'utilisation qu'à l'établissement, au moment d'utiliser votre Vengapass.",
+      "Si vous réservez et ne venez pas sans annuler au moins 24 heures à l'avance, le bon est considéré comme utilisé.",
+    ],
+    status: { canjeado: "UTILISÉ", caducado: "EXPIRÉ", reembolsado: "REMBOURSÉ" },
+    foot: "Bon non remboursable, sauf dans les cas prévus par les conditions générales.",
+  },
+  de: {
+    title: "Ihr VENGA!PASS-Gutschein",
+    offer: "Angebot", business: "Anbieter", address: "Adresse", phone: "Telefon", holder: "Ausgestellt auf",
+    order: "BESTELLNUMMER", date: "KAUFDATUM", code: "EINLÖSECODE", valid: "Gültig bis",
+    gift: "Geschenkgutschein", conditions: "Bedingungen",
+    how: "SO LÖSEN SIE IHN EIN",
+    howText: [
+      "Nennen Sie bei der Reservierung nur die Bestellnummer und das Kaufdatum.",
+      "Zeigen Sie vor Ort diesen Gutschein vor – ausgedruckt oder auf dem Handy.",
+      "Geben Sie den Einlösecode erst beim Einlösen und nur dem Anbieter weiter.",
+      "Wer reserviert und nicht erscheint, ohne mindestens 24 Stunden vorher abzusagen, verliert den Gutschein (gilt als eingelöst).",
+    ],
+    status: { canjeado: "EINGELÖST", caducado: "ABGELAUFEN", reembolsado: "ERSTATTET" },
+    foot: "Keine Erstattung, außer in den in den AGB vorgesehenen Fällen.",
+  },
+  it: {
+    title: "Il tuo buono VENGA!PASS",
+    offer: "Offerta", business: "Locale", address: "Indirizzo", phone: "Telefono", holder: "Intestato a",
+    order: "ID ORDINE", date: "DATA D'ACQUISTO", code: "CODICE DI RISCATTO", valid: "Valido fino al",
+    gift: "Buono regalo", conditions: "Condizioni",
+    how: "COME USARLO",
+    howText: [
+      "Per prenotare con il locale, indica solo l'ID e la data dell'ordine.",
+      "Quando arrivi, mostra questo buono, stampato o sul telefono.",
+      "Comunica il codice di riscatto solo al locale, nel momento in cui usi il tuo Vengapass.",
+      "Se prenoti e non ti presenti senza disdire almeno 24 ore prima, il buono si considera utilizzato.",
+    ],
+    status: { canjeado: "UTILIZZATO", caducado: "SCADUTO", reembolsado: "RIMBORSATO" },
+    foot: "Buono non rimborsabile, salvo nei casi previsti dalle condizioni generali.",
   },
 };
 
-export async function voucherPdf(d: VoucherPdfData, lang: "es" | "en"): Promise<Uint8Array> {
+export async function voucherPdf(d: VoucherPdfData, language: Lang): Promise<Uint8Array> {
+  const lang = pdfLang(language);
   const t = VT[lang];
   const { doc, w } = await setup(`${t.title} ${d.code}`);
   header(w, d.gift ? t.gift : t.title);
@@ -222,7 +279,10 @@ export interface InvoicePdfData {
   refunded?: boolean;
 }
 
-const IT = {
+const IT: Record<PdfLang, {
+  title: string; number: string; date: string; order: string; seller: string; buyer: string; nif: string; cols: string[];
+  subtotal: string; discount: string; total: string; igic: (r: string) => string; refunded: string; note: string;
+}> = {
   es: {
     title: "FACTURA SIMPLIFICADA", number: "Número", date: "Fecha", order: "Pedido", seller: "Emisor", buyer: "Cliente",
     nif: "NIF", cols: ["Descripción", "Uds.", "Precio", "Importe"], subtotal: "Subtotal", discount: "Descuento", total: "TOTAL",
@@ -237,9 +297,31 @@ const IT = {
     refunded: "Order refunded.",
     note: "Vouchers are redeemed directly at the partner business shown on each voucher.",
   },
+  fr: {
+    title: "FACTURE SIMPLIFIÉE", number: "Numéro", date: "Date", order: "Commande", seller: "Émetteur", buyer: "Client",
+    nif: "N° fiscal", cols: ["Description", "Qté", "Prix", "Montant"], subtotal: "Sous-total", discount: "Remise", total: "TOTAL",
+    igic: (r: string) => `Prix finaux, IGIC (taxe des Canaries) inclus (taux : ${r ? `${r} %` : "[En attente]"}).`,
+    refunded: "Commande remboursée.",
+    note: "Les bons s'utilisent directement auprès de l'établissement partenaire indiqué sur chaque bon.",
+  },
+  de: {
+    title: "VEREINFACHTE RECHNUNG", number: "Nummer", date: "Datum", order: "Bestellung", seller: "Aussteller", buyer: "Kunde",
+    nif: "Steuer-Nr.", cols: ["Beschreibung", "Menge", "Preis", "Betrag"], subtotal: "Zwischensumme", discount: "Rabatt", total: "GESAMT",
+    igic: (r: string) => `Endpreise inkl. IGIC (kanarische Steuer) (Satz: ${r ? `${r} %` : "[Ausstehend]"}).`,
+    refunded: "Bestellung erstattet.",
+    note: "Die Gutscheine werden direkt beim jeweils angegebenen Partnerbetrieb eingelöst.",
+  },
+  it: {
+    title: "FATTURA SEMPLIFICATA", number: "Numero", date: "Data", order: "Ordine", seller: "Emittente", buyer: "Cliente",
+    nif: "Cod. fiscale", cols: ["Descrizione", "Qtà", "Prezzo", "Importo"], subtotal: "Subtotale", discount: "Sconto", total: "TOTALE",
+    igic: (r: string) => `Prezzi finali, IGIC (imposta delle Canarie) inclusa (aliquota: ${r ? `${r} %` : "[In attesa]"}).`,
+    refunded: "Ordine rimborsato.",
+    note: "I buoni si riscattano direttamente presso il locale partner indicato su ciascun buono.",
+  },
 };
 
-export async function invoicePdf(d: InvoicePdfData, lang: "es" | "en"): Promise<Uint8Array> {
+export async function invoicePdf(d: InvoicePdfData, language: Lang): Promise<Uint8Array> {
+  const lang = pdfLang(language);
   const t = IT[lang];
   const { doc, w } = await setup(`${t.title} ${d.number}`);
   header(w, t.title);

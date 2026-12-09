@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { Lang } from "@/lib/i18n/config";
 
-const TITLE = { es: "Carrito", en: "Cart" };
+const TITLE = { es: "Carrito", en: "Cart", fr: "Panier", de: "Warenkorb", it: "Carrello", ru: "Корзина" };
 
 export async function generateMetadata({ params }: LayoutProps<"/[lang]/carrito">): Promise<Metadata> {
   const lang = (await params).lang as Lang;

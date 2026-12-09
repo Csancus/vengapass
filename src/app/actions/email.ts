@@ -1,6 +1,7 @@
 "use server";
 
 import { getUser } from "@/lib/auth";
+import { isLang } from "@/lib/i18n/config";
 import { getAudience, suppressedEmails } from "@/lib/email/audience";
 import { allOrders, isLiveOrder } from "@/lib/commerce/store";
 import { emailEnabled, sendMany, unsubToken, type OutMail } from "@/lib/email/send";
@@ -49,7 +50,8 @@ export async function sendCampaign(_prev: SendState, fd: FormData): Promise<Send
   const template = String(fd.get("template")) as TemplateId;
   if (!TEMPLATES.some((t) => t.id === template)) return { status: "error", message: "Elige un diseño." };
   const purpose = fd.get("purpose") === "servicio" ? "servicio" : "comercial";
-  const lang = fd.get("lang") === "en" ? "en" : "es";
+  const fl = String(fd.get("lang") ?? "");
+  const lang = isLang(fl) ? fl : "es";
   const str = (k: string, max = 300) => String(fd.get(k) ?? "").trim().slice(0, max);
   const content: EmailContent = {
     subject: str("subject", 150),

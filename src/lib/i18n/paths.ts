@@ -1,39 +1,43 @@
-import { ACCOUNT_SEGMENTS, SEGMENTS, type Lang } from "./config";
+import { ACCOUNT_SEGMENTS, LANGS, PREFIXED_LANGS, SEGMENTS, isLang, type Lang, type PrefixedLang } from "./config";
 import { LANDING_SLUGS } from "./slugs";
 
 const invert = (o: Record<string, string>) => Object.fromEntries(Object.entries(o).map(([k, v]) => [v, k]));
-const SEG_ES = invert(SEGMENTS);
-const ACC_ES = invert(ACCOUNT_SEGMENTS);
-const LANDING_ES = invert(LANDING_SLUGS);
+const per = <T,>(f: (l: PrefixedLang) => T) => Object.fromEntries(PREFIXED_LANGS.map((l) => [l, f(l)])) as Record<PrefixedLang, T>;
+const SEG_ES = per((l) => invert(SEGMENTS[l]));
+const ACC_ES = per((l) => invert(ACCOUNT_SEGMENTS[l]));
+const LANDING_ES = per((l) => invert(LANDING_SLUGS[l]));
 
 function split(href: string) {
   const i = href.search(/[?#]/);
   return i < 0 ? [href, ""] : [href.slice(0, i), href.slice(i)];
 }
 
+const get = (o: Record<string, string>, k: string | undefined) => (k !== undefined && Object.hasOwn(o, k) ? o[k] : undefined);
+
 /** Localize a canonical Spanish path ("/producto/x?y") for a language. External links pass through. */
 export function lp(lang: Lang, href: string): string {
   if (lang === "es" || !href.startsWith("/") || href.startsWith("//")) return href;
   const [path, rest] = split(href);
   const segs = path.split("/").filter(Boolean);
-  if (!segs.length) return `/en${rest}`;
+  if (!segs.length) return `/${lang}${rest}`;
   const [first, second] = segs;
-  if (first === "mi-cuenta" && second) segs[1] = ACCOUNT_SEGMENTS[second] ?? second;
-  segs[0] = SEGMENTS[first] ?? LANDING_SLUGS[first] ?? first;
-  return `/en/${segs.join("/")}${rest}`;
+  if (first === "mi-cuenta" && second) segs[1] = get(ACCOUNT_SEGMENTS[lang], second) ?? second;
+  segs[0] = get(SEGMENTS[lang], first) ?? get(LANDING_SLUGS[lang], first) ?? first;
+  return `/${lang}/${segs.join("/")}${rest}`;
 }
 
-/** Inverse of lp: any public path (Spanish or /en/…) → canonical Spanish path. */
+/** Inverse of lp: any public path (Spanish or /<lang>/…) → canonical Spanish path. */
 export function toEs(href: string): string {
   const [path, rest] = split(href);
   const segs = path.split("/").filter(Boolean);
   if (segs[0] === "es") segs.shift();
-  if (segs[0] !== "en") return `/${segs.join("/")}${rest}`;
+  const lang = segs[0];
+  if (!isLang(lang) || lang === "es") return `/${segs.join("/")}${rest}`;
   segs.shift();
   if (!segs.length) return `/${rest}`;
   const [first, second] = segs;
-  segs[0] = SEG_ES[first] ?? LANDING_ES[first] ?? first;
-  if (segs[0] === "mi-cuenta" && second) segs[1] = ACC_ES[second] ?? second;
+  segs[0] = get(SEG_ES[lang], first) ?? get(LANDING_ES[lang], first) ?? first;
+  if (segs[0] === "mi-cuenta" && second) segs[1] = get(ACC_ES[lang], second) ?? second;
   return `/${segs.join("/")}${rest}`;
 }
 
@@ -46,10 +50,13 @@ export function switchLang(pathname: string, to: Lang) {
   return /^\/blog\/[^/?#]+/.test(es) ? lp(to, "/blog") : lp(to, es);
 }
 
-/** canonical + hreflang alternates for a page given its Spanish path. */
-export function alternates(lang: Lang, esPath: string) {
-  return {
-    canonical: lp(lang, esPath),
-    languages: { es: esPath, en: lp("en", esPath), "x-default": esPath },
-  };
+/**
+ * canonical + hreflang alternates for a page given its Spanish path. `langs` limits the
+ * hreflang set to the languages that really have this page translated (default: all).
+ * x-default points to the English page (or Spanish when English is not available).
+ */
+export function alternates(lang: Lang, esPath: string, langs: readonly Lang[] = LANGS) {
+  const languages: Record<string, string> = Object.fromEntries(langs.map((l) => [l, lp(l, esPath)]));
+  languages["x-default"] = langs.includes("en") ? lp("en", esPath) : esPath;
+  return { canonical: lp(lang, esPath), languages };
 }

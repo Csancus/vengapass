@@ -1,7 +1,8 @@
 import type { NextRequest } from "next/server";
+import { isLang } from "@/lib/i18n/config";
 import { getUser } from "@/lib/auth";
 import { canSeeOrder, checkDocToken } from "@/lib/commerce/access";
-import { invoicePdf } from "@/lib/commerce/pdf";
+import { invoicePdf, pdfLang } from "@/lib/commerce/pdf";
 import { round2 } from "@/lib/commerce/pricing";
 import { getOrder, nextInvoiceNumber, save } from "@/lib/commerce/store";
 import { getOfferById, getVendor } from "@/lib/queries";
@@ -11,7 +12,8 @@ export const dynamic = "force-dynamic";
 /** Simplified invoice (factura simplificada) of a paid order: buyer (account or signed link) and admin. */
 export async function GET(req: NextRequest, ctx: RouteContext<"/api/facturas/[orderId]/pdf">) {
   const id = decodeURIComponent((await ctx.params).orderId).toUpperCase();
-  const lang = req.nextUrl.searchParams.get("lang") === "en" ? "en" : "es";
+  const q = req.nextUrl.searchParams.get("lang");
+  const lang = pdfLang(isLang(q) ? q : "es"); // offer texts in the PDF's language (no Cyrillic in PDF fonts)
   let order = await getOrder(id);
   if (!order) return new Response("Not found", { status: 404 });
   if (!checkDocToken("factura", id, req.nextUrl.searchParams.get("t")) && !canSeeOrder(order, await getUser())) return new Response("Forbidden", { status: 403 });

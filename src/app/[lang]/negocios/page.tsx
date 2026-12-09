@@ -25,6 +25,43 @@ const T = {
     intro: "Local businesses in Tenerife that list their deals on Vengapass.",
     offers: (n: number) => (n === 1 ? "1 deal" : `${n} deals`),
   },
+  fr: {
+    title: "Établissements partenaires à Tenerife",
+    description: "Restaurants, spas, bars et prestataires d'activités à Tenerife qui proposent des bons de réduction sur Vengapass.",
+    home: "Accueil",
+    crumb: "Établissements",
+    h1: "Établissements partenaires",
+    intro: "Des établissements locaux de Tenerife qui publient leurs offres sur Vengapass.",
+    offers: (n: number) => (n <= 1 ? `${n} offre` : `${n} offres`),
+  },
+  de: {
+    title: "Partnerbetriebe auf Teneriffa",
+    description: "Restaurants, Spas, Bars und Aktivitätsanbieter auf Teneriffa, die bei Vengapass Rabattgutscheine anbieten.",
+    home: "Startseite",
+    crumb: "Anbieter",
+    h1: "Partnerbetriebe",
+    intro: "Lokale Betriebe auf Teneriffa, die ihre Angebote bei Vengapass veröffentlichen.",
+    offers: (n: number) => (n === 1 ? "1 Angebot" : `${n} Angebote`),
+  },
+  it: {
+    title: "Attività partner a Tenerife",
+    description: "Ristoranti, spa, bar e operatori di attività a Tenerife che offrono buoni sconto su Vengapass.",
+    home: "Home",
+    crumb: "Attività",
+    h1: "Attività partner",
+    intro: "Attività locali di Tenerife che pubblicano le loro offerte su Vengapass.",
+    offers: (n: number) => (n === 1 ? "1 offerta" : `${n} offerte`),
+  },
+  ru: {
+    title: "Заведения-партнёры на Тенерифе",
+    description: "Рестораны, спа, бары и организаторы развлечений на Тенерифе, которые предлагают купоны со скидкой на Vengapass.",
+    home: "Главная",
+    crumb: "Заведения",
+    h1: "Заведения-партнёры",
+    intro: "Местные заведения Тенерифе, которые публикуют свои предложения на Vengapass.",
+    offers: (n: number) =>
+      `${n} ${n % 10 === 1 && n % 100 !== 11 ? "предложение" : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? "предложения" : "предложений"}`,
+  },
 };
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/negocios">): Promise<Metadata> {

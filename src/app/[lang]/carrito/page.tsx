@@ -18,6 +18,26 @@ const T = {
     title: "Your cart", less: "Less", more: "More", remove: "Remove", subtotal: "Subtotal", igic: "IGIC (Canary Islands tax)", included: "Included",
     total: "Total", checkout: "Checkout", keep: "Keep shopping",
   },
+  fr: {
+    empty: "Votre panier est vide", discover: "Découvrez les meilleures offres de Tenerife.", back: "Retour à la boutique",
+    title: "Votre panier", less: "Moins", more: "Plus", remove: "Supprimer", subtotal: "Sous-total", igic: "IGIC (taxe des Canaries)", included: "Inclus",
+    total: "Total", checkout: "Passer commande", keep: "Continuer mes achats",
+  },
+  de: {
+    empty: "Ihr Warenkorb ist leer", discover: "Entdecken Sie die besten Angebote auf Teneriffa.", back: "Zurück zum Shop",
+    title: "Ihr Warenkorb", less: "Weniger", more: "Mehr", remove: "Entfernen", subtotal: "Zwischensumme", igic: "IGIC (kanarische Steuer)", included: "Inklusive",
+    total: "Gesamt", checkout: "Zur Kasse", keep: "Weiter einkaufen",
+  },
+  it: {
+    empty: "Il tuo carrello è vuoto", discover: "Scopri le migliori offerte di Tenerife.", back: "Torna al negozio",
+    title: "Il tuo carrello", less: "Meno", more: "Più", remove: "Rimuovi", subtotal: "Subtotale", igic: "IGIC (imposta delle Canarie)", included: "Inclusa",
+    total: "Totale", checkout: "Vai alla cassa", keep: "Continua a fare acquisti",
+  },
+  ru: {
+    empty: "Ваша корзина пуста", discover: "Откройте для себя лучшие предложения на Тенерифе.", back: "Вернуться в магазин",
+    title: "Ваша корзина", less: "Меньше", more: "Больше", remove: "Удалить", subtotal: "Сумма", igic: "IGIC (налог Канарских островов)", included: "Включён",
+    total: "Итого", checkout: "Оформить заказ", keep: "Продолжить покупки",
+  },
 };
 
 export default function CartPage() {

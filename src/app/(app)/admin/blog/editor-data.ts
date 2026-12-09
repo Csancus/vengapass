@@ -1,6 +1,7 @@
 import "server-only";
 import { allPosts } from "@/lib/blog/store";
 import type { BlogPost } from "@/lib/blog/types";
+import type { Lang } from "@/lib/i18n/config";
 import { allCategories, allZones, live } from "@/lib/queries";
 import type { BlockOptions, Opt } from "./block-node";
 import type { EditorInitial } from "./editor";
@@ -13,11 +14,12 @@ export function blockOptions(): BlockOptions {
   };
 }
 
-/** Posts in the other language whose group has no version in `lang` yet (or is this post's own group). */
-export async function linkableGroups(lang: "es" | "en", self?: BlogPost): Promise<Opt[]> {
+/** Posts in other languages whose group has no version in `lang` yet (or is this post's own group). One option per group. */
+export async function linkableGroups(lang: Lang, self?: BlogPost): Promise<Opt[]> {
   const all = (await allPosts()).filter((p) => !p.deletedAt);
   return all
     .filter((p) => p.lang !== lang && (p.group === self?.group || !all.some((x) => x.group === p.group && x.lang === lang)))
+    .filter((p, i, arr) => arr.findIndex((x) => x.group === p.group) === i)
     .map((p) => ({ value: p.group, label: `${p.lang.toUpperCase()} · ${p.title}` }));
 }
 

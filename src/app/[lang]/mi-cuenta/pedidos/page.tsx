@@ -9,6 +9,10 @@ import { customerOrders } from "../data";
 const T = {
   es: { empty: "Aún no hay pedidos", cols: ["Pedido", "Fecha", "Oferta", "Total", "Estado", "Factura"], pdf: "PDF", pdfLabel: (id: string) => `Factura del pedido ${id} (PDF)`, coupon: "Cupón" },
   en: { empty: "No orders yet", cols: ["Order", "Date", "Deal", "Total", "Status", "Invoice"], pdf: "PDF", pdfLabel: (id: string) => `Invoice for order ${id} (PDF)`, coupon: "Coupon" },
+  fr: { empty: "Aucune commande pour le moment", cols: ["Commande", "Date", "Offre", "Total", "Statut", "Facture"], pdf: "PDF", pdfLabel: (id: string) => `Facture de la commande ${id} (PDF)`, coupon: "Code promo" },
+  de: { empty: "Noch keine Bestellungen", cols: ["Bestellung", "Datum", "Angebot", "Gesamt", "Status", "Rechnung"], pdf: "PDF", pdfLabel: (id: string) => `Rechnung zur Bestellung ${id} (PDF)`, coupon: "Rabattcode" },
+  it: { empty: "Ancora nessun ordine", cols: ["Ordine", "Data", "Offerta", "Totale", "Stato", "Fattura"], pdf: "PDF", pdfLabel: (id: string) => `Fattura dell'ordine ${id} (PDF)`, coupon: "Codice sconto" },
+  ru: { empty: "Заказов пока нет", cols: ["Заказ", "Дата", "Предложение", "Сумма", "Статус", "Счёт"], pdf: "PDF", pdfLabel: (id: string) => `Счёт по заказу ${id} (PDF)`, coupon: "Промокод" },
 };
 
 export default async function MyOrders({ params }: PageProps<"/[lang]/mi-cuenta/pedidos">) {

@@ -1,6 +1,7 @@
 "use server";
 
 import { headers } from "next/headers";
+import { isLang } from "@/lib/i18n/config";
 import { createAdminClient, supabaseEnabled } from "@/lib/supabase/server";
 
 export type ContactState = { status: "idle" | "ok" | "error"; code?: "invalid" | "failed"; demo?: boolean; values?: Record<string, string> };
@@ -15,7 +16,7 @@ export async function sendContact(_prev: ContactState, fd: FormData): Promise<Co
     email: String(fd.get("email") ?? "").trim().toLowerCase().slice(0, 200),
     phone: String(fd.get("phone") ?? "").trim().slice(0, 40),
     message: String(fd.get("message") ?? "").trim().slice(0, 4000),
-    lang: fd.get("lang") === "en" ? "en" : "es",
+    lang: isLang(String(fd.get("lang") ?? "")) ? String(fd.get("lang")) : "es",
   };
   if (fd.get("website")) return { status: "ok" }; // honeypot: bots fill hidden fields
   if (!["cliente", "negocio", "otro"].includes(v.kind) || v.name.length < 2 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email) || v.message.length < 10)

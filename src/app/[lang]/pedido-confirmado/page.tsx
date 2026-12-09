@@ -24,6 +24,34 @@ const T = {
     waiting: "Confirming your payment…", waitingText: "This takes a few seconds. Please keep this page open.",
     failed: "The payment was not completed", failedText: "You have not been charged. You can try again from your cart.", cart: "Back to cart",
   },
+  fr: {
+    thanks: "Merci pour votre achat !", order: "Commande", sent: (n: number) => (n > 1 ? "Nous avons envoyé vos bons à" : "Nous avons envoyé votre bon à"),
+    next: "Prochaine étape", nextText: "Réservez auprès de l'établissement en indiquant votre numéro de commande. Le jour J, présentez le code ou le QR. Ne communiquez pas le code avant.",
+    mine: "Voir mes bons", keep: "Continuer à explorer",
+    waiting: "Confirmation du paiement…", waitingText: "Cela prend quelques secondes. Ne fermez pas cette page.",
+    failed: "Le paiement n'a pas abouti", failedText: "Aucun montant n'a été débité. Vous pouvez réessayer depuis votre panier.", cart: "Retour au panier",
+  },
+  de: {
+    thanks: "Vielen Dank für Ihren Einkauf!", order: "Bestellung", sent: (n: number) => (n > 1 ? "Wir haben Ihre Gutscheine gesendet an" : "Wir haben Ihren Gutschein gesendet an"),
+    next: "Nächster Schritt", nextText: "Reservieren Sie beim Anbieter unter Angabe Ihrer Bestellnummer. Zeigen Sie am Tag selbst den Code oder den QR-Code vor. Geben Sie den Code vorher nicht weiter.",
+    mine: "Meine Gutscheine", keep: "Weiter stöbern",
+    waiting: "Zahlung wird bestätigt…", waitingText: "Das dauert nur ein paar Sekunden. Bitte schließen Sie diese Seite nicht.",
+    failed: "Die Zahlung wurde nicht abgeschlossen", failedText: "Es wurde nichts abgebucht. Sie können es über Ihren Warenkorb erneut versuchen.", cart: "Zurück zum Warenkorb",
+  },
+  it: {
+    thanks: "Grazie per il tuo acquisto!", order: "Ordine", sent: (n: number) => (n > 1 ? "Abbiamo inviato i tuoi buoni a" : "Abbiamo inviato il tuo buono a"),
+    next: "Prossimo passo", nextText: "Prenota con il locale indicando il tuo ID ordine. Il giorno del servizio mostra il codice o il QR. Non condividere il codice prima.",
+    mine: "Vedi i miei buoni", keep: "Continua a esplorare",
+    waiting: "Stiamo confermando il pagamento…", waitingText: "Ci vorrà qualche secondo. Non chiudere questa pagina.",
+    failed: "Il pagamento non è andato a buon fine", failedText: "Non ti è stato addebitato nulla. Puoi riprovare dal carrello.", cart: "Torna al carrello",
+  },
+  ru: {
+    thanks: "Спасибо за покупку!", order: "Заказ", sent: (n: number) => (n > 1 ? "Мы отправили ваши купоны на" : "Мы отправили ваш купон на"),
+    next: "Что дальше", nextText: "Забронируйте визит в заведении, назвав номер заказа. В день визита покажите код или QR. Не сообщайте код заранее.",
+    mine: "Мои купоны", keep: "Смотреть дальше",
+    waiting: "Подтверждаем оплату…", waitingText: "Это займёт несколько секунд. Не закрывайте страницу.",
+    failed: "Оплата не завершена", failedText: "Деньги не списаны. Вы можете попробовать снова из корзины.", cart: "Вернуться в корзину",
+  },
 };
 
 type State = { status: string; email: string; list: PurchasedVoucher[] };

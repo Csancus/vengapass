@@ -1,5 +1,6 @@
 import "server-only";
 import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
+import type { Lang } from "@/lib/i18n/config";
 import type { Order, User } from "@/lib/types";
 
 // Signed download links for the voucher/invoice PDFs in emails: whoever got the email can open them
@@ -23,7 +24,7 @@ export function canSeeOrder(order: Order, user: User | null) {
   return order.customerId === user.id || (!!user.email && user.email.toLowerCase() === order.email.toLowerCase());
 }
 
-export const voucherPdfPath = (code: string, lang: "es" | "en", signed = false) =>
+export const voucherPdfPath = (code: string, lang: Lang, signed = false) =>
   `/api/bonos/${encodeURIComponent(code)}/pdf?lang=${lang}${signed ? `&t=${docToken("bono", code)}` : ""}`;
-export const invoicePdfPath = (orderId: string, lang: "es" | "en", signed = false) =>
+export const invoicePdfPath = (orderId: string, lang: Lang, signed = false) =>
   `/api/facturas/${encodeURIComponent(orderId)}/pdf?lang=${lang}${signed ? `&t=${docToken("factura", orderId)}` : ""}`;

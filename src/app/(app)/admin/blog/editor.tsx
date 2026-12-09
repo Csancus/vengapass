@@ -11,10 +11,11 @@ import {
 } from "lucide-react";
 import { saveBlogPost, type PostInput } from "@/app/actions/blog";
 import { toast } from "@/components/toast";
-import { BLOG_CATEGORIES, slugify } from "@/lib/blog/types";
+import { BLOG_CATEGORIES, postPath, slugify } from "@/lib/blog/types";
+import { LANGS, LANG_NAMES, type Lang } from "@/lib/i18n/config";
 import { VpBlock, type BlockOptions, type Opt } from "./block-node";
 
-export type EditorInitial = Omit<PostInput, "lang"> & { lang: "es" | "en" };
+export type EditorInitial = Omit<PostInput, "lang"> & { lang: Lang };
 
 const SITE = "vengapass.com";
 
@@ -166,7 +167,7 @@ export function PostEditor({
 
   const metaTitle = d.metaTitle || d.title;
   const metaDesc = d.metaDescription || d.excerpt;
-  const path = d.lang === "en" ? `/en/blog/${d.slug || "…"}` : `/blog/${d.slug || "…"}`;
+  const path = postPath({ lang: d.lang, slug: d.slug || "…" });
   const cats = BLOG_CATEGORIES[d.lang];
 
   return (
@@ -225,12 +226,11 @@ export function PostEditor({
 
         <div className="space-y-3 rounded-2xl bg-white p-4 ring-1 ring-black/5">
           <Field label="Idioma">
-            <select className="input" value={d.lang} disabled={!isNew} onChange={(e) => setD((x) => ({ ...x, lang: e.target.value as "es" | "en", category: "", group: "" }))}>
-              <option value="es">Español</option>
-              <option value="en">English</option>
+            <select className="input" value={d.lang} disabled={!isNew} onChange={(e) => setD((x) => ({ ...x, lang: e.target.value as Lang, category: "", group: "" }))}>
+              {LANGS.map((l) => <option key={l} value={l}>{LANG_NAMES[l]}</option>)}
             </select>
           </Field>
-          <Field label={`Versión en ${d.lang === "es" ? "inglés" : "español"} (hreflang)`} error={errors.group}>
+          <Field label="Traducción de (grupo hreflang)" error={errors.group}>
             <select className="input" value={d.group ?? ""} onChange={(e) => set("group", e.target.value)}>
               <option value="">{initial.group && !groups.some((g) => g.value === initial.group) ? "Sin cambios" : "Ninguna"}</option>
               {groups.map((g) => <option key={g.value} value={g.value}>{g.label}</option>)}

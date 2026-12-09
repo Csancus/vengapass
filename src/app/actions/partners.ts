@@ -11,6 +11,8 @@ import { contractText, CONTRACT_VERSION, DEFAULT_COMMISSION, hashText, maskIban,
 import { findApplicationByToken, get, insert, list, newId, newToken, update, type Feedback, type OfferFields, type OfferSubmission, type PartnerApplication } from "@/lib/partners/store";
 import { applyOfferFields, findOffer, findVendor, linkExpired, offerFields, offerSections, partnerContact, setOfferLiveStatus, vendorCanSell } from "@/lib/partners/lifecycle";
 import { logActivity } from "@/lib/activity";
+import { isLang, pickLang, type Lang } from "@/lib/i18n/config";
+import { lp } from "@/lib/i18n/paths";
 import { SITE } from "@/lib/queries";
 import { createAdminClient, supabaseEnabled } from "@/lib/supabase/server";
 import type { CategorySlug, Offer, Vendor } from "@/lib/types";
@@ -42,14 +44,19 @@ const requireAdmin = () => requireRoleIn(["admin"]);
 const requireStaff = () => requireRoleIn(["admin", "editor"]); // editors moderate offers and reviews
 type Mail = { subject: string; heading: string; body: string; ctaLabel?: string };
 /** Email to a business owner in their language (application lang, Spanish by default). */
+// The partner dashboard is Spanish only: these mails exist in ES/EN; other languages get English.
 async function mailPartner(vendorSlug: string, m: { es: Mail; en: Mail }, ctaPath?: string, fallbackEmail?: string) {
   const c = await partnerContact(vendorSlug);
   const to = c?.email ?? fallbackEmail;
   if (!to) return;
-  const lang = c?.lang ?? "es";
-  const x = m[lang];
+  const lang: Lang = isLang(c?.lang) ? c.lang : "es";
+  const x = pickLang(m, lang);
   await notify(to, "negocios", { lang, ...x, ctaUrl: ctaPath ? `${SITE.url}${ctaPath}` : undefined }, c?.name);
 }
+const formLang = (fd: FormData): Lang => {
+  const l = String(fd.get("lang") ?? "");
+  return isLang(l) ? l : "es";
+};
 const slugify = (t: string) =>
   t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 80);
 
@@ -71,7 +78,7 @@ export async function submitApplication(_p: FormState, fd: FormData): Promise<Fo
   const existing = (await list("application")).find((a) => a.email === v.email && a.status !== "rechazada");
   if (existing) return { status: "ok" }; // already in the queue: don't duplicate, don't reveal
 
-  const app: PartnerApplication = { id: newId("app"), createdAt: new Date().toISOString(), status: "nueva", lang: fd.get("lang") === "en" ? "en" : "es", ...v, sector: v.sector as CategorySlug };
+  const app: PartnerApplication = { id: newId("app"), createdAt: new Date().toISOString(), status: "nueva", lang: formLang(fd), ...v, sector: v.sector as CategorySlug };
   await insert("application", app);
   await notifyAdmin(
     `Nueva solicitud de negocio: ${app.company}`,
@@ -84,19 +91,119 @@ export async function submitApplication(_p: FormState, fd: FormData): Promise<Fo
 
 // ---------------------------------------------------------------- 2. approval
 
-const contractLink = (a: PartnerApplication) => `${SITE.url}${a.lang === "en" ? "/en/complete-registration" : "/finalizar-registro"}?t=${a.token}`;
+const contractLink = (a: PartnerApplication) => `${SITE.url}${lp(a.lang, "/finalizar-registro")}?t=${a.token}`;
+const appLang = (a: PartnerApplication): Lang => (isLang(a.lang) ? a.lang : "es");
+
+/** E-mails to a business that applied from the public form, in the language of the form. */
+const APP_MAIL: Record<
+  Lang,
+  {
+    approvedSubject: string; approvedPre: string; approvedHeading: string; approvedBody: (company: string) => string; approvedCta: string;
+    rejectSubject: string; rejectHeading: string; rejectBody: (company: string) => string; rejectQuestions: string;
+    welcomeSubject: string; welcomeHeading: string; welcomeBody: (x: { company: string; email: string; iban: boolean }) => string; welcomeCta: string;
+  }
+> = {
+  es: {
+    approvedSubject: "Finalizar el registro en VENGA!PASS",
+    approvedPre: "¡Tu negocio ha sido aprobado!",
+    approvedHeading: "¡Tu negocio ha sido aprobado! 🎉",
+    approvedBody: (company) => `Hola {{nombre}},\n\nNos alegra informarte de que, tras revisar tu solicitud, ${company} ha sido aprobado para formar parte de VENGA!PASS. Solo queda un último paso para activar tu cuenta:\n\n1. Completa tus datos fiscales.\n2. Revisa el contrato de colaboración, donde encontrarás las condiciones acordadas para tu negocio.\n3. Firma el contrato digitalmente.\n\nUna vez firmado, tu cuenta quedará activada y podrás publicar tu primera oferta. El enlace es personal: no lo reenvíes.\n\nSi tienes cualquier duda, simplemente responde a este correo.`,
+    approvedCta: "Completar y firmar contrato",
+    rejectSubject: "Sobre tu solicitud en Vengapass",
+    rejectHeading: "Hola {{nombre}},",
+    rejectBody: (company) => `Gracias por tu interés en Vengapass. Por ahora no podemos incorporar ${company} a la plataforma.`,
+    rejectQuestions: "Si tienes dudas, responde a este email.",
+    welcomeSubject: "✅ ¡Contrato confirmado y cuenta activada en VENGA!PASS",
+    welcomeHeading: "¡Bienvenido oficialmente a VENGA!PASS, {{nombre}}! ❤️",
+    welcomeBody: (x) => `Hemos recibido correctamente tu aceptación del Contrato de Colaboración Comercial de ${x.company} y te confirmamos que ha sido firmado digitalmente. Desde este momento tu cuenta está activa.\n\nEntra con este email (${x.email}): te enviamos un enlace de acceso, sin contraseña.\n\nYa puedes subir tu primera oferta con fotos, descripción, precios y condiciones. Nuestro equipo revisará tu publicación antes de hacerla visible al público.\n\nTienes una copia del contrato firmado en tu panel (Negocio › Contrato).${x.iban ? "" : " Recuerda añadir tu IBAN en Panel › Pagos para recibir las liquidaciones."}\n\nSi tienes cualquier duda: info@vengapass.com`,
+    welcomeCta: "Entrar a mi panel",
+  },
+  en: {
+    approvedSubject: "Complete your registration on VENGA!PASS",
+    approvedPre: "Your business has been approved",
+    approvedHeading: "Your business has been approved! 🎉",
+    approvedBody: (company) => `Hi {{nombre}},\n\nWe are happy to let you know that, after reviewing your application, ${company} has been approved to join VENGA!PASS. Only one step is left to activate your account:\n\n1. Complete your tax details.\n2. Review the partnership agreement with the conditions agreed for your business.\n3. Sign the agreement digitally.\n\nOnce signed, your account is active and you can publish your first offer. The link is personal: please do not forward it.\n\nIf you have any questions, just reply to this email.`,
+    approvedCta: "Complete and sign the agreement",
+    rejectSubject: "About your Vengapass application",
+    rejectHeading: "Hi {{nombre}},",
+    rejectBody: (company) => `Thank you for your interest in Vengapass. For now we cannot add ${company} to the platform.`,
+    rejectQuestions: "If you have questions, just reply to this email.",
+    welcomeSubject: "✅ Agreement confirmed and account activated on VENGA!PASS",
+    welcomeHeading: "Welcome to VENGA!PASS, {{nombre}}! ❤️",
+    welcomeBody: (x) => `The agreement for ${x.company} is signed and your partner account is active.\n\nLog in with this email address (${x.email}): we send you a login link, no password needed. From your dashboard you can create your first offer, validate vouchers and see your payouts.\n\nYou can download the signed agreement from your dashboard (Business › Agreement).${x.iban ? "" : " Remember to add your IBAN under Dashboard › Payouts to receive your payments."}`,
+    welcomeCta: "Go to my dashboard",
+  },
+  fr: {
+    approvedSubject: "Finalisez votre inscription sur VENGA!PASS",
+    approvedPre: "Votre établissement a été approuvé",
+    approvedHeading: "Votre établissement a été approuvé ! 🎉",
+    approvedBody: (company) => `Bonjour {{nombre}},\n\nNous avons le plaisir de vous informer qu'après examen de votre candidature, ${company} a été approuvé pour rejoindre VENGA!PASS. Il ne reste qu'une étape pour activer votre compte :\n\n1. Complétez vos informations fiscales.\n2. Lisez le contrat de partenariat, qui reprend les conditions convenues pour votre établissement.\n3. Signez le contrat électroniquement.\n\nUne fois le contrat signé, votre compte sera activé et vous pourrez publier votre première offre. Ce lien est personnel : merci de ne pas le transférer.\n\nPour toute question, il vous suffit de répondre à cet e-mail.`,
+    approvedCta: "Compléter et signer le contrat",
+    rejectSubject: "Votre candidature sur Vengapass",
+    rejectHeading: "Bonjour {{nombre}},",
+    rejectBody: (company) => `Merci de l'intérêt que vous portez à Vengapass. Pour le moment, nous ne sommes pas en mesure d'accueillir ${company} sur la plateforme.`,
+    rejectQuestions: "Pour toute question, il vous suffit de répondre à cet e-mail.",
+    welcomeSubject: "✅ Contrat confirmé et compte activé sur VENGA!PASS",
+    welcomeHeading: "Bienvenue sur VENGA!PASS, {{nombre}} ! ❤️",
+    welcomeBody: (x) => `Le contrat de ${x.company} est signé et votre compte partenaire est actif.\n\nConnectez-vous avec cette adresse e-mail (${x.email}) : nous vous envoyons un lien de connexion, sans mot de passe. Depuis votre espace, vous pouvez créer votre première offre, valider des bons et suivre vos versements.\n\nVous pouvez télécharger le contrat signé depuis votre espace (Établissement › Contrat).${x.iban ? "" : " N'oubliez pas d'ajouter votre IBAN dans Espace › Versements pour recevoir vos paiements."}`,
+    welcomeCta: "Accéder à mon espace",
+  },
+  de: {
+    approvedSubject: "Schließen Sie Ihre Registrierung bei VENGA!PASS ab",
+    approvedPre: "Ihr Betrieb wurde freigegeben",
+    approvedHeading: "Ihr Betrieb wurde freigegeben! 🎉",
+    approvedBody: (company) => `Hallo {{nombre}},\n\nwir freuen uns, Ihnen mitzuteilen, dass ${company} nach Prüfung Ihrer Bewerbung als Partner bei VENGA!PASS freigegeben wurde. Bis zur Aktivierung Ihres Kontos fehlt nur noch ein Schritt:\n\n1. Ergänzen Sie Ihre Steuerdaten.\n2. Prüfen Sie den Partnervertrag mit den für Ihren Betrieb vereinbarten Konditionen.\n3. Unterzeichnen Sie den Vertrag digital.\n\nSobald der Vertrag unterzeichnet ist, ist Ihr Konto aktiv und Sie können Ihr erstes Angebot veröffentlichen. Der Link ist persönlich: Bitte leiten Sie ihn nicht weiter.\n\nBei Fragen antworten Sie einfach auf diese E-Mail.`,
+    approvedCta: "Vertrag ausfüllen und unterzeichnen",
+    rejectSubject: "Zu Ihrer Bewerbung bei Vengapass",
+    rejectHeading: "Hallo {{nombre}},",
+    rejectBody: (company) => `vielen Dank für Ihr Interesse an Vengapass. Derzeit können wir ${company} leider nicht in die Plattform aufnehmen.`,
+    rejectQuestions: "Bei Fragen antworten Sie einfach auf diese E-Mail.",
+    welcomeSubject: "✅ Vertrag bestätigt und Konto bei VENGA!PASS aktiviert",
+    welcomeHeading: "Willkommen bei VENGA!PASS, {{nombre}}! ❤️",
+    welcomeBody: (x) => `Der Vertrag für ${x.company} ist unterzeichnet und Ihr Partnerkonto ist aktiv.\n\nMelden Sie sich mit dieser E-Mail-Adresse an (${x.email}): Wir senden Ihnen einen Anmeldelink, ein Passwort ist nicht nötig. In Ihrem Partnerbereich können Sie Ihr erstes Angebot erstellen, Gutscheine einlösen und Ihre Auszahlungen einsehen.\n\nDen unterzeichneten Vertrag können Sie in Ihrem Partnerbereich herunterladen (Betrieb › Vertrag).${x.iban ? "" : " Denken Sie daran, Ihre IBAN unter Partnerbereich › Auszahlungen zu hinterlegen, damit wir Ihnen Ihre Zahlungen überweisen können."}`,
+    welcomeCta: "Zu meinem Partnerbereich",
+  },
+  it: {
+    approvedSubject: "Completa la registrazione su VENGA!PASS",
+    approvedPre: "La tua attività è stata approvata",
+    approvedHeading: "La tua attività è stata approvata! 🎉",
+    approvedBody: (company) => `Ciao {{nombre}},\n\nsiamo lieti di comunicarti che, dopo aver esaminato la tua richiesta, ${company} è stata approvata per entrare in VENGA!PASS. Manca solo un ultimo passaggio per attivare il tuo account:\n\n1. Completa i tuoi dati fiscali.\n2. Leggi il contratto di collaborazione, con le condizioni concordate per la tua attività.\n3. Firma il contratto digitalmente.\n\nUna volta firmato, il tuo account sarà attivo e potrai pubblicare la tua prima offerta. Il link è personale: ti chiediamo di non inoltrarlo.\n\nPer qualsiasi domanda, rispondi pure a questa email.`,
+    approvedCta: "Completa e firma il contratto",
+    rejectSubject: "La tua richiesta su Vengapass",
+    rejectHeading: "Ciao {{nombre}},",
+    rejectBody: (company) => `grazie per l'interesse verso Vengapass. Al momento non possiamo inserire ${company} sulla piattaforma.`,
+    rejectQuestions: "Per qualsiasi domanda, rispondi pure a questa email.",
+    welcomeSubject: "✅ Contratto confermato e account attivato su VENGA!PASS",
+    welcomeHeading: "Benvenuto in VENGA!PASS, {{nombre}}! ❤️",
+    welcomeBody: (x) => `Il contratto di ${x.company} è firmato e il tuo account partner è attivo.\n\nAccedi con questo indirizzo email (${x.email}): ti invieremo un link di accesso, senza password. Dal tuo pannello puoi creare la tua prima offerta, convalidare i buoni e consultare i pagamenti.\n\nPuoi scaricare il contratto firmato dal tuo pannello (Attività › Contratto).${x.iban ? "" : " Ricordati di aggiungere il tuo IBAN in Pannello › Pagamenti per ricevere i pagamenti."}`,
+    welcomeCta: "Vai al mio pannello",
+  },
+  ru: {
+    approvedSubject: "Завершите регистрацию в VENGA!PASS",
+    approvedPre: "Ваше заведение одобрено",
+    approvedHeading: "Ваше заведение одобрено! 🎉",
+    approvedBody: (company) => `Здравствуйте, {{nombre}}!\n\nРады сообщить, что по итогам рассмотрения вашей заявки ${company} одобрено для участия в VENGA!PASS. Чтобы активировать аккаунт, остался всего один шаг:\n\n1. Заполните налоговые реквизиты.\n2. Ознакомьтесь с договором о сотрудничестве и согласованными для вашего заведения условиями.\n3. Подпишите договор в электронном виде.\n\nПосле подписания ваш аккаунт будет активирован, и вы сможете опубликовать первое предложение. Ссылка персональная: пожалуйста, не пересылайте её.\n\nЕсли у вас есть вопросы, просто ответьте на это письмо.`,
+    approvedCta: "Заполнить и подписать договор",
+    rejectSubject: "О вашей заявке в Vengapass",
+    rejectHeading: "Здравствуйте, {{nombre}}!",
+    rejectBody: (company) => `Спасибо за интерес к Vengapass. К сожалению, сейчас мы не можем добавить ${company} на платформу.`,
+    rejectQuestions: "Если у вас есть вопросы, просто ответьте на это письмо.",
+    welcomeSubject: "✅ Договор подтверждён, аккаунт в VENGA!PASS активирован",
+    welcomeHeading: "Добро пожаловать в VENGA!PASS, {{nombre}}! ❤️",
+    welcomeBody: (x) => `Договор с ${x.company} подписан, ваш партнёрский аккаунт активен.\n\nВходите с этим адресом электронной почты (${x.email}): мы пришлём вам ссылку для входа, пароль не нужен. В личном кабинете вы можете создать первое предложение, погашать купоны и следить за выплатами.\n\nПодписанный договор можно скачать в личном кабинете (Заведение › Договор).${x.iban ? "" : " Не забудьте указать IBAN в разделе «Кабинет › Выплаты», чтобы получать платежи."}`,
+    welcomeCta: "Перейти в личный кабинет",
+  },
+};
 
 async function sendContractLink(a: PartnerApplication) {
-  const en = a.lang === "en";
+  const t = APP_MAIL[appLang(a)];
   await notify(a.email, "negocios", {
-    lang: a.lang,
-    subject: en ? "Complete your registration on VENGA!PASS" : "Finalizar el registro en VENGA!PASS",
-    preheader: en ? "Your business has been approved" : "¡Tu negocio ha sido aprobado!",
-    heading: en ? "Your business has been approved! 🎉" : "¡Tu negocio ha sido aprobado! 🎉",
-    body: en
-      ? `Hi {{nombre}},\n\nWe are happy to let you know that, after reviewing your application, ${a.company} has been approved to join VENGA!PASS. Only one step is left to activate your account:\n\n1. Complete your tax details.\n2. Review the partnership agreement with the conditions agreed for your business.\n3. Sign the agreement digitally.\n\nOnce signed, your account is active and you can publish your first offer. The link is personal: please do not forward it.\n\nIf you have any questions, just reply to this email.`
-      : `Hola {{nombre}},\n\nNos alegra informarte de que, tras revisar tu solicitud, ${a.company} ha sido aprobado para formar parte de VENGA!PASS. Solo queda un último paso para activar tu cuenta:\n\n1. Completa tus datos fiscales.\n2. Revisa el contrato de colaboración, donde encontrarás las condiciones acordadas para tu negocio.\n3. Firma el contrato digitalmente.\n\nUna vez firmado, tu cuenta quedará activada y podrás publicar tu primera oferta. El enlace es personal: no lo reenvíes.\n\nSi tienes cualquier duda, simplemente responde a este correo.`,
-    ctaLabel: en ? "Complete and sign the agreement" : "Completar y firmar contrato",
+    lang: appLang(a),
+    subject: t.approvedSubject,
+    preheader: t.approvedPre,
+    heading: t.approvedHeading,
+    body: t.approvedBody(a.company),
+    ctaLabel: t.approvedCta,
     ctaUrl: contractLink(a),
   }, a.firstName);
 }
@@ -131,16 +238,12 @@ export async function rejectApplication(id: string, reason: string): Promise<For
   if (!a || a.status === "firmada") return { status: "error", message: "No se puede rechazar esta solicitud." };
   await update("application", id, { status: "rechazada", rejectedAt: new Date().toISOString(), token: undefined });
   await logActivity(me, "solicitud.rechazar", `Solicitud ${a.company} (${a.id})`, reason.trim().slice(0, 500) || undefined);
-  const en = a.lang === "en";
+  const t = APP_MAIL[appLang(a)];
   await notify(a.email, "sencillo", {
-    lang: a.lang,
-    subject: en ? "About your Vengapass application" : "Sobre tu solicitud en Vengapass",
-    heading: en ? "Hi {{nombre}}," : "Hola {{nombre}},",
-    body: (en
-      ? `Thank you for your interest in Vengapass. For now we cannot add ${a.company} to the platform.`
-      : `Gracias por tu interés en Vengapass. Por ahora no podemos incorporar ${a.company} a la plataforma.`) +
-      (reason.trim() ? `\n\n${reason.trim().slice(0, 1000)}` : "") +
-      (en ? "\n\nIf you have questions, just reply to this email." : "\n\nSi tienes dudas, responde a este email."),
+    lang: appLang(a),
+    subject: t.rejectSubject,
+    heading: t.rejectHeading,
+    body: t.rejectBody(a.company) + (reason.trim() ? `\n\n${reason.trim().slice(0, 1000)}` : "") + `\n\n${t.rejectQuestions}`,
   }, a.firstName);
   revalidatePath("/admin/solicitudes");
   return { status: "ok", message: "Solicitud rechazada y aviso enviado." };
@@ -178,17 +281,14 @@ export async function signContract(_p: FormState, fd: FormData): Promise<FormSta
   await update("application", a.id, { status: "firmada", contract, vendorSlug, token: undefined });
   await logActivity({ email: a.email, name: f.representante, role: "colaborador" }, "contrato.firmar", `Contrato ${a.company} (${a.id})`, { version: CONTRACT_VERSION, ip, comision: a.commission ?? DEFAULT_COMMISSION, negocio: vendorSlug });
 
-  const en = a.lang === "en";
-  const loginUrl = `${SITE.url}${en ? "/en/login" : "/acceder"}?next=%2Fpanel`;
+  const t = APP_MAIL[appLang(a)];
   await notify(a.email, "negocios", {
-    lang: a.lang,
-    subject: en ? "✅ Agreement confirmed and account activated on VENGA!PASS" : "✅ ¡Contrato confirmado y cuenta activada en VENGA!PASS",
-    heading: en ? "Welcome to VENGA!PASS, {{nombre}}! ❤️" : "¡Bienvenido oficialmente a VENGA!PASS, {{nombre}}! ❤️",
-    body: en
-      ? `The agreement for ${a.company} is signed and your partner account is active.\n\nLog in with this email address (${a.email}): we send you a login link, no password needed. From your dashboard you can create your first offer, validate vouchers and see your payouts.\n\nYou can download the signed agreement from your dashboard (Business › Agreement).`
-      : `Hemos recibido correctamente tu aceptación del Contrato de Colaboración Comercial de ${a.company} y te confirmamos que ha sido firmado digitalmente. Desde este momento tu cuenta está activa.\n\nEntra con este email (${a.email}): te enviamos un enlace de acceso, sin contraseña.\n\nYa puedes subir tu primera oferta con fotos, descripción, precios y condiciones. Nuestro equipo revisará tu publicación antes de hacerla visible al público.\n\nTienes una copia del contrato firmado en tu panel (Negocio › Contrato).${f.iban ? "" : " Recuerda añadir tu IBAN en Panel › Pagos para recibir las liquidaciones."}\n\nSi tienes cualquier duda: info@vengapass.com`,
-    ctaLabel: en ? "Go to my dashboard" : "Entrar a mi panel",
-    ctaUrl: loginUrl,
+    lang: appLang(a),
+    subject: t.welcomeSubject,
+    heading: t.welcomeHeading,
+    body: t.welcomeBody({ company: a.company, email: a.email, iban: !!f.iban }),
+    ctaLabel: t.welcomeCta,
+    ctaUrl: `${SITE.url}${lp(appLang(a), "/acceder")}?next=%2Fpanel`,
   }, a.firstName);
   await notifyAdmin(
     `Contrato firmado: ${a.company}`,
@@ -459,7 +559,7 @@ export async function submitFeedback(_p: FormState, fd: FormData): Promise<FormS
   if (v.name.length < 2 || !EMAIL_RE.test(v.email)) return { status: "error", field: "email", values };
   const { ip } = await clientInfo();
   if (limited(`fb:${ip}`, 5, 60 * 60_000)) return { status: "error", message: "rate", values };
-  const f: Feedback = { id: newId("fb"), createdAt: new Date().toISOString(), status: "nueva", lang: fd.get("lang") === "en" ? "en" : "es", ...v, orderId: v.orderId || undefined };
+  const f: Feedback = { id: newId("fb"), createdAt: new Date().toISOString(), status: "nueva", lang: formLang(fd), ...v, orderId: v.orderId || undefined };
   await insert("feedback", f);
   const vname = vendors.find((x) => x.slug === v.vendorSlug)?.name;
   await notifyAdmin(`Nueva opinión (${v.rating}★): ${vname}`, `${v.name} (${v.email}) ha dejado una opinión sobre ${vname}:\n\n«${v.comment}»`, "Moderar opiniones", `${SITE.url}/admin/opiniones`);

@@ -40,6 +40,54 @@ const T = {
     related: "Related deals",
     more: "More guides",
   },
+  fr: {
+    home: "Accueil",
+    crumb: "Guides",
+    read: (n: number) => `${n} min de lecture`,
+    by: "Par",
+    updated: "Mis à jour",
+    bizTitle: "Envie de l'essayer dans votre établissement ?",
+    bizText: "Inscription gratuite et 0 % de commission pendant le lancement.",
+    bizCta: "Inscrivez votre établissement",
+    related: "Offres associées",
+    more: "Plus de guides",
+  },
+  de: {
+    home: "Startseite",
+    crumb: "Reiseführer",
+    read: (n: number) => `${n} Min. Lesezeit`,
+    by: "Von",
+    updated: "Aktualisiert",
+    bizTitle: "Möchten Sie es in Ihrem Betrieb ausprobieren?",
+    bizText: "Kostenlose Anmeldung und 0 % Provision während der Startphase.",
+    bizCta: "Betrieb registrieren",
+    related: "Passende Angebote",
+    more: "Weitere Reiseführer",
+  },
+  it: {
+    home: "Home",
+    crumb: "Guide",
+    read: (n: number) => `${n} min di lettura`,
+    by: "Di",
+    updated: "Aggiornato",
+    bizTitle: "Vuoi provarlo nella tua attività?",
+    bizText: "Iscrizione gratuita e 0% di commissione durante il lancio.",
+    bizCta: "Registra la tua attività",
+    related: "Offerte correlate",
+    more: "Altre guide",
+  },
+  ru: {
+    home: "Главная",
+    crumb: "Путеводители",
+    read: (n: number) => `${n} мин чтения`,
+    by: "Автор:",
+    updated: "Обновлено",
+    bizTitle: "Хотите попробовать в своём заведении?",
+    bizText: "Бесплатная регистрация и 0% комиссии на период запуска.",
+    bizCta: "Зарегистрировать заведение",
+    related: "Похожие предложения",
+    more: "Другие путеводители",
+  },
 };
 
 // Seed posts are prerendered; posts created in the admin render on first request (ISR).
@@ -53,7 +101,7 @@ export const generateStaticParams = async ({ params }: { params: Promise<{ lang:
 async function hreflang(p: BlogPost): Promise<Metadata["alternates"]> {
   const versions = await translationsOf(p);
   const languages: Record<string, string> = Object.fromEntries(versions.map((v) => [v.lang, postPath(v)]));
-  languages["x-default"] = languages.es ?? postPath(p);
+  languages["x-default"] = languages.en ?? languages.es ?? postPath(p);
   return { canonical: postPath(p), languages };
 }
 

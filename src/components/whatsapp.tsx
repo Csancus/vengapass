@@ -1,18 +1,28 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import { toEs } from "@/lib/i18n/paths";
 import { SITE } from "@/lib/queries";
+import type { Lang } from "@/lib/i18n/config";
 import { useLang } from "./lang";
 
-const MSG = { es: "Hola, tengo una pregunta sobre Vengapass", en: "Hi, I have a question about Vengapass" };
+const MSG: Record<Lang, string> = {
+  es: "Hola, tengo una pregunta sobre Vengapass",
+  en: "Hi, I have a question about Vengapass",
+  fr: "Bonjour, j’ai une question sur Vengapass",
+  de: "Hallo, ich habe eine Frage zu Vengapass",
+  it: "Ciao, ho una domanda su Vengapass",
+  ru: "Здравствуйте, у меня вопрос о Vengapass",
+};
 
 /** Floating WhatsApp button. Until a number is configured (NEXT_PUBLIC_WHATSAPP) it opens the contact page. */
 export function WhatsAppButton() {
   const { lang, t, href } = useLang();
   const path = usePathname();
-  if (/\/(carrito|cart|finalizar-pedido|checkout)(\/|$)/.test(path)) return null;
+  const es = toEs(path); // canonical Spanish path, whatever the language
+  if (/^\/(carrito|finalizar-pedido)(\/|$)/.test(es)) return null;
   // Product pages have a sticky buy bar on mobile: sit above it.
-  const lifted = /\/(producto|product)\//.test(path);
+  const lifted = es.startsWith("/producto/");
   const url = SITE.whatsapp ? `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(MSG[lang])}` : href("/contacto");
   return (
     <a

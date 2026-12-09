@@ -6,10 +6,10 @@ import { clsx } from "clsx";
 import { useLang } from "@/components/lang";
 
 const TABS = [
-  { href: "/mi-cuenta", es: "Resumen", en: "Overview" },
-  { href: "/mi-cuenta/bonos", es: "Mis bonos", en: "My vouchers" },
-  { href: "/mi-cuenta/pedidos", es: "Pedidos", en: "Orders" },
-  { href: "/mi-cuenta/perfil", es: "Perfil", en: "Profile" },
+  { href: "/mi-cuenta", es: "Resumen", en: "Overview", fr: "Aperçu", de: "Übersicht", it: "Riepilogo", ru: "Обзор" },
+  { href: "/mi-cuenta/bonos", es: "Mis bonos", en: "My vouchers", fr: "Mes bons", de: "Meine Gutscheine", it: "I miei buoni", ru: "Мои купоны" },
+  { href: "/mi-cuenta/pedidos", es: "Pedidos", en: "Orders", fr: "Commandes", de: "Bestellungen", it: "Ordini", ru: "Заказы" },
+  { href: "/mi-cuenta/perfil", es: "Perfil", en: "Profile", fr: "Profil", de: "Profil", it: "Profilo", ru: "Профиль" },
 ];
 
 export function AccountTabs() {

@@ -33,6 +33,30 @@ const T = {
     accept: "Accept",
     reject: "Reject",
   },
+  fr: {
+    text: "Nous utilisons nos propres cookies, nécessaires au fonctionnement du site. Avec votre accord, nous utilisons aussi des cookies de Google et Meta pour mesurer les visites et les publicités.",
+    more: "En savoir plus",
+    accept: "Accepter",
+    reject: "Refuser",
+  },
+  de: {
+    text: "Wir verwenden eigene Cookies, die für den Betrieb der Website notwendig sind. Mit Ihrer Zustimmung nutzen wir außerdem Cookies von Google und Meta, um Besuche und Werbung zu messen.",
+    more: "Mehr erfahren",
+    accept: "Akzeptieren",
+    reject: "Ablehnen",
+  },
+  it: {
+    text: "Usiamo cookie tecnici nostri, necessari al funzionamento del sito. Con il tuo consenso, usiamo anche cookie di Google e Meta per misurare visite e annunci.",
+    more: "Maggiori informazioni",
+    accept: "Accetta",
+    reject: "Rifiuta",
+  },
+  ru: {
+    text: "Мы используем собственные cookie, необходимые для работы сайта. С вашего согласия мы также используем cookie Google и Meta для учёта посещений и рекламы.",
+    more: "Подробнее",
+    accept: "Принять",
+    reject: "Отклонить",
+  },
 };
 
 function readChoice(): Choice | null {

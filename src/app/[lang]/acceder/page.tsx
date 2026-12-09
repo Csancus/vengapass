@@ -3,7 +3,7 @@ import { Shield, Store, ScanLine, PenSquare, User } from "lucide-react";
 import { demoLogin } from "@/app/actions/auth";
 import { users } from "@/lib/data/ops";
 import type { Lang } from "@/lib/i18n/config";
-import { alternates } from "@/lib/i18n/paths";
+import { alternates, lp } from "@/lib/i18n/paths";
 import { supabaseEnabled } from "@/lib/supabase/server";
 import type { Role } from "@/lib/types";
 import { LoginForm } from "./login-form";
@@ -43,6 +43,70 @@ const T: Record<Lang, Copy> = {
       cliente: "My vouchers with QR, orders and profile",
     },
   },
+  fr: {
+    title: "Connexion",
+    sub: "Connectez-vous à votre compte client ou à l'espace de votre établissement.",
+    preview: "Aperçu",
+    tryH: "Testez chaque rôle en un clic",
+    tryP: "Comptes de démonstration. Vous pouvez aussi saisir leur e-mail à gauche.",
+    enter: "Entrer →",
+    role: { admin: "Administrateur", editor: "Éditeur de contenu", colaborador: "Partenaire (établissement)", empleado: "Employé de l'établissement", cliente: "Client" },
+    what: {
+      admin: "Demandes, établissements, offres, commandes, paiements et SEO",
+      editor: "Landing pages SEO, blog et modération des offres",
+      colaborador: "Espace établissement : offres, ventes, paiements et équipe",
+      empleado: "Uniquement valider les bons par QR ou code",
+      cliente: "Mes bons avec QR, commandes et profil",
+    },
+  },
+  de: {
+    title: "Anmelden",
+    sub: "Melden Sie sich in Ihrem Kundenkonto oder im Dashboard Ihres Betriebs an.",
+    preview: "Vorschau",
+    tryH: "Jede Rolle mit einem Klick testen",
+    tryP: "Demo-Konten. Sie können die E-Mail-Adresse auch links eingeben.",
+    enter: "Anmelden →",
+    role: { admin: "Administrator", editor: "Content-Redakteur", colaborador: "Partner (Betrieb)", empleado: "Mitarbeiter des Betriebs", cliente: "Kunde" },
+    what: {
+      admin: "Anfragen, Betriebe, Angebote, Bestellungen, Auszahlungen und SEO",
+      editor: "SEO-Landingpages, Blog und Moderation der Angebote",
+      colaborador: "Betriebs-Dashboard: Angebote, Verkäufe, Auszahlungen und Team",
+      empleado: "Nur Gutscheine per QR oder Code einlösen",
+      cliente: "Meine Gutscheine mit QR, Bestellungen und Profil",
+    },
+  },
+  it: {
+    title: "Accedi",
+    sub: "Entra nel tuo account cliente o nel pannello della tua attività.",
+    preview: "Anteprima",
+    tryH: "Prova ogni ruolo con un clic",
+    tryP: "Account demo. Puoi anche scrivere la loro email a sinistra.",
+    enter: "Entra →",
+    role: { admin: "Amministratore", editor: "Editor dei contenuti", colaborador: "Partner (attività)", empleado: "Dipendente dell'attività", cliente: "Cliente" },
+    what: {
+      admin: "Richieste, attività, offerte, ordini, pagamenti e SEO",
+      editor: "Landing page SEO, blog e moderazione delle offerte",
+      colaborador: "Pannello dell'attività: offerte, vendite, pagamenti e team",
+      empleado: "Solo convalida dei buoni con QR o codice",
+      cliente: "I miei buoni con QR, ordini e profilo",
+    },
+  },
+  ru: {
+    title: "Вход",
+    sub: "Войдите в свой аккаунт клиента или в панель управления заведением.",
+    preview: "Предпросмотр",
+    tryH: "Попробуйте каждую роль в один клик",
+    tryP: "Демо-аккаунты. Можно также ввести их адрес эл. почты слева.",
+    enter: "Войти →",
+    role: { admin: "Администратор", editor: "Редактор контента", colaborador: "Партнёр (заведение)", empleado: "Сотрудник заведения", cliente: "Клиент" },
+    what: {
+      admin: "Заявки, заведения, предложения, заказы, выплаты и SEO",
+      editor: "SEO-лендинги, блог и модерация предложений",
+      colaborador: "Панель заведения: предложения, продажи, выплаты и команда",
+      empleado: "Только погашение купонов по QR-коду или коду",
+      cliente: "Мои купоны с QR-кодом, заказы и профиль",
+    },
+  },
 };
 
 const ICON = { admin: Shield, editor: PenSquare, colaborador: Store, empleado: ScanLine, cliente: User };
@@ -78,7 +142,7 @@ export default async function Login({ params, searchParams }: PageProps<"/[lang]
                 return (
                   <form key={u.id} action={demoLogin}>
                     <input type="hidden" name="userId" value={u.id} />
-                    <input type="hidden" name="next" value={next || (u.role === "cliente" && lang === "en" ? "/en/account" : "")} />
+                    <input type="hidden" name="next" value={next || (u.role === "cliente" && lang !== "es" ? lp(lang, "/mi-cuenta") : "")} />
                     <button className="group flex w-full items-center gap-4 rounded-3xl bg-white p-4 text-left shadow-card ring-1 ring-black/5 transition hover:shadow-lift hover:ring-brand-300">
                       <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-brand-600 to-magenta-500 text-white">
                         <Icon className="size-5" />

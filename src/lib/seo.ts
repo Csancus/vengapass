@@ -16,12 +16,18 @@ export function pageMeta(opts: {
   type?: "website" | "article";
   /** Use when the URLs are not derived from the Spanish path (e.g. blog posts with their own slugs). */
   alternates?: Metadata["alternates"];
+  /**
+   * Languages in which this page has its own text (default: all). hreflang lists only these, and
+   * the page is noindex in any other language (it shows fallback text: no duplicate thin pages).
+   */
+  langs?: readonly Lang[];
   robots?: Metadata["robots"];
   /** Use the title as-is, without the "| Vengapass" template. */
   absoluteTitle?: boolean;
   article?: { publishedTime?: string; modifiedTime?: string; authors?: string[]; tags?: string[] };
 }): Metadata {
-  const alt = opts.alternates ?? alternates(opts.lang, opts.esPath);
+  const alt = opts.alternates ?? alternates(opts.lang, opts.esPath, opts.langs);
+  const robots = opts.robots ?? (opts.langs && !opts.langs.includes(opts.lang) ? { index: false, follow: true } : undefined);
   const url = typeof alt?.canonical === "string" ? alt.canonical : undefined;
   // A page-level openGraph object hides the file-based opengraph-image of [lang], so point to it explicitly.
   const image = opts.image ?? `/${opts.lang}/opengraph-image`;
@@ -41,7 +47,7 @@ export function pageMeta(opts: {
       ...(opts.type === "article" && opts.article ? opts.article : {}),
     },
     twitter: { card: "summary_large_image", title: opts.title, description: opts.description, images: [image] },
-    ...(opts.robots ? { robots: opts.robots } : {}),
+    ...(robots ? { robots } : {}),
   };
 }
 

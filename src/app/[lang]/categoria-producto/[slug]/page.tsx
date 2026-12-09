@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ChipLinks, ListingBody, ListingHero } from "@/components/listing";
 import { categories } from "@/lib/data/catalog";
 import type { Lang } from "@/lib/i18n/config";
+import { catalogLangs } from "@/lib/i18n/localize";
 import { lp } from "@/lib/i18n/paths";
 import { allCategories, allZones, filterOffers, getCategory } from "@/lib/queries";
 
@@ -26,6 +27,42 @@ const T = {
     couples: "As a couple",
     thingsToDo: "Things to do in Tenerife",
   },
+  fr: {
+    home: "Accueil",
+    inZone: (c: string, z: string) => `${c} à ${z}`,
+    byZone: (c: string) => `${c} par zone`,
+    moreIdeas: "Plus d'idées",
+    gifts: "Cadeaux",
+    couples: "En couple",
+    thingsToDo: "Que faire à Tenerife",
+  },
+  de: {
+    home: "Startseite",
+    inZone: (c: string, z: string) => `${c} in ${z}`,
+    byZone: (c: string) => `${c} nach Gegend`,
+    moreIdeas: "Weitere Ideen",
+    gifts: "Geschenke",
+    couples: "Zu zweit",
+    thingsToDo: "Unternehmungen auf Teneriffa",
+  },
+  it: {
+    home: "Home",
+    inZone: (c: string, z: string) => `${c} a ${z}`,
+    byZone: (c: string) => `${c} per zona`,
+    moreIdeas: "Altre idee",
+    gifts: "Regali",
+    couples: "In coppia",
+    thingsToDo: "Cosa fare a Tenerife",
+  },
+  ru: {
+    home: "Главная",
+    inZone: (c: string, z: string) => `${c}: ${z}`,
+    byZone: (c: string) => `${c} по районам`,
+    moreIdeas: "Ещё идеи",
+    gifts: "Подарки",
+    couples: "Для двоих",
+    thingsToDo: "Чем заняться на Тенерифе",
+  },
 };
 
 export const dynamicParams = false;
@@ -36,7 +73,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/categoria-
   const lang = l as Lang;
   const c = getCategory(slug, lang);
   if (!c) return {};
-  return pageMeta({ lang, esPath: `/categoria-producto/${c.slug}`, title: c.seoTitle, description: clip(c.intro), image: c.image });
+  return pageMeta({ lang, esPath: `/categoria-producto/${c.slug}`, langs: catalogLangs("categories", c.slug), title: c.seoTitle, description: clip(c.intro), image: c.image });
 }
 
 export default async function CategoryPage({ params }: PageProps<"/[lang]/categoria-producto/[slug]">) {

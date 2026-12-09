@@ -2,6 +2,18 @@
 // live preview in the browser with exactly the HTML that will be sent.
 // Table layout + inline styles: that is what Gmail, Outlook and Apple Mail render reliably.
 
+import type { Lang } from "../i18n/config";
+
+/** Fixed texts of the designs, per language (the e-mail's lang picks them). */
+const FT: Record<Lang, { team: string; unsub: string; why: string; forPartners: string; questions: string; important: string; was: string; there: string }> = {
+  es: { team: "El equipo de Vengapass", unsub: "Darme de baja", why: "Recibes este email porque aceptaste recibir novedades de Vengapass.", forPartners: "Para negocios colaboradores", questions: "¿Dudas? Responde a este email y te contestamos.", important: "Aviso importante", was: "antes", there: "" },
+  en: { team: "The Vengapass team", unsub: "Unsubscribe", why: "You get this email because you agreed to receive news from Vengapass.", forPartners: "For partner businesses", questions: "Questions? Just reply to this email.", important: "Important", was: "was", there: "there" },
+  fr: { team: "L'équipe Vengapass", unsub: "Se désabonner", why: "Vous recevez cet e-mail car vous avez accepté de recevoir les actualités de Vengapass.", forPartners: "Pour les établissements partenaires", questions: "Une question ? Répondez simplement à cet e-mail.", important: "Information importante", was: "au lieu de", there: "" },
+  de: { team: "Ihr Vengapass-Team", unsub: "Abmelden", why: "Sie erhalten diese E-Mail, weil Sie Neuigkeiten von Vengapass abonniert haben.", forPartners: "Für Partnerbetriebe", questions: "Fragen? Antworten Sie einfach auf diese E-Mail.", important: "Wichtiger Hinweis", was: "statt", there: "" },
+  it: { team: "Il team di Vengapass", unsub: "Annulla l'iscrizione", why: "Ricevi questa e-mail perché hai accettato di ricevere le novità di Vengapass.", forPartners: "Per le attività partner", questions: "Domande? Rispondi pure a questa e-mail.", important: "Avviso importante", was: "invece di", there: "" },
+  ru: { team: "Команда Vengapass", unsub: "Отписаться", why: "Вы получили это письмо, потому что согласились получать новости Vengapass.", forPartners: "Для компаний-партнёров", questions: "Есть вопросы? Просто ответьте на это письмо.", important: "Важное уведомление", was: "вместо", there: "" },
+};
+
 /** Above this many recipients the composer warns about spam complaints and asks for confirmation. */
 export const BULK_WARN = 50;
 export const HARD_LIMIT = 1000;
@@ -18,7 +30,7 @@ export interface EmailContent {
   image?: string;
   price?: string; // "oferta": e.g. "39 €"
   oldPrice?: string;
-  lang?: "es" | "en";
+  lang?: Lang;
 }
 
 export interface RenderOpts {
@@ -48,11 +60,12 @@ export function firstName(name?: string) {
 }
 
 /** {{nombre}} → first name (or a neutral greeting word if unknown). */
-export function merge(text: string, name: string | undefined, lang: "es" | "en" = "es") {
+export function merge(text: string, name: string | undefined, lang: Lang = "es") {
   const n = firstName(name);
-  return text.replace(/\{\{\s*nombre\s*\}\}/gi, n || (lang === "en" ? "there" : ""))
-    .replace(/(Hola|Hi) ,/g, "$1,")
-    .replace(/(Hola|Hi) +([,!])/g, "$1$2");
+  return text.replace(/\{\{\s*nombre\s*\}\}/gi, n || (FT[lang] ?? FT.es).there)
+    .replace(/(Hola|Hi|Bonjour|Hallo|Ciao) ,/g, "$1,")
+    .replace(/(Hola|Hi|Bonjour|Hallo|Ciao) +([,!])/g, "$1$2")
+    .replace(/(Здравствуйте), +!/g, "$1!");
 }
 
 function paragraphs(text: string, color = "#3b3450") {
@@ -71,18 +84,18 @@ function button(label?: string, url?: string, bg = BRAND) {
 <a href="${href}" style="display:inline-block;padding:14px 28px;${FONT}font-size:16px;font-weight:700;color:#ffffff;text-decoration:none;border-radius:999px;">${esc(label)}</a></td></tr></table>`;
 }
 
-function footer(o: RenderOpts, lang: "es" | "en", dark = false) {
+function footer(o: RenderOpts, lang: Lang, dark = false) {
   const c = dark ? "rgba(255,255,255,.6)" : "#8a8499";
   const site = esc(o.siteUrl.replace(/^https?:\/\//, ""));
   const unsub = o.unsubUrl
-    ? `<br><a href="${esc(o.unsubUrl)}" style="color:${c};text-decoration:underline;">${lang === "en" ? "Unsubscribe" : "Darme de baja"}</a> · ${lang === "en" ? "You get this email because you agreed to receive news from Vengapass." : "Recibes este email porque aceptaste recibir novedades de Vengapass."}`
+    ? `<br><a href="${esc(o.unsubUrl)}" style="color:${c};text-decoration:underline;">${FT[lang].unsub}</a> · ${FT[lang].why}`
     : "";
   return `<p style="margin:24px 0 0;${FONT}font-size:12px;line-height:1.6;color:${c};text-align:center;">Vengapass · Tenerife · <a href="${esc(o.siteUrl)}" style="color:${c};">${site}</a>${unsub}</p>`;
 }
 
 function shell(c: EmailContent, inner: string, bg = "#f4f1fe") {
   const pre = c.preheader ? `<div style="display:none;max-height:0;overflow:hidden;opacity:0;">${esc(c.preheader)}</div>` : "";
-  return `<!DOCTYPE html><html lang="${c.lang ?? "es"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>${esc(c.subject)}</title></head>
+  return `<!DOCTYPE html><html lang="${langOf(c.lang)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>${esc(c.subject)}</title></head>
 <body style="margin:0;padding:0;background:${bg};">${pre}<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${bg};"><tr><td align="center" style="padding:28px 12px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;">${inner}</table></td></tr></table></body></html>`;
 }
@@ -90,8 +103,10 @@ function shell(c: EmailContent, inner: string, bg = "#f4f1fe") {
 const logo = (o: RenderOpts, light = false) =>
   `<img src="${esc(o.siteUrl)}/logo.png" width="140" alt="Vengapass" style="display:block;border:0;width:140px;height:auto;${light ? "filter:brightness(0) invert(1);" : ""}">`;
 
+const langOf = (l?: string): Lang => (l && l in FT ? (l as Lang) : "es");
+
 export function renderEmail(id: TemplateId, raw: EmailContent, o: RenderOpts): { html: string; text: string; subject: string } {
-  const lang = raw.lang ?? "es";
+  const lang = langOf(raw.lang);
   const c: EmailContent = { ...raw, subject: merge(raw.subject, o.name, lang), heading: merge(raw.heading, o.name, lang), body: merge(raw.body, o.name, lang) };
   const img = safeUrl(c.image);
   let inner = "";
@@ -101,7 +116,7 @@ export function renderEmail(id: TemplateId, raw: EmailContent, o: RenderOpts): {
       inner = `<tr><td style="background:#ffffff;border-radius:16px;padding:36px 32px;">
 ${c.heading ? `<p style="margin:0 0 18px;${FONT}font-size:18px;font-weight:700;color:${INK};">${esc(c.heading)}</p>` : ""}
 ${paragraphs(c.body)}${button(c.ctaLabel, c.ctaUrl)}
-<p style="margin:20px 0 0;${FONT}font-size:15px;color:#3b3450;">${lang === "en" ? "The Vengapass team" : "El equipo de Vengapass"}</p></td></tr>
+<p style="margin:20px 0 0;${FONT}font-size:15px;color:#3b3450;">${FT[lang].team}</p></td></tr>
 <tr><td>${footer(o, lang)}</td></tr>`;
       return { html: shell(c, inner, "#f6f6f8"), text: toText(c, o), subject: c.subject };
 
@@ -136,18 +151,18 @@ ${blocks}${c.ctaLabel ? `<tr><td align="center" style="padding:8px 0;">${button(
     }
 
     case "negocios":
-      inner = `<tr><td style="background:${INK};border-radius:20px 20px 0 0;padding:24px 32px;">${logo(o, true)}<p style="margin:10px 0 0;${FONT}font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.6);">${lang === "en" ? "For partner businesses" : "Para negocios colaboradores"}</p></td></tr>
+      inner = `<tr><td style="background:${INK};border-radius:20px 20px 0 0;padding:24px 32px;">${logo(o, true)}<p style="margin:10px 0 0;${FONT}font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.6);">${FT[lang].forPartners}</p></td></tr>
 <tr><td style="background:#ffffff;border-radius:0 0 20px 20px;padding:32px;border-top:4px solid ${BRAND};">
 <h1 style="margin:0 0 16px;${FONT}font-size:24px;line-height:1.25;color:${INK};">${esc(c.heading)}</h1>
 ${paragraphs(c.body)}${button(c.ctaLabel, c.ctaUrl, INK)}
-<p style="margin:22px 0 0;padding-top:16px;border-top:1px solid #eee;${FONT}font-size:14px;color:#6b6480;">${lang === "en" ? "Questions? Just reply to this email." : "¿Dudas? Responde a este email y te contestamos."}</p></td></tr>
+<p style="margin:22px 0 0;padding-top:16px;border-top:1px solid #eee;${FONT}font-size:14px;color:#6b6480;">${FT[lang].questions}</p></td></tr>
 <tr><td>${footer(o, lang)}</td></tr>`;
       return { html: shell(c, inner, "#eef0f4"), text: toText(c, o), subject: c.subject };
 
     case "aviso":
       inner = `<tr><td style="padding:0 0 16px;">${logo(o)}</td></tr>
 <tr><td style="background:#ffffff;border-radius:12px;border-left:6px solid #f59e0b;padding:28px 30px;">
-<p style="margin:0 0 8px;${FONT}font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#b45309;">${lang === "en" ? "Important" : "Aviso importante"}</p>
+<p style="margin:0 0 8px;${FONT}font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#b45309;">${FT[lang].important}</p>
 <h1 style="margin:0 0 16px;${FONT}font-size:22px;line-height:1.3;color:${INK};">${esc(c.heading)}</h1>
 ${paragraphs(c.body)}${button(c.ctaLabel, c.ctaUrl, INK)}</td></tr>
 <tr><td>${footer(o, lang)}</td></tr>`;
@@ -156,15 +171,15 @@ ${paragraphs(c.body)}${button(c.ctaLabel, c.ctaUrl, INK)}</td></tr>
 }
 
 function toText(c: EmailContent, o: RenderOpts) {
-  const lang = c.lang ?? "es";
+  const lang = langOf(c.lang);
   return [
     c.heading,
-    c.price ? `${c.price}${c.oldPrice ? ` (${lang === "en" ? "was" : "antes"} ${c.oldPrice})` : ""}` : "",
+    c.price ? `${c.price}${c.oldPrice ? ` (${FT[lang].was} ${c.oldPrice})` : ""}` : "",
     c.body.replace(/\n\s*-{3,}\s*\n/g, "\n\n"),
     c.ctaLabel && c.ctaUrl ? `${c.ctaLabel}: ${c.ctaUrl}` : "",
     "—",
     `Vengapass · ${o.siteUrl}`,
-    o.unsubUrl ? `${lang === "en" ? "Unsubscribe" : "Darme de baja"}: ${o.unsubUrl}` : "",
+    o.unsubUrl ? `${FT[lang].unsub}: ${o.unsubUrl}` : "",
   ]
     .filter(Boolean)
     .join("\n\n");

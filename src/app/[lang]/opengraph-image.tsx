@@ -1,18 +1,23 @@
 import { ImageResponse } from "next/og";
+import { isLang, type Lang } from "@/lib/i18n/config";
 
 // Default share image for every public page without its own (products use their photo).
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export const alt = "Vengapass · Tenerife";
 
-const COPY = {
+const COPY: Record<Lang, { h: string; p: string }> = {
   es: { h: "Bonos y descuentos en Tenerife", p: "Restaurantes, cócteles, spa, actividades y fiesta. Compra online y paga menos." },
   en: { h: "Tenerife deals and vouchers", p: "Restaurants, cocktails, spas, activities and nightlife. Buy online and pay less." },
+  fr: { h: "Bons plans et réductions à Tenerife", p: "Restaurants, cocktails, spa, activités et sorties. Achetez en ligne et payez moins." },
+  de: { h: "Angebote und Gutscheine auf Teneriffa", p: "Restaurants, Cocktails, Spa, Aktivitäten und Nachtleben. Online kaufen und weniger zahlen." },
+  it: { h: "Offerte e buoni sconto a Tenerife", p: "Ristoranti, cocktail, spa, attività e vita notturna. Compra online e paga meno." },
+  ru: { h: "Скидки и купоны на Тенерифе", p: "Рестораны, коктейли, спа, экскурсии и ночная жизнь. Покупайте онлайн и платите меньше." },
 };
 
 export default async function Image({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
-  const c = COPY[lang === "en" ? "en" : "es"];
+  const c = COPY[isLang(lang) ? lang : "es"];
   return new ImageResponse(
     (
       <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 72, background: "linear-gradient(135deg, #4a3596 0%, #5d45ba 45%, #8700a8 75%, #e32e8b 100%)", color: "white", fontFamily: "sans-serif" }}>

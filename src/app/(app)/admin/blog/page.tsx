@@ -4,6 +4,7 @@ import { PageHead, Panel, Table } from "@/components/dash";
 import { deleteBlogPost, restoreBlogPost, setBlogStatus } from "@/app/actions/blog";
 import { allPosts } from "@/lib/blog/store";
 import { postPath } from "@/lib/blog/types";
+import { LANGS } from "@/lib/i18n/config";
 import { fmtDate } from "@/lib/queries";
 import { staff } from "../guard";
 import { BlogRowActions } from "./row-actions";
@@ -33,7 +34,7 @@ export default async function BlogAdmin({ searchParams }: { searchParams: Promis
     <>
       <PageHead
         title="Blog y guías"
-        sub="Artículos en español e inglés para captar búsquedas informativas y enlazar a ofertas. Las dos versiones de un artículo se vinculan para el hreflang."
+        sub="Artículos en cualquiera de los 6 idiomas del sitio para captar búsquedas informativas y enlazar a ofertas. Las versiones de un artículo se vinculan para el hreflang."
         action={<Link href="/admin/blog/nuevo" className="btn-primary btn-sm"><Plus className="size-4" /> Nuevo artículo</Link>}
       />
       <div className="mb-4 flex flex-wrap items-center gap-2 text-sm">
@@ -43,14 +44,15 @@ export default async function BlogAdmin({ searchParams }: { searchParams: Promis
           </Link>
         ))}
         <span className="mx-2 h-5 w-px bg-black/10" />
-        {[["", "ES + EN"], ["es", "ES"], ["en", "EN"]].map(([k, l]) => (
+        {[["", "Todos"], ...LANGS.map((l) => [l, l.toUpperCase()])].map(([k, l]) => (
           <Link key={k} href={`?${new URLSearchParams({ f, ...(k ? { lang: k } : {}) })}`} className={`chip py-1.5 ${lang === k ? "bg-ink text-white" : "bg-white ring-1 ring-black/10"}`}>{l}</Link>
         ))}
       </div>
       <Panel>
         <Table head={["Título", "Idioma", "Estado", "Categoría", "Fecha", "Traducción", ""]}>
           {rows.map((p) => {
-            const tr = all.find((x) => x.group === p.group && x.id !== p.id && !x.deletedAt);
+            const trs = all.filter((x) => x.group === p.group && x.id !== p.id && !x.deletedAt);
+            const missing = (["en", "es", ...LANGS] as const).filter((l, i, a) => a.indexOf(l) === i && l !== p.lang && !trs.some((x) => x.lang === l));
             const scheduled = p.status === "publicado" && p.publishedAt > today;
             const url = postPath(p);
             return (
@@ -68,11 +70,15 @@ export default async function BlogAdmin({ searchParams }: { searchParams: Promis
                 <td className="px-5 py-3 text-xs">{p.category}</td>
                 <td className="px-5 py-3 text-xs">{fmtDate(p.publishedAt)}</td>
                 <td className="px-5 py-3 text-xs">
-                  {tr ? (
-                    <Link href={`/admin/blog/${tr.id}`} className="font-semibold text-brand-600">{tr.lang.toUpperCase()} ✓</Link>
-                  ) : !p.deletedAt ? (
-                    <Link href={`/admin/blog/nuevo?de=${p.id}`} className="text-black/50 hover:text-brand-600">+ {p.lang === "es" ? "EN" : "ES"}</Link>
-                  ) : null}
+                  <div className="flex flex-wrap gap-x-2 gap-y-1">
+                    {trs.map((tr) => (
+                      <Link key={tr.id} href={`/admin/blog/${tr.id}`} className="font-semibold text-brand-600">{tr.lang.toUpperCase()} ✓</Link>
+                    ))}
+                    {/* Next missing language (EN or ES first); the others from the edit page. */}
+                    {!p.deletedAt && missing[0] && (
+                      <Link href={`/admin/blog/nuevo?de=${p.id}&lang=${missing[0]}`} className="text-black/50 hover:text-brand-600">+ {missing[0].toUpperCase()}</Link>
+                    )}
+                  </div>
                 </td>
                 <td className="px-5 py-3">
                   <BlogRowActions

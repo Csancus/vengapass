@@ -31,7 +31,59 @@ const T = {
     giftText: "Give experiences in Tenerife with a voucher that shows no price.",
     giftIdeas: "Gift ideas",
   },
+  fr: {
+    active: "Bons actifs",
+    all: "Tout voir",
+    saved: "Vous avez économisé",
+    withN: (n: number) => `avec ${n} ${n <= 1 ? "bon" : "bons"} Vengapass`,
+    orders: "Commandes",
+    ordersN: (n: number) => `${n} ${n <= 1 ? "commande passée" : "commandes passées"}`,
+    seeOrders: "Voir les commandes",
+    gift: "Un cadeau ?",
+    giftText: "Offrez des expériences à Tenerife avec un bon cadeau sans prix affiché.",
+    giftIdeas: "Idées cadeaux",
+  },
+  de: {
+    active: "Aktive Gutscheine",
+    all: "Alle ansehen",
+    saved: "Sie haben gespart",
+    withN: (n: number) => `mit ${n} Vengapass-${n === 1 ? "Gutschein" : "Gutscheinen"}`,
+    orders: "Bestellungen",
+    ordersN: (n: number) => `${n} ${n === 1 ? "Bestellung" : "Bestellungen"} aufgegeben`,
+    seeOrders: "Bestellungen ansehen",
+    gift: "Ein Geschenk?",
+    giftText: "Verschenken Sie Erlebnisse auf Teneriffa – mit einem Gutschein ohne Preisangabe.",
+    giftIdeas: "Geschenkideen",
+  },
+  it: {
+    active: "Buoni attivi",
+    all: "Vedi tutti",
+    saved: "Hai risparmiato",
+    withN: (n: number) => `con ${n} ${n === 1 ? "buono" : "buoni"} Vengapass`,
+    orders: "Ordini",
+    ordersN: (n: number) => `${n} ${n === 1 ? "ordine effettuato" : "ordini effettuati"}`,
+    seeOrders: "Vedi ordini",
+    gift: "Un regalo?",
+    giftText: "Regala esperienze a Tenerife con un buono senza prezzo indicato.",
+    giftIdeas: "Idee regalo",
+  },
+  ru: {
+    active: "Активные купоны",
+    all: "Смотреть все",
+    saved: "Вы сэкономили",
+    withN: (n: number) => `с ${n} ${ruPlural(n, "купоном", "купонами", "купонами")} Vengapass`,
+    orders: "Заказы",
+    ordersN: (n: number) => `${ruPlural(n, "Оформлен", "Оформлено", "Оформлено")} ${n} ${ruPlural(n, "заказ", "заказа", "заказов")}`,
+    seeOrders: "Смотреть заказы",
+    gift: "Ищете подарок?",
+    giftText: "Дарите впечатления на Тенерифе с подарочным купоном без указания цены.",
+    giftIdeas: "Идеи подарков",
+  },
 };
+
+function ruPlural(n: number, one: string, few: string, many: string) {
+  return n % 10 === 1 && n % 100 !== 11 ? one : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? few : many;
+}
 
 export default async function AccountHome({ params }: PageProps<"/[lang]/mi-cuenta">) {
   const lang = (await params).lang as Lang;

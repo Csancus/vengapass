@@ -5,7 +5,7 @@ import { ChipLinks, ListingBody, ListingHero } from "@/components/listing";
 import { categories, zones } from "@/lib/data/catalog";
 import type { Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
-import { districts, getDistrict, districtsOf, type District } from "@/lib/data/zone-guides";
+import { districtGuide, districtGuideLangs, districts, getDistrict, districtsOf, type District } from "@/lib/data/zone-guides";
 import { GuideSections } from "@/components/zone-guide";
 import { OfferMap } from "@/components/map";
 import type { Zone } from "@/lib/types";
@@ -36,6 +36,54 @@ const T = {
     allIn: (z: string) => `Everything in ${z}`,
     inTenerife: (c: string) => `${c} in Tenerife`,
   },
+  fr: {
+    home: "Accueil",
+    title: (c: string, z: string) => `${c} à ${z} : offres et réductions`,
+    desc: (c: string, z: string) => `${c} à ${z}, Tenerife : les bons plans du moment. Achetez votre bon en ligne et payez moins cher.`,
+    h1: (c: string, z: string) => `${c} à ${z}`,
+    intro: (intro: string, z: string) => `${intro} Une sélection d'offres à ${z}.`,
+    empty: (c: string, z: string) => `Pas encore d'offres dans la catégorie « ${c} » à ${z}.`,
+    otherZones: (c: string) => `${c} dans d'autres zones`,
+    more: "Plus",
+    allIn: (z: string) => `Tout à ${z}`,
+    inTenerife: (c: string) => `${c} à Tenerife`,
+  },
+  de: {
+    home: "Startseite",
+    title: (c: string, z: string) => `${c} in ${z}: Angebote und Rabatte`,
+    desc: (c: string, z: string) => `${c} in ${z}, Teneriffa: aktuelle Angebote. Gutschein online kaufen und weniger zahlen.`,
+    h1: (c: string, z: string) => `${c} in ${z}`,
+    intro: (intro: string, z: string) => `${intro} Ausgewählte Angebote in ${z}.`,
+    empty: (c: string, z: string) => `Noch keine Angebote in der Kategorie „${c}“ in ${z}.`,
+    otherZones: (c: string) => `${c} in anderen Regionen`,
+    more: "Mehr",
+    allIn: (z: string) => `Alles in ${z}`,
+    inTenerife: (c: string) => `${c} auf Teneriffa`,
+  },
+  it: {
+    home: "Home",
+    title: (c: string, z: string) => `${c} a ${z}: offerte e sconti`,
+    desc: (c: string, z: string) => `${c} a ${z}, Tenerife: le migliori offerte. Compra il buono online e paga meno.`,
+    h1: (c: string, z: string) => `${c} a ${z}`,
+    intro: (intro: string, z: string) => `${intro} Offerte selezionate a ${z}.`,
+    empty: (c: string, z: string) => `Ancora nessuna offerta nella categoria «${c}» a ${z}.`,
+    otherZones: (c: string) => `${c} in altre zone`,
+    more: "Altro",
+    allIn: (z: string) => `Tutto a ${z}`,
+    inTenerife: (c: string) => `${c} a Tenerife`,
+  },
+  ru: {
+    home: "Главная",
+    title: (c: string, z: string) => `${c} в ${z}: предложения и скидки`,
+    desc: (c: string, z: string) => `${c} в ${z}, Тенерифе: выгодные предложения. Купите купон онлайн и платите меньше.`,
+    h1: (c: string, z: string) => `${c} в ${z}`,
+    intro: (intro: string, z: string) => `${intro} Избранные предложения в ${z}.`,
+    empty: (c: string, z: string) => `В категории «${c}» в ${z} пока нет предложений.`,
+    otherZones: (c: string) => `${c} в других районах`,
+    more: "Ещё",
+    allIn: (z: string) => `Всё в ${z}`,
+    inTenerife: (c: string) => `${c} на Тенерифе`,
+  },
 };
 
 export const dynamicParams = false;
@@ -51,8 +99,8 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/tenerife/[
   const z = getZone(zona, lang);
   const d = getDistrict(zona, categoria);
   if (z && d) {
-    const g = d.guide[lang];
-    return pageMeta({ lang, esPath: `/tenerife/${z.slug}/${d.slug}`, title: g.metaTitle, description: clip(g.metaDesc), image: d.image });
+    const g = districtGuide(d, lang).guide;
+    return pageMeta({ lang, esPath: `/tenerife/${z.slug}/${d.slug}`, langs: districtGuideLangs(d), title: g.metaTitle, description: clip(g.metaDesc), image: d.image });
   }
   const c = getCategory(categoria, lang);
   if (!z || !c) return {};
@@ -105,12 +153,16 @@ export default async function ZoneCategoryPage({ params }: PageProps<"/[lang]/te
 const DT = {
   es: { home: "Inicio", nearby: (z: string) => `Ofertas en ${z}`, others: (z: string) => `Otras zonas de ${z}`, more: "Más", allIn: (z: string) => `Todo en ${z}`, empty: (z: string) => `Estamos sumando negocios en ${z}.` },
   en: { home: "Home", nearby: (z: string) => `Deals in ${z}`, others: (z: string) => `Other areas of ${z}`, more: "More", allIn: (z: string) => `Everything in ${z}`, empty: (z: string) => `We are adding businesses in ${z}.` },
+  fr: { home: "Accueil", nearby: (z: string) => `Offres à ${z}`, others: (z: string) => `Autres secteurs de ${z}`, more: "Plus", allIn: (z: string) => `Tout à ${z}`, empty: (z: string) => `Nous ajoutons de nouveaux établissements à ${z}.` },
+  de: { home: "Startseite", nearby: (z: string) => `Angebote in ${z}`, others: (z: string) => `Weitere Ortsteile von ${z}`, more: "Mehr", allIn: (z: string) => `Alles in ${z}`, empty: (z: string) => `Wir nehmen gerade weitere Anbieter in ${z} auf.` },
+  it: { home: "Home", nearby: (z: string) => `Offerte a ${z}`, others: (z: string) => `Altre zone di ${z}`, more: "Altro", allIn: (z: string) => `Tutto a ${z}`, empty: (z: string) => `Stiamo aggiungendo nuovi locali a ${z}.` },
+  ru: { home: "Главная", nearby: (z: string) => `Предложения в ${z}`, others: (z: string) => `Другие районы: ${z}`, more: "Ещё", allIn: (z: string) => `Всё в ${z}`, empty: (z: string) => `Мы добавляем новые заведения в ${z}.` },
 };
 
 /** District of a zone (e.g. La Caleta in Costa Adeje): guide text, the zone's offers, FAQ and links. */
 function DistrictPage({ lang, zone: z, district: d }: { lang: Lang; zone: Zone; district: District }) {
   const t = DT[lang];
-  const g = d.guide[lang];
+  const g = districtGuide(d, lang).guide;
   const list = filterOffers({ zona: z.slug }, lang);
   const siblings = districtsOf(z.slug).filter((x) => x.slug !== d.slug);
   return (

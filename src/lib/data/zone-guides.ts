@@ -1,6 +1,11 @@
-import type { Lang } from "../i18n/config";
+import { LANGS, fallbackChain, type Lang } from "../i18n/config";
+import type { ZoneGuidesT } from "../i18n/overlay-types";
 import type { LatLng } from "./geo";
 import { IMG } from "./catalog";
+import { guides as guidesFr } from "./fr/zone-guides";
+import { guides as guidesDe } from "./de/zone-guides";
+import { guides as guidesIt } from "./it/zone-guides";
+import { guides as guidesRu } from "./ru/zone-guides";
 
 /**
  * Editorial guide text for zone pages (/tenerife/[zona]) and district pages
@@ -28,10 +33,11 @@ export interface District {
   name: string;
   image: string;
   center?: LatLng;
-  guide: Record<Lang, ZoneGuide & { h1: string }>;
+  /** Spanish and English inline; other languages come from src/lib/data/<lang>/zone-guides.ts. */
+  guide: { es: ZoneGuide & { h1: string }; en: ZoneGuide & { h1: string } };
 }
 
-export const zoneGuides: Record<string, Record<Lang, ZoneGuide>> = {
+export const zoneGuides: Record<string, { es: ZoneGuide; en: ZoneGuide }> = {
   "costa-adeje": {
     es: {
       metaTitle: "Qué hacer en Costa Adeje: planes, playas y restaurantes",
@@ -1494,3 +1500,36 @@ export const districts: District[] = [
 
 export const getDistrict = (zone: string, slug: string) => districts.find((d) => d.zone === zone && d.slug === slug);
 export const districtsOf = (zone: string) => districts.filter((d) => d.zone === zone);
+
+const OTHER: Partial<Record<Lang, ZoneGuidesT>> = { fr: guidesFr, de: guidesDe, it: guidesIt, ru: guidesRu };
+
+function own<T>(inline: { es: T; en: T } | undefined, other: (g: ZoneGuidesT) => T | undefined, lang: Lang): T | undefined {
+  if (!inline) return undefined;
+  if (lang === "es" || lang === "en") return inline[lang];
+  const g = OTHER[lang];
+  return g ? other(g) : undefined;
+}
+
+/** Guide text of a zone in a language, following the fallback chain (lang → en → es). */
+export function zoneGuide(zone: string, lang: Lang): { guide: ZoneGuide; translated: boolean } | undefined {
+  const inline = zoneGuides[zone];
+  if (!inline) return undefined;
+  for (const l of fallbackChain(lang)) {
+    const g = own(inline, (o) => o.zones[zone], l);
+    if (g) return { guide: g, translated: l === lang };
+  }
+  return undefined;
+}
+
+/** Guide text of a district in a language, following the fallback chain. */
+export function districtGuide(d: District, lang: Lang): { guide: ZoneGuide & { h1: string }; translated: boolean } {
+  for (const l of fallbackChain(lang)) {
+    const g = own(d.guide, (o) => o.districts[`${d.zone}/${d.slug}`], l);
+    if (g) return { guide: g, translated: l === lang };
+  }
+  return { guide: d.guide.es, translated: lang === "es" };
+}
+
+/** Languages with their own guide text (zones without a guide count as translated everywhere). */
+export const zoneGuideLangs = (zone: string): Lang[] => LANGS.filter((l) => !zoneGuides[zone] || zoneGuide(zone, l)?.translated);
+export const districtGuideLangs = (d: District): Lang[] => LANGS.filter((l) => districtGuide(d, l).translated);

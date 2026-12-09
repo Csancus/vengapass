@@ -1,4 +1,5 @@
 import "server-only";
+import type { Lang } from "@/lib/i18n/config";
 import { offers, vendors } from "@/lib/data/catalog";
 import { users } from "@/lib/data/ops";
 import { livePayouts } from "@/lib/commerce/payouts";
@@ -33,7 +34,7 @@ export function linkExpired(a: Pick<PartnerApplication, "status" | "token" | "to
 export interface PartnerContact {
   email: string;
   name: string;
-  lang: "es" | "en";
+  lang: Lang;
   app?: PartnerApplication;
 }
 

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { clip, pageMeta } from "@/lib/seo";
-import { districtsOf, zoneGuides } from "@/lib/data/zone-guides";
+import { hasCatalogText } from "@/lib/i18n/localize";
+import { districtsOf, zoneGuide, zoneGuideLangs } from "@/lib/data/zone-guides";
 import { GuideSections } from "@/components/zone-guide";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -34,11 +35,59 @@ const T = {
     metaDesc: (intro: string, z: string) => `${intro} Restaurants, activities and spas with discounts in ${z}.`,
     h1: (z: string) => `Things to do in ${z}`,
     empty: (z: string) => `We are adding businesses in ${z}.`,
-    areaZones: (a: string) => `${a} area`,
+    areaZones: (a: string) => ({ Sur: "South", Norte: "North", Metropolitana: "Metropolitan", Interior: "Inland" } as Record<string, string>)[a] + " area",
     otherZones: "Other areas",
     areas: "By area:",
     areasTitle: (z: string) => `Areas of ${z}`,
     guide: (z: string) => `${z} guide`,
+  },
+  fr: {
+    home: "Accueil",
+    metaTitle: (z: string, max: number) => `Que faire à ${z} : bons plans${max ? ` jusqu'à -${max} %` : ""}`,
+    metaDesc: (intro: string, z: string) => `${intro} Restaurants, activités et spas à prix réduit à ${z}.`,
+    h1: (z: string) => `Que faire à ${z}`,
+    empty: (z: string) => `Nous ajoutons de nouveaux établissements à ${z}.`,
+    areaZones: (a: string) => ({ Sur: "Sud de l'île", Norte: "Nord de l'île", Metropolitana: "Zone métropolitaine", Interior: "Intérieur de l'île" } as Record<string, string>)[a] ?? `Zone ${a}`,
+    otherZones: "Autres zones",
+    areas: "Par secteur :",
+    areasTitle: (z: string) => `Secteurs de ${z}`,
+    guide: (z: string) => `Guide de ${z}`,
+  },
+  de: {
+    home: "Startseite",
+    metaTitle: (z: string, max: number) => `Unternehmungen in ${z}: Angebote${max ? ` bis zu -${max} %` : ""}`,
+    metaDesc: (intro: string, z: string) => `${intro} Restaurants, Aktivitäten und Spas mit Rabatt in ${z}.`,
+    h1: (z: string) => `Was man in ${z} unternehmen kann`,
+    empty: (z: string) => `Wir nehmen gerade weitere Anbieter in ${z} auf.`,
+    areaZones: (a: string) => ({ Sur: "Süden der Insel", Norte: "Norden der Insel", Metropolitana: "Metropolregion", Interior: "Inselinneres" } as Record<string, string>)[a] ?? `Region ${a}`,
+    otherZones: "Weitere Regionen",
+    areas: "Nach Ortsteil:",
+    areasTitle: (z: string) => `Ortsteile von ${z}`,
+    guide: (z: string) => `${z}-Reiseführer`,
+  },
+  it: {
+    home: "Home",
+    metaTitle: (z: string, max: number) => `Cosa fare a ${z}: offerte${max ? ` fino al -${max}%` : ""}`,
+    metaDesc: (intro: string, z: string) => `${intro} Ristoranti, attività e spa in sconto a ${z}.`,
+    h1: (z: string) => `Cosa fare a ${z}`,
+    empty: (z: string) => `Stiamo aggiungendo nuovi locali a ${z}.`,
+    areaZones: (a: string) => ({ Sur: "Sud dell'isola", Norte: "Nord dell'isola", Metropolitana: "Area metropolitana", Interior: "Entroterra" } as Record<string, string>)[a] ?? `Zona ${a}`,
+    otherZones: "Altre zone",
+    areas: "Per zona:",
+    areasTitle: (z: string) => `Zone di ${z}`,
+    guide: (z: string) => `Guida a ${z}`,
+  },
+  ru: {
+    home: "Главная",
+    metaTitle: (z: string, max: number) => `Чем заняться в ${z}: скидки${max ? ` до -${max}%` : ""}`,
+    metaDesc: (intro: string, z: string) => `${intro} Рестораны, развлечения и спа со скидкой в ${z}.`,
+    h1: (z: string) => `Чем заняться в ${z}`,
+    empty: (z: string) => `Мы добавляем новые заведения в ${z}.`,
+    areaZones: (a: string) => ({ Sur: "Юг острова", Norte: "Север острова", Metropolitana: "Столичный район", Interior: "Центр острова" } as Record<string, string>)[a] ?? `Район: ${a}`,
+    otherZones: "Другие районы",
+    areas: "По районам:",
+    areasTitle: (z: string) => `Районы: ${z}`,
+    guide: (z: string) => `Путеводитель: ${z}`,
   },
 };
 
@@ -52,10 +101,11 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/tenerife/[
   if (!z) return {};
   const list = filterOffers({ zona: z.slug }, lang);
   const max = list.length ? Math.max(...list.map(discount)) : 0;
-  const g = zoneGuides[z.slug]?.[lang];
+  const g = zoneGuide(z.slug, lang)?.guide;
   return pageMeta({
     lang,
     esPath: `/tenerife/${z.slug}`,
+    langs: zoneGuideLangs(z.slug).filter((x) => hasCatalogText("zones", z.slug, x)),
     title: g?.metaTitle ?? T[lang].metaTitle(z.name, max),
     description: clip(g?.metaDesc ?? T[lang].metaDesc(z.intro, z.name)),
     image: z.image,
@@ -71,7 +121,7 @@ export default async function ZonePage({ params }: PageProps<"/[lang]/tenerife/[
   const list = filterOffers({ zona: z.slug }, lang);
   const cats = allCategories(lang).filter((c) => list.some((o) => o.category === c.slug));
   const zs = allZones(lang);
-  const g = zoneGuides[z.slug]?.[lang];
+  const g = zoneGuide(z.slug, lang)?.guide;
   const subs = districtsOf(z.slug);
   return (
     <>

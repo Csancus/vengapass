@@ -32,6 +32,58 @@ const T = {
       ["International reach", "We show your business in several languages to customers across Europe."],
     ],
   },
+  fr: {
+    title: "Inscrivez gratuitement votre établissement sur Vengapass",
+    description: "Demandez l'inscription de votre établissement sur Vengapass. C'est gratuit, rapide et sans engagement. Nous examinons votre demande sous 24 à 48 heures.",
+    eyebrow: "Pour les professionnels",
+    h1: "Faites connaître votre établissement gratuitement !",
+    lead: "Remplissez le formulaire. Notre équipe examinera votre demande et activera votre compte.",
+    points: [
+      ["Aucun coût fixe", "Inscription et présence sur le site 100 % gratuites."],
+      ["Contrôle total", "Vous décidez quelles offres publier et quand."],
+      ["Plus de clients", "Attirez touristes et habitants pendant vos heures creuses."],
+      ["Visibilité internationale", "Nous présentons votre établissement en plusieurs langues à des clients de toute l'Europe."],
+    ],
+  },
+  de: {
+    title: "Tragen Sie Ihren Betrieb kostenlos bei Vengapass ein",
+    description: "Bewerben Sie sich mit Ihrem Betrieb bei Vengapass. Kostenlos, schnell und unverbindlich. Wir prüfen Ihre Anfrage innerhalb von 24–48 Stunden.",
+    eyebrow: "Für Unternehmen",
+    h1: "Werben Sie kostenlos für Ihren Betrieb!",
+    lead: "Füllen Sie das Formular aus. Unser Team prüft Ihre Anfrage und schaltet Ihr Konto frei.",
+    points: [
+      ["Keine Fixkosten", "Registrierung und Präsenz auf der Website sind 100 % kostenlos."],
+      ["Volle Kontrolle", "Sie entscheiden, welche Angebote Sie wann veröffentlichen."],
+      ["Mehr Kunden", "Gewinnen Sie Urlauber und Einheimische in Ihren ruhigeren Stunden."],
+      ["Internationale Reichweite", "Wir präsentieren Ihren Betrieb in mehreren Sprachen Kunden aus ganz Europa."],
+    ],
+  },
+  it: {
+    title: "Registra gratis la tua attività su Vengapass",
+    description: "Richiedi l'iscrizione della tua attività su Vengapass. È gratis, veloce e senza impegno. Esaminiamo la tua richiesta entro 24–48 ore.",
+    eyebrow: "Per le attività",
+    h1: "Promuovi la tua attività a costo zero!",
+    lead: "Compila il modulo. Il nostro team esaminerà la richiesta e attiverà il tuo account.",
+    points: [
+      ["Nessun costo fisso", "Registrazione e presenza sul sito gratis al 100%."],
+      ["Controllo totale", "Decidi tu quali offerte pubblicare e quando."],
+      ["Più clienti", "Attira turisti e residenti nelle tue ore meno affollate."],
+      ["Visibilità internazionale", "Mostriamo la tua attività in più lingue a clienti di tutta Europa."],
+    ],
+  },
+  ru: {
+    title: "Разместите своё заведение в Vengapass бесплатно",
+    description: "Подайте заявку на размещение заведения в Vengapass. Бесплатно, быстро и без обязательств. Мы рассмотрим заявку в течение 24–48 часов.",
+    eyebrow: "Для бизнеса",
+    h1: "Продвигайте своё заведение бесплатно!",
+    lead: "Заполните форму. Наша команда рассмотрит заявку и активирует ваш аккаунт.",
+    points: [
+      ["Без фиксированных платежей", "Регистрация и размещение на сайте — 100 % бесплатно."],
+      ["Полный контроль", "Вы сами решаете, какие предложения публиковать и когда."],
+      ["Больше клиентов", "Привлекайте туристов и местных жителей в часы низкой загрузки."],
+      ["Международная аудитория", "Мы показываем ваше заведение на нескольких языках клиентам со всей Европы."],
+    ],
+  },
 };
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/registro-de-vendedor">): Promise<Metadata> {

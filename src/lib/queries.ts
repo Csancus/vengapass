@@ -8,7 +8,14 @@ export const SITE = {
   name: "Vengapass",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://vengapass.com",
   email: "info@vengapass.com",
-  tagline: { es: "Creado por locales, pensado para turistas", en: "Made by locals, for visitors" },
+  tagline: {
+    es: "Creado por locales, pensado para turistas",
+    en: "Made by locals, for visitors",
+    fr: "Créé par des locaux, pensé pour les visiteurs",
+    de: "Von Einheimischen gemacht, für Besucher gedacht",
+    it: "Creato da gente del posto, pensato per chi viaggia",
+    ru: "Создано местными жителями для путешественников",
+  } satisfies Record<Lang, string>,
   /** WhatsApp number in international format without + (e.g. 34600000000). Empty = button links to the contact page. */
   whatsapp: process.env.NEXT_PUBLIC_WHATSAPP ?? "",
   launchPromoUntil: "2027-03-31",

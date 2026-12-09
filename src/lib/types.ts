@@ -1,3 +1,5 @@
+import type { Lang } from "./i18n/config";
+
 export type Role = "admin" | "editor" | "colaborador" | "empleado" | "cliente";
 
 export type CategorySlug = "restaurantes" | "bebidas" | "dulces" | "experiencias" | "bienestar" | "fiesta";
@@ -141,7 +143,7 @@ export interface Order {
   refundReason?: string;
   stripeRefundId?: string;
   accessKey?: string; // lets the buyer open the confirmation page / PDFs without an account
-  lang?: "es" | "en";
+  lang?: Lang;
   phone?: string;
   nif?: string;
   gift?: boolean;

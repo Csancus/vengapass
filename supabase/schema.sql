@@ -272,12 +272,12 @@ alter table partner_records enable row level security;
 create policy "staff partner records" on partner_records for all using (my_role() in ('admin', 'editor'));
 -- Public inserts (applications, reviews) and contract signing go through server actions with the service role.
 
--- Blog engine (Admin › Blog). One row per language version; ES and EN share group_id (hreflang).
+-- Blog engine (Admin › Blog). One row per language version; the versions of one article share group_id (hreflang).
 -- The full post (rich-text HTML with embeddable blocks) is in data; HTML is sanitized on render.
 create table blog_posts (
   id text primary key,
   group_id text not null,
-  lang text not null check (lang in ('es', 'en')),
+  lang text not null check (lang in ('es', 'en', 'fr', 'de', 'it', 'ru')),
   slug text not null,
   status text not null check (status in ('borrador', 'publicado')),
   published_at date not null,
@@ -289,6 +289,9 @@ create table blog_posts (
 create unique index blog_posts_lang_slug on blog_posts (lang, slug) where deleted_at is null;
 create index on blog_posts (lang, status, published_at desc);
 create index on blog_posts (group_id);
+-- Existing databases (blog created with ES/EN only): allow every site language.
+-- alter table blog_posts drop constraint if exists blog_posts_lang_check;
+-- alter table blog_posts add constraint blog_posts_lang_check check (lang in ('es', 'en', 'fr', 'de', 'it', 'ru'));
 alter table blog_posts enable row level security;
 create policy "public reads live posts" on blog_posts for select using (status = 'publicado' and deleted_at is null and published_at <= current_date);
 create policy "staff manage posts" on blog_posts for all using (my_role() in ('admin', 'editor'));

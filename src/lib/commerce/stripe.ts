@@ -1,5 +1,6 @@
 import "server-only";
 import { createHmac, timingSafeEqual } from "node:crypto";
+import type { Lang } from "@/lib/i18n/config";
 
 // Stripe Checkout over the REST API (no SDK needed). Active only when both keys are set;
 // otherwise the checkout keeps the simulated payment. Keys come from env vars only.
@@ -55,7 +56,7 @@ export async function refundCheckoutPayment(sessionId: string, orderId: string):
 export async function createCheckoutSession(o: {
   orderId: string;
   email: string;
-  lang: "es" | "en";
+  lang: Lang;
   lines: { name: string; unit: number; qty: number }[];
   discount: number;
   coupon?: string;

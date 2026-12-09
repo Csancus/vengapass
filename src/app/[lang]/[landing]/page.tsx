@@ -8,7 +8,7 @@ import { Breadcrumbs, Faq, JsonLd, faqJsonLd } from "@/components/ui";
 import { IMG } from "@/lib/data/catalog";
 import { COMMON } from "@/lib/i18n/common";
 import type { Lang } from "@/lib/i18n/config";
-import { findLanding, landingsFor } from "@/lib/i18n/localize";
+import { findLanding, landingLangs, landingsFor } from "@/lib/i18n/localize";
 import { lp } from "@/lib/i18n/paths";
 import { allCategories, allZones, filterOffers } from "@/lib/queries";
 
@@ -39,6 +39,58 @@ const T = {
     zones: "Areas",
     moreIdeas: "More ideas",
   },
+  fr: {
+    home: "Accueil",
+    forBiz: "Pour les pros",
+    register: "Inscrivez votre établissement gratuitement",
+    seeHow: "Voir comment ça marche",
+    perks: ["Inscription gratuite", "Sans abonnement mensuel", "0 % de commission au lancement", "Paiement chaque mois"],
+    startToday: "Commencez dès aujourd’hui, gratuitement",
+    review: "Nous examinons votre demande sous 24 à 48 h et vous aidons à créer votre première offre.",
+    apply: "Demander l’inscription",
+    categories: "Catégories",
+    zones: "Zones",
+    moreIdeas: "Plus d’idées",
+  },
+  de: {
+    home: "Startseite",
+    forBiz: "Für Unternehmen",
+    register: "Ihr Unternehmen kostenlos eintragen",
+    seeHow: "So funktioniert’s",
+    perks: ["Kostenlose Anmeldung", "Keine Monatsgebühr", "0 % Provision zum Start", "Monatliche Auszahlung"],
+    startToday: "Heute starten, ohne Kosten",
+    review: "Wir prüfen Ihre Anfrage innerhalb von 24–48 Std. und helfen Ihnen beim ersten Angebot.",
+    apply: "Jetzt anmelden",
+    categories: "Kategorien",
+    zones: "Gebiete",
+    moreIdeas: "Weitere Ideen",
+  },
+  it: {
+    home: "Home",
+    forBiz: "Per le attività",
+    register: "Registra la tua attività gratis",
+    seeHow: "Scopri come funziona",
+    perks: ["Iscrizione gratuita", "Nessun canone mensile", "0% di commissione al lancio", "Incassi ogni mese"],
+    startToday: "Inizia oggi, a costo zero",
+    review: "Esaminiamo la tua richiesta in 24–48 h e ti aiutiamo a creare la prima offerta.",
+    apply: "Richiedi l’iscrizione",
+    categories: "Categorie",
+    zones: "Zone",
+    moreIdeas: "Altre idee",
+  },
+  ru: {
+    home: "Главная",
+    forBiz: "Для бизнеса",
+    register: "Добавьте своё заведение бесплатно",
+    seeHow: "Как это работает",
+    perks: ["Бесплатная регистрация", "Без абонплаты", "0 % комиссии на старте", "Выплаты каждый месяц"],
+    startToday: "Начните сегодня бесплатно",
+    review: "Мы рассмотрим заявку за 24–48 ч и поможем создать первое предложение.",
+    apply: "Подать заявку",
+    categories: "Категории",
+    zones: "Районы",
+    moreIdeas: "Ещё идеи",
+  },
 };
 
 export const dynamicParams = false;
@@ -52,7 +104,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/[landing]"
   const lang = lg as Lang;
   const l = findLanding(lang, landing);
   if (!l) return {};
-  return pageMeta({ lang, esPath: `/${l.esSlug}`, title: l.title, description: clip(l.description) });
+  return pageMeta({ lang, esPath: `/${l.esSlug}`, langs: landingLangs(l.esSlug), title: l.title, description: clip(l.description) });
 }
 
 export default async function LandingPage({ params }: PageProps<"/[lang]/[landing]">) {

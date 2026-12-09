@@ -1,7 +1,8 @@
 import type { NextRequest } from "next/server";
+import { isLang } from "@/lib/i18n/config";
 import { getUser } from "@/lib/auth";
 import { canSeeOrder, checkDocToken } from "@/lib/commerce/access";
-import { voucherPdf } from "@/lib/commerce/pdf";
+import { pdfLang, voucherPdf } from "@/lib/commerce/pdf";
 import { getOrder, getVoucher } from "@/lib/commerce/store";
 import { getOfferById, getVendor } from "@/lib/queries";
 
@@ -10,7 +11,8 @@ export const dynamic = "force-dynamic";
 /** Voucher PDF: for the buyer (account or signed email link) and admin staff only. */
 export async function GET(req: NextRequest, ctx: RouteContext<"/api/bonos/[code]/pdf">) {
   const code = decodeURIComponent((await ctx.params).code).toUpperCase();
-  const lang = req.nextUrl.searchParams.get("lang") === "en" ? "en" : "es";
+  const q = req.nextUrl.searchParams.get("lang");
+  const lang = pdfLang(isLang(q) ? q : "es"); // offer texts in the PDF's language (no Cyrillic in PDF fonts)
   const v = await getVoucher(code);
   if (!v) return new Response("Not found", { status: 404 });
   const order = await getOrder(v.orderId);

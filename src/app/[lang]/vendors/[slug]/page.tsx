@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { clip, pageMeta } from "@/lib/seo";
+import { catalogLangs } from "@/lib/i18n/localize";
 import { notFound } from "next/navigation";
 import { OfferMap } from "@/components/map";
 import { KNOWN_POS, VENDOR_POS } from "@/lib/data/geo";
@@ -9,7 +10,7 @@ import { OfferGrid } from "@/components/offer-card";
 import { list as listRecords } from "@/lib/partners/store";
 import { Breadcrumbs, DemoBadge, Empty, JsonLd, Stars } from "@/components/ui";
 import { vendors } from "@/lib/data/catalog";
-import type { Lang } from "@/lib/i18n/config";
+import { LOCALE, type Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
 import { SITE, getCategory, getVendor, getZone, live } from "@/lib/queries";
 
@@ -34,6 +35,46 @@ const T = {
     reviewsH: "Customer reviews", writeReview: "Write a review",
     none: "This business has no active deals right now",
   },
+  fr: {
+    home: "Accueil",
+    crumb: "Établissements",
+    metaTitle: (n: string, z?: string) => `${n} (${z}) · Offres et bons de réduction`,
+    metaDesc: (d: string, n: string) => `${d} Achetez des bons ${n} à prix réduit sur Vengapass.`,
+    web: "Site de l'établissement",
+    offersOf: (n: string) => `Offres de ${n}`,
+    reviewsH: "Avis clients", writeReview: "Laisser un avis",
+    none: "Cet établissement n'a aucune offre active pour le moment",
+  },
+  de: {
+    home: "Startseite",
+    crumb: "Anbieter",
+    metaTitle: (n: string, z?: string) => `${n} (${z}) · Angebote und Gutscheine`,
+    metaDesc: (d: string, n: string) => `${d} Gutscheine für ${n} günstiger bei Vengapass kaufen.`,
+    web: "Website des Anbieters",
+    offersOf: (n: string) => `Angebote von ${n}`,
+    reviewsH: "Kundenbewertungen", writeReview: "Bewertung schreiben",
+    none: "Dieser Anbieter hat derzeit keine aktiven Angebote",
+  },
+  it: {
+    home: "Home",
+    crumb: "Locali",
+    metaTitle: (n: string, z?: string) => `${n} (${z}) · Offerte e buoni sconto`,
+    metaDesc: (d: string, n: string) => `${d} Acquista buoni sconto per ${n} su Vengapass.`,
+    web: "Sito del locale",
+    offersOf: (n: string) => `Offerte di ${n}`,
+    reviewsH: "Recensioni dei clienti", writeReview: "Scrivi una recensione",
+    none: "Questo locale non ha offerte attive al momento",
+  },
+  ru: {
+    home: "Главная",
+    crumb: "Заведения",
+    metaTitle: (n: string, z?: string) => `${n} (${z}) · Скидки и купоны`,
+    metaDesc: (d: string, n: string) => `${d} Купоны ${n} со скидкой на Vengapass.`,
+    web: "Сайт заведения",
+    offersOf: (n: string) => `Предложения ${n}`,
+    reviewsH: "Отзывы клиентов", writeReview: "Написать отзыв",
+    none: "Сейчас у этого заведения нет активных предложений",
+  },
 };
 
 // New partners and approved offers appear without a rebuild; unknown slugs still 404 (notFound()).
@@ -50,6 +91,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/vendors/[s
   return pageMeta({
     lang,
     esPath: `/vendors/${v.slug}`,
+    langs: catalogLangs("vendors", v.slug),
     title: T[lang].metaTitle(v.name, z?.name),
     description: clip(T[lang].metaDesc(v.description, v.name)),
     ...(v.status !== "activo" ? { robots: { index: false } } : {}),
@@ -134,7 +176,7 @@ export default async function VendorPage({ params }: PageProps<"/[lang]/vendors/
               <li key={f.id} className="card p-5">
                 <Stars value={f.rating} reviews={1} lang={lang} className="text-sm" />
                 <p className="mt-2 text-sm text-black/75">«{f.comment}»</p>
-                <p className="mt-2 text-xs text-black/45">{f.name.split(" ")[0]} · {new Date(f.createdAt).toLocaleDateString(lang === "en" ? "en-GB" : "es-ES", { month: "long", year: "numeric" })}</p>
+                <p className="mt-2 text-xs text-black/45">{f.name.split(" ")[0]} · {new Date(f.createdAt).toLocaleDateString(LOCALE[lang], { month: "long", year: "numeric" })}</p>
               </li>
             ))}
           </ul>

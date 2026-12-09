@@ -8,6 +8,10 @@ import { lp } from "@/lib/i18n/paths";
 const T = {
   es: { title: "Mi cuenta", hi: "Hola,", logout: "Cerrar sesión" },
   en: { title: "My account", hi: "Hello,", logout: "Log out" },
+  fr: { title: "Mon compte", hi: "Bonjour,", logout: "Se déconnecter" },
+  de: { title: "Mein Konto", hi: "Hallo,", logout: "Abmelden" },
+  it: { title: "Il mio account", hi: "Ciao,", logout: "Esci" },
+  ru: { title: "Мой аккаунт", hi: "Здравствуйте,", logout: "Выйти" },
 };
 
 export async function generateMetadata({ params }: LayoutProps<"/[lang]/mi-cuenta">): Promise<Metadata> {

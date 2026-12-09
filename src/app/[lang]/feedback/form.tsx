@@ -23,6 +23,38 @@ const T = {
     err: { vendor: "Choose the business.", rating: "Choose 1 to 5 stars.", comment: "Write at least 10 characters.", email: "Check your name and email.", rate: "Too many reviews. Please try later." } as Record<string, string>,
     stars: (n: number) => `${n} out of 5 stars`,
   },
+  fr: {
+    vendor: "Établissement", pick: "Choisissez l'établissement", rating: "Votre note", comment: "Votre avis", commentPh: "Qu'avez-vous aimé ? Qu'est-ce qui pourrait être amélioré ?",
+    order: "Numéro de commande (facultatif)", name: "Votre nom", email: "Votre e-mail (non publié)",
+    orderPh: "VP48213", namePh: "Marie Dupont", emailPh: "marie@exemple.fr", submit: "Envoyer mon avis", sending: "Envoi…",
+    ok: "Merci pour votre avis !", okP: "Nous le vérifions et le publions sur la page de l'établissement d'ici quelques jours.",
+    err: { vendor: "Choisissez l'établissement.", rating: "Choisissez entre 1 et 5 étoiles.", comment: "Écrivez au moins 10 caractères.", email: "Vérifiez votre nom et votre e-mail.", rate: "Trop d'envois. Réessayez plus tard." } as Record<string, string>,
+    stars: (n: number) => `${n} étoile${n > 1 ? "s" : ""} sur 5`,
+  },
+  de: {
+    vendor: "Anbieter", pick: "Anbieter auswählen", rating: "Ihre Bewertung", comment: "Ihre Meinung", commentPh: "Was hat Ihnen gefallen? Was könnte besser sein?",
+    order: "Bestellnummer (optional)", name: "Ihr Name", email: "Ihre E-Mail (wird nicht veröffentlicht)",
+    orderPh: "VP48213", namePh: "Anna Schmidt", emailPh: "anna@beispiel.de", submit: "Bewertung senden", sending: "Wird gesendet…",
+    ok: "Vielen Dank für Ihre Bewertung!", okP: "Wir prüfen sie und veröffentlichen sie in einigen Tagen auf der Seite des Anbieters.",
+    err: { vendor: "Bitte wählen Sie den Anbieter.", rating: "Bitte wählen Sie 1 bis 5 Sterne.", comment: "Bitte schreiben Sie mindestens 10 Zeichen.", email: "Bitte prüfen Sie Ihren Namen und Ihre E-Mail-Adresse.", rate: "Zu viele Bewertungen. Bitte versuchen Sie es später erneut." } as Record<string, string>,
+    stars: (n: number) => `${n} von 5 Sternen`,
+  },
+  it: {
+    vendor: "Locale", pick: "Scegli il locale", rating: "Il tuo voto", comment: "La tua opinione", commentPh: "Cosa ti è piaciuto? Cosa miglioreresti?",
+    order: "ID ordine (facoltativo)", name: "Il tuo nome", email: "La tua email (non verrà pubblicata)",
+    orderPh: "VP48213", namePh: "Giulia Rossi", emailPh: "giulia@esempio.it", submit: "Invia recensione", sending: "Invio in corso…",
+    ok: "Grazie per la tua recensione!", okP: "La controlliamo e la pubblichiamo sulla pagina del locale entro pochi giorni.",
+    err: { vendor: "Scegli il locale.", rating: "Scegli da 1 a 5 stelle.", comment: "Scrivi almeno 10 caratteri.", email: "Controlla il tuo nome e la tua email.", rate: "Troppi invii. Riprova più tardi." } as Record<string, string>,
+    stars: (n: number) => `${n} ${n === 1 ? "stella" : "stelle"} su 5`,
+  },
+  ru: {
+    vendor: "Заведение", pick: "Выберите заведение", rating: "Ваша оценка", comment: "Ваш отзыв", commentPh: "Что вам понравилось? Что можно улучшить?",
+    order: "Номер заказа (необязательно)", name: "Ваше имя", email: "Ваша эл. почта (не публикуется)",
+    orderPh: "VP48213", namePh: "Анна Иванова", emailPh: "anna@primer.ru", submit: "Отправить отзыв", sending: "Отправка…",
+    ok: "Спасибо за отзыв!", okP: "Мы проверим его и опубликуем на странице заведения в течение нескольких дней.",
+    err: { vendor: "Выберите заведение.", rating: "Поставьте от 1 до 5 звёзд.", comment: "Напишите не менее 10 символов.", email: "Проверьте имя и адрес эл. почты.", rate: "Слишком много отзывов. Попробуйте позже." } as Record<string, string>,
+    stars: (n: number) => `Оценка ${n} из 5`,
+  },
 };
 
 export function FeedbackForm({ vendors, vendor, orderId }: { vendors: { slug: string; name: string }[]; vendor?: string; orderId?: string }) {

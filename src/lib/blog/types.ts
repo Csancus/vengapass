@@ -1,4 +1,5 @@
 import type { Lang } from "../i18n/config";
+import { lp } from "../i18n/paths";
 
 // Blog engine types. Client-safe (no server imports).
 
@@ -6,7 +7,7 @@ export type PostStatus = "borrador" | "publicado";
 
 export interface BlogPost {
   id: string;
-  /** Translation group: the ES and EN versions of one article share it (hreflang). */
+  /** Translation group: the language versions of one article share it (hreflang). */
   group: string;
   lang: Lang;
   slug: string;
@@ -41,9 +42,14 @@ export interface BlogPost {
 export const BLOG_CATEGORIES: Record<Lang, string[]> = {
   es: ["Qué hacer", "Gastro", "Experiencias", "Bienestar", "Zonas", "Para negocios"],
   en: ["Things to do", "Food and drink", "Experiences", "Wellness", "Areas", "For businesses"],
+  fr: ["Que faire", "Gastronomie", "Expériences", "Bien-être", "Zones", "Pour les pros"],
+  de: ["Unternehmungen", "Essen und Trinken", "Erlebnisse", "Wellness", "Regionen", "Für Unternehmen"],
+  it: ["Cosa fare", "Gastronomia", "Esperienze", "Benessere", "Zone", "Per le aziende"],
+  ru: ["Чем заняться", "Еда и напитки", "Впечатления", "Велнес", "Районы", "Для бизнеса"],
 };
 
-export const BUSINESS_CATEGORY = { es: "Para negocios", en: "For businesses" } as const;
+/** The business category is always the last one. */
+export const BUSINESS_CATEGORY = Object.fromEntries(Object.entries(BLOG_CATEGORIES).map(([l, c]) => [l, c[c.length - 1]])) as Record<Lang, string>;
 
 export const readingMinutes = (html: string) => Math.max(1, Math.round(html.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length / 200));
 
@@ -57,4 +63,4 @@ export const slugify = (s: string) =>
     .slice(0, 80);
 
 /** Public path of a post in its own language (blog posts carry their own slug per language). */
-export const postPath = (p: Pick<BlogPost, "lang" | "slug">) => (p.lang === "en" ? `/en/blog/${p.slug}` : `/blog/${p.slug}`);
+export const postPath = (p: Pick<BlogPost, "lang" | "slug">) => lp(p.lang, `/blog/${p.slug}`);

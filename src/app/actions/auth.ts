@@ -4,12 +4,13 @@ import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { SESSION_COOKIE, homeFor } from "@/lib/auth";
 import { users } from "@/lib/data/ops";
+import { isLang, langOfPath } from "@/lib/i18n/config";
 import { SITE } from "@/lib/queries";
 import { createClient, supabaseEnabled } from "@/lib/supabase/server";
 
 const opts = { path: "/", sameSite: "lax" as const, maxAge: 60 * 60 * 24 * 7 };
 const safeNext = (next?: string | null) => (next && next.startsWith("/") && !next.startsWith("//") ? next : null);
-const langOf = (next?: string | null) => (next?.startsWith("/en") ? "en" : "es");
+const langOf = (next?: string | null) => langOfPath(next);
 
 async function startDemoSession(userId: string, next?: string) {
   const user = users.find((u) => u.id === userId);
@@ -47,7 +48,8 @@ export async function sendLoginLink(_prev: LoginState, formData: FormData): Prom
 
   const supabase = await createClient();
   // Without a requested page, /auth/confirm sends each role to its own home (admin, panel, account).
-  const lang = next ? langOf(next) : formData.get("lang") === "en" ? "en" : "es";
+  const formLang = String(formData.get("lang") ?? "");
+  const lang = next ? langOf(next) : isLang(formLang) ? formLang : "es";
   const confirm = `${SITE.url}/auth/confirm?${next ? `next=${encodeURIComponent(next)}` : `lang=${lang}`}`;
   const { error } = await supabase.auth.signInWithOtp({
     email,

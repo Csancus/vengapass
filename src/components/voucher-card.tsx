@@ -44,6 +44,34 @@ const T = {
     qr: (c: string) => `QR code for voucher ${c}`,
     pdf: "Download PDF",
   },
+  fr: {
+    status: { activo: "Actif", canjeado: "Utilisé", caducado: "Expiré", reembolsado: "Remboursé" } as Record<string, string>,
+    gift: "Cadeau",
+    info: (h: string, o: string, d: string) => `Au nom de ${h} · Commande ${o} · Valable jusqu'au ${d}`,
+    qr: (c: string) => `QR code du bon ${c}`,
+    pdf: "Télécharger le PDF",
+  },
+  de: {
+    status: { activo: "Aktiv", canjeado: "Eingelöst", caducado: "Abgelaufen", reembolsado: "Erstattet" } as Record<string, string>,
+    gift: "Geschenk",
+    info: (h: string, o: string, d: string) => `Ausgestellt auf ${h} · Bestellung ${o} · Gültig bis ${d}`,
+    qr: (c: string) => `QR-Code für Gutschein ${c}`,
+    pdf: "PDF herunterladen",
+  },
+  it: {
+    status: { activo: "Attivo", canjeado: "Riscattato", caducado: "Scaduto", reembolsado: "Rimborsato" } as Record<string, string>,
+    gift: "Regalo",
+    info: (h: string, o: string, d: string) => `Intestato a ${h} · Ordine ${o} · Valido fino al ${d}`,
+    qr: (c: string) => `Codice QR del buono ${c}`,
+    pdf: "Scarica PDF",
+  },
+  ru: {
+    status: { activo: "Активен", canjeado: "Использован", caducado: "Истёк", reembolsado: "Возвращён" } as Record<string, string>,
+    gift: "Подарок",
+    info: (h: string, o: string, d: string) => `На имя: ${h} · Заказ ${o} · Действует до ${d}`,
+    qr: (c: string) => `QR-код купона ${c}`,
+    pdf: "Скачать PDF",
+  },
 };
 
 export function VoucherCard({ v }: { v: VoucherView }) {

@@ -18,6 +18,30 @@ const T = {
     updated: "Profile updated", deleted: "Deletion request sent. We will reply within one month.",
     errName: "Please enter your name (at least 2 letters).", errAuth: "Your session has expired. Please log in again.", errFailed: "Could not save. Please try again.",
   },
+  fr: {
+    name: "Nom", email: "E-mail", phName: "Ex. : Marie Dupont", phEmail: "vous@email.com", phCity: "Ex. : Adeje", emailHint: "Pour modifier votre e-mail, écrivez-nous à info@vengapass.com.", city: "Commune",
+    offers: "Je souhaite recevoir des offres par e-mail", save: "Enregistrer", saving: "Enregistrement…", del: "Supprimer mon compte",
+    updated: "Profil mis à jour", deleted: "Demande de suppression envoyée. Nous vous répondrons dans un délai maximum d'un mois.",
+    errName: "Indiquez votre nom (au moins 2 lettres).", errAuth: "Votre session a expiré. Veuillez vous reconnecter.", errFailed: "Impossible d'enregistrer. Veuillez réessayer.",
+  },
+  de: {
+    name: "Name", email: "E-Mail", phName: "z. B. Anna Müller", phEmail: "sie@email.de", phCity: "z. B. Adeje", emailHint: "Um Ihre E-Mail-Adresse zu ändern, schreiben Sie uns an info@vengapass.com.", city: "Gemeinde",
+    offers: "Ich möchte Angebote per E-Mail erhalten", save: "Änderungen speichern", saving: "Wird gespeichert…", del: "Mein Konto löschen",
+    updated: "Profil aktualisiert", deleted: "Löschanfrage gesendet. Wir melden uns innerhalb von höchstens einem Monat.",
+    errName: "Bitte geben Sie Ihren Namen ein (mindestens 2 Buchstaben).", errAuth: "Ihre Sitzung ist abgelaufen. Bitte melden Sie sich erneut an.", errFailed: "Speichern fehlgeschlagen. Bitte versuchen Sie es erneut.",
+  },
+  it: {
+    name: "Nome", email: "Email", phName: "Es.: Giulia Rossi", phEmail: "tu@email.com", phCity: "Es.: Adeje", emailHint: "Per cambiare email scrivici a info@vengapass.com.", city: "Comune",
+    offers: "Voglio ricevere offerte via email", save: "Salva modifiche", saving: "Salvataggio…", del: "Elimina il mio account",
+    updated: "Profilo aggiornato", deleted: "Richiesta di cancellazione inviata. Ti risponderemo entro un mese al massimo.",
+    errName: "Scrivi il tuo nome (almeno 2 lettere).", errAuth: "La sessione è scaduta. Accedi di nuovo.", errFailed: "Impossibile salvare. Riprova.",
+  },
+  ru: {
+    name: "Имя", email: "Электронная почта", phName: "Например: Анна Иванова", phEmail: "vy@email.com", phCity: "Например: Адехе", emailHint: "Чтобы изменить адрес электронной почты, напишите нам на info@vengapass.com.", city: "Муниципалитет",
+    offers: "Хочу получать предложения по электронной почте", save: "Сохранить изменения", saving: "Сохраняем…", del: "Удалить мой аккаунт",
+    updated: "Профиль обновлён", deleted: "Запрос на удаление отправлен. Мы ответим вам не позднее чем через месяц.",
+    errName: "Введите имя (не менее 2 букв).", errAuth: "Сессия истекла. Войдите снова.", errFailed: "Не удалось сохранить. Попробуйте ещё раз.",
+  },
 };
 
 export function ProfileForm({ name, email, city, marketing }: { name: string; email: string; city: string; marketing: boolean }) {

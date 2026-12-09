@@ -1,6 +1,8 @@
 import type { EmailOtpType } from "@supabase/supabase-js";
 import { NextResponse, type NextRequest } from "next/server";
 import { homeFor } from "@/lib/auth";
+import { isLang, langOfPath } from "@/lib/i18n/config";
+import { lp } from "@/lib/i18n/paths";
 import { createClient, supabaseEnabled } from "@/lib/supabase/server";
 import type { Role } from "@/lib/types";
 
@@ -13,10 +15,11 @@ const TYPES: EmailOtpType[] = ["email", "magiclink", "signup", "invite", "email_
 export async function GET(req: NextRequest) {
   const url = req.nextUrl;
   const rawNext = url.searchParams.get("next") ?? "";
-  const lang = url.searchParams.get("lang") === "en" || rawNext.startsWith("/en") ? "en" : "es";
+  const qLang = url.searchParams.get("lang");
+  const lang = isLang(qLang) ? qLang : langOfPath(rawNext);
   const validNext = rawNext.startsWith("/") && !rawNext.startsWith("//");
-  const next = validNext ? rawNext : lang === "en" ? "/en/account" : "/mi-cuenta";
-  const loginUrl = new URL(`${next.startsWith("/en") ? "/en/login" : "/acceder"}?error=link&next=${encodeURIComponent(next)}`, url.origin);
+  const next = validNext ? rawNext : lp(lang, "/mi-cuenta");
+  const loginUrl = new URL(`${lp(langOfPath(next), "/acceder")}?error=link&next=${encodeURIComponent(next)}`, url.origin);
   if (!supabaseEnabled) return NextResponse.redirect(loginUrl);
 
   const tokenHash = url.searchParams.get("token_hash");

@@ -1,7 +1,7 @@
 import "server-only";
 import { randomBytes } from "node:crypto";
 import { createAdminClient, supabaseEnabled } from "@/lib/supabase/server";
-import type { Lang } from "@/lib/i18n/config";
+import { LANGS, type Lang } from "@/lib/i18n/config";
 import { seedPosts } from "./seed";
 import type { BlogPost } from "./types";
 
@@ -36,6 +36,12 @@ const isLive = (p: BlogPost) => p.status === "publicado" && !p.deletedAt && p.pu
 /** Published, not deleted, publish date reached. */
 export async function livePosts(lang: Lang): Promise<BlogPost[]> {
   return (await allPosts()).filter((p) => p.lang === lang && isLive(p));
+}
+
+/** Languages that have at least one live post (blog index indexable / listed in the sitemap only there). */
+export async function blogLangs(): Promise<Lang[]> {
+  const live = (await allPosts()).filter(isLive);
+  return LANGS.filter((l) => live.some((p) => p.lang === l));
 }
 
 export async function getPostById(id: string) {
