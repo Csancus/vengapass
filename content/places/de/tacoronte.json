@@ -1,0 +1,107 @@
+{
+  "name": "Tacoronte",
+  "hub": {
+    "metaTitle": "Tacoronte, Teneriffa: Reiseführer für den Weinort",
+    "metaDescription": "Tacoronte auf Teneriffa: der Cristo, Mesa del Mar, El Pris, der Bauernmarkt und die Weine von Tacoronte-Acentejo. Anreise und beste Reisezeit.",
+    "h1": "Tacoronte, Teneriffa: Reiseführer für den Ort",
+    "h2": "Tacoronte Sehenswürdigkeiten und was dich erwartet",
+    "intro": "Tacoronte auf Teneriffa ist das Tor zum Norden und die heimliche Weinhauptstadt der Insel: Der Ort gibt der Herkunftsbezeichnung Tacoronte-Acentejo ihren Namen, der ersten der Kanaren. Eine Viertelstunde von La Laguna entfernt verbindet er einen ruhigen Ortskern mit historischen Kirchen, den hoch verehrten Cristo de Tacoronte, einen der bekanntesten Bauernmärkte der Insel und eine Steilküste mit Ecken wie Mesa del Mar und El Pris. Hier isst man gut, schlendert ohne Eile und erlebt den Norden so, wie ihn die Einheimischen erleben.",
+    "sections": [
+      {
+        "h2": "Lage und Anreise",
+        "md": "Tacoronte liegt im Nordosten der Insel, am Anfang der Landschaft Acentejo, zwischen [La Laguna](/tenerife/la-laguna), [Tegueste](/tenerife/tegueste) und [El Sauzal](/tenerife/el-sauzal). Du erreichst den Ort über die **Autobahn TF-5** Richtung Norden; der Flughafen Teneriffa Nord ist nur wenige Minuten entfernt, Santa Cruz rund zwanzig. Die Busse („Guaguas“) von TITSA zwischen La Laguna und Puerto de la Cruz halten in Tacoronte, aber für die Fahrt hinunter an die Küste oder hinauf in die Wälder ist ein Auto sinnvoll. Tacoronte gehört zur Region [Norden Teneriffas](/tenerife/norte)."
+      },
+      {
+        "h2": "Ortskern und Ortsteile",
+        "md": "Das Zentrum dreht sich um zwei Gotteshäuser. Die Kirche Santa Catalina, die historische Pfarrkirche, thront über einem hübschen Platz, gesäumt von traditionellen Häusern. Das Santuario del Cristo de los Dolores, ein ehemaliges Augustinerkloster, birgt das am meisten verehrte Bildnis des Ortes. Vom Ortskern fällt das Gemeindegebiet in Hügeln voller Reben und Gemüsegärten zur Küste ab, wo kleine Siedlungen wie **Mesa del Mar** und **El Pris** liegen, und steigt hinauf in die mittleren Lagen von **Agua García**, wo schon Bergwaldluft weht. Der Name geht auf das alte Guanchen-Königreich (Menceyato) Tacoronte zurück, eines der Reiche der Ureinwohner der Insel."
+      },
+      {
+        "h2": "Küste und Natur",
+        "md": "Die Küste von Tacoronte ist schroff, das Meer oft rau. In **Mesa del Mar** führt ein Tunnel durch die Klippe zu einem schwarzen Sandstrand mit Meerwasserbecken, der im Sommer bei den Einheimischen sehr beliebt ist. **El Pris** ist ein Fischerweiler mit natürlichen Becken zwischen den Felsen, ideal zum Baden, wenn das Meer ruhig ist. Weiter oben bewahrt der Bergwald von **Agua García** einen Lorbeerwald mit leichten, schattigen Wegen, eine gute Alternative zu Anaga, um den Monteverde kennenzulernen."
+      },
+      {
+        "h2": "Wein, Guachinches und regionale Produkte",
+        "md": "Wein ist hier Kultur. Die Reben an Spalieren und auf Terrassen liefern Rotweine aus Listán Negro und Weißweine aus Listán Blanco mit der Herkunftsbezeichnung Tacoronte-Acentejo. Zwischen Herbst und Frühjahr öffnen die **Guachinches**, in denen die Winzer ihren eigenen Wein mit Hausmannskost ausschenken: Ziegenfleisch, Kaninchen in Salmorejo, Garbanzas (Kichererbseneintopf) und Runzelkartoffeln (Papas arrugadas) mit Mojo. Auf dem **Bauernmarkt (Mercadillo del Agricultor)**, der am Wochenende geöffnet hat, kaufst du Obst, Gemüse, bunte Kartoffeln, Käse, Honig und Brot aus der Gegend direkt beim Erzeuger."
+      },
+      {
+        "h2": "Feste und Traditionen",
+        "md": "Höhepunkt des Jahres sind die **Fiestas del Cristo de Tacoronte** im September mit Prozessionen, Gottesdiensten, Jahrmärkten und Trubel in den Straßen; sie gehören zu den Festen mit der tiefsten Frömmigkeit im Norden der Insel. Übers Jahr gibt es außerdem Viertelfeste, Wallfahrten (Romerías) und Veranstaltungen rund um Weinlese und Wein, vor allem im Herbst, wenn der Ort nach Most und gerösteten Kastanien duftet."
+      },
+      {
+        "h2": "Beste Reisezeit und Unterkunft",
+        "md": "Tacoronte hat das typische Klima der mittleren Lagen im Norden: ganzjährig mild, im Winter mit mehr Wolken und etwas Regen. Der Sommer ist ideal für Mesa del Mar und El Pris, der Herbst für Weinlese und Guachinches, der September für die Fiestas del Cristo. Übernachten kannst du vor allem in Landhäusern und kleinen Unterkünften zwischen den Reben. Wenn du mehr Infrastruktur möchtest, sind La Laguna oder Puerto de la Cruz nur eine kurze Fahrt entfernt. Für die Planung deines Besuchs schau dir die [Unternehmungen in Tacoronte](/tenerife/tacoronte/que-hacer) an."
+      }
+    ],
+    "facts": [
+      { "label": "Region", "value": "Norden Teneriffas (Landschaft Acentejo)" },
+      { "label": "Anreise", "value": "Autobahn TF-5; TITSA-Busse ab La Laguna" },
+      { "label": "Nicht verpassen", "value": "Cristo de Tacoronte, Mesa del Mar, Bauernmarkt" },
+      { "label": "Beste Reisezeit", "value": "Sommer für die Küste, Herbst für den Wein" },
+      { "label": "Ideal für", "value": "Kulinarik, Wein und ruhige Kurztrips" }
+    ],
+    "faq": [
+      { "q": "Hat Tacoronte einen Strand?", "a": "Ja: Mesa del Mar mit schwarzem Sandstrand und Meerwasserbecken sowie die Felsbecken von El Pris. Das Meer im Norden ist oft unruhig, geh also nur bei guten Bedingungen baden." },
+      { "q": "Wann finden die Fiestas del Cristo de Tacoronte statt?", "a": "Sie werden im September gefeiert. Die genauen Termine der einzelnen Veranstaltungen findest du im jährlichen Programm der Gemeinde." },
+      { "q": "Fährt die Straßenbahn bis Tacoronte?", "a": "Nein. Die Straßenbahn endet in La Laguna; von dort fahren regelmäßig TITSA-Busse nach Tacoronte." }
+    ]
+  },
+  "todo": {
+    "metaTitle": "Unternehmungen in Tacoronte (Teneriffa): 9 Tipps",
+    "metaDescription": "Unternehmungen in Tacoronte: der Cristo, Mesa del Mar, die Felsbecken von El Pris, Lorbeerwald in Agua García, Guachinches und Bauernmarkt. 9 Tipps.",
+    "h1": "Unternehmungen in Tacoronte (Teneriffa): 9 Tipps",
+    "h2": "Unternehmungen in Tacoronte für einen Tag oder ein Wochenende",
+    "intro": "Unternehmungen in Tacoronte auf Teneriffa lassen sich in drei Worten zusammenfassen: Wein, Küste und Wald. An einem einzigen Tag kannst du das Santuario del Cristo besuchen, im Meerwasserbecken von Mesa del Mar baden, durch den Lorbeerwald von Agua García wandern und den Tag in einem Guachinche mit Wein aus der Gegend ausklingen lassen. Hier sind neun echte Tipps für den Ort; wie du hinkommst und wo du übernachtest, erfährst du in unserem [Reiseführer für Tacoronte](/tenerife/tacoronte).",
+    "items": [
+      {
+        "title": "Das Santuario del Cristo de los Dolores besuchen",
+        "md": "Das ehemalige Augustinerkloster von Tacoronte beherbergt das Bildnis des Cristo de los Dolores, eine der am tiefsten verwurzelten Verehrungen im Norden Teneriffas. Von außen schlicht, herrscht drinnen eine andächtige Stimmung, die selbst Nichtgläubige beeindruckt. Das Santuario liegt mitten im Ortskern und ist damit der natürliche Ausgangspunkt für einen Rundgang zu Fuß. Nimm Rücksicht auf die Gottesdienstzeiten, falls gerade eine Messe stattfindet.",
+        "image": "tacoronte-santuario-del-cristo"
+      },
+      {
+        "title": "Über die Plaza de Santa Catalina schlendern",
+        "md": "Die Kirche Santa Catalina, die historische Pfarrkirche des Ortes, thront über einem Platz mit traditionellen kanarischen Häusern und der einen oder anderen schattigen Bank, von der aus du dem Dorfleben zusehen kannst. Ein guter Ort, um den Tag mit einem Kaffee zu beginnen, bevor du durch die Gassen des Ortskerns ziehst. Geh hinein, wenn offen ist: Das Innere hat noch den Charme der alten Pfarrkirchen des Nordens. Ein kurzer Spaziergang, der sich gut mit dem Santuario del Cristo verbinden lässt.",
+        "image": "tacoronte-iglesia-de-santa-catalina"
+      },
+      {
+        "title": "In Mesa del Mar baden",
+        "md": "Einer der kuriosesten Küstenorte der Insel: Du fährst mit dem Auto hinunter bis zur Siedlung und gehst dann zu Fuß durch einen in den Fels gehauenen Tunnel, der an einem schwarzen Sandstrand mit Meerwasserbecken endet. Bei ruhiger See ist das Baden herrlich; bei Dünung ist das Becken die sichere Wahl. Im Sommer kommen viele Familien aus der Umgebung, sei also früh da. Weitere Ideen findest du bei den [Naturschwimmbecken auf Teneriffa](/tenerife/top-10/piscinas-naturales-de-tenerife).",
+        "image": "tacoronte-mesa-del-mar"
+      },
+      {
+        "title": "Die Felsbecken von El Pris entdecken",
+        "md": "El Pris ist ein kleiner Fischerweiler am Fuß der Klippe, mit an Land gezogenen Booten, weißen Häusern und natürlichen Becken zwischen dem Vulkangestein. Ein ruhiger Ort ohne viel Infrastruktur, an dem die Einheimischen baden, wenn der Atlantik eine Pause einlegt. Prüf vorher den Seegang und geh nicht ins Wasser, wenn die Brandung stark ist. Bei Sonnenuntergang leuchtet die Nordküste und es herrscht die Stimmung eines Fischerdorfs wie aus alten Zeiten.",
+        "image": "tacoronte-el-pris"
+      },
+      {
+        "title": "Auf dem Bauernmarkt einkaufen",
+        "md": "Der Bauernmarkt (Mercadillo del Agricultor) von Tacoronte ist einer der bekanntesten auf Teneriffa und hat am Wochenende geöffnet. Erzeuger aus der Gegend verkaufen Obst und Gemüse der Saison, bunte Kartoffeln, Ziegenkäse, Honig, Mojos, Brot, Süßes und Wein. Komm früh, dann hast du mehr Auswahl, frag die Verkäufer und probier, was sie dir anbieten: So lernst du die Speisekammer des Nordens am besten kennen und nimmst etwas Echtes mit nach Hause.",
+        "image": "tacoronte-mercadillo-del-agricultor"
+      },
+      {
+        "title": "Durch den Bergwald von Agua García wandern",
+        "md": "In den mittleren Lagen von Tacoronte bewahrt Agua García ein Stück Lorbeerwald (Laurisilva), den feuchten Wald aus Lorbeer, Baumheide und Farnen, der vor Jahrhunderten den Norden bedeckte. Es gibt einfache, schattige Wege mit Quellen und einer Kühle, die im Sommer guttut. Ein Spaziergang, der für fast alle geeignet ist, und eine leichte Art, den Monteverde kennenzulernen, ohne bis nach Anaga zu fahren. Nimm etwas Warmes mit: Wenn der Nebel kommt, sinkt die Temperatur schnell.",
+        "image": "tacoronte-agua-garcia"
+      },
+      {
+        "title": "In einem Guachinche essen",
+        "md": "Tacoronte ist Guachinche-Land: Hier öffnen Winzer einige Monate im Jahr ihre Häuser, um ihren Wein mit Hausmannskost auszuschenken. Die Karte ist kurz und ehrlich: Ziegenfleisch, Rippchen mit Kartoffeln und Maiskolben, Kaninchen in Salmorejo, Garbanzas und Runzelkartoffeln mit Mojo. Die Preise sind volkstümlich, die Atmosphäre sehr lokal. Frag im Ort, welche in dieser Saison geöffnet haben. Wenn du lieber mit Reservierung planst, wirf einen Blick auf unsere [Restaurant-Angebote auf Teneriffa](/categoria-producto/restaurantes).",
+        "image": "tacoronte-guachinche"
+      },
+      {
+        "title": "Weine aus Tacoronte-Acentejo verkosten",
+        "md": "Die Herkunftsbezeichnung Tacoronte-Acentejo war die erste der Kanaren und umfasst die Weinberge im Nordosten der Insel. Am bekanntesten sind ihre frischen, fruchtigen Rotweine aus Listán Negro. Im Ort gibt es Bodegas, die Besichtigungen und Verkostungen anbieten; für einen Gesamtüberblick lohnt sich auch die Casa del Vino im benachbarten El Sauzal. Mehr Ideen findest du bei den [Unternehmungen in El Sauzal](/tenerife/el-sauzal/que-hacer). Wenn du fährst, verkoste lieber in Maßen.",
+        "image": "tacoronte-vinedos"
+      },
+      {
+        "title": "Im September die Fiestas del Cristo erleben",
+        "md": "Im September feiert Tacoronte seinen Cristo mit den wichtigsten Festen des Ortes: Prozessionen mit vielen Menschen, Gottesdienste, Imbissstände (Ventorrillos) und Trubel in den Straßen. Die beste Zeit, um zu sehen, wie sich der ganze Ort seinen Traditionen widmet. Schau ins jährliche Programm und komm rechtzeitig, denn Parken im Zentrum wird schwierig. Wenn du länger bleibst, kombiniere den Besuch mit den [Unternehmungen in La Laguna](/tenerife/la-laguna/que-hacer) oder den [Unternehmungen in Tegueste](/tenerife/tegueste/que-hacer), gleich nebenan.",
+        "image": "tacoronte-fiestas-del-cristo"
+      }
+    ],
+    "faq": [
+      { "q": "Was kann man in Tacoronte an einem halben Tag sehen?", "a": "Das Santuario del Cristo, die Plaza de Santa Catalina und einen Abstecher hinunter nach Mesa del Mar. Am Wochenende kommt der Bauernmarkt dazu." },
+      { "q": "Findet man in Mesa del Mar leicht einen Parkplatz?", "a": "In der Siedlung gibt es Parkplätze, doch im Sommer und am Wochenende sind sie schnell belegt. Komm früh am Morgen oder unter der Woche." },
+      { "q": "Was isst man in Tacoronte?", "a": "Ziegenfleisch, Kaninchen in Salmorejo, Runzelkartoffeln mit Mojo und natürlich Wein aus Tacoronte-Acentejo, am besten in einem Guachinche." }
+    ]
+  }
+}
