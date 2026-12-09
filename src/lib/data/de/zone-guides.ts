@@ -5,15 +5,15 @@ export const guides: ZoneGuidesT = {
   zones: {
     "costa-adeje": {
       metaTitle: "Costa Adeje: Unternehmungen, Strände und Restaurants",
-      metaDesc: "Was tun in Costa Adeje: Strände, Bootstouren ab Puerto Colón, Siam Park, Spas und Restaurants. Ortsteil-Guide zu La Caleta, El Duque, Fañabé, San Eugenio.",
+      metaDesc: "Was tun in Costa Adeje: Strände, Bootstouren ab Puerto Colón, Siam Park, Spas und Restaurants. Mit La Caleta, El Duque, Fañabé und San Eugenio.",
       lead: "Costa Adeje ist der ruhigere, gepflegtere Teil des Südens. Sandstrände, eine Promenade über die ganze Länge, und fast alle Bootsausflüge starten hier.",
       sections: [
         {
           h: "Unternehmungen in Costa Adeje",
           p: [
-            "Die Strandpromenade verbindet La Caleta, Playa del Duque, Fañabé, Torviscas und Puerto Colón. Sie lässt sich an einem Vormittag ablaufen, mit Badepausen unterwegs.",
+            "Die Strandpromenade verbindet La Caleta, Playa del Duque, Fañabé, Torviscas und Puerto Colón. Du schaffst sie an einem Vormittag, mit Badepausen unterwegs.",
             "Ab Puerto Colón starten Boote zur Wal- und Delfinbeobachtung, Katamaranfahrten und Angeltouren. Siam Park und Aqualand sind mit Auto oder Taxi nur wenige Minuten entfernt.",
-            "Zum Wandern beginnt der Barranco del Infierno im Ort Adeje. Die Teilnehmerzahl ist begrenzt, buchen Sie also im Voraus.",
+            "Zum Wandern beginnt der Barranco del Infierno im Ort Adeje. Die Teilnehmerzahl ist begrenzt, also rechtzeitig buchen.",
           ],
           links: [
             { href: "/tenerife/costa-adeje/experiencias", label: "Aktivitäten in Costa Adeje" },
@@ -24,7 +24,7 @@ export const guides: ZoneGuidesT = {
           h: "Restaurants und Essen gehen",
           p: [
             "Es gibt kanarische Küche, frischen Fisch, Italiener, Steakhäuser und Hotelterrassen. Am teuersten ist es rund um Playa del Duque, Richtung Torviscas wird es etwas günstiger.",
-            "Für Fisch direkt am Meer ist La Caleta die klassische Wahl. Für ein Abendessen mit Aussicht wählen Sie eine Terrasse mit Blick auf La Gomera und kommen vor Sonnenuntergang.",
+            "Für Fisch direkt am Meer ist La Caleta die klassische Wahl. Für ein Abendessen mit Aussicht such dir eine Terrasse mit Blick auf La Gomera und komm vor Sonnenuntergang.",
           ],
           links: [
             { href: "/tenerife/costa-adeje/restaurantes", label: "Restaurant-Angebote in Costa Adeje" },
@@ -60,7 +60,7 @@ export const guides: ZoneGuidesT = {
     },
     "los-cristianos": {
       metaTitle: "Los Cristianos: Strände, Bootstouren und Restaurants",
-      metaDesc: "Was tun in Los Cristianos: Strand Las Vistas, Fähre nach La Gomera, Bootstouren, Tauchen und Fischrestaurants. Anreise, Tipps mit Kindern und für den Abend.",
+      metaDesc: "Was tun in Los Cristianos: Strand Las Vistas, Fähre nach La Gomera, Bootstouren, Tauchen und Fischlokale. Anreise und Tipps mit Kindern und für abends.",
       lead: "Los Cristianos war einst ein Fischerdorf, und am Hafen merkt man das bis heute. Heute gibt es zwei Sandstrände, eine lebhafte Promenade und die Fähre nach La Gomera.",
       sections: [
         {
@@ -78,7 +78,7 @@ export const guides: ZoneGuidesT = {
         {
           h: "Restaurants in Los Cristianos",
           p: [
-            "Typisch sind Fisch und Meeresfrüchte in Hafennähe. In den Straßen hinter der Promenade finden Sie Tapas-Bars, Pizzerien und internationale Küche zu niedrigeren Preisen.",
+            "Typisch sind Fisch und Meeresfrüchte in Hafennähe. In den Straßen hinter der Promenade findest du Tapas-Bars, Pizzerien und internationale Küche zu niedrigeren Preisen.",
             "Ein Eis auf der Promenade nach dem Essen ist so gut wie Pflicht.",
           ],
           links: [
@@ -99,13 +99,13 @@ export const guides: ZoneGuidesT = {
       ],
       faq: [
         { q: "Was kann man in Los Cristianos mit Kindern unternehmen?", a: "Der Strand Las Vistas, eine Delfintour mit dem Boot und ein Eis auf der Promenade. Der Siam Park ist mit dem Auto etwa 10 Minuten entfernt." },
-        { q: "Kann man von Los Cristianos aus einen Tagesausflug nach La Gomera machen?", a: "Ja. Fähren fahren vom Hafen Los Cristianos nach San Sebastián de La Gomera. Prüfen Sie vorher den Fahrplan." },
+        { q: "Kann man von Los Cristianos aus einen Tagesausflug nach La Gomera machen?", a: "Ja. Fähren fahren vom Hafen Los Cristianos nach San Sebastián de La Gomera. Schau vorher auf den Fahrplan." },
         { q: "Wie ist Los Cristianos am Abend?", a: "Abendessen an der Promenade und Drinks auf den Terrassen. Für Clubs ist Las Verónicas in Playa de las Américas nur einen kurzen Spaziergang entfernt." },
       ],
     },
     "playa-de-las-americas": {
       metaTitle: "Playa de las Américas: Nachtleben, Strände und Essen",
-      metaDesc: "Was tun in Playa de las Américas: Surfstrände, Las Verónicas, Nachtleben, Restaurants und Tagesprogramm. Anreise und Tipps für einen Abend im Ausgehviertel.",
+      metaDesc: "Was tun in Playa de las Américas: Surfstrände, Las Verónicas, Restaurants und Programm für den Tag. Anreise und Tipps fürs Ausgehviertel.",
       lead: "Playa de las Américas ist der lebhafteste Ort im Süden. Tagsüber Strand und Surfen, abends Terrassen, Cocktailbars und Clubs wenige Schritte vom Meer.",
       sections: [
         {
@@ -126,14 +126,14 @@ export const guides: ZoneGuidesT = {
           ],
           links: [
             { href: "/tenerife/playa-de-las-americas/fiesta", label: "Nachtleben in Playa de las Américas" },
-            { href: "/tenerife/playa-de-las-americas/bebidas", label: "Cocktails und Rooftop-Bars" },
+            { href: "/tenerife/playa-de-las-americas/bebidas", label: "Cocktailbars in Las Américas" },
             { href: "/que-hacer-en-tenerife-de-noche", label: "Teneriffa bei Nacht" },
           ],
         },
         {
           h: "Restaurants in Playa de las Américas",
           p: [
-            "Die meisten Speisekarten sind international und auf Urlauber ausgerichtet. Für kanarische Küche gehen Sie ein paar Straßen von der Promenade weg oder fahren nach Los Cristianos.",
+            "Die meisten Speisekarten sind international und auf Urlauber ausgerichtet. Für kanarische Küche gehst du ein paar Straßen von der Promenade weg oder fährst nach Los Cristianos.",
           ],
           links: [
             { href: "/tenerife/playa-de-las-americas/restaurantes", label: "Restaurant-Angebote in Las Américas" },
@@ -152,19 +152,19 @@ export const guides: ZoneGuidesT = {
       ],
       faq: [
         { q: "Wo geht man in Playa de las Américas aus?", a: "Las Verónicas ist das Herz des Nachtlebens, mit Clubs und Bars. Vorher lohnt sich ein Abendessen auf einer Terrasse an der Promenade." },
-        { q: "Was kann man in Playa de las Américas bei Regen machen?", a: "Im Süden regnet es selten, aber wenn doch, sind ein Spa oder ein kulinarisches Erlebnis eine gute Wahl. Sehen Sie sich unsere Ideen für Regentage an." },
+        { q: "Was kann man in Playa de las Américas bei Regen machen?", a: "Im Süden regnet es selten, aber wenn doch, sind ein Spa oder ein kulinarisches Erlebnis eine gute Wahl. Schau dir unsere Ideen für Regentage an." },
         { q: "Kann man in Playa de las Américas surfen?", a: "Ja. Es ist eines der bekanntesten Surfgebiete der Insel, mit Schulen für Anfänger." },
       ],
     },
     "los-gigantes": {
       metaTitle: "Los Gigantes: Steilklippen und Walbeobachtung",
-      metaDesc: "Was tun in Los Gigantes: Bootstouren unter den Klippen, Wal- und Delfinbeobachtung, Playa de la Arena und Masca. So kommen Sie aus dem Süden dorthin.",
+      metaDesc: "Was tun in Los Gigantes: Bootstouren unter den Klippen, Wal- und Delfinbeobachtung, Playa de la Arena und Masca. Plus: So kommst du aus dem Süden hin.",
       lead: "Los Gigantes ist ein kleiner Ort unter Klippen, die senkrecht ins Meer abfallen. Er zählt zu den besten Orten Europas, um Wale und Delfine zu sehen.",
       sections: [
         {
           h: "Unternehmungen in Los Gigantes",
           p: [
-            "Das Highlight ist eine Bootstour ab dem Jachthafen. Sie sehen die Klippen von unten und an den meisten Tagen Grindwale und Delfine, die das ganze Jahr zwischen Teneriffa und La Gomera leben.",
+            "Der Höhepunkt ist eine Bootstour ab dem Jachthafen. Du siehst die Klippen von unten und an den meisten Tagen Grindwale und Delfine, die das ganze Jahr zwischen Teneriffa und La Gomera leben.",
             "Die Playa de la Arena in Puerto Santiago ist ein schwarzer Sandstrand, der meist die Blaue Flagge trägt. Der Aussichtspunkt Archipenque bietet den klassischen Blick auf die Klippen.",
           ],
           links: [
@@ -174,7 +174,7 @@ export const guides: ZoneGuidesT = {
         {
           h: "Essen gehen",
           p: [
-            "Rund um den Hafen finden Sie Fischrestaurants und Terrassen für den Sonnenuntergang. Es ist deutlich ruhiger als im übrigen Süden.",
+            "Rund um den Hafen findest du Fischrestaurants und Terrassen für den Sonnenuntergang. Es ist deutlich ruhiger als im übrigen Süden.",
           ],
           links: [{ href: "/tenerife/los-gigantes/restaurantes", label: "Restaurants in Los Gigantes" }],
         },
@@ -192,7 +192,7 @@ export const guides: ZoneGuidesT = {
       ],
       faq: [
         { q: "Wann sieht man in Los Gigantes Delfine?", a: "Das ganze Jahr über. Grindwale und Große Tümmler leben hier. Morgens ist das Meer meist ruhiger." },
-        { q: "Wie wähle ich ein Boot zur Walbeobachtung aus?", a: "Achten Sie auf Anbieter mit dem Siegel für verantwortungsvolle Walbeobachtung. Sie halten die vorgeschriebenen Abstände und Zeitlimits ein." },
+        { q: "Wie wähle ich ein Boot zur Walbeobachtung aus?", a: "Achte auf Anbieter mit dem Siegel für verantwortungsvolle Walbeobachtung. Sie halten die vorgeschriebenen Abstände und Zeitlimits ein." },
         { q: "Was gibt es in Los Gigantes für Kinder?", a: "Eine kurze Bootstour, die Playa de la Arena und die Meerwasserbecken am Hafen." },
       ],
     },
@@ -223,7 +223,7 @@ export const guides: ZoneGuidesT = {
           h: "Anreise und Tipps",
           p: [
             "Der Ort liegt etwa 10 Minuten vom Flughafen Teneriffa Süd und 25 von Los Cristianos entfernt. TITSA-Busse verbinden ihn mit Santa Cruz und dem Süden.",
-            "Der Wind frischt am Nachmittag auf. Für einen ruhigen Strandtag gehen Sie morgens oder probieren an windstillen Tagen La Tejita.",
+            "Der Wind frischt am Nachmittag auf. Für einen ruhigen Strandtag geh morgens hin oder probier an windstillen Tagen La Tejita.",
           ],
           links: [{ href: "/tenerife/los-cristianos", label: "Los Cristianos" }],
         },
@@ -236,13 +236,13 @@ export const guides: ZoneGuidesT = {
     },
     teide: {
       metaTitle: "Teide-Nationalpark: Seilbahn, Wanderwege und Sterne",
-      metaDesc: "Was tun im Teide-Nationalpark: Seilbahn, Roques de García, Touren, Motorradrouten und Sternbeobachtung. Wie Sie hinaufkommen und was Sie mitnehmen sollten.",
+      metaDesc: "Was tun im Teide-Nationalpark: Seilbahn, Roques de García, Touren, Motorradrouten und Sternbeobachtung. Wie du hinaufkommst und was du mitnehmen solltest.",
       lead: "Der Teide ist 3.715 Meter hoch und damit der höchste Berg Spaniens. Der Nationalpark ist UNESCO-Welterbe und eignet sich für einen halben oder ganzen Tag.",
       sections: [
         {
           h: "Unternehmungen am Teide",
           p: [
-            "Die Seilbahn bringt Sie bis kurz unter den Gipfel. Für den Aufstieg bis ganz nach oben brauchen Sie eine kostenlose Genehmigung des Parks, die Wochen im Voraus ausgebucht ist.",
+            "Die Seilbahn bringt dich bis kurz unter den Gipfel. Für den Aufstieg bis ganz nach oben brauchst du eine kostenlose Genehmigung des Parks, die Wochen im Voraus ausgebucht ist.",
             "An den Roques de García führt ein kurzer Rundweg zu den bekanntesten Aussichten des Parks. Weitere markierte Wege gibt es für jedes Niveau.",
             "Nachts ist der Himmel einer der klarsten Europas. Geführte Sternbeobachtungstouren bringen Teleskope mit.",
           ],
@@ -252,17 +252,17 @@ export const guides: ZoneGuidesT = {
           ],
         },
         {
-          h: "So kommen Sie hinauf",
+          h: "So kommst du hinauf",
           p: [
             "Vier Straßen führen in den Park: die TF-21 von La Orotava und von Vilaflor, die TF-24 von La Esperanza und die TF-38 von Chío. Aus dem Süden dauert es etwa eine Stunde.",
-            "TITSA fährt täglich einen Bus aus dem Süden und einen aus Puerto de la Cruz in den Park. Prüfen Sie vorher die Zeiten, denn es gibt nur wenige Fahrten.",
+            "TITSA fährt täglich einen Bus aus dem Süden und einen aus Puerto de la Cruz in den Park. Check vorher die Abfahrtszeiten, denn es gibt nur wenige Fahrten.",
           ],
         },
         {
           h: "Tipps",
           p: [
-            "Nehmen Sie eine Jacke mit, auch wenn es an der Küste heiß ist. Oben kann es 15 Grad kälter und windig sein. Sonnencreme und Wasser gehören immer dazu.",
-            "Fahren Sie früh: weniger Autos, leichteres Parken und schöneres Licht. Bei starkem Wind steht die Seilbahn still, informieren Sie sich also am selben Tag.",
+            "Nimm eine Jacke mit, auch wenn es an der Küste heiß ist. Oben kann es 15 Grad kälter und windig sein. Sonnencreme und Wasser gehören immer dazu.",
+            "Fahr früh los: weniger Autos, leichteres Parken und schöneres Licht. Bei starkem Wind steht die Seilbahn still, informier dich also am selben Tag.",
           ],
           links: [{ href: "/tenerife/la-orotava", label: "La Orotava, das Tor im Norden" }],
         },
@@ -270,7 +270,7 @@ export const guides: ZoneGuidesT = {
       faq: [
         { q: "Braucht man eine Genehmigung, um den Teide zu besteigen?", a: "Nur für das letzte Stück bis zum Krater. Sie ist kostenlos und wird auf der Website der Nationalparks beantragt." },
         { q: "Was kann man am Teide an einem Tag machen?", a: "Vormittags mit der Seilbahn hinauf, dann der Weg an den Roques de García und anschließend über eine andere Straße hinunter, für neue Landschaften." },
-        { q: "Kann man am Teide Sterne beobachten?", a: "Ja. Geführte Nachttouren bringen Teleskope mit. Nehmen Sie Winterkleidung mit." },
+        { q: "Kann man am Teide Sterne beobachten?", a: "Ja. Geführte Nachttouren bringen Teleskope mit. Nimm warme Kleidung mit." },
         { q: "Wie lange fährt man von Costa Adeje zum Teide?", a: "Etwa eine Stunde über Vilaflor auf der TF-51 und TF-21." },
       ],
     },
@@ -326,13 +326,13 @@ export const guides: ZoneGuidesT = {
     },
     "la-orotava": {
       metaTitle: "La Orotava: Altstadt, Guachinches und Wein",
-      metaDesc: "Was tun in La Orotava: Casa de los Balcones, historisches Zentrum, Guachinches und Weingüter im Tal. Anreise und wie Sie den Besuch mit dem Teide verbinden.",
+      metaDesc: "Was tun in La Orotava: Casa de los Balcones, historisches Zentrum, Guachinches und Weingüter im Tal. Anreise und Tipps für die Kombi mit dem Teide.",
       lead: "La Orotava ist eine historische Stadt mitten im grünsten Tal Teneriffas. Holzbalkone und Kirchen im Ort, ringsum Weinberge und Guachinches.",
       sections: [
         {
           h: "Sehenswertes in La Orotava",
           p: [
-            "Die Altstadt erkunden Sie am besten zu Fuß. Die Casa de los Balcones ist die bekannteste Station, mit ihrem Innenhof und den geschnitzten Balkonen aus Kiefernholz.",
+            "Die Altstadt erkundest du am besten zu Fuß. Die Casa de los Balcones ist die bekannteste Station, mit ihrem Innenhof und den geschnitzten Balkonen aus Kiefernholz.",
             "Die Jardines Victoria blicken über das Tal und das Meer. Zu Fronleichnam werden die Straßen mit Teppichen aus Blumen und vulkanischer Erde bedeckt.",
           ],
         },
@@ -345,14 +345,14 @@ export const guides: ZoneGuidesT = {
           links: [
             { href: "/tenerife/la-orotava/restaurantes", label: "Restaurants und Guachinches in La Orotava" },
             { href: "/tenerife/la-orotava/bebidas", label: "Weinproben in La Orotava" },
-            { href: "/blog/guachinches-tenerife-que-son", label: "Guachinche-Guide" },
+            { href: "/blog/guachinches-tenerife-que-son", label: "Guachinches auf Teneriffa erklärt" },
           ],
         },
         {
           h: "Anreise",
           p: [
             "Die Stadt liegt 10 Minuten von Puerto de la Cruz und etwa 25 vom Flughafen Teneriffa Nord entfernt. Hier beginnt die TF-21, die nördliche Straße hinauf zum Teide.",
-            "In der Altstadt ist Parken schwierig. Stellen Sie das Auto am Rand ab und gehen Sie zu Fuß hinauf.",
+            "In der Altstadt ist Parken schwierig. Stell das Auto am Ortsrand ab und geh zu Fuß hinauf.",
           ],
           links: [
             { href: "/tenerife/teide", label: "Teide-Nationalpark" },
@@ -374,7 +374,7 @@ export const guides: ZoneGuidesT = {
         {
           h: "Unternehmungen in Garachico",
           p: [
-            "El Caletón sind natürliche Becken, die die Lava geformt hat. An ruhigen Tagen schwimmen Sie zwischen Vulkanfelsen. Bei hohem Seegang sind sie gesperrt, informieren Sie sich also vorher.",
+            "El Caletón sind natürliche Becken, die die Lava geformt hat. An ruhigen Tagen schwimmst du zwischen Vulkanfelsen. Bei hohem Seegang sind sie gesperrt, informier dich also vorher.",
             "Die Altstadt hat Plätze, Klöster und das Castillo de San Miguel, das den Ausbruch überstand. Direkt vor der Küste liegt der Roque de Garachico.",
           ],
         },
@@ -401,18 +401,18 @@ export const guides: ZoneGuidesT = {
       faq: [
         { q: "Kann man das ganze Jahr in El Caletón baden?", a: "Das hängt vom Meer ab. Bei rauer See wird der Zugang gesperrt. Im Sommer ist es meist ruhiger." },
         { q: "Was gibt es in der Nähe von Garachico zu sehen?", a: "Den Drachenbaum in Icod de los Vinos, Masca und, etwas weiter, Puerto de la Cruz." },
-        { q: "Lohnt sich Garachico als Tagesausflug?", a: "Ja. Ein halber Tag reicht für Altstadt und El Caletón. Mit Icod füllen Sie den Tag." },
+        { q: "Lohnt sich Garachico als Tagesausflug?", a: "Ja. Ein halber Tag reicht für Altstadt und El Caletón. Mit Icod wird ein ganzer Tag daraus." },
       ],
     },
     "santa-cruz-de-tenerife": {
       metaTitle: "Santa Cruz de Tenerife: Markt, Strand und Tapas",
-      metaDesc: "Was tun in Santa Cruz de Tenerife: Markt Nuestra Señora de África, Las Teresitas, Auditorio, Tapas und Shopping. Ideen gratis, mit Kindern und für den Abend.",
+      metaDesc: "Was tun in Santa Cruz de Tenerife: Markt Nuestra Señora de África, Las Teresitas, Auditorio, Tapas und Shopping. Tipps für Familien und den Abend.",
       lead: "Santa Cruz ist die Hauptstadt der Insel. Eine Stadt zum Bummeln, gut Essen und Einkaufen, mit dem Strand Las Teresitas zehn Minuten entfernt.",
       sections: [
         {
           h: "Unternehmungen in Santa Cruz",
           p: [
-            "Der Mercado de Nuestra Señora de África ist der Ort, um kanarische Produkte zu entdecken und an den Ständen etwas zu trinken. Der Parque García Sanabria ist der große Park im Zentrum.",
+            "Im Mercado de Nuestra Señora de África entdeckst du kanarische Produkte und trinkst an den Ständen ein Glas. Der Parque García Sanabria ist der große Park im Zentrum.",
             "Das Auditorio de Tenerife an der Küste ist das meistfotografierte Gebäude der Stadt. In den Fußgängerstraßen im Zentrum liegen die Geschäfte.",
             "Las Teresitas in San Andrés ist ein goldener Sandstrand mit ruhigem Wasser, etwa 10 Minuten mit Auto oder Bus.",
           ],
@@ -422,7 +422,7 @@ export const guides: ZoneGuidesT = {
           h: "Essen und Ausgehen",
           p: [
             "Die Calle La Noria und die Straßen rund um den Markt haben Gastrobars und Tapas-Lokale. Santa Cruz eignet sich gut für Tapas und für Mittagsmenüs unter der Woche.",
-            "Im Februar übernimmt der Karneval die Stadt, einer der größten der Welt. Dann ist alles voll, buchen Sie also rechtzeitig.",
+            "Im Februar regiert der Karneval die Stadt – einer der größten der Welt. Dann ist alles voll, also rechtzeitig buchen.",
           ],
           links: [
             { href: "/tenerife/santa-cruz-de-tenerife/restaurantes", label: "Restaurants in Santa Cruz" },
@@ -455,8 +455,8 @@ export const guides: ZoneGuidesT = {
         {
           h: "Sehenswertes in La Laguna",
           p: [
-            "Die Altstadt hat ihren ursprünglichen Stadtgrundriss bewahrt. Autofrei spazieren Sie durch Straßen wie Herradores, San Agustín und Obispo Rey Redondo.",
-            "Für die Kathedrale, die Kirche La Concepción und die Häuser mit Innenhof brauchen Sie zu Fuß ein paar Stunden.",
+            "Die Altstadt hat ihren ursprünglichen Stadtgrundriss bewahrt. Ohne Autoverkehr bummelst du durch Straßen wie Herradores, San Agustín und Obispo Rey Redondo.",
+            "Für die Kathedrale, die Kirche La Concepción und die Häuser mit Innenhof brauchst du zu Fuß ein paar Stunden.",
           ],
           links: [{ href: "/tenerife/la-laguna/experiencias", label: "Unternehmungen in La Laguna" }],
         },
@@ -476,7 +476,7 @@ export const guides: ZoneGuidesT = {
           h: "Anreise",
           p: [
             "Der Flughafen Teneriffa Nord liegt in der Gemeinde selbst, etwa 10 Minuten entfernt. Die Straßenbahn fährt in rund 40 Minuten von Santa Cruz herauf.",
-            "Nehmen Sie eine Jacke mit: La Laguna liegt über 500 Meter hoch und ist meist kühler als die Küste.",
+            "Nimm eine Jacke mit: La Laguna liegt über 500 Meter hoch und ist meist kühler als die Küste.",
           ],
           links: [
             { href: "/tenerife/anaga", label: "Anaga" },
@@ -507,14 +507,14 @@ export const guides: ZoneGuidesT = {
         {
           h: "Essen in Anaga",
           p: [
-            "In Taganana und Roque de las Bodegas gibt es einfache Lokale mit Fisch und kanarischen Gerichten. Manche haben unter der Woche geschlossen, erkundigen Sie sich also vorher.",
+            "In Taganana und Roque de las Bodegas gibt es einfache Lokale mit Fisch und kanarischen Gerichten. Manche haben unter der Woche geschlossen, frag also vorher nach.",
           ],
         },
         {
           h: "Anreise und Tipps",
           p: [
-            "Sie fahren von La Laguna über die TF-12 hinauf. Cruz del Carmen ist etwa 20 Minuten entfernt. TITSA-Busse fahren ab La Laguna und Santa Cruz, aber nicht oft.",
-            "Die Straßen sind eng und kurvig. Fahren Sie langsam, nehmen Sie eine warme Schicht mit und rechnen Sie im Wald mit Nebel.",
+            "Von La Laguna geht es über die TF-12 hinauf. Cruz del Carmen ist etwa 20 Minuten entfernt. TITSA-Busse fahren ab La Laguna und Santa Cruz, aber nicht oft.",
+            "Die Straßen sind eng und kurvig. Fahr langsam, nimm etwas Warmes zum Überziehen mit und rechne im Wald mit Nebel.",
           ],
           links: [
             { href: "/tenerife/la-laguna", label: "La Laguna" },
@@ -524,8 +524,8 @@ export const guides: ZoneGuidesT = {
       ],
       faq: [
         { q: "Welche ist die leichteste Wanderung in Anaga?", a: "Der Sendero de los Sentidos in Cruz del Carmen. Er ist kurz, ausgeschildert und gut für Kinder geeignet." },
-        { q: "Kann man Anaga ohne Auto besuchen?", a: "Ja, mit TITSA-Bussen ab La Laguna oder Santa Cruz, aber es fahren nur wenige am Tag. Prüfen Sie die Zeiten." },
-        { q: "Kann man an den Stränden von Anaga baden?", a: "In Benijo und Roque de las Bodegas gibt es starke Wellen. Baden Sie nur bei ruhiger See." },
+        { q: "Kann man Anaga ohne Auto besuchen?", a: "Ja, mit TITSA-Bussen ab La Laguna oder Santa Cruz, aber es fahren nur wenige am Tag. Check vorher die Abfahrtszeiten." },
+        { q: "Kann man an den Stränden von Anaga baden?", a: "In Benijo und Roque de las Bodegas gibt es starke Wellen. Geh nur bei ruhiger See ins Wasser." },
       ],
     },
   },
@@ -533,21 +533,21 @@ export const guides: ZoneGuidesT = {
     "costa-adeje/la-caleta": {
       h1: "Unternehmungen in La Caleta, Costa Adeje",
       metaTitle: "La Caleta, Costa Adeje: Buchten und Fischrestaurants",
-      metaDesc: "Was tun in La Caleta, Costa Adeje: altes Fischerdorf mit Fischrestaurants, kleinen Buchten, Küstenweg zur Playa del Duque und Sonnenuntergängen vor La Gomera.",
+      metaDesc: "Was tun in La Caleta, Costa Adeje: altes Fischerdorf mit Fischlokalen, kleinen Buchten, Küstenweg zur Playa del Duque und Sonnenuntergang vor La Gomera.",
       lead: "La Caleta ist das alte Fischerdorf am nördlichen Ende von Costa Adeje. Klein, direkt am Wasser und bekannt für Fischessen mit Blick auf La Gomera.",
       sections: [
         {
           h: "Unternehmungen in La Caleta",
           p: [
             "Am Dorf liegt eine kleine Bucht, und ein Küstenweg führt nach Norden zum Strand Diego Hernández, den man nur zu Fuß erreicht.",
-            "Richtung Süden bringt Sie die Promenade in etwa 15 Gehminuten zur Playa del Duque.",
+            "Richtung Süden bringt dich die Promenade in etwa 15 Gehminuten zur Playa del Duque.",
           ],
           links: [{ href: "/tenerife/costa-adeje/playa-del-duque", label: "Playa del Duque" }],
         },
         {
           h: "Essen in La Caleta",
           p: [
-            "In keinem Teil von Costa Adeje gibt es mehr Fisch- und Meeresfrüchterestaurants direkt am Wasser. Zum Sonnenuntergang füllen sich die Terrassen, reservieren Sie also.",
+            "In keinem Teil von Costa Adeje gibt es mehr Fisch- und Meeresfrüchterestaurants direkt am Wasser. Zum Sonnenuntergang sind die Terrassen voll, also besser reservieren.",
           ],
           links: [
             { href: "/tenerife/costa-adeje/restaurantes", label: "Restaurant-Angebote in Costa Adeje" },
@@ -557,7 +557,7 @@ export const guides: ZoneGuidesT = {
         {
           h: "Anreise",
           p: [
-            "Der Flughafen Teneriffa Süd ist über die TF-1 etwa 25 Minuten entfernt. TITSA-Busse halten oberhalb des Dorfes. Vom übrigen Costa Adeje erreichen Sie La Caleta bequem zu Fuß über die Promenade.",
+            "Der Flughafen Teneriffa Süd ist über die TF-1 etwa 25 Minuten entfernt. TITSA-Busse halten oberhalb des Dorfes. Vom übrigen Costa Adeje erreichst du La Caleta bequem zu Fuß über die Promenade.",
           ],
           links: [{ href: "/tenerife/costa-adeje", label: "Ganz Costa Adeje" }],
         },
@@ -578,7 +578,7 @@ export const guides: ZoneGuidesT = {
           h: "Unternehmungen an der Playa del Duque",
           p: [
             "Der Strand hat hellen Sand, Liegen und fast das ganze Jahr ruhiges Wasser. Die Promenade führt nach Norden bis La Caleta und nach Süden bis Fañabé.",
-            "Viele Hotels hier öffnen ihre Spas auch für externe Gäste. Eine gute Idee für einen bewölkten Nachmittag.",
+            "Viele Hotels hier öffnen ihre Spas auch für externe Gäste. Ideal für einen bewölkten Nachmittag.",
           ],
           links: [
             { href: "/tenerife/costa-adeje/bienestar", label: "Spas in Costa Adeje" },
@@ -588,7 +588,7 @@ export const guides: ZoneGuidesT = {
         {
           h: "Essen und Einkaufen",
           p: [
-            "An der Promenade und in der Plaza del Duque gibt es Restaurants mit Terrasse und Geschäfte. Es ist die teuerste Gegend im Süden. Günstiger essen Sie Richtung Fañabé oder Torviscas.",
+            "An der Promenade und in der Plaza del Duque gibt es Restaurants mit Terrasse und Geschäfte. Es ist die teuerste Gegend im Süden. Günstiger isst du Richtung Fañabé oder Torviscas.",
           ],
           links: [{ href: "/tenerife/costa-adeje/restaurantes", label: "Restaurants in Costa Adeje" }],
         },
@@ -629,7 +629,7 @@ export const guides: ZoneGuidesT = {
         {
           h: "Essen in Fañabé",
           p: [
-            "An der Promenade und in den Einkaufszentren dahinter gibt es alles: kanarische Küche, Italiener, Steakhäuser und Fast Food. Etwas günstiger als an der Playa del Duque.",
+            "An der Promenade und in den Einkaufszentren dahinter gibt es alles: kanarische Küche, Italiener, Steakhäuser und Schnellimbiss. Etwas günstiger als an der Playa del Duque.",
           ],
           links: [
             { href: "/tenerife/costa-adeje/restaurantes", label: "Restaurants in Costa Adeje" },
@@ -639,7 +639,7 @@ export const guides: ZoneGuidesT = {
         {
           h: "Anreise",
           p: [
-            "Der Flughafen Teneriffa Süd ist etwa 20 Minuten entfernt. TITSA-Busse halten an der Hauptstraße. Über die Promenade gehen Sie zu Fuß zur Playa del Duque oder nach Torviscas und Puerto Colón.",
+            "Der Flughafen Teneriffa Süd ist etwa 20 Minuten entfernt. TITSA-Busse halten an der Hauptstraße. Über die Promenade läufst du zur Playa del Duque oder nach Torviscas und Puerto Colón.",
           ],
           links: [
             { href: "/tenerife/costa-adeje/playa-del-duque", label: "Playa del Duque" },

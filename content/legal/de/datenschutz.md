@@ -26,7 +26,7 @@ Wir verarbeiten nur die Daten, die wir für den jeweiligen Zweck benötigen. Je 
 - Bestellungen und Gutscheine: die von Ihnen gekauften Angebote, der Betrag, das Datum, die Bestellnummer, die Gutscheincodes und ob diese eingelöst wurden. Bei Zahlungen erhalten wir von Stripe nur die Bestätigung und einige Basisdaten (zum Beispiel die Kartenart und deren letzte vier Ziffern); die vollständige Kartennummer erhalten wir nie.
 - Geschenke: Wenn Sie einen Gutschein verschenken, der Name der beschenkten Person und die von Ihnen verfasste Nachricht.
 - Partneranfragen: die Daten, die Sie uns bei der Bewerbung zur Veröffentlichung von Angeboten übermitteln, etwa Name des Betriebs, steuerliche Angaben, Anschrift, Ansprechpartner, Telefonnummer, E-Mail-Adresse, Beschreibung und Bilder.
-- Personal der Partner: Name und E-Mail-Adresse der Personen, die ein Partner zur Einlösung von Gutscheinen zu seinem Panel hinzufügt, sowie die Aufzeichnung der von ihnen vorgenommenen Einlösungen.
+- Personal der Partner: Name und E-Mail-Adresse der Personen, die ein Partner zur Einlösung von Gutscheinen zu seinem Partnerbereich hinzufügt, sowie die Aufzeichnung der von ihnen vorgenommenen Einlösungen.
 - Kontaktnachrichten: Ihr Name, Ihre E-Mail-Adresse und der Inhalt der Nachricht, die Sie uns über das Formular, per E-Mail oder per WhatsApp senden.
 - Technische Daten: IP-Adresse, Browser- und Gerätetyp, aufgerufene Seiten, Datum und Uhrzeit sowie Fehler- und Sicherheitsprotokolle.
 - Daten aus Cookies und ähnlichen Technologien: erläutert in der Cookie-Richtlinie (/de/cookie-richtlinie).
@@ -52,7 +52,7 @@ Wir treffen keine ausschließlich auf einer automatisierten Verarbeitung beruhen
 
 ## 4.1 Der Partnerbetrieb
 
-Wenn Sie einen Gutschein kaufen, muss der Partner, der die Leistung erbringt, diesen einlösen können. Deshalb kann er in seinem Panel den Gutscheincode, das Angebot, die Bestellnummer und den Namen des Inhabers bzw. der beschenkten Person sehen. Der Partner verarbeitet diese Daten als eigenständiger Verantwortlicher, um die Leistung zu erbringen und Ihre Reservierung zu verwalten.
+Wenn Sie einen Gutschein kaufen, muss der Partner, der die Leistung erbringt, diesen einlösen können. Deshalb kann er in seinem Partnerbereich den Gutscheincode, das Angebot, die Bestellnummer und den Namen des Inhabers bzw. der beschenkten Person sehen. Der Partner verarbeitet diese Daten als eigenständiger Verantwortlicher, um die Leistung zu erbringen und Ihre Reservierung zu verwalten.
 
 ## 4.2 Dienstleister, die Daten in unserem Auftrag verarbeiten
 

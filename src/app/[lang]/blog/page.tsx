@@ -56,10 +56,10 @@ const T = {
     crumb: "Reiseführer",
     h1: "Teneriffa-Reiseführer",
     listH2: "Neueste Teneriffa-Reiseführer",
-    intro: "Tipps von Leuten, die hier leben: was man in jeder Region unternehmen kann, wo man gut isst und wie man Ausflüge plant.",
+    intro: "Tipps von Leuten, die hier leben: was du in jeder Region unternehmen kannst, wo du gut isst und wie du deine Ausflüge planst.",
     read: (n: number) => `${n} Min.`,
     empty: "Die ersten Reiseführer erscheinen in Kürze.",
-    fallbackNote: "Auf Deutsch gibt es noch keine Reiseführer. In der Zwischenzeit finden Sie hier unsere Reiseführer auf Englisch.",
+    fallbackNote: "Auf Deutsch gibt es noch keine Reiseführer. Bis dahin findest du hier unsere Reiseführer auf Englisch.",
   },
   it: {
     title: "Guide di Tenerife: cosa fare, dove mangiare e consigli locali",

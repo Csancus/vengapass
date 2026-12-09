@@ -32,11 +32,11 @@ const T = {
     failed: "Le paiement n’a pas abouti", failedText: "Aucun montant n’a été débité. Vous pouvez réessayer depuis votre panier.", cart: "Retour au panier",
   },
   de: {
-    thanks: "Vielen Dank für Ihren Einkauf!", order: "Bestellung", sent: (n: number) => (n > 1 ? "Wir haben Ihre Gutscheine gesendet an" : "Wir haben Ihren Gutschein gesendet an"),
-    next: "Nächster Schritt", nextText: "Reservieren Sie beim Anbieter unter Angabe Ihrer Bestellnummer. Zeigen Sie am Tag selbst den Code oder den QR-Code vor. Geben Sie den Code vorher nicht weiter.",
+    thanks: "Vielen Dank für deinen Einkauf!", order: "Bestellung", sent: (n: number) => (n > 1 ? "Wir haben deine Gutscheine geschickt an" : "Wir haben deinen Gutschein geschickt an"),
+    next: "Nächster Schritt", nextText: "Reservier beim Anbieter unter Angabe deiner Bestellnummer. Zeig am Tag selbst den Code oder QR-Code vor. Gib den Code vorher nicht weiter.",
     mine: "Meine Gutscheine", keep: "Weiter stöbern",
-    waiting: "Zahlung wird bestätigt…", waitingText: "Das dauert nur ein paar Sekunden. Bitte schließen Sie diese Seite nicht.",
-    failed: "Die Zahlung wurde nicht abgeschlossen", failedText: "Es wurde nichts abgebucht. Sie können es über Ihren Warenkorb erneut versuchen.", cart: "Zurück zum Warenkorb",
+    waiting: "Zahlung wird bestätigt…", waitingText: "Das dauert nur ein paar Sekunden. Bitte schließ diese Seite nicht.",
+    failed: "Die Zahlung wurde nicht abgeschlossen", failedText: "Es wurde nichts abgebucht. Über deinen Warenkorb kannst du es noch einmal versuchen.", cart: "Zurück zum Warenkorb",
   },
   it: {
     thanks: "Grazie per il tuo acquisto!", order: "Ordine", sent: (n: number) => (n > 1 ? "Abbiamo inviato i tuoi buoni a" : "Abbiamo inviato il tuo buono a"),
@@ -48,9 +48,9 @@ const T = {
   ru: {
     thanks: "Спасибо за покупку!", order: "Заказ", sent: (n: number) => (n > 1 ? "Мы отправили ваши купоны на" : "Мы отправили ваш купон на"),
     next: "Что дальше", nextText: "Забронируйте визит в заведении, назвав номер заказа. В день визита покажите код или QR. Не сообщайте код заранее.",
-    mine: "Мои купоны", keep: "Смотреть дальше",
+    mine: "Мои купоны", keep: "Продолжить покупки",
     waiting: "Подтверждаем оплату…", waitingText: "Это займёт несколько секунд. Не закрывайте страницу.",
-    failed: "Оплата не завершена", failedText: "Деньги не списаны. Вы можете попробовать снова из корзины.", cart: "Вернуться в корзину",
+    failed: "Оплата не завершена", failedText: "Деньги не списаны. Попробуйте ещё раз из корзины.", cart: "Вернуться в корзину",
   },
 };
 

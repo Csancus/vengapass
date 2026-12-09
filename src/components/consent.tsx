@@ -40,7 +40,7 @@ const T = {
     reject: "Refuser",
   },
   de: {
-    text: "Wir verwenden eigene Cookies, die für den Betrieb der Website notwendig sind. Mit Ihrer Zustimmung nutzen wir außerdem Cookies von Google und Meta, um Besuche und Werbung zu messen.",
+    text: "Wir verwenden eigene Cookies, die für den Betrieb der Website notwendig sind. Mit deiner Zustimmung nutzen wir außerdem Cookies von Google und Meta, um Besuche und Werbung zu messen.",
     more: "Mehr erfahren",
     accept: "Akzeptieren",
     reject: "Ablehnen",

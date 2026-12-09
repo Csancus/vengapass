@@ -92,7 +92,7 @@ const T = {
     home: "Главная",
     byCategory: (z: string) => `Предложения в ${z} по категориям`,
     listH2: (z: string) => `Предложения и развлечения в ${z} на этой неделе`,
-    metaTitle: (z: string, max: number) => `Чем заняться в ${z}: скидки${max ? ` до -${max}%` : ""}`,
+    metaTitle: (z: string, max: number) => `Чем заняться в ${z}: скидки${max ? ` до ${max} %` : ""}`,
     metaDesc: (intro: string, z: string) => `${intro} Рестораны, развлечения и спа со скидкой в ${z}.`,
     h1: (z: string) => `Чем заняться в ${z}`,
     empty: (z: string) => `Мы добавляем новые заведения в ${z}.`,

@@ -393,7 +393,7 @@ export const offersEn: Record<
     title: "Canarian lunch in a guachinche for 4 with house wine",
     shortTitle: "Guachinche for 4",
     summary:
-      "Goat meat, pork ribs with pineapple, papas arrugadas with mojo and a jug of home-grown wine.",
+      "Goat meat, pork ribs with corn on the cob, papas arrugadas with mojo and a jug of home-grown wine.",
     sections: [
       {
         title: "What's included",

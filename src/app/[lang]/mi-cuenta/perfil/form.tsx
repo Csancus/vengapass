@@ -25,10 +25,10 @@ const T = {
     errName: "Indiquez votre nom (au moins 2 lettres).", errAuth: "Votre session a expiré. Reconnectez-vous.", errFailed: "L’enregistrement a échoué. Réessayez.",
   },
   de: {
-    name: "Name", email: "E-Mail", phName: "z. B. Anna Müller", phEmail: "sie@email.de", phCity: "z. B. Adeje", emailHint: "Um Ihre E-Mail-Adresse zu ändern, schreiben Sie uns an info@vengapass.com.", city: "Gemeinde",
+    name: "Name", email: "E-Mail", phName: "z. B. Anna Müller", phEmail: "du@beispiel.de", phCity: "z. B. Adeje", emailHint: "Um deine E-Mail-Adresse zu ändern, schreib uns an info@vengapass.com.", city: "Gemeinde",
     offers: "Ich möchte Angebote per E-Mail erhalten", save: "Änderungen speichern", saving: "Wird gespeichert…", del: "Mein Konto löschen",
     updated: "Profil aktualisiert", deleted: "Löschanfrage gesendet. Wir melden uns innerhalb von höchstens einem Monat.",
-    errName: "Bitte geben Sie Ihren Namen ein (mindestens 2 Buchstaben).", errAuth: "Ihre Sitzung ist abgelaufen. Bitte melden Sie sich erneut an.", errFailed: "Speichern fehlgeschlagen. Bitte versuchen Sie es erneut.",
+    errName: "Bitte gib deinen Namen ein (mindestens 2 Buchstaben).", errAuth: "Deine Sitzung ist abgelaufen. Bitte melde dich erneut an.", errFailed: "Speichern fehlgeschlagen. Bitte versuch es noch einmal.",
   },
   it: {
     name: "Nome", email: "Email", phName: "Es.: Giulia Rossi", phEmail: "tu@email.com", phCity: "Es.: Adeje", emailHint: "Per cambiare email, scrivici a info@vengapass.com.", city: "Comune",

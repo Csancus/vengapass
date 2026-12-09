@@ -43,9 +43,9 @@ const T = {
   },
   de: {
     title: "Karte der Angebote auf Teneriffa",
-    desc: "Alle Vengapass-Angebote auf der Teneriffa-Karte: Restaurants, Spas, Aktivitäten und Nachtleben in Ihrer Nähe.",
+    desc: "Alle Vengapass-Angebote auf der Teneriffa-Karte: Restaurants, Spas, Aktivitäten und Nachtleben in deiner Nähe.",
     h1: "Angebote auf der Karte",
-    intro: "Finden Sie, was in Ihrer Nähe ist. Tippen Sie auf einen Punkt, um den Anbieter und seine Angebote zu sehen.",
+    intro: "Finde heraus, was es in deiner Nähe gibt. Tipp auf einen Punkt, um den Anbieter und seine Angebote zu sehen.",
     all: "Alle",
     home: "Startseite",
     mapLabel: "Karte der Angebote auf Teneriffa",

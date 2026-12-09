@@ -45,9 +45,9 @@ const T = {
   de: {
     title: "Anfrage gesendet",
     h1: "Ihre Anfrage wurde gesendet",
-    p: "Innerhalb von höchstens 24–48 Stunden prüfen wir die Angaben zu Ihrem Betrieb. Wenn alles passt, senden wir Ihnen per E-Mail die nächsten Schritte zur Freischaltung Ihres Kontos.",
+    p: "Innerhalb von 24–48 Stunden prüfen wir die Angaben zu Ihrem Betrieb. Wenn alles passt, schicken wir Ihnen per E-Mail die nächsten Schritte zur Freischaltung Ihres Kontos.",
     steps: [
-      ["Wir prüfen Ihren Betrieb", "Wir kontrollieren Ihre Angaben innerhalb von 24–48 Stunden."],
+      ["Wir prüfen Ihren Betrieb", "Ihre Angaben sehen wir uns innerhalb von 24–48 Stunden an."],
       ["Sie erhalten eine E-Mail", "Mit einem persönlichen Link, um die Registrierung abzuschließen."],
       ["Sie unterzeichnen den Vertrag online", "Sie ergänzen Ihre Rechnungsdaten und unterschreiben am Handy oder Computer."],
     ],
@@ -71,8 +71,8 @@ const T = {
     h1: "Ваша заявка отправлена",
     p: "В течение 24–48 часов мы проверим данные вашего заведения. Если всё в порядке, мы пришлём вам письмо с дальнейшими шагами для активации аккаунта.",
     steps: [
-      ["Проверяем ваше заведение", "Проверяем данные в течение 24–48 часов."],
-      ["Отправляем вам письмо", "С персональной ссылкой для завершения регистрации."],
+      ["Проверяем заведение", "Это занимает 24–48 часов."],
+      ["Присылаем письмо", "С персональной ссылкой для завершения регистрации."],
       ["Вы подписываете договор онлайн", "Заполняете платёжные реквизиты и подписываете с телефона или компьютера."],
     ],
     thanks: "Спасибо за доверие! VENGA!PASS: создано местными жителями для гостей острова.",

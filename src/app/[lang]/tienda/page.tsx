@@ -96,8 +96,8 @@ const T = {
     allCats: "Alle",
     wholeIsland: "Ganze Insel",
     none: "Keine Angebote gefunden",
-    tryOther: "Versuchen Sie eine andere Suche oder ",
-    clear: "setzen Sie die Filter zurück",
+    tryOther: "Versuch es mit einer anderen Suche oder ",
+    clear: "setz die Filter zurück",
     sorts: [
       { v: "", l: "Empfohlen" },
       { v: "descuento", l: "Höchster Rabatt" },

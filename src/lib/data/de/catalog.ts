@@ -3,10 +3,10 @@ import type { CatalogT } from "../../i18n/overlay-types";
 // Catalogue overlay (de). Mirrors src/lib/data/en/catalog.ts; missing entries fall back to English.
 
 const motoConditionsDe = [
-  "Bitte finden Sie sich 15 Minuten vor Beginn ein.",
-  "Bringen Sie unbedingt Ihren Original-Führerschein und einen Ausweis mit.",
+  "Bitte sei 15 Minuten vor Beginn da.",
+  "Bring unbedingt deinen Original-Führerschein und einen Ausweis mit.",
   "Wir empfehlen geschlossene Schuhe und bequeme Kleidung.",
-  "Der Guide kann die Route aus Sicherheits- oder Wettergründen ändern.",
+  "Der Guide kann die Route aus Sicherheits- oder Wettergründen anpassen.",
   "Je nach Verfügbarkeit.",
   "Kostenlose Stornierung bis 24 Stunden vorher.",
 ];
@@ -35,15 +35,15 @@ const rentalIncludesDe = [
 ];
 const rentalExtrasDe = ["Jacke: 5 €/Tag", "Handschuhe: 3 €/Tag"];
 const rentalConditionsDe = [
-  "Bitte finden Sie sich 15 Minuten vor der vereinbarten Uhrzeit ein.",
-  "Sie müssen Ihren Original-Führerschein und einen Ausweis vorlegen.",
+  "Bitte sei 15 Minuten vor der vereinbarten Uhrzeit da.",
+  "Du musst deinen Original-Führerschein und einen Ausweis vorlegen.",
   "Das Motorrad wird vollgetankt übergeben und muss vollgetankt zurückgegeben werden.",
   "Fahren abseits befestigter Straßen ist nicht erlaubt.",
 ];
 
 const stdDe = (extra: string[] = []) => [
-  "Vorherige Reservierung unter Angabe Ihrer Bestellnummer erforderlich.",
-  "Zeigen Sie den Gutscheincode oder QR-Code bei der Leistung vor.",
+  "Reservierung vorab unter Angabe deiner Bestellnummer erforderlich.",
+  "Zeig den Gutscheincode oder QR-Code beim Anbieter vor.",
   "Gültig 90 Tage ab Kauf.",
   ...extra,
 ];
@@ -64,15 +64,15 @@ export const catalog: CatalogT = {
       seoTitle: "Cocktails und Weinproben auf Teneriffa mit Rabatt",
       h1: "Cocktails, Wein und Verkostungen auf Teneriffa",
       intro:
-        "Rooftop-Bars, Weingüter und Cocktailbars auf der ganzen Insel. Gutscheine für Sundowner, kanarische Weinproben und Happy Hours.",
+        "Dachterrassen, Weingüter und Cocktailbars auf der ganzen Insel. Gutscheine für Drinks zum Sonnenuntergang, kanarische Weinproben und Happy Hour.",
     },
     dulces: {
       label: "Süßes",
       name: "Süßes und Cafés",
       seoTitle: "Konditoreien, Eisdielen und Cafés auf Teneriffa: Angebote",
-      h1: "Süßes, Kaffee und Nachmittagsleckereien auf Teneriffa",
+      h1: "Süßes, Kaffee und Kuchen auf Teneriffa",
       intro:
-        "Kuchen, hausgemachtes Eis, Frühstück und Kleinigkeiten am Nachmittag in den besten Konditoreien und Cafés der Insel.",
+        "Kuchen, hausgemachtes Eis, Frühstück und süße Kleinigkeiten in den besten Konditoreien und Cafés der Insel.",
     },
     experiencias: {
       label: "Erlebnisse",
@@ -80,7 +80,7 @@ export const catalog: CatalogT = {
       seoTitle: "Unternehmungen auf Teneriffa mit Rabatt: Touren, Motorrad, Meer",
       h1: "Erlebnisse und Aktivitäten auf Teneriffa",
       intro:
-        "Teide-Touren, Motorradrouten, Tauchen, Bootsausflüge und Wal- und Delfinbeobachtung. Mit einheimischen Guides buchen und sparen.",
+        "Teide-Touren, Motorradrouten, Tauchen, Bootsausflüge sowie Wal- und Delfinbeobachtung. Mit einheimischen Guides buchen und sparen.",
     },
     bienestar: {
       label: "Wellness",
@@ -88,7 +88,7 @@ export const catalog: CatalogT = {
       seoTitle: "Spa- und Massage-Angebote auf Teneriffa",
       h1: "Spa, Massagen und Wellness auf Teneriffa",
       intro:
-        "Spa-Rundgänge, Massagen zu zweit und Beauty-Behandlungen in Hotels und Wellnesszentren der Insel – zum reduzierten Preis.",
+        "Spa-Rundgänge, Paarmassagen und Kosmetikbehandlungen in Hotels und Wellnesszentren der Insel – zum reduzierten Preis.",
     },
     fiesta: {
       label: "Nachtleben",
@@ -96,7 +96,7 @@ export const catalog: CatalogT = {
       seoTitle: "Nachtleben auf Teneriffa: Clubtickets und VIP-Tische mit Rabatt",
       h1: "Nachtleben auf Teneriffa",
       intro:
-        "Tickets, VIP-Tische und Drinks in Las Américas, Santa Cruz und La Laguna. Ausgehen, ohne zu viel zu bezahlen.",
+        "Eintrittskarten, VIP-Tische und Drinks in Las Américas, Santa Cruz und La Laguna. Feiern gehen, ohne zu viel zu zahlen.",
     },
   },
   zones: {
@@ -112,7 +112,7 @@ export const catalog: CatalogT = {
     },
     "playa-de-las-americas": {
       intro:
-        "Das lebhafteste Nachtleben der Insel. Terrassen, Cocktailbars und Clubs nur wenige Schritte vom Strand entfernt.",
+        "Das lebhafteste Nachtleben der Insel: Terrassen, Cocktailbars und Clubs nur wenige Schritte vom Strand.",
       highlights: ["Las Verónicas", "Golden Mile", "Playa de Troya"],
     },
     "los-gigantes": {
@@ -122,12 +122,12 @@ export const catalog: CatalogT = {
     },
     "el-medano": {
       intro:
-        "Konstanter Wind, Kitesurfen und Windsurfen. Junge, entspannte Atmosphäre am Fuß des Montaña Roja.",
+        "Beständiger Wind, Kite- und Windsurfen. Junges, entspanntes Publikum am Fuß des Montaña Roja.",
       highlights: ["Kitesurfen", "Montaña Roja", "Playa de La Tejita"],
     },
     teide: {
       intro:
-        "Der höchste Vulkan Spaniens und UNESCO-Welterbe. Motorradrouten, geführte Ausflüge und Sternbeobachtung.",
+        "Spaniens höchster Vulkan und UNESCO-Welterbe. Motorradrouten, geführte Ausflüge und Sternbeobachtung.",
       highlights: ["Seilbahn", "Roques de García", "Sternbeobachtung"],
     },
     "puerto-de-la-cruz": {
@@ -137,12 +137,12 @@ export const catalog: CatalogT = {
     },
     "la-orotava": {
       intro:
-        "Häuser mit Holzbalkonen, Guachinches und Weingüter im grünsten Tal der Insel.",
+        "Herrenhäuser mit Holzbalkonen, Guachinches und Weingüter im grünsten Tal der Insel.",
       highlights: ["Casa de los Balcones", "Guachinches", "Orotava-Tal"],
     },
     garachico: {
       intro:
-        "Ein historischer Ort, auf Lava wiederaufgebaut, mit Naturschwimmbecken und einer Route, die sich gut mit Icod de los Vinos verbinden lässt.",
+        "Ein historischer Ort, nach einem Vulkanausbruch auf der Lava wiederaufgebaut, mit Naturschwimmbecken. Lässt sich gut mit einem Abstecher nach Icod de los Vinos verbinden.",
       highlights: ["El Caletón", "Drago von Icod", "Altstadt"],
     },
     "santa-cruz-de-tenerife": {
@@ -152,7 +152,7 @@ export const catalog: CatalogT = {
     },
     "la-laguna": {
       intro:
-        "Universitätsstadt und UNESCO-Welterbe. Tapas, Bars und Nachtleben in den Fußgängergassen.",
+        "Universitätsstadt und UNESCO-Welterbe. Tapas, Bars und Nachtleben in der Fußgängerzone.",
       highlights: ["UNESCO-Altstadt", "Kneipenviertel", "Tor zum Anaga-Gebirge"],
     },
     anaga: {
@@ -179,12 +179,12 @@ export const catalog: CatalogT = {
     },
     "sabor-santa-cruz": {
       description:
-        "Kreative Tapas in der Calle La Noria. Kanarische Produkte mit Fusion-Note.",
+        "Kreative Tapas in der Calle La Noria: kanarische Zutaten, raffiniert neu kombiniert.",
       hours: "13:00–0:00 Uhr",
     },
     "sunset-rooftop-americas": {
       description:
-        "Rooftop-Cocktailbar mit DJ zum Sonnenuntergang und Blick auf La Gomera.",
+        "Cocktailbar auf der Dachterrasse mit DJ zum Sonnenuntergang und Blick auf La Gomera.",
       hours: "17:00–2:00 Uhr",
     },
     "bodega-valle-norte": {
@@ -194,7 +194,7 @@ export const catalog: CatalogT = {
     },
     "dulce-laguna": {
       description:
-        "Handwerkliche Konditorei und Spezialitätenkaffee in der Altstadt von La Laguna.",
+        "Konditorei mit eigener Backstube und Spezialitätenkaffee in der Altstadt von La Laguna.",
       hours: "8:00–20:30 Uhr",
     },
     "helados-la-playa": {
@@ -224,7 +224,7 @@ export const catalog: CatalogT = {
     },
     "noche-americas": {
       description:
-        "Nachtclub mit VIP-Tischen, Terrasse und House- und Reggaeton-Sessions.",
+        "Nachtclub mit VIP-Tischen, Terrasse, House und Reggaeton.",
       hours: "Do.–Sa., 23:30–6:00 Uhr",
     },
     "la-laguna-tapas-tour": {
@@ -235,7 +235,7 @@ export const catalog: CatalogT = {
   },
   offers: {
     7795: {
-      title: "Geführte Motorradtour zum Teide | Das ultimative Teneriffa-Erlebnis",
+      title: "Geführte Motorradtour zum Teide | Teneriffa-Erlebnis pur",
       shortTitle: "Motorradtour zum Teide",
       summary:
         "Mit einheimischem Guide von der Küste hinauf in den Teide-Nationalpark – durch kanarische Kiefernwälder, vorbei an Aussichtspunkten und Vulkanlandschaften.",
@@ -243,7 +243,7 @@ export const catalog: CatalogT = {
       sections: [
         {
           title: "Den Teide auf zwei Rädern entdecken",
-          body: "Fahren Sie mit einem einheimischen Guide über einige der spektakulärsten Straßen Teneriffas. Von der Küste geht es hinauf in den Teide-Nationalpark, durch kanarische Kiefernwälder und an Aussichtspunkten vorbei – mit Stopps für Fotos und für die Geschichte dieser Welterbe-Landschaft.",
+          body: "Fahr mit einem einheimischen Guide über einige der spektakulärsten Straßen Teneriffas. Von der Küste geht es hinauf in den Teide-Nationalpark, durch kanarische Kiefernwälder und an Aussichtspunkten vorbei – mit Stopps für Fotos und Geschichten über diese Welterbe-Landschaft.",
         },
         { title: "Die Tour beinhaltet", list: tourIncludesDe },
         {
@@ -287,15 +287,15 @@ export const catalog: CatalogT = {
       conditions: motoConditionsDe,
     },
     7813: {
-      title: "Geführte Motorradtour nach Icod de los Vinos und Garachico | Die authentischste Route Teneriffas",
+      title: "Geführte Motorradtour nach Icod de los Vinos und Garachico | Das ursprüngliche Teneriffa",
       shortTitle: "Motorradtour nach Icod und Garachico",
       summary:
         "Der tausendjährige Drachenbaum von Icod, der historische Ort Garachico und die Naturbecken von El Caletón – quer über die Insel mit dem Motorrad.",
       duration: "5 Stunden",
       sections: [
         {
-          title: "Die authentischste Route",
-          body: "Über Santiago del Teide fahren wir in den Norden nach Icod de los Vinos mit seinem tausendjährigen Drachenbaum und dann hinunter nach Garachico, dem Ort, der auf der Lava neu entstand.",
+          title: "Das ursprüngliche Teneriffa",
+          body: "Über Santiago del Teide fahren wir in den Norden nach Icod de los Vinos mit seinem tausendjährigen Drachenbaum und dann hinunter nach Garachico, das nach dem Vulkanausbruch auf der Lava neu entstand.",
         },
         { title: "Die Tour beinhaltet", list: tourIncludesDe },
         { title: "Voraussetzungen", list: motoReqDe },
@@ -306,11 +306,11 @@ export const catalog: CatalogT = {
       title: "Motorradverleih Voge 900 DSX auf Teneriffa",
       shortTitle: "Voge 900 DSX mieten (1 Tag)",
       summary:
-        "Eine komfortable, kraftvolle 900-cm³-Adventure-Maschine, um Teneriffa in Ihrem eigenen Tempo zu erkunden.",
+        "Eine komfortable, kraftvolle 900er-Reiseenduro, um Teneriffa in deinem eigenen Tempo zu erkunden.",
       duration: "24 Stunden",
       sections: [
         {
-          title: "Teneriffa in Ihrem Tempo",
+          title: "Teneriffa in deinem Tempo",
           body: "Das Motorrad wird geprüft, sauber und startklar übergeben – bereit für Teide, Anaga, Los Gigantes oder Garachico.",
         },
         { title: "Die Miete beinhaltet", list: rentalIncludesDe },
@@ -335,12 +335,12 @@ export const catalog: CatalogT = {
       title: "Motorradverleih Voge 525 DSX auf Teneriffa",
       shortTitle: "Voge 525 DSX mieten (1 Tag)",
       summary:
-        "Die vielseitigste Adventure-Maschine für A2-Führerscheininhaber. Ideal, um die Insel in völliger Freiheit zu entdecken.",
+        "Die vielseitigste Reiseenduro für den A2-Führerschein. Ideal, um die Insel ganz frei zu entdecken.",
       duration: "24 Stunden",
       sections: [
         {
-          title: "Mieten Sie eine Voge 525 DSX",
-          body: "Eine der komfortabelsten Adventure-Maschinen auf dem Markt – perfekt für Teide, Anaga, Los Gigantes oder Garachico.",
+          title: "Die Voge 525 DSX für einen Tag",
+          body: "Eine der komfortabelsten Reiseenduros auf dem Markt – perfekt für Teide, Anaga, Los Gigantes oder Garachico.",
         },
         { title: "Die Miete beinhaltet", list: rentalIncludesDe },
         { title: "Optionale Extras", list: rentalExtrasDe },
@@ -380,7 +380,7 @@ export const catalog: CatalogT = {
       title: "Kanarisches Essen im Guachinche für 4 mit Hauswein",
       shortTitle: "Guachinche für 4",
       summary:
-        "Ziegenfleisch, Schweinerippchen mit Ananas, Papas arrugadas mit Mojo und eine Karaffe Wein aus eigenem Anbau.",
+        "Ziegenfleisch, Schweinerippchen mit Maiskolben, Papas arrugadas mit Mojo und eine Karaffe Wein aus eigenem Anbau.",
       sections: [
         {
           title: "Leistungen",
@@ -403,14 +403,14 @@ export const catalog: CatalogT = {
       conditions: stdDe(),
     },
     9004: {
-      title: "2 Sundowner-Cocktails auf einer Rooftop-Bar in Las Américas",
-      shortTitle: "2 Rooftop-Cocktails",
+      title: "2 Cocktails zum Sonnenuntergang auf einer Dachterrasse in Las Américas",
+      shortTitle: "2 Cocktails auf der Dachterrasse",
       summary:
-        "Zwei Signature-Cocktails und Nachos zum Teilen, während die Sonne hinter La Gomera versinkt.",
+        "Zwei Hauscocktails und Nachos zum Teilen, während die Sonne hinter La Gomera versinkt.",
       sections: [
         {
           title: "Leistungen",
-          list: ["2 Cocktails von der Signature-Karte", "Nachos zum Teilen", "DJ-Musik ab 19:00 Uhr"],
+          list: ["2 Hauscocktails nach Wahl", "Nachos zum Teilen", "DJ-Musik ab 19:00 Uhr"],
         },
       ],
       conditions: stdDe(["Täglich gültig von 17:00 bis 20:00 Uhr."]),
@@ -419,7 +419,7 @@ export const catalog: CatalogT = {
       title: "Weingutbesuch und Probe von 5 kanarischen Weinen im Orotava-Tal",
       shortTitle: "Probe von 5 kanarischen Weinen",
       summary:
-        "Ein Spaziergang durch Terrassenweinberge, der Fasskeller und eine Weinprobe mit Käse von der Insel.",
+        "Ein Spaziergang durch die Terrassenweinberge, ein Blick in den Fasskeller und eine Weinprobe mit Käse von der Insel.",
       duration: "1,5 Stunden",
       sections: [
         {
@@ -430,7 +430,7 @@ export const catalog: CatalogT = {
       conditions: stdDe(),
     },
     9006: {
-      title: "Süßes Frühstück für zwei in einer handwerklichen Konditorei in La Laguna",
+      title: "Süßes Frühstück für zwei in einer Konditorei in La Laguna",
       shortTitle: "Süßes Frühstück für 2",
       summary: "Zwei Spezialitätenkaffees, frisch gepresster Saft und zwei Stück Kuchen des Tages.",
       sections: [
@@ -471,7 +471,7 @@ export const catalog: CatalogT = {
           ],
         },
       ],
-      conditions: stdDe(["Badebekleidung ist erforderlich."]),
+      conditions: stdDe(["Badekleidung erforderlich."]),
     },
     9009: {
       title: "60-minütige Hot-Stone-Massage in Puerto de la Cruz",
@@ -485,20 +485,20 @@ export const catalog: CatalogT = {
       title: "Schnuppertauchen mit Schildkröten in Los Cristianos",
       shortTitle: "Schnuppertauchen",
       summary:
-        "Ihr erster Tauchgang mit PADI-Instructor, ohne Vorkenntnisse, in einem Gebiet, in dem Schildkröten leben.",
+        "Dein erster Tauchgang mit PADI-Tauchlehrer, ganz ohne Vorkenntnisse, in einem Revier, in dem Schildkröten leben.",
       duration: "3 Stunden",
       sections: [
         {
           title: "Leistungen",
           list: [
-            "Theorieeinheit",
+            "Theorie-Einweisung",
             "40-minütiger Tauchgang auf 6 m",
             "Komplette Ausrüstung",
             "Unterwasserfotos",
           ],
         },
       ],
-      conditions: stdDe(["Mindestalter: 10 Jahre.", "Sie müssen schwimmen können."]),
+      conditions: stdDe(["Mindestalter: 10 Jahre.", "Du musst schwimmen können."]),
     },
     9011: {
       title: "Delfin- und Grindwalbeobachtung in Los Gigantes (3 Std.)",
@@ -517,11 +517,11 @@ export const catalog: CatalogT = {
     9012: {
       title: "Eintritt + 2 Drinks in einem Nachtclub in Las Américas",
       shortTitle: "Eintritt + 2 Drinks",
-      summary: "Eintritt ohne Anstehen und zwei Drinks. Donnerstag bis Samstag.",
+      summary: "Eintritt ohne Schlangestehen und zwei Drinks. Donnerstag bis Samstag.",
       sections: [
         {
           title: "Leistungen",
-          list: ["Eintritt ohne Anstehen", "2 Drinks (Longdrink oder Bier)"],
+          list: ["Eintritt ohne Schlangestehen", "2 Drinks (Longdrink oder Bier)"],
         },
       ],
       conditions: stdDe(["Nur ab 18 Jahren.", "Gültig donnerstags, freitags und samstags."]),

@@ -12,7 +12,7 @@ const TITLE: Record<Lang, string> = {
   fr: "Vengapass · Guides de Tenerife",
   de: "Vengapass · Teneriffa-Reiseführer",
   it: "Vengapass · Guide di Tenerife",
-  ru: "Vengapass · Гиды по Тенерифе",
+  ru: "Vengapass · Путеводители по Тенерифе",
 };
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");

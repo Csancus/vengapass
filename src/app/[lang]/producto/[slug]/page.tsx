@@ -85,15 +85,15 @@ const T = {
     valid: (n: number) => `${n} Tage gültig`,
     conditions: "Gutscheinbedingungen",
     generalTerms: "AGB von Vengapass",
-    save: (x: string) => `Sie sparen ${x} · inkl. IGIC`,
+    save: (x: string) => `Du sparst ${x} · inkl. IGIC`,
     notPublished: "Dieses Angebot ist noch nicht veröffentlicht.",
     secure: "Sichere Zahlung mit Stripe",
-    instant: "Einmaliger Code und QR sofort per E-Mail",
+    instant: "Persönlicher Code und QR-Code sofort per E-Mail",
     gift: "Auch als Geschenk möglich (Gutschein ohne Preis)",
     theBusiness: "Der Anbieter",
     visitWeb: "Zur Website",
     directions: "Route planen",
-    alsoLike: "Das könnte Ihnen auch gefallen",
+    alsoLike: "Das könnte dir auch gefallen",
   },
   it: {
     home: "Home",
@@ -117,7 +117,7 @@ const T = {
   ru: {
     home: "Главная",
     detailsH2: (s: string) => `Подробности купона: ${s}`,
-    metaTitle: (t: string, price: string, d: number) => `${t} за ${price} (-${d}%)`,
+    metaTitle: (t: string, price: string, d: number) => `${t} за ${price} (-${d} %)`,
     metaDesc: (s: string, was: string, now: string) => `${s} Было ${was}, теперь ${now} с Vengapass.`,
     flexible: "Гибко",
     valid: (n: number) => `Действует ${n} ${ruPl(n, "день", "дня", "дней")}`,
@@ -131,7 +131,7 @@ const T = {
     theBusiness: "Заведение",
     visitWeb: "Сайт заведения",
     directions: "Как добраться",
-    alsoLike: "Вам также может понравиться",
+    alsoLike: "Вам может понравиться",
   },
 };
 

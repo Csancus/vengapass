@@ -24,8 +24,8 @@ const T = {
     total: "Total", checkout: "Passer commande", keep: "Continuer mes achats",
   },
   de: {
-    empty: "Ihr Warenkorb ist leer", discover: "Entdecken Sie die besten Angebote auf Teneriffa.", back: "Zurück zum Shop",
-    title: "Ihr Warenkorb", less: "Weniger", more: "Mehr", remove: "Entfernen", subtotal: "Zwischensumme", igic: "IGIC (kanarische Steuer)", included: "Inklusive",
+    empty: "Dein Warenkorb ist leer", discover: "Entdecke die besten Angebote auf Teneriffa.", back: "Zurück zum Shop",
+    title: "Dein Warenkorb", less: "Weniger", more: "Mehr", remove: "Entfernen", subtotal: "Zwischensumme", igic: "IGIC (kanarische Steuer)", included: "Inklusive",
     total: "Gesamt", checkout: "Zur Kasse", keep: "Weiter einkaufen",
   },
   it: {
@@ -34,7 +34,7 @@ const T = {
     total: "Totale", checkout: "Vai alla cassa", keep: "Continua lo shopping",
   },
   ru: {
-    empty: "Ваша корзина пуста", discover: "Откройте для себя лучшие предложения на Тенерифе.", back: "Вернуться в магазин",
+    empty: "Ваша корзина пуста", discover: "Загляните в каталог — там лучшие предложения Тенерифе.", back: "Вернуться в магазин",
     title: "Ваша корзина", less: "Меньше", more: "Больше", remove: "Удалить", subtotal: "Сумма", igic: "IGIC (налог Канарских островов)", included: "Включён",
     total: "Итого", checkout: "Оформить заказ", keep: "Продолжить покупки",
   },

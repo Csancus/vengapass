@@ -58,7 +58,7 @@ Die Nutzung der Inhalte oder Gutscheine zu kommerziellen Zwecken, zum Weiterverk
 
 Die Angebotspreise enthalten alle anfallenden Steuern (I.G.I.C. auf den Kanarischen Inseln).
 
-Alle Preise sind in Euro (€) angegeben und gelten vorbehaltlich Schreibfehlern.
+Alle Preise sind in Euro (€) angegeben; Schreibfehler vorbehalten.
 
 ## 2.2 Gültigkeit der Gutscheine
 
@@ -116,7 +116,7 @@ Der Nutzer muss die besonderen Bedingungen des jeweiligen Angebots lesen und ein
 - Der Gutschein muss zum Zeitpunkt der Leistung in digitaler Form (Code oder QR-Code) vorgelegt werden.
 - Gutscheine sind nicht erstattungsfähig, außer in den in diesen AGB vorgesehenen Fällen.
 
-Partner verfügen über ein eigenes Panel auf der Plattform. Der Partner oder sein autorisiertes Personal löst den Gutschein ein, indem er bei Erbringung der Leistung dessen QR-Code scannt oder dessen Code eingibt. Nach der Einlösung kann der Gutschein nicht erneut verwendet werden.
+Partner verfügen über einen eigenen Partnerbereich auf der Plattform. Der Partner oder sein autorisiertes Personal löst den Gutschein ein, indem er bei Erbringung der Leistung dessen QR-Code scannt oder dessen Code eingibt. Nach der Einlösung kann der Gutschein nicht erneut verwendet werden.
 
 Schließt der Partner seinen Betrieb oder verweigert er die Erbringung der Leistung, bietet VENGAPASS eine Erstattung in Form eines internen Guthabens für künftige Käufe auf der Plattform gemäß Abschnitt 6 an.
 
@@ -158,7 +158,7 @@ Bei Störungen kann sich der Nutzer an info@vengapass.com wenden; VENGAPASS verm
 - Den Partner mindestens 24 Stunden im Voraus benachrichtigen, um eine Reservierung zu stornieren oder zu ändern. Andernfalls kann der Partner die Leistung als erbracht ansehen, und der Nutzer verliert das Recht, den Gutschein zu verwenden.
 - Die vom Partner in der Angebotsbeschreibung angegebenen Bedingungen, Öffnungszeiten, Verfügbarkeiten und Einschränkungen beachten.
 - Gutscheine nur innerhalb ihres Gültigkeitszeitraums (höchstens 90 Tage ab Kauf) verwenden. Ein abgelaufener Gutschein ist weder erstattungsfähig noch einlösbar.
-- Die Plattform im Einklang mit dem Gesetz, diesen AGB und unter Achtung anderer nutzen.
+- Die Plattform im Einklang mit dem Gesetz und diesen AGB sowie mit Rücksicht auf andere nutzen.
 
 ## 9. Pflichten von VENGAPASS
 

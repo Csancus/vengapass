@@ -32,11 +32,11 @@ const T = {
     stars: (n: number) => `${n} étoile${n > 1 ? "s" : ""} sur 5`,
   },
   de: {
-    vendor: "Anbieter", pick: "Anbieter auswählen", rating: "Ihre Bewertung", comment: "Ihre Meinung", commentPh: "Was hat Ihnen gefallen? Was könnte besser sein?",
-    order: "Bestellnummer (optional)", name: "Ihr Name", email: "Ihre E-Mail (wird nicht veröffentlicht)",
+    vendor: "Anbieter", pick: "Anbieter auswählen", rating: "Deine Bewertung", comment: "Deine Meinung", commentPh: "Was hat dir gefallen? Was könnte besser sein?",
+    order: "Bestellnummer (optional)", name: "Dein Name", email: "Deine E-Mail-Adresse (wird nicht veröffentlicht)",
     orderPh: "VP48213", namePh: "Anna Schmidt", emailPh: "anna@beispiel.de", submit: "Bewertung senden", sending: "Wird gesendet…",
-    ok: "Vielen Dank für Ihre Bewertung!", okP: "Wir prüfen sie und veröffentlichen sie in einigen Tagen auf der Seite des Anbieters.",
-    err: { vendor: "Bitte wählen Sie den Anbieter.", rating: "Bitte wählen Sie 1 bis 5 Sterne.", comment: "Bitte schreiben Sie mindestens 10 Zeichen.", email: "Bitte prüfen Sie Ihren Namen und Ihre E-Mail-Adresse.", rate: "Zu viele Bewertungen. Bitte versuchen Sie es später erneut." } as Record<string, string>,
+    ok: "Vielen Dank für deine Bewertung!", okP: "Wir prüfen sie und veröffentlichen sie in einigen Tagen auf der Seite des Anbieters.",
+    err: { vendor: "Bitte wähl den Anbieter aus.", rating: "Bitte vergib 1 bis 5 Sterne.", comment: "Bitte schreib mindestens 10 Zeichen.", email: "Bitte prüf deinen Namen und deine E-Mail-Adresse.", rate: "Zu viele Bewertungen. Bitte versuch es später noch einmal." } as Record<string, string>,
     stars: (n: number) => `${n} von 5 Sternen`,
   },
   it: {

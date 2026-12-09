@@ -46,13 +46,13 @@ const T = {
   de: {
     active: "Aktive Gutscheine",
     all: "Alle ansehen",
-    saved: "Sie haben gespart",
+    saved: "Du hast gespart",
     withN: (n: number) => `mit ${n} Vengapass-${n === 1 ? "Gutschein" : "Gutscheinen"}`,
     orders: "Bestellungen",
     ordersN: (n: number) => `${n} ${n === 1 ? "Bestellung" : "Bestellungen"} aufgegeben`,
     seeOrders: "Bestellungen ansehen",
     gift: "Ein Geschenk?",
-    giftText: "Verschenken Sie Erlebnisse auf Teneriffa – mit einem Gutschein ohne Preisangabe.",
+    giftText: "Verschenk Erlebnisse auf Teneriffa – mit einem Gutschein ohne Preisangabe.",
     giftIdeas: "Geschenkideen",
   },
   it: {
@@ -76,7 +76,7 @@ const T = {
     ordersN: (n: number) => `${ruPlural(n, "Оформлен", "Оформлено", "Оформлено")} ${n} ${ruPlural(n, "заказ", "заказа", "заказов")}`,
     seeOrders: "Смотреть заказы",
     gift: "Ищете подарок?",
-    giftText: "Дарите впечатления на Тенерифе с подарочным купоном без указания цены.",
+    giftText: "Подарите впечатления на Тенерифе: купон приходит без указания цены.",
     giftIdeas: "Идеи подарков",
   },
 };
