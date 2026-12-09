@@ -1,0 +1,102 @@
+{
+  "name": "Tegueste",
+  "hub": {
+    "metaTitle": "Tegueste, Teneriffa: das grüne Bauerntal neben Anaga",
+    "metaDescription": "Tegueste auf Teneriffa: Anreise, Romería mit Ochsenkarren und Booten, Wein und Guachinches, Bauernmarkt und Wanderwege nach Anaga.",
+    "h1": "Tegueste, Teneriffa: Reiseführer für den Ort",
+    "h2": "Tegueste Sehenswürdigkeiten und was dich erwartet",
+    "intro": "Tegueste auf Teneriffa ist ein grünes, ruhiges Tal zwischen La Laguna und den Bergen von Anaga – einer der wenigen Orte im Nordosten, die sich ein deutlich ländliches Flair bewahrt haben. Eine kleine Gemeinde im Landesinneren mit Weinbergen, Gemüsegärten und ebenerdigen Häusern, in der man am Wochenende zum Bauernmarkt geht und im Guachinche isst. Ihr großer Tag ist die Romería de San Marcos, berühmt für ihre geschmückten Ochsenkarren und Boote. Wenn du das kanarische Landleben eine Viertelstunde von der Hauptstadt suchst, bist du in Tegueste richtig.",
+    "sections": [
+      {
+        "h2": "Lage und Anreise",
+        "md": "Tegueste liegt nördlich von [La Laguna](/tenerife/la-laguna), in der Region [Santa Cruz, La Laguna und der Nordosten](/tenerife/area-metropolitana), und grenzt an den Landschaftspark Anaga. Von La Laguna bist du in rund zehn Minuten über die TF-13 da, die Straße, die anschließend weiter nach Tejina, Bajamar und Punta del Hidalgo führt. Vom Flughafen Teneriffa Nord oder von der TF-5 dauert es kaum länger. TITSA-Busse fahren vom Busbahnhof in La Laguna. Am praktischsten bist du mit dem Auto oder Motorrad unterwegs, um durch die Ortsteile zu fahren und die Ausgangspunkte der Wanderwege zu erreichen."
+      },
+      {
+        "h2": "Der Ort und seine Ortsteile",
+        "md": "Der Ortskern gruppiert sich um die Plaza de San Marcos und die Kirche San Marcos Evangelista, mit traditionellen Häusern mit Ziegeldächern und Balkonen. Rundherum verteilen sich Ortsteile wie El Portezuelo, El Socorro, Pedro Álvarez oder Las Toscas, gespickt mit Fincas, Familienweingütern und kleinen Gemüsegärten. Alles liegt nah beieinander und ist schnell abgelaufen, aber das Schöne ist, langsam durch die Gassen zu schlendern, immer mit den Bergen von Anaga im Hintergrund."
+      },
+      {
+        "h2": "Natur und Landschaft",
+        "md": "Tegueste gehört zusammen mit Santa Cruz und La Laguna zum [Anaga-Gebirge](/tenerife/anaga), und von den höher gelegenen Ortsteilen führen Wege hinein in den Lorbeer- und Baumheidewald (Fayal-Brezal). Im Westen erhebt sich die Mesa de Tejina, ein Tafelberg mit Blick auf das Tal und die Nordküste. Die Landschaft des Tals selbst mit Natursteinmauern, Reben am Spalier und Wiesen lädt zu angenehmen Spaziergängen ein. Zum Strand sind es nach Bajamar und Punta del Hidalgo rund fünfzehn Minuten."
+      },
+      {
+        "h2": "Was du essen solltest und regionale Produkte",
+        "md": "Tegueste liegt im Gebiet der Herkunftsbezeichnung Tacoronte-Acentejo, der ersten Wein-Herkunftsbezeichnung der Kanaren, und hier entstehen fruchtige Rot- und Weißweine. Sobald der neue Wein da ist, öffnen die Guachinches, Häuser mit Hausmannskost: Schweinefleisch, Kaninchen in Salmorejo, Garbanzas, Kartoffeln mit Mojo und Käse. Auf dem Mercadillo del Agricultor (Bauernmarkt) treffen sich am Wochenende Erzeuger aus der Gegend mit Obst, Gemüse, Käse, Honig, Brot und Gebäck."
+      },
+      {
+        "h2": "Kultur und Feste",
+        "md": "Die Romería de San Marcos Ende April ist eine der prächtigsten auf Teneriffa: von Ochsen gezogene Karren, verziert mit Samen und Feldfrüchten, Boote auf Rädern, Musikgruppen (Parrandas), traditionelle Bauerntracht und gemeinsames Essen. Übers Jahr bestimmen die Kirche San Marcos und die kleinen Kapellen der Ortsteile den Festkalender, mit Dorffesten und Messen wie eh und je."
+      },
+      {
+        "h2": "Beste Reisezeit und Übernachten",
+        "md": "Der Frühling mit der Romería und den grünen Feldern ist die beste Reisezeit; der Herbst bringt Weinlese und geöffnete Guachinches. Da Tegueste im Landesinneren des Nordostens liegt, ist es kühl und häufig bewölkt. Das Unterkunftsangebot besteht aus Landhäusern und Ferienwohnungen; wenn du mehr Service möchtest, übernachte in La Laguna oder [Santa Cruz de Tenerife](/tenerife/santa-cruz-de-tenerife). Konkrete Ideen findest du unter [Unternehmungen in Tegueste](/tenerife/tegueste/que-hacer)."
+      }
+    ],
+    "facts": [
+      { "label": "Region", "value": "Santa Cruz, La Laguna und der Nordosten" },
+      { "label": "Anreise", "value": "TF-13 ab La Laguna" },
+      { "label": "Unbedingt sehen", "value": "Romería de San Marcos, Bauernmarkt, Guachinches" },
+      { "label": "Beste Reisezeit", "value": "Frühling und Herbst" },
+      { "label": "Ideal für", "value": "Landurlaub, Wein und Wandern" }
+    ],
+    "faq": [
+      { "q": "Wann findet die Romería von Tegueste statt?", "a": "Sie wird Ende April gefeiert, rund um den Tag des heiligen Markus (25. April)." },
+      { "q": "Hat Tegueste einen Strand?", "a": "Nein, es ist eine Gemeinde im Landesinneren. Die nächsten Strände und Pools sind die von Bajamar und Punta del Hidalgo." },
+      { "q": "Was ist ein Guachinche?", "a": "Ein Haus oder Familienweingut, das seinen eigenen Wein mit Hausmannskost verkauft, meist nur einen Teil des Jahres." }
+    ]
+  },
+  "todo": {
+    "metaTitle": "Unternehmungen in Tegueste (Teneriffa): 8 Tipps auf dem Land",
+    "metaDescription": "Unternehmungen in Tegueste: Romería de San Marcos, Bauernmarkt, Guachinches, Mesa de Tejina und Wanderwege nach Anaga. 8 ländliche Tipps.",
+    "h1": "Unternehmungen in Tegueste (Teneriffa): 8 Tipps",
+    "h2": "Unternehmungen in Tegueste je nach Reiseart",
+    "intro": "Unternehmungen in Tegueste auf Teneriffa drehen sich ums Landleben: Erzeugermarkt, Landwein, Wege zwischen Weinbergen und die Berge von Anaga gleich um die Ecke. Erwarte keine großen Monumente, sondern ein authentisches Bauerndorf, in dem du einen Vormittag ohne Eile verbringst und zum Abschluss im Guachinche isst. Diese acht Tipps würden wir selbst an einem Wochenende machen, und fast alle lassen sich mit La Laguna oder der Küste von Bajamar kombinieren. Wirf vorher einen Blick in den [Reiseführer für Tegueste](/tenerife/tegueste), um dich zu orientieren.",
+    "items": [
+      {
+        "title": "Plaza und Kirche San Marcos",
+        "md": "Das Zentrum von Tegueste ist klein und freundlich. Die Kirche San Marcos Evangelista mit ihrem Glockenturm und den weiß getünchten Mauern thront über einem Platz mit Bänken und Bäumen, auf dem sich die Einheimischen treffen. Rundherum sind traditionelle kanarische Häuser mit Walmdächern, Balkonen und Innenhöfen erhalten. Dreh in Ruhe eine Runde, trink auf dem Platz einen Barraquito und beobachte den Rhythmus eines Dorfes, das noch von der Landwirtschaft lebt.",
+        "image": "tegueste-iglesia-de-san-marcos"
+      },
+      {
+        "title": "Romería de San Marcos",
+        "md": "Wenn du Ende April da bist, lass sie dir nicht entgehen. Die Romería von Tegueste ist berühmt für ihre mit Samen, Früchten und Blumen geschmückten Karren, gezogen von Ochsengespannen, und für die Boote auf Rädern, die an die Verbindung des Ortes mit dem Meer erinnern. Musikgruppen mit Timple und Gitarre ziehen vorbei, Einheimische in traditioneller Bauerntracht, und es werden Wein und Essen verteilt. Eines der fotogensten Volksfeste der Insel.",
+        "image": "tegueste-romeria-de-san-marcos"
+      },
+      {
+        "title": "Bauernmarkt von Tegueste",
+        "md": "An den Wochenenden versammelt der Markt Bauern und Kunsthandwerker aus dem Tal und der Umgebung. Es gibt einheimische Kartoffeln, Obst der Saison, frisch geerntetes Gemüse, frischen und gereiften Käse, Honig, Mojos, Holzofenbrot und hausgemachte Süßigkeiten. Der beste Ort, um direkt beim Erzeuger zu kaufen und ein Stück Tegueste mit nach Hause zu nehmen. Geh vormittags hin, denn mittags sind manche Stände schon ausverkauft.",
+        "image": "tegueste-mercadillo-del-agricultor"
+      },
+      {
+        "title": "Im Guachinche essen",
+        "md": "Tegueste ist Guachinche-Land: Häuser und Familienweingüter, die ein paar Monate im Jahr öffnen, um ihren eigenen Wein mit Hausmannskost zu verkaufen. Die Karte ist kurz: Schweinefleisch, Rippchen mit Kartoffeln und Maiskolben, Kaninchen in Salmorejo, Garbanzas, gegrillter Käse. Moderate Preise und Sonntagsstimmung im Familienkreis. Wenn du Lust auf weitere Wein-Erlebnisse auf der Insel hast, schau dir die [Angebote für Getränke und Weinproben](/categoria-producto/bebidas) an.",
+        "image": "tegueste-guachinche"
+      },
+      {
+        "title": "Spaziergang durch die Weinberge auf den Wegen des Tals",
+        "md": "Eines der Vergnügen in Tegueste ist es, einfach über die Feldwege und ländlichen Pfade zu spazieren, die die Ortsteile verbinden – zwischen Trockenmauern, Reben am Spalier, Gemüsegärten und Wiesen. Im Herbst, zur Weinlese, duftet das Tal nach Most. Ein ebener, leichter Spaziergang, ideal mit Kindern, mit der Silhouette von Anaga am Horizont. Respektiere die privaten Fincas und bleib auf den Wegen.",
+        "image": "tegueste-vinedos-del-valle"
+      },
+      {
+        "title": "Auf die Mesa de Tejina steigen",
+        "md": "Die Mesa de Tejina ist der Tafelberg zwischen Tegueste und Tejina. Ein Pfad führt hinauf auf das Plateau, von dem aus du das Tal, die Nordküste mit Bajamar und Punta del Hidalgo und an klaren Tagen den Teide überblickst. Ein kurzer, aber steiler Aufstieg, also nimm Schuhe mit gutem Grip und Wasser mit. Bei Sonnenuntergang ist das Licht über dem Tal wunderschön.",
+        "image": "tegueste-mesa-de-tejina"
+      },
+      {
+        "title": "Wanderungen nach Anaga ab den oberen Ortsteilen",
+        "md": "Von den oberen Ortsteilen Teguestes wie Pedro Álvarez oder El Portezuelo führen Wege hinein in den Landschaftspark Anaga. Du wechselst vom bestellten Land in den Baumheidewald und den Lorbeerwald, mit natürlichen Aussichtspunkten über dem Tal. Es sind Halbtagestouren, die an das Wegenetz des [Anaga-Gebirges](/tenerife/anaga) anschließen. Prüfe vor dem Start den Zustand der Wege und meide Tage mit starkem Regen.",
+        "image": "tegueste-senderos-anaga"
+      },
+      {
+        "title": "Über die TF-13 an die Küste fahren",
+        "md": "Von Tegueste führt die TF-13 in einer Viertelstunde hinunter nach Tejina, Bajamar und Punta del Hidalgo, die schon zur Gemeinde La Laguna gehören. Eine kurze, schöne Strecke mit dem Auto oder Motorrad, zwischen Bananenplantagen und mit dem Meer vor Augen. Unten warten Naturpools und Sonnenuntergänge auf dich. Mehr Ideen findest du unter [Unternehmungen in La Laguna](/tenerife/la-laguna/que-hacer) und [Unternehmungen in Tacoronte](/tenerife/tacoronte/que-hacer), der Nachbargemeinde im Westen.",
+        "image": "tegueste-tf-13-costa-norte"
+      }
+    ],
+    "faq": [
+      { "q": "Wie viel Zeit braucht man für Tegueste?", "a": "Ein Vormittag reicht für den Ort und den Markt; plane einen halben Tag mehr ein, wenn du in Anaga wandern willst." },
+      { "q": "Kommt man mit dem Bus nach Tegueste?", "a": "Ja, es gibt TITSA-Linien ab La Laguna. Für die Wanderwege ist das Auto praktischer. Aus der Hauptstadt kommend, schau dir auch die [Unternehmungen in Santa Cruz de Tenerife](/tenerife/santa-cruz-de-tenerife/que-hacer) an." },
+      { "q": "Was gibt es in der Gegend noch zu sehen?", "a": "Die ganze Region [Santa Cruz, La Laguna und der Nordosten](/tenerife/area-metropolitana), von der Altstadt von La Laguna bis zu den Stränden von Anaga." }
+    ]
+  }
+}

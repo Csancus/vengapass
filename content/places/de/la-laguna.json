@@ -1,0 +1,127 @@
+{
+  "name": "San Cristóbal de La Laguna",
+  "hub": {
+    "metaTitle": "La Laguna, Teneriffa: Sehenswürdigkeiten der Welterbestadt",
+    "metaDescription": "La Laguna auf Teneriffa: UNESCO-Altstadt, Anreise, Anaga, Naturpools von Punta del Hidalgo, typisches Essen und Feste im Überblick.",
+    "h1": "San Cristóbal de La Laguna, Teneriffa: Reiseführer für die Stadt",
+    "h2": "La Laguna Sehenswürdigkeiten und was dich erwartet",
+    "intro": "San Cristóbal de La Laguna auf Teneriffa ist die geschichtsträchtigste Stadt der Kanaren: Ende des 15. Jahrhunderts gegründet, gehört ihre Altstadt seit 1999 zum UNESCO-Weltkulturerbe und diente als Vorbild für viele Kolonialstädte in Amerika. Heute ist sie auch Universitätsstadt, mit jungem Flair, Tapas-Bars und Fußgängerstraßen, in denen man sich gern verliert. Die Gemeinde mit rund 160.000 Einwohnern reicht hinunter bis an die Küste von Bajamar und Punta del Hidalgo und hinauf in den Lorbeerwald von Anaga – sie bietet also weit mehr als einen Stadtbummel.",
+    "sections": [
+      {
+        "h2": "Lage und Anreise",
+        "md": "La Laguna liegt auf einer Hochebene auf rund 550 Metern Höhe oberhalb von [Santa Cruz de Tenerife](/tenerife/santa-cruz-de-tenerife), in der Region [Santa Cruz, La Laguna und der Nordosten](/tenerife/area-metropolitana). Der Flughafen Teneriffa Nord in Los Rodeos liegt direkt auf dem Gemeindegebiet. Aus dem Süden kommst du über TF-1 und TF-5, von Puerto de la Cruz über die TF-5 in rund zwanzig Minuten. Die Straßenbahn (Linie 1) fährt hinunter nach Santa Cruz, Linie 2 verbindet La Cuesta mit Tíncer. An die Küste geht es über die TF-13, nach Anaga über die TF-12, die durch Las Mercedes hinaufführt."
+      },
+      {
+        "h2": "Stadtviertel und Gegenden der Gemeinde",
+        "md": "Die Altstadt ist ein Raster gerader Straßen mit Stadthäusern mit Holzbalkonen, Klöstern und Innenhöfen: Die Calle Obispo Rey Redondo (La Carrera), die Calle Herradores und die Plaza del Adelantado bilden das Herz. Rundherum liegen eher Wohnviertel wie La Cuesta, Taco oder Geneto. Im Norden sind Tejina und Valle Guerra landwirtschaftlich geprägt, mit Bananenplantagen und Gewächshäusern, und die Küste bilden Bajamar und Punta del Hidalgo. Im Osten gehören Las Mercedes und Las Carboneras schon zu Anaga."
+      },
+      {
+        "h2": "Natur und Strände",
+        "md": "Das [Anaga-Gebirge](/tenerife/anaga) verteilt sich auf La Laguna, Santa Cruz und [Tegueste](/tenerife/tegueste). Von La Laguna aus geht es durch den Wald von Las Mercedes bis Cruz del Carmen, mit Besucherzentrum, Aussichtspunkt und dem kurzen Sendero de los Sentidos. Weiter hinten liegen Chinamada mit seinen Höhlenhäusern und der Pico del Inglés. An der Küste sind die Naturschwimmbecken von Bajamar und Punta del Hidalgo die Badeplätze der Einheimischen, mit dem Roque de los Dos Hermanos im Hintergrund. Achtung: Das Meer im Norden ist rau."
+      },
+      {
+        "h2": "Was du essen solltest und regionale Produkte",
+        "md": "La Laguna ist ein Tapas-Paradies: In der Altstadt gibt es alteingesessene Tascas und Bars, in denen du Garbanzas, gegrillten Käse mit Mojo, Ziegenfleisch oder Kroketten bestellen kannst. Die städtische Markthalle an der Plaza del Cristo verkauft Obst, einheimische Kartoffeln, Käse, Fisch und Blumen. Rund um Tejina und Valle Guerra werden Bananen und Gemüse angebaut, und im Westen beginnen die Weinberge der Herkunftsbezeichnung Tacoronte-Acentejo, mit Guachinches, die öffnen, sobald es neuen Wein gibt. Klostersüßigkeiten und die Konditoreien im Zentrum sind eine weitere Versuchung."
+      },
+      {
+        "h2": "Kultur und Feste",
+        "md": "Unbedingt sehen solltest du die Kathedrale Nuestra Señora de los Remedios, die Iglesia de la Concepción mit ihrem Turm, das Museo de Historia y Antropología in der Casa Lercaro und das Museo de la Ciencia y el Cosmos. Die Fiestas del Cristo im September gipfeln am 14. in der Prozession des Cristo de La Laguna und einem Feuerwerk. Im Juli füllt die Romería de San Benito Abad die Stadt mit Ochsenkarren und traditioneller Bauerntracht, und zu Fronleichnam entstehen Teppiche aus Blumen und Erde."
+      },
+      {
+        "h2": "Beste Reisezeit und Übernachten",
+        "md": "Wegen der Höhenlage ist La Laguna kühler und feuchter als die Küste: Nimm auch im Sommer eine Jacke mit. Frühling und September mit seinen Festen sind ideal. Zum Übernachten bietet sich die Altstadt an, weil du dort alles zu Fuß erledigen und abends Tapas essen gehen kannst; Bajamar und Punta del Hidalgo sind die Option am Meer. Eine Liste mit Tipps findest du unter [Unternehmungen in La Laguna](/tenerife/la-laguna/que-hacer)."
+      }
+    ],
+    "facts": [
+      { "label": "Region", "value": "Santa Cruz, La Laguna und der Nordosten" },
+      { "label": "Anreise", "value": "TF-5, Straßenbahn und Flughafen Teneriffa Nord" },
+      { "label": "Unbedingt sehen", "value": "UNESCO-Altstadt, Cruz del Carmen, Punta del Hidalgo" },
+      { "label": "Beste Reisezeit", "value": "Frühling und September" },
+      { "label": "Ideal für", "value": "Kultur, Tapas, Wandern in Anaga" }
+    ],
+    "faq": [
+      { "q": "Warum ist La Laguna Weltkulturerbe?", "a": "Ihr schachbrettartiger Grundriss ohne Stadtmauern war das erste Beispiel einer geplanten Kolonialstadt und wurde nach Amerika exportiert." },
+      { "q": "Ist es in La Laguna kalt?", "a": "Es ist kühler als an der Küste und morgens oft bewölkt, aber nie extrem kalt." },
+      { "q": "Wie lange braucht man von Santa Cruz nach La Laguna?", "a": "Je nach Verkehr rund zwanzig Minuten mit der Straßenbahn oder zehn mit dem Auto über die TF-5." }
+    ]
+  },
+  "todo": {
+    "metaTitle": "Unternehmungen in La Laguna (Teneriffa): 13 Tipps",
+    "metaDescription": "Unternehmungen in La Laguna: UNESCO-Altstadt, Kathedrale, Museen, Tapas, Cruz del Carmen, Chinamada und Pools von Punta del Hidalgo. 13 Tipps.",
+    "h1": "Unternehmungen in La Laguna (Teneriffa): 13 Tipps",
+    "h2": "Unternehmungen in La Laguna je nach Reiseart",
+    "intro": "Unternehmungen in La Laguna auf Teneriffa lassen sich in drei Worten zusammenfassen: Geschichte, Tapas und Berge. Vormittags die Altstadt, die zum Weltkulturerbe gehört, mittags die Markthalle und eine Tasca, nachmittags der Lorbeerwald von Anaga oder ein Bad in den Pools von Punta del Hidalgo. Diese 13 Tipps zeigen das Beste der Gemeinde, vom Zentrum bis zur Küste, damit du deinen Tag je nach Lust auf Kultur, Natur oder Atmosphäre planen kannst. Bevor du losgehst, wirf zur Orientierung einen Blick in den [Reiseführer für La Laguna](/tenerife/la-laguna).",
+    "items": [
+      {
+        "title": "Durch die Altstadt bummeln",
+        "md": "Am besten verstehst du La Laguna, wenn du ohne Eile durch die Fußgängerstraßen schlenderst. Starte an der Plaza del Adelantado mit dem ehemaligen Kloster Santa Catalina und dem Rathaus, geh weiter über die Calle Obispo Rey Redondo, die alle nur La Carrera nennen, und zurück über die Calle Herradores. Achte auf die Holzbalkone, die Steinportale und die Innenhöfe, die hinter offenen Eingangshallen hervorblitzen. Der Palacio de Nava und die Casa de los Capitanes liegen auf dem Weg.",
+        "image": "la-laguna-casco-historico"
+      },
+      {
+        "title": "Kathedrale von La Laguna",
+        "md": "Die Kathedrale Nuestra Señora de los Remedios ist Sitz des Bistums Nivariense, der Diözese von Teneriffa. Ihre klassizistische Fassade verbirgt ein dreischiffiges Inneres mit einer lichtdurchfluteten Kuppel, barocken Altarbildern und religiöser Kunst aus dem 17. und 18. Jahrhundert. Nach jahrelangen Restaurierungsarbeiten ist sie wieder geöffnet und kann besichtigt werden. Sie liegt am Ende der Calle La Carrera und passt daher ganz natürlich in den Altstadtbummel.",
+        "image": "la-laguna-catedral"
+      },
+      {
+        "title": "Iglesia de la Concepción und ihr Turm",
+        "md": "Die Iglesia de Nuestra Señora de la Concepción ist die Mutterkirche der Insel, und ihr Turm im kanarischen Stil ist die bekannteste Silhouette von La Laguna. Im Inneren fallen das glasierte Keramik-Taufbecken auf, in dem der Überlieferung nach nach der Eroberung Guanchen getauft wurden, und die Mudéjar-Holzdecken. Der Aufstieg auf den Turm belohnt dich mit einem tollen Blick auf das Straßenraster der Altstadt und die Ebene von La Laguna, an klaren Tagen mit dem Teide in der Ferne.",
+        "image": "la-laguna-iglesia-de-la-concepcion"
+      },
+      {
+        "title": "Städtische Markthalle von La Laguna",
+        "md": "An der Plaza del Cristo kaufen die Einheimischen ein: einheimische Kartoffeln in vielen Sorten, Obst der Saison, Ziegenkäse, Mojos, Fisch und Blumen. Vormittags herrscht ein ständiges Kommen und Gehen, und im Gastrobereich kannst du einen Kaffee trinken oder ein belegtes Brötchen essen. Komm früh, wenn du die Stände in vollem Betrieb sehen willst, und frag die Verkäufer nach den Kartoffelsorten.",
+        "image": "la-laguna-mercado-municipal"
+      },
+      {
+        "title": "Museo de Historia y Antropología",
+        "md": "Die Casa Lercaro, ein Stadthaus aus dem 16. Jahrhundert in der Calle San Agustín, beherbergt das Museo de Historia y Antropología de Tenerife. Seine Säle erzählen die Geschichte der Insel seit der Eroberung: Handel, Alltag, Kartografie und kanarische Gesellschaft. Allein der hölzerne Innenhof und die Architektur des Hauses lohnen den Besuch. Ein kurzer Abstecher, der deinem Spaziergang durch die Altstadt Kontext gibt.",
+        "image": "la-laguna-casa-lercaro"
+      },
+      {
+        "title": "Museo de la Ciencia y el Cosmos",
+        "md": "Am Rand der Altstadt gehört dieses interaktive Museum über das Universum, die Erde und den menschlichen Körper zu den Lieblingen der Familien. Es hat ein Planetarium und viele Stationen zum Anfassen und Ausprobieren und ist eng mit dem Instituto de Astrofísica de Canarias verbunden, das seinen Sitz in La Laguna hat. Ein guter Plan für einen bewölkten Nachmittag, wie er auf der Hochebene häufig vorkommt, und für neugierige Kinder.",
+        "image": "la-laguna-museo-de-la-ciencia-y-el-cosmos"
+      },
+      {
+        "title": "Santuario del Cristo und seine Feste",
+        "md": "Am Nordende der Altstadt, gegenüber der Plaza del Cristo, steht das Real Santuario del Santísimo Cristo de La Laguna mit einer gotischen Christusfigur, die auf der ganzen Insel sehr verehrt wird. Wenn du im September kommst: Die Fiestas del Cristo gipfeln am 14. in der Prozession und einem Feuerwerk, über das man das ganze Jahr spricht. Den Rest des Jahres ist der Platz ruhig und liegt direkt neben der Markthalle.",
+        "image": "la-laguna-santuario-del-cristo"
+      },
+      {
+        "title": "Tapas und Nachtleben in La Laguna",
+        "md": "Mit Tausenden Studierenden hat La Laguna das authentischste Nachtleben der Insel. Am Abend füllen sich die Tascas der Altstadt zum Tapas-Essen, und die Nacht geht weiter rund um den Cuadrilátero neben der Universität, vor allem von Donnerstag bis Samstag. Bestell gegrillten Käse, Garbanzas oder Ziegenfleisch. Rabatte für Nachtleben und Drinks findest du bei den [Party-Angeboten auf Teneriffa](/categoria-producto/fiesta).",
+        "image": "la-laguna-tapas-casco"
+      },
+      {
+        "title": "Cruz del Carmen und der Wald von Las Mercedes",
+        "md": "Über die TF-12 durchquerst du den Wald von Las Mercedes bis Cruz del Carmen, dem Tor zum Landschaftspark Anaga. Es gibt ein Besucherzentrum, einen Aussichtspunkt über die Ebene von La Laguna und den Sendero de los Sentidos, einen kurzen, barrierearmen Spaziergang durch Lorbeerwald, Moose und Farne. Von hier starten längere Routen durch das [Anaga-Gebirge](/tenerife/anaga). Mit dem Motorrad und Guide erkundest du die Gegend auf der [Motorradtour durch Anaga](/producto/tour-guiado-en-moto-por-anaga-bosques-miradores-y-carreteras-unicas).",
+        "image": "la-laguna-cruz-del-carmen"
+      },
+      {
+        "title": "Die Höhlenhäuser von Chinamada",
+        "md": "Chinamada ist ein Weiler in Anaga, auf dem Gemeindegebiet von La Laguna, wo es noch bewohnte, in den Fels gehauene Häuser mit weiß getünchten Fassaden und Terrassengärten gibt. Du erreichst ihn über die Straße von Las Carboneras oder zu Fuß: Die Route ab Punta del Hidalgo ist eine der spektakulärsten der Insel, mit viel Aufstieg und Meerblick. Respektiere die Privatsphäre der Bewohner.",
+        "image": "la-laguna-chinamada"
+      },
+      {
+        "title": "Naturschwimmbecken von Punta del Hidalgo",
+        "md": "Am Ende der TF-13 ist Punta del Hidalgo der Küstenwinkel von La Laguna: Naturpools zwischen Vulkanfelsen, ein moderner weißer Leuchtturm und der Roque de los Dos Hermanos, der den Blick abschließt. Ein guter Ort, um die Sonne untergehen zu sehen und Fisch zu essen. Ob du baden kannst, hängt vom Meer ab: Bei Grunddünung bleibst du besser an Land und schaust zu.",
+        "image": "la-laguna-punta-del-hidalgo"
+      },
+      {
+        "title": "Bajamar und seine Pools",
+        "md": "Bajamar, wenige Minuten von Punta del Hidalgo entfernt, war einer der ersten Urlaubsorte der Insel. Heute ist es ein ruhiges Küstendorf mit Meerwasserpools an der Promenade, die im Sommer bei Familien aus La Laguna sehr beliebt sind. Die Alternative, um sicherer zu baden, wenn der Atlantik im Norden ernst macht. Mit Nachbarschaftsflair und Blick auf die Steilküste von Anaga.",
+        "image": "la-laguna-bajamar"
+      },
+      {
+        "title": "Casa de Carta in Valle Guerra",
+        "md": "In Valle Guerra, zwischen Bananenstauden, steht die Casa de Carta, ein traditionelles Landhaus, das zum Museo de Historia y Antropología de Tenerife gehört. Es zeigt das Leben auf dem kanarischen Land: traditionelle Trachten, Werkzeuge, Keramik und eine Architektur mit Innenhöfen und wunderschönen Holzgalerien. Ein kurzer Abstecher auf dem Weg nach Bajamar, der sich gut mit den [Unternehmungen in Tegueste](/tenerife/tegueste/que-hacer) ganz in der Nähe kombinieren lässt.",
+        "image": "la-laguna-casa-de-carta"
+      }
+    ],
+    "faq": [
+      { "q": "Wie viel Zeit braucht man für La Laguna?", "a": "Einen halben Tag für die Altstadt und einen ganzen, wenn du Anaga oder die Küste dazunimmst. Viele kombinieren es mit den [Unternehmungen in Santa Cruz de Tenerife](/tenerife/santa-cruz-de-tenerife/que-hacer)." },
+      { "q": "Wo parkt man in La Laguna?", "a": "Die Altstadt ist größtenteils Fußgängerzone; Parkplätze gibt es am Rand. Von Santa Cruz aus ist die Straßenbahn bequemer." },
+      { "q": "Was gibt es in der Nähe von La Laguna?", "a": "Die ganze Gegend um [Santa Cruz, La Laguna und den Nordosten](/tenerife/area-metropolitana) und im Westen die [Unternehmungen in Tacoronte](/tenerife/tacoronte/que-hacer) mit Weinkellern und Küste." }
+    ]
+  }
+}
