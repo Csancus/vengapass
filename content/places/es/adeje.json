@@ -25,7 +25,7 @@
       },
       {
         "h2": "Cultura, fiestas y mejor época",
-        "md": "El acontecimiento más conocido es la **representación de la Pasión** del Viernes Santo, en la que cientos de vecinos recrean la vida de Cristo en las calles del casco ante miles de espectadores. En octubre, el pueblo celebra a su patrona, Santa Úrsula. El clima es el más estable de Tenerife: sol casi todo el año, temperaturas suaves en invierno y calor moderado en verano. Cualquier mes sirve; para el Barranco del Infierno, mejor por la mañana."
+        "md": "El acontecimiento más conocido es la **representación de la Pasión** del Viernes Santo, en la que cientos de vecinos recrean la vida de Cristo en las calles del casco ante miles de espectadores. En octubre se celebran las fiestas patronales en honor a la Virgen de la Encarnación y a Santa Úrsula. El clima es el más estable de Tenerife: sol casi todo el año, temperaturas suaves en invierno y calor moderado en verano. Cualquier mes sirve; para el Barranco del Infierno, mejor por la mañana."
       },
       {
         "h2": "Dónde alojarse en Adeje",
@@ -41,7 +41,7 @@
     ],
     "faq": [
       { "q": "¿Costa Adeje y Adeje son lo mismo?", "a": "Costa Adeje es la zona turística del municipio de Adeje, junto al mar. El casco histórico de Adeje está unos kilómetros más arriba, en la ladera." },
-      { "q": "¿Hace falta reservar el Barranco del Infierno?", "a": "El acceso al sendero está regulado, con aforo limitado y reserva previa, pero ha tenido cierres temporales en los últimos años. Consulta su estado actual y la reserva en la web oficial antes de ir, y lleva calzado cerrado y agua." },
+      { "q": "¿Hace falta reservar el Barranco del Infierno?", "a": "Sí. El acceso al sendero está regulado, con aforo limitado, reserva previa y entrada de pago, y puede cerrarse temporalmente por riesgo de desprendimientos o mal tiempo. Consulta su estado actual y la reserva en la web oficial antes de ir, y lleva calzado cerrado y agua." },
       { "q": "¿Siam Park está en Adeje?", "a": "Sí, el parque acuático Siam Park está en Costa Adeje, a pocos minutos de las playas y bien comunicado por guagua." }
     ]
   },
@@ -54,7 +54,7 @@
     "items": [
       {
         "title": "Caminar el Barranco del Infierno",
-        "md": "El sendero del Barranco del Infierno sale de la parte alta del casco de Adeje y se adentra en una garganta protegida hasta un salto de agua, algo rarísimo en el sur de la isla. Por el camino hay cardones, sauces junto al cauce y paredes de roca de gran altura. El acceso está regulado, con aforo limitado y reserva previa, y el sendero ha tenido cierres temporales en los últimos años, así que consulta su estado actual y la reserva en la web oficial antes de ir. Lleva calzado cerrado, agua y algo de abrigo para la zona de sombra.",
+        "md": "El sendero del Barranco del Infierno sale de la parte alta del casco de Adeje y se adentra en una garganta protegida hasta un salto de agua, algo rarísimo en el sur de la isla. Por el camino hay cardones, sauces junto al cauce y paredes de roca de gran altura. El acceso está regulado, con aforo limitado, reserva previa y entrada de pago, y el sendero puede cerrarse temporalmente por riesgo de desprendimientos o mal tiempo, así que consulta su estado actual y la reserva en la web oficial antes de ir. Lleva calzado cerrado, agua y algo de abrigo para la zona de sombra.",
         "image": "adeje-barranco-del-infierno"
       },
       {
@@ -89,7 +89,7 @@
       },
       {
         "title": "Subir al casco y a la calle Grande",
-        "md": "El casco histórico de Adeje queda a pocos minutos de la costa y parece otro mundo. La calle Grande sube en pendiente con bares, comercios y casas tradicionales hasta la iglesia de Santa Úrsula, la patrona del municipio. Al final de la calle está la entrada al Barranco del Infierno. Es un buen plan para una tarde tranquila, con vistas sobre toda la costa sur.",
+        "md": "El casco histórico de Adeje queda a pocos minutos de la costa y parece otro mundo. La calle Grande sube en pendiente con bares, comercios y casas tradicionales hasta la iglesia de Santa Úrsula, copatrona del municipio. Al final de la calle está la entrada al Barranco del Infierno. Es un buen plan para una tarde tranquila, con vistas sobre toda la costa sur.",
         "image": "adeje-calle-grande"
       },
       {
@@ -104,7 +104,7 @@
       },
       {
         "title": "Ruta en moto desde Costa Adeje",
-        "md": "Adeje es punto de partida ideal para conocer la isla sobre dos ruedas: en menos de una hora estás en el Teide, en Los Gigantes o en Masca. Puedes [alquilar una moto Voge 525 DSX en Tenerife](/producto/alquiler-de-moto-voge-525-dsx-en-tenerife) para ir a tu aire, o unirte al [tour guiado en moto por la costa sur y Los Gigantes](/producto/tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas), que sale de esta zona.",
+        "md": "Adeje es punto de partida ideal para conocer la isla sobre dos ruedas: en alrededor de una hora estás en el Teide, en Los Gigantes o en Masca. Puedes [alquilar una moto Voge 525 DSX en Tenerife](/producto/alquiler-de-moto-voge-525-dsx-en-tenerife) para ir a tu aire, o unirte al [tour guiado en moto por la costa sur y Los Gigantes](/producto/tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas), que sale de esta zona.",
         "image": "adeje-ruta-en-moto"
       },
       {
