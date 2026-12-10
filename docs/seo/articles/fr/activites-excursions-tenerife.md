@@ -25,7 +25,7 @@ Choisir une activité à Tenerife n'a rien d'évident : dans les rues de Las Am
 
 ## Le Teide, l'activité phare de Tenerife : téléphérique, coucher de soleil et étoiles
 
-C'est l'excursion numéro un, et ce n'est pas un hasard. Trois formules au choix :
+C'est l'excursion numéro un, et ce n'est pas un hasard. Quatre formules au choix :
 
 **La journée au parc national.** En voiture de location, en car ou avec un guide. Les excursions en car partent de toutes les stations du sud et du nord et font une boucle par Las Cañadas, les Roques de García et souvent un village (Vilaflor, La Orotava ou Masca). Comptez la journée.
 

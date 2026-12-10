@@ -25,7 +25,7 @@ L'hiver à Tenerife n'a rien de tropical, mais il est doux. En février, sur la 
 
 Au nord (Puerto de la Cruz, La Orotava, La Laguna), il fait quelques degrés de moins et le ciel est plus souvent couvert. Les averses ne sont pas rares, surtout à La Laguna, située en altitude. Tout là-haut, le Teide peut être enneigé : c'est superbe, mais la route du parc peut fermer quelques heures après une chute de neige, et il gèle la nuit.
 
-La mer est à son plus bas de l'année, autour de 18 à 19 °C. On se baigne, mais c'est vivifiant. Les enfants et les frileux préféreront les piscines chauffées des hôtels, le Lago Martiánez à Puerto de la Cruz par grand soleil ou les toboggans de Siam Park.
+La mer est à sa température la plus basse de l'année, autour de 18 à 19 °C. On se baigne, mais c'est vivifiant. Les enfants et les frileux préféreront les piscines chauffées des hôtels, le Lago Martiánez à Puerto de la Cruz par grand soleil ou les toboggans de Siam Park.
 
 Vous hésitez sur le mois ? Tenerife en décembre et Tenerife en janvier offrent des conditions très proches, avec des journées un peu plus courtes et l'ambiance de Noël et des Rois.
 
@@ -79,7 +79,7 @@ Pour une vue d'ensemble, voyez aussi notre [itinéraire de 4 ou 7 jours à Tener
 
 ## Restaurants et soirées pendant le carnaval
 
-Pendant les grandes nuits, des stands de rue servent bocadillos, brochettes et boissons, et les terrasses débordent dans le centre de Santa Cruz. Les restaurants sont pleins aux heures de pointe : réservez, ou dînez tôt à la française, les tables se libèrent plus facilement. Entre deux défilés, c'est l'occasion de goûter la cuisine canarienne : papas arrugadas, carne de fiesta, poisson grillé (voir [que manger à Tenerife](/fr/blog/que-manger-a-tenerife-specialites)).
+Pendant les grandes nuits, des stands de rue servent bocadillos, brochettes et boissons, et les terrasses débordent dans le centre de Santa Cruz. Les restaurants sont pleins aux heures de pointe : réservez, ou dînez tôt, à la française : les tables se libèrent plus facilement. Entre deux défilés, c'est l'occasion de goûter la cuisine canarienne : papas arrugadas, carne de fiesta, poisson grillé (voir [que manger à Tenerife](/fr/blog/que-manger-a-tenerife-specialites)).
 
 Côté sorties, le carnaval se vit surtout dans la rue ; le reste de l'année, la vie nocturne se concentre à Playa de las Américas et à La Laguna. Notre page [Tenerife la nuit](/fr/tenerife-la-nuit) vous donne les bonnes adresses.
 

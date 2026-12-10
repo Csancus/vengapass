@@ -64,7 +64,7 @@ Une voiture ou une moto change la vie : les bus TITSA couvrent bien l'île, mai
 
 ## Anaga et Masca, la Tenerife sauvage
 
-**6. Marcher dans la laurisilva d'Anaga.** À la pointe nord-est, le massif d'Anaga, réserve de biosphère, est couvert d'une forêt humide héritée de l'ère tertiaire. Le centre d'accueil de Cruz del Carmen et le court Sendero de los Sentidos sont parfaits pour commencer.
+**6. Marcher dans la laurisylve d'Anaga.** À la pointe nord-est, le massif d'Anaga, réserve de biosphère, est couvert d'une forêt humide héritée de l'ère tertiaire. Le centre d'accueil de Cruz del Carmen et le court Sendero de los Sentidos sont parfaits pour commencer.
 
 **7. Descendre à Taganana et Benijo.** Un village accroché à la pente, puis des plages de sable noir battues par l'Atlantique, avec le Roque de las Bodegas en toile de fond.
 

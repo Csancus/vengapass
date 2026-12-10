@@ -51,7 +51,7 @@ Méfiez-vous de l'altitude : marchez lentement, buvez beaucoup et redescendez s
 
 ## Randonnée dans Anaga, la forêt de lauriers
 
-Le massif d'Anaga, réserve de biosphère au nord-est, est notre coup de cœur. On y marche dans la laurisilva, une forêt subtropicale humide qui couvrait autrefois le sud de l'Europe.
+Le massif d'Anaga, réserve de biosphère au nord-est, est notre coup de cœur. On y marche dans la laurisylve, une forêt subtropicale humide qui couvrait autrefois le sud de l'Europe.
 
 - **Sendero de los Sentidos** (Cruz del Carmen) : de très courtes boucles, faciles en famille, pour une première approche. Le centre d'accueil fournit cartes et état des sentiers.
 - **Cruz del Carmen – Punta del Hidalgo par Chinamada** : une belle descente vers la côte par le hameau de Chinamada et ses maisons troglodytes toujours habitées. Prévoyez le retour en bus ou une voiture à l'arrivée.
@@ -60,7 +60,7 @@ Le massif d'Anaga, réserve de biosphère au nord-est, est notre coup de cœur. 
 
 Certains sentiers d'Anaga, notamment dans les zones de protection intégrale comme El Pijaral, demandent une autorisation : renseignez-vous auprès du Cabildo. Pour découvrir le massif autrement, notre [tour à moto dans Anaga](/fr/produit/tour-guiado-en-moto-por-anaga-bosques-miradores-y-carreteras-unicas) parcourt les crêtes et les belvédères en une journée (à partir de 245 €, tarif indicatif au moment de la rédaction). Voir aussi notre page [massif d'Anaga](/fr/tenerife/anaga).
 
-<figure><img src="/blog/g-i-hiking/anaga-laurel-forest.webp" alt="Randonnée à Tenerife dans la forêt de lauriers d'Anaga, entre troncs moussus et fougères, à La Ensillada" width="1200" height="900"><figcaption>La laurisilva d'Anaga, près de La Ensillada. Photo : <a href="https://commons.wikimedia.org/wiki/File:Laurisilva_dentro_de_La_Ensillada_en_La_Reserva_natural_integral_del_Pijaral.JPG">Noemi M. M.</a> · CC BY-SA 4.0</figcaption></figure>
+<figure><img src="/blog/g-i-hiking/anaga-laurel-forest.webp" alt="Randonnée à Tenerife dans la forêt de lauriers d'Anaga, entre troncs moussus et fougères, à La Ensillada" width="1200" height="900"><figcaption>La laurisylve d'Anaga, près de La Ensillada. Photo : <a href="https://commons.wikimedia.org/wiki/File:Laurisilva_dentro_de_La_Ensillada_en_La_Reserva_natural_integral_del_Pijaral.JPG">Noemi M. M.</a> · CC BY-SA 4.0</figcaption></figure>
 
 ## Randonnée dans le barranco de Masca
 
