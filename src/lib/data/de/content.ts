@@ -168,7 +168,7 @@ export const landings: Record<string, LandingT> = {
     h1: "Vengapass-Geschenkgutschein",
     h2: "Geschenkgutschein für Teneriffa: Betrag frei wählbar",
     description: "Ein Geschenkgutschein ab 20 €, einlösbar für jedes Vengapass-Angebot auf Teneriffa.",
-    intro: "Du kannst dich nicht entscheiden? Dann verschenk Guthaben. Die beschenkte Person sucht sich selbst ein Restaurant, Spa, eine Aktivität oder einen Abend aus.",
+    intro: "Du kannst dich nicht entscheiden? Dann verschenk Guthaben. Die beschenkte Person sucht sich selbst ein Restaurant, ein Spa, eine Aktivität oder einen Abend aus.",
     blocks: [{ title: "Bald verfügbar", body: "Den Geschenkgutschein mit frei wählbarem Betrag gibt es mit der neuen Version der Plattform." }],
     faq: [{ q: "Verfällt er?", a: "Der Geschenkgutschein wird 12 Monate gültig sein." }],
   },
@@ -209,7 +209,7 @@ export const landings: Record<string, LandingT> = {
     description: "Abendessen zu zweit, Spa für Paare, Cocktails zum Sonnenuntergang und Erlebnisse zum Verschenken am 14. Februar auf Teneriffa. Gutscheine mit Rabatt.",
     intro: "Der 14. Februar fällt mitten in den kanarischen Winter, mit milden Temperaturen an der Küste: genau richtig für einen gemeinsamen Ausflug an der frischen Luft oder ein Geschenk, das ihr zusammen erlebt.",
     blocks: [
-      { title: "Das Abendessen am 14. Februar", body: "Der Valentinsabend gehört zu den gefragtesten Abenden in den Restaurants, also reserviere früh. Such dir ein Lokal unter [romantisches Abendessen auf Teneriffa](/cena-romantica-tenerife) aus und prüf, an welchen Tagen das Menü gilt, denn manche gelten nicht am Wochenende." },
+      { title: "Das Abendessen am 14. Februar", body: "Der Valentinsabend gehört zu den gefragtesten Abenden in den Restaurants, also reserviere früh. Such dir ein Lokal unter [romantisches Abendessen auf Teneriffa](/cena-romantica-tenerife) aus und prüf, an welchen Tagen das Menü gilt, denn manche Menüs gelten nicht am Wochenende." },
       { title: "Ein Tag zu zweit", body: "Morgens ins [Spa auf Teneriffa](/spa-tenerife), dann eine Fahrt zu den [schönsten Aussichtspunkten auf Teneriffa](/tenerife/top-10/miradores-de-tenerife) und Cocktails zum Sonnenuntergang im Süden. Mehr Ideen findest du unter [Teneriffa für Paare](/planes-en-pareja-tenerife)." },
       { title: "Geschenke zum Valentinstag", body: "Ein gemeinsames Erlebnis bleibt länger in Erinnerung als ein Blumenstrauß. Wähl den Plan aus, markier ihn als Geschenk und du bekommst den Gutschein sofort. Mehr Ideen findest du bei den [Geschenken auf Teneriffa](/regalos-tenerife)." },
       { title: "Wenn es am 14. nicht klappt", body: "Gutscheine gelten meist rund 90 Tage, ihr könnt also auch an einem ruhigeren Wochenende feiern. Für einen Abstecher in den Norden sind [Puerto de la Cruz](/tenerife/puerto-de-la-cruz) und [Garachico](/tenerife/garachico) ideal für einen Spaziergang zu zweit." },

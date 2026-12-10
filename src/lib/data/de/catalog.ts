@@ -485,7 +485,7 @@ export const catalog: CatalogT = {
       title: "Schnuppertauchen mit Schildkröten in Los Cristianos",
       shortTitle: "Schnuppertauchen",
       summary:
-        "Dein erster Tauchgang mit PADI-Tauchlehrer, ganz ohne Vorkenntnisse, in einem Revier, in dem Schildkröten leben.",
+        "Dein erster Tauchgang mit einem PADI-Tauchlehrer, ganz ohne Vorkenntnisse, in einem Revier, in dem Schildkröten leben.",
       duration: "3 Stunden",
       sections: [
         {

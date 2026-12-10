@@ -100,7 +100,7 @@ export const landings: Record<string, LandingT> = {
     blocks: [
       { title: "Dove fare brunch a Tenerife", body: "Al nord, il centro storico di [La Laguna](/tenerife/la-laguna) e le vie pedonali di [Santa Cruz de Tenerife](/tenerife/santa-cruz-de-tenerife) sono pieni di caffetterie specialty e locali con il brunch del weekend. Al sud cerca intorno a [Costa Adeje](/tenerife/costa-adeje) e Los Cristianos, spesso con terrazza sul mare." },
       { title: "Cosa ordinare", body: "Oltre ai classici (uova alla Benedict, pancake, bowl di frutta), prova le versioni canarie: toast con formaggio di capra e mojo, avocado e banane dell'isola, gofio nello yogurt e, per finire, un barraquito, il caffè a strati con latte condensato." },
-      { title: "Brunch in offerta", body: "Qui trovi le colazioni e i brunch con buono dell'isola e, finché sono pochi, altri [ristoranti a Tenerife](/categoria-producto/restaurantes) e [pasticcerie e caffè](/categoria-producto/dulces) scontati. Compri online, ricevi subito il buono e lo mostri all'arrivo." },
+      { title: "Brunch in offerta", body: "Qui trovi i buoni per colazioni e brunch dell'isola e, finché sono pochi, altri [ristoranti a Tenerife](/categoria-producto/restaurantes) e [pasticcerie e caffè](/categoria-producto/dulces) scontati. Compri online, ricevi subito il buono e lo mostri all'arrivo." },
       { title: "Dopo il brunch", body: "Da La Laguna, i belvedere di [Anaga](/tenerife/anaga) sono a venti minuti. Al sud, passa il pomeriggio su una delle [spiagge più belle di Tenerife](/tenerife/top-10/mejores-playas-de-tenerife). C'è qualcosa da festeggiare? Scopri come [festeggiare il compleanno a Tenerife](/celebrar-cumpleanos-tenerife)." },
     ],
     faq: [
@@ -118,9 +118,9 @@ export const landings: Record<string, LandingT> = {
     intro: "Un tavolo affacciato sull'Atlantico, un bicchiere di vino canario e il sole che scende dietro La Gomera. Ecco le nostre cene per due preferite sull'isola, con il prezzo già ribassato.",
     blocks: [
       { title: "Vista mare", body: "Il sud ha i tramonti più sicuri: [Costa Adeje](/tenerife/costa-adeje), Los Gigantes e la costa di [Adeje](/tenerife/adeje) guardano verso La Gomera. Prenota il tavolo mezz'ora prima del tramonto; la nostra lista dei [tramonti più belli di Tenerife](/tenerife/top-10/mejores-atardeceres-de-tenerife) ti aiuta a scegliere il posto." },
-      { title: "Al nord, più canario", body: "[Puerto de la Cruz](/tenerife/puerto-de-la-cruz) e la valle de [La Orotava](/tenerife/la-orotava) offrono cucina canaria, vini della zona e serate più fresche. A Santa Cruz, un giro di tapas e vino è un appuntamento informale che funziona sempre." },
+      { title: "Al nord, più canario", body: "[Puerto de la Cruz](/tenerife/puerto-de-la-cruz) e la valle di [La Orotava](/tenerife/la-orotava) offrono cucina canaria, vini della zona e serate più fresche. A Santa Cruz, un giro di tapas e vino è un appuntamento informale che funziona sempre." },
       { title: "Prima o dopo cena", body: "Inizia con due cocktail su un rooftop oppure tieni una [spa per due](/spa-tenerife) per la mattina dopo. Altre idee in [Tenerife in coppia](/planes-en-pareja-tenerife) e, per il 14 febbraio, in [San Valentino a Tenerife](/san-valentin-tenerife)." },
-      { title: "Per fare una sorpresa", body: "Compra il buono come regalo: arriva subito via email e non mostra il prezzo. Basta poi prenotare la data con il ristorante. E per una mattina tranquilla il giorno dopo, c'è il [brunch a Tenerife](/brunch-tenerife)." },
+      { title: "Per fare una sorpresa", body: "Compra il buono come regalo: arriva subito via e-mail e non mostra il prezzo. Basta poi prenotare la data con il ristorante. E per una mattina tranquilla il giorno dopo, c'è il [brunch a Tenerife](/brunch-tenerife)." },
     ],
     faq: [
       { q: "Le bevande sono incluse?", a: "Dipende dall'offerta. Nella sezione «Cosa include» vedi se ci sono vino, acqua o caffè." },
@@ -192,7 +192,7 @@ export const landings: Record<string, LandingT> = {
       { title: "Da festeggiare in gruppo", body: "La notte del sud è a [Playa de las Américas](/tenerife/playa-de-las-americas), con privé per compleanni che includono bottiglia e torta. Altre idee in [Tenerife di notte](/que-hacer-en-tenerife-de-noche) e nelle nostre [offerte per la festa a Tenerife](/categoria-producto/fiesta)." },
       { title: "Da festeggiare in coppia", body: "Una [cena romantica a Tenerife](/cena-romantica-tenerife), una [spa a Tenerife](/spa-tenerife) per due o un [brunch a Tenerife](/brunch-tenerife) senza fretta la mattina del compleanno." },
       { title: "Un regalo di compleanno originale", body: "Un tour in moto sul [Teide](/tenerife/teide), un battesimo del mare o una degustazione in una cantina del nord. Guarda tutti i [regali originali a Tenerife](/regalos-tenerife) oppure, se non sai cosa scegliere, la [carta regalo Tenerife](/tarjeta-regalo-tenerife)." },
-      { title: "Regalo dell'ultimo minuto", body: "Il compleanno è oggi? Il buono arriva via email in pochi secondi, senza prezzo, pronto da stampare o inoltrare su WhatsApp. Chi lo riceve sceglie la data e prenota direttamente con l'attività." },
+      { title: "Regalo dell'ultimo minuto", body: "Il compleanno è oggi? Il buono arriva via e-mail in pochi secondi, senza prezzo, pronto da stampare o inoltrare su WhatsApp. Chi lo riceve sceglie la data e prenota direttamente con l'attività." },
     ],
     faq: [
       { q: "Con quanto anticipo prenoto un privé per il compleanno?", a: "Lo indicano le condizioni di ogni offerta. Il privé per compleanni a Las Américas richiede almeno 72 ore." },
@@ -216,7 +216,7 @@ export const landings: Record<string, LandingT> = {
     faq: [
       { q: "Posso usare il buono proprio il 14 febbraio?", a: "Sì, se l'offerta vale in quel giorno della settimana e l'attività ha posto. Prenota presto: il tavolo è garantito solo quando l'attività conferma la prenotazione." },
       { q: "Ci sono menù speciali per San Valentino?", a: "Le offerte sono le stesse tutto l'anno. Quello che vedi in «Cosa include» è quello che ricevi, anche il 14 febbraio." },
-      { q: "Arriva in tempo se lo compro il giorno stesso?", a: "Sì. Il buono arriva via email in pochi secondi." },
+      { q: "Arriva in tempo se lo compro il giorno stesso?", a: "Sì. Il buono arriva via e-mail in pochi secondi." },
     ],
   },
   "captar-turistas-para-tu-negocio-tenerife": {
