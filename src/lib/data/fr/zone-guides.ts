@@ -274,7 +274,7 @@ export const guides: ZoneGuidesT = {
       ],
       faq: [
         { q: "Faut-il un permis pour monter au Teide ?", a: "Seulement pour le dernier tronçon jusqu’au cratère. Il est gratuit et se demande sur le site des Parcs nationaux." },
-        { q: "Que faire au Teide en une journée ?", a: "Téléphérique le matin, sentier des Roques de García, puis redescente par une autre route pour varier les paysages." },
+        { q: "Que faire au Teide en une journée ?", a: "Téléphérique le matin, sentier des Roques de García, puis descente par une autre route pour varier les paysages." },
         { q: "Peut-on observer les étoiles au Teide ?", a: "Oui. Des sorties nocturnes guidées sont proposées, avec télescope. Prévoyez des vêtements d’hiver." },
         { q: "Combien de temps pour monter au Teide depuis Costa Adeje ?", a: "Environ une heure en voiture par Vilaflor, via la TF-51 et la TF-21." },
       ],
@@ -661,7 +661,7 @@ export const guides: ZoneGuidesT = {
         },
       ],
       faq: [
-        { q: "Fañabé est-elle une bonne plage pour les enfants ?", a: "Oui. Elle est sablonneuse, abritée et surveillée en saison." },
+        { q: "Fañabé est-elle une bonne plage pour les enfants ?", a: "Oui. C’est une plage de sable, abritée et surveillée en saison." },
         { q: "Qu’y a-t-il près de Fañabé ?", a: "Playa del Duque au nord, Torviscas et Puerto Colón au sud, et Siam Park à quelques minutes en voiture." },
         { q: "Peut-on faire des sports nautiques à Fañabé ?", a: "Oui, on peut généralement louer kayaks et paddles sur la plage. Bateaux et jet-skis partent de Puerto Colón." },
       ],

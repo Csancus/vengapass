@@ -529,7 +529,7 @@ export const catalog: CatalogT = {
     9013: {
       title: "Table VIP d’anniversaire (8 personnes) avec bouteille et gâteau",
       shortTitle: "Table VIP anniversaire",
-      summary: "Une table réservée, une bouteille premium avec softs, un gâteau et des bougies feux de Bengale.",
+      summary: "Une table réservée, une bouteille premium avec softs, un gâteau et des bougies étincelles.",
       sections: [
         {
           title: "Ce qui est inclus",
