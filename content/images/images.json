@@ -4471,9 +4471,9 @@
     }
   },
   "san-juan-de-la-rambla-noche-de-san-juan": {
-    "file": "/places/san-juan-de-la-rambla/iglesia-san-juan-bautista.webp",
-    "w": 1200,
-    "h": 918,
+    "file": "/places/san-juan-de-la-rambla/plaza-san-juan-bautista.webp",
+    "w": 1024,
+    "h": 683,
     "author": "jtoledo",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
@@ -5371,6 +5371,23 @@
       "ru": "Волны над морским бассейном Эль-Прис в Такоронте, тёмные скалы на закате"
     }
   },
+  "tacoronte-fiestas-del-cristo": {
+    "file": "/places/tacoronte/cristo-de-los-dolores.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Koppchen",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Santuario_Tacoronte_22.jpg",
+    "alt": {
+      "es": "El Cristo de los Dolores en el altar mayor de plata del Santuario del Cristo, Tacoronte",
+      "en": "The Cristo de los Dolores on the silver high altar of the Santuario del Cristo, Tacoronte",
+      "fr": "Le Cristo de los Dolores sur le maître-autel en argent du sanctuaire du Christ, Tacoronte",
+      "de": "Der Cristo de los Dolores auf dem silbernen Hochaltar des Santuario del Cristo, Tacoronte",
+      "it": "Il Cristo de los Dolores sull'altare maggiore d'argento del Santuario del Cristo, Tacoronte",
+      "ru": "Христос Скорбящий на серебряном главном алтаре святилища Кристо, Такоронте"
+    }
+  },
   "tacoronte-guachinche": {
     "file": "/places/la-orotava/placa-guachinche.webp",
     "w": 1200,
@@ -5386,6 +5403,23 @@
       "de": "Offizielles rotes Guachinche-Schild mit weißem V und „Vino de cosecha propia“",
       "it": "Targa rossa ufficiale di guachinche con la V bianca e «Vino de cosecha propia»",
       "ru": "Красная табличка гуачинче с белой буквой V и надписью «Vino de cosecha propia»"
+    }
+  },
+  "tacoronte-iglesia-de-santa-catalina": {
+    "file": "/places/tacoronte/santa-catalina-tacoronte.webp",
+    "w": 1200,
+    "h": 758,
+    "author": "Carlos López-Echeto Marrero",
+    "license": "CC BY-SA 3.0 es",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_santa_Catalina_de_Alejandr%C3%ADa.jpg",
+    "alt": {
+      "es": "La iglesia de Santa Catalina de Alejandría, su torre de piedra y la fuente de la plaza, Tacoronte",
+      "en": "Santa Catalina de Alejandría church, its stone tower and the fountain on the square, Tacoronte",
+      "fr": "L'église Santa Catalina de Alejandría, sa tour de pierre et la fontaine de la place, Tacoronte",
+      "de": "Die Kirche Santa Catalina de Alejandría mit Steinturm und Brunnen auf dem Platz, Tacoronte",
+      "it": "La chiesa di Santa Catalina de Alejandría, la torre in pietra e la fontana della piazza, Tacoronte",
+      "ru": "Церковь Санта-Каталина-де-Алехандрия с каменной башней и фонтаном на площади, Такоронте"
     }
   },
   "tacoronte-mesa-del-mar": {
@@ -7307,6 +7341,23 @@
       "de": "Eine Welle bricht über die Mauer des Meerwasserbeckens von Mesa del Mar, Tacoronte",
       "it": "Un'onda si infrange sul muro della piscina di Mesa del Mar, Tacoronte",
       "ru": "Волна перехлёстывает стену бассейна в Меса-дель-Мар, Такоронте"
+    }
+  },
+  "top10-piscinas-naturales-8": {
+    "file": "/top10/piscinas-naturales/caleta-de-interian.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "giggel",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Teneriffa_-_Mirador_Lomo_Molino_%E2%80%93_Blick_auf_Casa_Amarilla_und_La_Caleta_de_Interi%C3%A1n_-_panoramio.jpg",
+    "alt": {
+      "es": "La Caleta de Interián y su costa rocosa vistas desde el mirador de Lomo Molino, Los Silos",
+      "en": "La Caleta de Interián and its rocky shore seen from the Lomo Molino viewpoint, Los Silos",
+      "fr": "La Caleta de Interián et sa côte rocheuse vues du mirador de Lomo Molino, Los Silos",
+      "de": "La Caleta de Interián und ihre Felsküste vom Mirador Lomo Molino aus, Los Silos",
+      "it": "La Caleta de Interián e la sua costa rocciosa dal belvedere di Lomo Molino, Los Silos",
+      "ru": "Ла-Калета-де-Интерьян и скалистый берег со смотровой площадки Ломо-Молино, Лос-Силос"
     }
   },
   "top10-piscinas-naturales-9": {
