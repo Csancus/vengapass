@@ -396,9 +396,39 @@ UNVERIFIABLE (run 2, so far):
 
 FILES (run 2, so far): content/places/{es,en,fr,de,it,ru}/{arico,candelaria,santa-cruz-de-tenerife}.json
 
+### la-laguna (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + 13 items | UNESCO 1999; ~160,000 inhabitants (INE 2024: 160,258); Romería de San Benito Abad in July (second Sunday: 12 Jul 2026); Cathedral reopened after 2002–2014 works; Concepción as parroquia matriz with tower and pila bautismal; tram line 1 ~35 min; line 2 La Cuesta–Tíncer; Fiestas del Cristo 14 Sept | confirmed (the baptism of Guanches in the font is stated as "tradición", fine; the church sources do not confirm the font story) | https://diariodeavisos.elespanol.com/2026/07/la-laguna-lxxx-romeria-san-benito-abad-1/ , https://rtvc.es/el-retablo-de-los-remedios-en-la-laguna-restaurado-tras-una-deficiente-conservacion , https://www.webtenerife.co.uk/tenerife/the-island/municipalities/laguna/places-interest/iglesia-concepción-la-laguna/ , https://www.foro-ciudad.com/tenerife/santa-cruz-de-tenerife/habitantes.html | none |
+
+### tegueste (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + 8 items | Romería de San Marcos in late April (26 Apr 2026), ox carts with seeds, four boats on wheels; mercadillo del agricultor weekends (Sat–Sun 8:00–14:00); DO Tacoronte-Acentejo first DO of Canarias (1992) and includes Tegueste; Mesa de Tejina plateau, circular route from Tegueste (~8 km, ~360 m) | confirmed | https://rtvc.es/tegueste-celebra-este-domingo-la-romeria-de-san-marcos-evangelista-26-de-abril-de-2026/ , https://mercadillos.org/es/tegueste/mercadillo-tegueste , https://en.wikipedia.org/wiki/Tacoronte-Acentejo , https://www.loc.wiki/hiking-trails/circular-tegueste-mesa-de-tejina-tegueste-62950702 | none |
+
+### anaga (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + 12 items | Biosphere Reserve 2015 (9 June), municipalities Santa Cruz, La Laguna, Tegueste; El Pijaral needs free prior permit (now via Tenerife ON, limited daily places); Taganana fiesta of Nuestra Señora de las Nieves in August; Taganana wine tradition | confirmed (daily quota of 45 seen only in secondary sources, not stated in the text; text says "al Cabildo", the booking is now on Tenerife ON, still the Cabildo) | https://www.miteco.gob.es/es/parques-nacionales-oapn/reservas-biosfera-mab/programa-mab-espana/nuestras-reservas-de-la-biosfera/macizodeanaga.html , https://tenerifeon.es/en/general-information/information-and-good-practice-in-nature/spaces-requiring-prior-authorisation , https://www.webtenerife.co.uk/what-see/towns-hamlets/taganana/ | none |
+
+### area-metropolitana (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + 12 items | ~400,000 inhabitants in the four municipalities (211k + 160k + 11k + 18k), over a third of the island (962k); TFN–TFS "unos 60 km"; tram lines 1 and 2; festival calendar | confirmed; airport distance is about 66 km by road (kept "unos 60", within rounding) | https://www.foro-ciudad.com/tenerife/santa-cruz-de-tenerife/habitantes.html , https://www.calcularruta.com/de-aeropuerto-de-tenerife-sur-a-aeropuerto-de-tenerife-norte.html , https://en.wikipedia.org/wiki/Tenerife_Tram | none |
+
+### tacoronte (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + 9 items | Santuario del Cristo de los Dolores in the ex-Augustinian convent; Fiestas del Cristo in September (main day 14 Sept); Mesa del Mar: tunnel to La Arena black-sand beach and natural pool; El Pris fishing district with natural pools (strong waves); farmers' market at weekends (Sat–Sun 9:00–14:00); DO Tacoronte-Acentejo first DO of Canarias | confirmed; Agua García laurisilva trails not found in any result | https://www.webtenerife.co.uk/tenerife/the-island/municipalities/tacoronte/places-interest/santuario-santisimo-cristo-dolores-exconvento-padres-agustinos-calzados/ , https://es.hispanopedia.com/wiki/Playa_La_Arena_(Tacoronte) , https://www.webtenerife.co.uk/what-to-do/leisure/shopping/markets/mercado-del-agricultor-de-tacoronte/ | none |
+
+UNVERIFIABLE (cont.):
+- la-laguna — Guanches baptised in the Concepción font (stated as tradition)
+- tacoronte — Agua García laurisilva trails (no source found)
+- area-metropolitana — "unos 60 km" TFN–TFS (about 66 km by road)
+
 ## Remaining (not yet checked)
 
 - Re-run done in run 2 (3 searches per page): arico, fasnia, arafo, candelaria, guimar, santa-cruz-de-tenerife (todo), el-rosario.
-- Not started: la-laguna, tegueste, anaga, area-metropolitana, tacoronte, el-sauzal, la-matanza-de-acentejo, la-victoria-de-acentejo, santa-ursula, la-orotava, puerto-de-la-cruz, los-realejos, san-juan-de-la-rambla, la-guancha, icod-de-los-vinos, norte, teide, garachico, el-tanque, los-silos, buenavista-del-norte, santiago-del-teide, guia-de-isora, oeste, tenerife.
+- Not started: el-sauzal, la-matanza-de-acentejo, la-victoria-de-acentejo, santa-ursula, la-orotava, puerto-de-la-cruz, los-realejos, san-juan-de-la-rambla, la-guancha, icod-de-los-vinos, norte, teide, garachico, el-tanque, los-silos, buenavista-del-norte, santiago-del-teide, guia-de-isora, oeste, tenerife.
 - All 13 top-10 files (130 items).
 - The known fixes (second battle of Acentejo 1495, Teide permit on Tenerife ON, Barranco del Infierno in top10/senderismo and top10/sur, carnival "febrero o marzo") are **applied** in places, top-10 pages and articles (see "Disputed points settled"). The pages above still need their own full fact-check.
