@@ -65,7 +65,7 @@ Eine **Teide-Wanderung** steht bei vielen ganz oben auf der Liste. Du hast mehre
 - **Montaña Blanca:** Der klassische Aufstieg zu Fuß beginnt an der Straße und führt über Bimssteinfelder hinauf in Richtung Bergstation der Seilbahn. Er ist lang und anstrengend, und die Höhe macht sich bemerkbar.
 - **Pico Viejo:** Der Nachbarvulkan des Teide mit seinem gewaltigen Krater ist eine anspruchsvolle Tour für erfahrene Bergwanderer.
 
-Alles zum Nationalpark findest du auf unserer [Seite zum Teide](/de/teneriffa/teide). Für den letzten Wegabschnitt bis zum Gipfel des Teide brauchst du eine kostenlose Genehmigung (Permiso), die du online beim Nationalpark reservierst. Die Plätze sind begrenzt und oft lange im Voraus weg, also buch rechtzeitig. Viele fahren mit der Seilbahn nach oben und sparen sich so den langen Aufstieg bis zum Gipfelweg. Ab etwa 3.000 Metern kann die Höhenkrankheit zuschlagen: Geh langsam, trink viel und kehr um, wenn du Kopfschmerzen oder Schwindel spürst.
+Alles zum Nationalpark findest du auf unserer [Seite zum Teide](/de/teneriffa/teide). Für den letzten Wegabschnitt bis zum Gipfel des Teide brauchst du zwischen 9 und 17 Uhr eine Genehmigung (Permiso), die du seit Januar 2026 über die Plattform Tenerife ON reservierst. Sie ist für alle kostenpflichtig, die nicht auf Teneriffa wohnen (gratis für Einwohner und Kinder unter 14 Jahren), und auch der Aufstieg über die Montaña Blanca kostet für Nichtresidenten eine Gebühr. Die Plätze sind begrenzt und oft lange im Voraus weg, also buch rechtzeitig. Viele fahren mit der Seilbahn nach oben und sparen sich so den langen Aufstieg bis zum Gipfelweg. Ab etwa 3.000 Metern kann die Höhenkrankheit zuschlagen: Geh langsam, trink viel und kehr um, wenn du Kopfschmerzen oder Schwindel spürst.
 
 <figure><img src="/blog/g-i-hiking/montana-blanca-trail.webp" alt="Schotterweg über die Montaña Blanca am Teide, vorbei an dunklen Lavabrocken Richtung Gipfel" width="1000" height="662"><figcaption>Der Aufstieg über die Montaña Blanca, vorbei an den „Huevos del Teide“. Foto: <a href="https://commons.wikimedia.org/wiki/File:Tf3.12_Monta%C3%B1a_Blanca,_los_Huevos_del_Teide.jpg">Falk2</a> · CC BY-SA 4.0</figcaption></figure>
 
@@ -88,7 +88,7 @@ Nicht jede Wanderung muss ein Kraftakt sein. Gut mit Kindern machbar sind:
 - der Sendero de los Sentidos an der Cruz del Carmen in Anaga
 - der Rundweg um die Roques de García im Teide-Nationalpark
 - der Aufstieg auf die Montaña Roja bei El Médano, kurz und mit Meerblick
-- der Barranco del Infierno bei Adeje, ein Schluchtweg mit kontrolliertem Zugang. Hier musst du einen Platz reservieren, und die Öffnungszeiten ändern sich.
+- der Barranco del Infierno bei Adeje, ein Schluchtweg mit kontrolliertem Zugang. Hier brauchst du ein kostenpflichtiges Ticket mit Reservierung, der Helm ist Pflicht und Kinder unter 5 Jahren sind nicht zugelassen. Einlass ist nur morgens, und an einzelnen Tagen kann der Weg wegen Steinschlag oder Wetter gesperrt sein.
 
 Wie ihr den ganzen Urlaub mit Kindern plant, steht in unserem Artikel zum [Familienurlaub auf Teneriffa](/de/blog/teneriffa-mit-kindern).
 
@@ -118,7 +118,7 @@ Das ändert sich immer wieder. In den letzten Jahren gab es Sperrungen und eine 
 
 ### Brauche ich eine Genehmigung für den Teide?
 
-Für den letzten Abschnitt zum Gipfel ja. Die Genehmigung ist kostenlos, aber begrenzt, deshalb solltest du sie früh online reservieren.
+Für den letzten Abschnitt zum Gipfel ja, zwischen 9 und 17 Uhr. Die Genehmigung reservierst du über Tenerife ON. Sie kostet 15 € für Besucher von außerhalb der Kanaren und 6 € für Bewohner der anderen Inseln, für Einwohner Teneriffas und Kinder unter 14 Jahren ist sie gratis. Die Plätze sind begrenzt, deshalb solltest du früh reservieren.
 
 ### Welche Wanderung ist für Anfänger geeignet?
 

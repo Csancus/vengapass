@@ -17,7 +17,7 @@
       },
       {
         "h2": "Teleférico y subida a la cumbre",
-        "md": "El teleférico del Teide sale de la estación base, a unos 2.350 metros, y sube en pocos minutos hasta La Rambleta, a unos 3.555 metros. Desde allí parten senderos cortos hacia los miradores de La Fortaleza y de Pico Viejo. Para llegar al cráter por el sendero de Telesforo Bravo es obligatorio un permiso gratuito que se solicita en la web de Parques Nacionales con antelación; en temporada alta se agota rápido. La alternativa es subir a pie desde Montaña Blanca, una ascensión dura con más de 1.300 metros de desnivel, o pasar la noche en el Refugio de Altavista.\n\nEl teleférico cierra con viento fuerte o hielo, así que comprueba su estado antes de ir. A esa altitud el oxígeno escasea: no se recomienda la subida a personas con problemas cardíacos o respiratorios, embarazadas ni niños muy pequeños."
+        "md": "El teleférico del Teide sale de la estación base, a unos 2.350 metros, y sube en pocos minutos hasta La Rambleta, a unos 3.555 metros. Desde allí parten senderos cortos hacia los miradores de La Fortaleza y de Pico Viejo. Para llegar al cráter por el sendero de Telesforo Bravo es obligatorio, de 9:00 a 17:00, un permiso que se reserva con antelación en Tenerife ON y es de pago para quienes no residen en Tenerife (gratis para residentes y menores de 14 años); en temporada alta se agota rápido. La alternativa es subir a pie desde Montaña Blanca, también de pago para los no residentes, una ascensión dura con más de 1.300 metros de desnivel, o pasar la noche en el Refugio de Altavista.\n\nEl teleférico cierra con viento fuerte o hielo, así que comprueba su estado antes de ir. A esa altitud el oxígeno escasea: no se recomienda la subida a personas con problemas cardíacos o respiratorios, embarazadas ni niños muy pequeños."
       },
       {
         "h2": "Estrellas y cielos protegidos",
@@ -45,7 +45,7 @@
       { "label": "Municipio con más superficie del parque", "value": "La Orotava" }
     ],
     "faq": [
-      { "q": "¿Hace falta permiso para subir al Teide?", "a": "Solo para el último tramo hasta el cráter, el sendero de Telesforo Bravo, que sale de La Rambleta. El permiso es gratuito y se pide online con antelación. Para entrar en el parque, recorrer sus carreteras o usar el teleférico no hace falta." },
+      { "q": "¿Hace falta permiso para subir al Teide?", "a": "Solo para el último tramo hasta el cráter, el sendero de Telesforo Bravo, que sale de La Rambleta. El permiso se reserva con antelación en Tenerife ON y se exige de 9:00 a 17:00. Cuesta 15 € para visitantes de fuera de Canarias y 6 € para residentes en otras islas; es gratis para residentes en Tenerife y menores de 14 años. Para entrar en el parque, recorrer sus carreteras o usar el teleférico no hace falta." },
       { "q": "¿Cuánto tiempo se necesita para visitar el Parque Nacional del Teide?", "a": "Medio día basta para recorrerlo en coche con paradas en los miradores y en los Roques de García. Si quieres subir en teleférico o hacer algún sendero, reserva un día completo." },
       { "q": "¿Nieva en el Teide?", "a": "Sí. Casi todos los inviernos cae nieve en la cumbre y a veces en Las Cañadas, normalmente entre diciembre y marzo. Consulta el estado de las carreteras antes de subir." },
       { "q": "¿Se puede subir al Teide en moto?", "a": "Sí, las carreteras del parque están abiertas a todo tipo de vehículos y son de las favoritas de los moteros. Si prefieres ir con guía, existe el [tour guiado en moto al Teide](/producto/tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife)." }
@@ -65,7 +65,7 @@
       },
       {
         "title": "Llegar a la cumbre con permiso",
-        "md": "El sendero de Telesforo Bravo une La Rambleta con el cráter del Teide, a 3.715 metros, el punto más alto de España. Es corto pero empinado, y el acceso está limitado: hace falta un permiso gratuito que se solicita en la web de Parques Nacionales y que en temporada alta se agota con semanas de antelación. En la cima huele a azufre por las fumarolas y la vista abarca buena parte del archipiélago. Tómatelo con calma: la altitud se nota.",
+        "md": "El sendero de Telesforo Bravo une La Rambleta con el cráter del Teide, a 3.715 metros, el punto más alto de España. Es corto pero empinado, y el acceso está limitado: hace falta un permiso que se reserva en Tenerife ON, de pago para quienes no residen en Tenerife, y que en temporada alta se agota con semanas de antelación. En la cima huele a azufre por las fumarolas y la vista abarca buena parte del archipiélago. Tómatelo con calma: la altitud se nota.",
         "image": "teide-cumbre"
       },
       {
@@ -80,7 +80,7 @@
       },
       {
         "title": "Caminar a Montaña Blanca",
-        "md": "Montaña Blanca, cubierta de pómez clara y salpicada de grandes bloques de lava negra conocidos como «huevos del Teide», se sube por una pista sencilla que parte de la TF-21. Son dos o tres horas ida y vuelta, con vistas sobre Las Cañadas. Desde su cima arranca el sendero que sigue hasta el Refugio de Altavista y la cumbre, una ascensión dura de más de 1.300 metros de desnivel desde la carretera, solo para personas en buena forma.",
+        "md": "Montaña Blanca, cubierta de pómez clara y salpicada de grandes bloques de lava negra conocidos como «huevos del Teide», se sube por una pista sencilla que parte de la TF-21. Son dos o tres horas ida y vuelta, con vistas sobre Las Cañadas. Desde su cima arranca el sendero que sigue hasta el Refugio de Altavista y la cumbre, una ascensión dura de más de 1.300 metros de desnivel desde la carretera, solo para personas en buena forma. Ese sendero de Montaña Blanca (nº 7) también es de pago para los no residentes y se reserva en Tenerife ON.",
         "image": "teide-montana-blanca"
       },
       {

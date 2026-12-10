@@ -29,7 +29,7 @@ C'est l'excursion numéro un, et ce n'est pas un hasard. Trois formules au choix
 
 **La journée au parc national.** En voiture de location, en car ou avec un guide. Les excursions en car partent de toutes les stations du sud et du nord et font une boucle par Las Cañadas, les Roques de García et souvent un village (Vilaflor, La Orotava ou Masca). Comptez la journée.
 
-**Le téléphérique du Teide.** Il grimpe en quelques minutes jusqu'à La Rambleta, vers 3 555 mètres. L'aller-retour coûte de l'ordre de 40 € pour un adulte non résident, tarif susceptible d'évoluer : réservez en ligne, car les créneaux sont complets en haute saison. Le téléphérique s'arrête par vent fort, ce qui arrive plus souvent qu'on ne le croit. Pour le sommet (3 715 m), il faut en plus un permis gratuit du parc. Retrouvez les offres du secteur sur notre page [excursions au Teide](/fr/tenerife/teide).
+**Le téléphérique du Teide.** Il grimpe en quelques minutes jusqu'à La Rambleta, vers 3 555 mètres. L'aller-retour coûte de l'ordre de 40 € pour un adulte non résident, tarif susceptible d'évoluer : réservez en ligne, car les créneaux sont complets en haute saison. Le téléphérique s'arrête par vent fort, ce qui arrive plus souvent qu'on ne le croit. Pour le sommet (3 715 m), il faut en plus un permis à réserver sur Tenerife ON, payant pour ceux qui ne résident pas à Tenerife. Retrouvez les offres du secteur sur notre page [excursions au Teide](/fr/tenerife/teide).
 
 **Coucher de soleil et observation des étoiles.** Plusieurs opérateurs proposent des sorties en fin de journée, avec dîner léger et télescopes. Le spectacle est magique, mais il fait froid là-haut : prenez une doudoune.
 

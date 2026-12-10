@@ -38,10 +38,10 @@ Per le **escursioni a Tenerife sud** conta anche il punto di partenza: molte usc
 L'**escursione al Teide** è la più richiesta dell'isola. Le formule principali sono:
 
 - **Tour in pullman di mezza giornata o giornata intera**: salita al parco, sosta a Roques de García e ai belvedere, a volte con visita a paesi come Vilaflor o La Orotava. Di solito tra 35 e 70 € senza funivia.
-- **Teide con funivia**: il Teleférico del Teide porta a 3.555 metri. Il biglietto andata e ritorno per i non residenti costa indicativamente intorno ai 40 €; i pacchetti con trasporto e funivia sono più cari. Per arrivare alla vetta (3.715 m) serve un permesso gratuito del parco nazionale, da richiedere con anticipo.
+- **Teide con funivia**: il Teleférico del Teide porta a 3.555 metri. Il biglietto andata e ritorno per i non residenti costa indicativamente intorno ai 40 €; i pacchetti con trasporto e funivia sono più cari. Per arrivare alla vetta (3.715 m) serve un permesso da prenotare con anticipo su Tenerife ON: costa 15 € per i visitatori che arrivano da fuori le Canarie ed è gratis per i residenti a Tenerife e i minori di 14 anni.
 - **Tramonto e stelle**: si sale nel pomeriggio, ci si gode il tramonto sopra il mare di nuvole e poi si osservano le stelle con i telescopi e una guida. Prezzi indicativi tra 50 e 100 €, a seconda di cena e attrezzatura.
 
-Se vuoi arrivare in vetta, muoviti per tempo: il permesso è gratuito, ma conviene richiederlo con largo anticipo.
+Se vuoi arrivare in vetta, muoviti per tempo: il permesso si prenota su Tenerife ON e conviene farlo con largo anticipo.
 
 ## Balene e delfini
 

@@ -62,7 +62,7 @@ Mit 3.715 Metern ist der Teide der höchste Berg Spaniens und das Herz der Insel
 2. **Teide-Seilbahn:** Sie bringt dich auf etwa 3.555 Meter. Kauf die Tickets vorab online; bei starkem Wind fährt sie nicht.
 3. **Las Cañadas:** die riesige Caldera mit Lavaströmen in Schwarz, Rot und Ocker. Am schönsten am späten Nachmittag.
 
-Für das letzte Stück zum Gipfel brauchst du eine kostenlose Genehmigung, die du online und lange im Voraus beantragen solltest. Pack warme Kleidung ein: Oben kann es selbst im Sommer kalt und windig sein. In den Park führen vier Straßen, etwa über Vilaflor im Süden oder durchs Orotava-Tal im Norden. Mehr Ideen findest du in unserem Artikel über [Aktivitäten und Ausflüge auf Teneriffa](/de/blog/teneriffa-aktivitaeten-ausfluege) und auf unserer [Seite zum Teide](/de/teneriffa/teide).
+Für das letzte Stück zum Gipfel brauchst du eine Genehmigung, die du lange im Voraus über Tenerife ON reservieren solltest und die für Nichtresidenten kostenpflichtig ist. Pack warme Kleidung ein: Oben kann es selbst im Sommer kalt und windig sein. In den Park führen vier Straßen, etwa über Vilaflor im Süden oder durchs Orotava-Tal im Norden. Mehr Ideen findest du in unserem Artikel über [Aktivitäten und Ausflüge auf Teneriffa](/de/blog/teneriffa-aktivitaeten-ausfluege) und auf unserer [Seite zum Teide](/de/teneriffa/teide).
 
 ## Anaga-Gebirge
 
@@ -122,7 +122,7 @@ Der Süden hat mehr Sonne und Strände, der Norden mehr Natur und Kultur. Wer be
 
 ### Brauche ich für den Teide eine Genehmigung?
 
-Für den Weg bis zum Gipfel ja. Die Genehmigung ist kostenlos und sollte früh reserviert werden. Für den Nationalpark und die Seilbahn bis zur Bergstation brauchst du keine.
+Für den Weg bis zum Gipfel ja. Die Genehmigung wird früh über Tenerife ON reserviert und gilt zwischen 9 und 17 Uhr. Sie kostet 15 € für Besucher von außerhalb der Kanaren und 6 € für Bewohner der anderen Inseln, für Einwohner Teneriffas und Kinder unter 14 Jahren ist sie gratis. Für den Nationalpark und die Seilbahn bis zur Bergstation brauchst du keine.
 
 ### Kann ich die Masca-Schlucht einfach so wandern?
 

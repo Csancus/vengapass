@@ -34,7 +34,7 @@ Before booking anything, ask yourself four questions:
 
 Mount Teide is the highest peak in Spain and the one sight nobody should miss. Teide excursions in Tenerife come in three main versions.
 
-**Day trips** usually climb through the pine forest into [Teide National Park](/en/tenerife/teide), stop at viewpoints such as the Roques de García and leave time for the cable car (the ticket is often extra). Coach tours from the south typically cost around €30–60 per adult without the cable car. To stand on the very summit you need a free permit from the national park, booked well in advance. Our [Mount Teide visit guide](/en/blog/mount-teide-visit-guide) explains how the cable car and permit work.
+**Day trips** usually climb through the pine forest into [Teide National Park](/en/tenerife/teide), stop at viewpoints such as the Roques de García and leave time for the cable car (the ticket is often extra). Coach tours from the south typically cost around €30–60 per adult without the cable car. To stand on the very summit you need a permit booked well in advance on Tenerife ON, which costs €15 for visitors from outside the Canary Islands (free for Tenerife residents and under-14s). Our [Mount Teide visit guide](/en/blog/mount-teide-visit-guide) explains how the cable car and permit work.
 
 **Sunset tours** are timed for golden hour above the clouds, often with a light dinner. They're among the most memorable day trips in Tenerife.
 
@@ -122,7 +122,7 @@ Anything from around €25 for a short dolphin trip to over €100 for a full da
 
 ### Do I need a permit to climb Teide?
 
-To walk the final path to the summit you need a free permit from the national park, booked in advance. The cable car and most of the park don't require one.
+To walk the final path to the summit between 9:00 and 17:00 you need a permit booked in advance on Tenerife ON. It costs €15 for visitors from outside the Canary Islands and €6 for residents of the other islands, and is free for Tenerife residents and under-14s. The cable car and most of the park don't require one.
 
 ### Can I do a day trip to La Gomera from Tenerife?
 

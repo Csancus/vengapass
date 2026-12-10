@@ -37,7 +37,7 @@ Il **Parco Nazionale del Teide** è la prima tappa obbligata e merita almeno una
 Le tappe da non perdere:
 
 - **Roques de García**: le rocce più fotografate dell'isola, con un sentiero ad anello facile di circa 3,5 km affacciato sulla piana di Ucanca.
-- **Teleférico del Teide**: la funivia arriva a 3.555 metri. Da lì si prosegue a piedi verso la vetta solo con un permesso gratuito del parco, da prenotare con molto anticipo (non serve se dormi al Rifugio Altavista e sali all'alba).
+- **Teleférico del Teide**: la funivia arriva a 3.555 metri. Da lì si prosegue a piedi verso la vetta solo con un permesso da prenotare con molto anticipo su Tenerife ON, a pagamento per chi non risiede a Tenerife (non serve se dormi al Rifugio Altavista e sali all'alba).
 - **Miradores**: lungo la strada si susseguono decine di belvedere; quello di Chío, scendendo verso ovest, è perfetto al tramonto.
 
 Il secondo giorno puoi dedicarlo alle stelle: il cielo del Teide è tra i migliori d'Europa per osservarle e diverse agenzie organizzano uscite serali. Porta sempre una giacca: in quota può fare freddo anche quando sulla costa ci sono 25 gradi. Formule e prezzi di funivia, tour al tramonto e osservazione delle stelle sono nella nostra guida alle [escursioni a Tenerife](/it/blog/escursioni-tenerife-prezzi).

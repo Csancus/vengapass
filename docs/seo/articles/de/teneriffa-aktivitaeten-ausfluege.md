@@ -27,7 +27,7 @@ Am Pool liegen ist schön, aber Teneriffa kann so viel mehr. Die Auswahl an **Ak
 
 Am Teide führt kein Weg vorbei. Mit 3.715 Metern ist er der höchste Berg Spaniens, und der Nationalpark rund um den Vulkan gehört zum UNESCO-Welterbe.
 
-**Teide-Seilbahn:** Die Kabine bringt dich in wenigen Minuten von der Talstation auf etwa 2.350 Metern zur Bergstation La Rambleta auf etwa 3.555 Metern. Oben führen kurze Wege zu Aussichtspunkten mit Blick auf den Pico Viejo und die Nachbarinseln. Kauf die Tickets vorab online, in der Hauptsaison sind die Plätze schnell weg. Bei starkem Wind oder Eis steht die Bahn still. Für das letzte Stück zum Gipfel brauchst du eine kostenlose Genehmigung, die du früh reservieren solltest.
+**Teide-Seilbahn:** Die Kabine bringt dich in wenigen Minuten von der Talstation auf etwa 2.350 Metern zur Bergstation La Rambleta auf etwa 3.555 Metern. Oben führen kurze Wege zu Aussichtspunkten mit Blick auf den Pico Viejo und die Nachbarinseln. Kauf die Tickets vorab online, in der Hauptsaison sind die Plätze schnell weg. Bei starkem Wind oder Eis steht die Bahn still. Für das letzte Stück zum Gipfel brauchst du eine Genehmigung, die du früh über Tenerife ON reservieren solltest und die für alle, die nicht auf Teneriffa wohnen, kostenpflichtig ist.
 
 **Sonnenuntergang und Sterne:** Der Himmel über dem Teide gehört zu den besten in Europa, um Sterne zu beobachten. Manche Touren starten am späten Nachmittag, zeigen dir den Sonnenuntergang über den Wolken und erklären danach am Teleskop den Nachthimmel. Zieh dich warm an: Nach Sonnenuntergang wird es oben schnell kalt.
 

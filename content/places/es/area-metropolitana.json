@@ -29,11 +29,11 @@
       },
       {
         "h2": "Cultura y fiestas",
-        "md": "La región concentra buena parte del patrimonio de la isla: la cuadrícula renacentista de La Laguna, la Catedral y la Concepción, el Auditorio de Calatrava, el TEA, el Museo de la Naturaleza y Arqueología con sus momias guanches o el Museo de la Ciencia y el Cosmos. El calendario festivo arranca en febrero con el Carnaval de Santa Cruz, de Interés Turístico Internacional; sigue en primavera con la Romería de San Marcos en Tegueste y las Fiestas de Mayo de la capital; en julio llega la Romería de San Benito en La Laguna, y en septiembre, las Fiestas del Cristo, con sus fuegos artificiales."
+        "md": "La región concentra buena parte del patrimonio de la isla: la cuadrícula renacentista de La Laguna, la Catedral y la Concepción, el Auditorio de Calatrava, el TEA, el Museo de la Naturaleza y Arqueología con sus momias guanches o el Museo de la Ciencia y el Cosmos. El calendario festivo arranca en febrero o marzo con el Carnaval de Santa Cruz, de Interés Turístico Internacional; sigue en primavera con la Romería de San Marcos en Tegueste y las Fiestas de Mayo de la capital; en julio llega la Romería de San Benito en La Laguna, y en septiembre, las Fiestas del Cristo, con sus fuegos artificiales."
       },
       {
         "h2": "Mejor época para ir",
-        "md": "El clima es suave todo el año, pero con matices: Santa Cruz y la costa este son secas y soleadas, mientras que La Laguna, Tegueste y La Esperanza son frescas y a menudo nubladas. Febrero es el mes del Carnaval; la primavera, con los campos verdes y las romerías, es perfecta para el senderismo en Anaga; y el verano, para la playa. En invierno, lleva siempre una chaqueta si subes a la meseta."
+        "md": "El clima es suave todo el año, pero con matices: Santa Cruz y la costa este son secas y soleadas, mientras que La Laguna, Tegueste y La Esperanza son frescas y a menudo nubladas. Febrero o marzo, según el año, traen el Carnaval; la primavera, con los campos verdes y las romerías, es perfecta para el senderismo en Anaga; y el verano, para la playa. En invierno, lleva siempre una chaqueta si subes a la meseta."
       },
       {
         "h2": "Dónde alojarse",
@@ -44,7 +44,7 @@
       { "label": "Municipios", "value": "Santa Cruz de Tenerife, La Laguna, Tegueste, El Rosario" },
       { "label": "Acceso", "value": "TF-1, TF-5, tranvía y aeropuerto Tenerife Norte" },
       { "label": "Imprescindible", "value": "Casco de La Laguna, Las Teresitas, Anaga, Carnaval" },
-      { "label": "Mejor época", "value": "Todo el año; febrero y primavera" },
+      { "label": "Mejor época", "value": "Todo el año; Carnaval (febrero o marzo) y primavera" },
       { "label": "Ideal para", "value": "Ciudad, cultura, gastronomía y senderismo" }
     ],
     "faq": [
@@ -82,7 +82,7 @@
       },
       {
         "title": "Carnaval de Santa Cruz",
-        "md": "En febrero, la capital vive su gran fiesta: murgas, comparsas, la gala de la Reina y, sobre todo, los bailes en la calle hasta el amanecer. Es uno de los carnavales más grandes del mundo y Fiesta de Interés Turístico Internacional. Si viajas en esas fechas, reserva alojamiento con mucha antelación y prepara un disfraz: aquí se va disfrazado, sin excusas.",
+        "md": "En febrero o marzo, según el año, la capital vive su gran fiesta: murgas, comparsas, la gala de la Reina y, sobre todo, los bailes en la calle hasta el amanecer. Es uno de los carnavales más grandes del mundo y Fiesta de Interés Turístico Internacional. Si viajas en esas fechas, reserva alojamiento con mucha antelación y prepara un disfraz: aquí se va disfrazado, sin excusas.",
         "image": "area-metropolitana-carnaval"
       },
       {

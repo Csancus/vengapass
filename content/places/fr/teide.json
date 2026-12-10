@@ -17,7 +17,7 @@
       },
       {
         "h2": "Téléphérique et montée au sommet",
-        "md": "Le téléphérique du Teide part de la station de base, vers 2 350 mètres, et monte en quelques minutes jusqu'à La Rambleta, vers 3 555 mètres. De là partent de courts sentiers vers les belvédères de La Fortaleza et du Pico Viejo. Pour atteindre le cratère par le sentier de Telesforo Bravo, un permis gratuit est obligatoire ; il se demande à l'avance sur le site des Parcs nationaux et, en haute saison, il part très vite. L'alternative consiste à monter à pied depuis la Montaña Blanca, une ascension difficile de plus de 1 300 mètres de dénivelé, ou à passer la nuit au Refugio de Altavista.\n\nLe téléphérique ferme en cas de vent fort ou de verglas : vérifiez son état avant d'y aller. À cette altitude, l'oxygène se raréfie : la montée est déconseillée aux personnes souffrant de problèmes cardiaques ou respiratoires, aux femmes enceintes et aux très jeunes enfants."
+        "md": "Le téléphérique du Teide part de la station de base, vers 2 350 mètres, et monte en quelques minutes jusqu'à La Rambleta, vers 3 555 mètres. De là partent de courts sentiers vers les belvédères de La Fortaleza et du Pico Viejo. Pour atteindre le cratère par le sentier de Telesforo Bravo, un permis est obligatoire de 9 h à 17 h ; il se réserve à l'avance sur Tenerife ON, il est payant pour ceux qui ne résident pas à Tenerife (gratuit pour les résidents et les moins de 14 ans) et, en haute saison, il part très vite. L'alternative consiste à monter à pied depuis la Montaña Blanca, également payante pour les non-résidents, une ascension difficile de plus de 1 300 mètres de dénivelé, ou à passer la nuit au Refugio de Altavista.\n\nLe téléphérique ferme en cas de vent fort ou de verglas : vérifiez son état avant d'y aller. À cette altitude, l'oxygène se raréfie : la montée est déconseillée aux personnes souffrant de problèmes cardiaques ou respiratoires, aux femmes enceintes et aux très jeunes enfants."
       },
       {
         "h2": "Étoiles et ciel protégé",
@@ -65,7 +65,7 @@
     "faq": [
       {
         "q": "Faut-il un permis pour monter au Teide ?",
-        "a": "Seulement pour le dernier tronçon jusqu'au cratère, le sentier de Telesforo Bravo, qui part de La Rambleta. Le permis est gratuit et se demande en ligne à l'avance. Il n'en faut pas pour entrer dans le parc, parcourir ses routes ou prendre le téléphérique."
+        "a": "Seulement pour le dernier tronçon jusqu'au cratère, le sentier de Telesforo Bravo, qui part de La Rambleta. Le permis se réserve à l'avance sur Tenerife ON et il est exigé de 9 h à 17 h. Il coûte 15 euros pour les visiteurs venus de l'extérieur des Canaries et 6 euros pour les résidents des autres îles, et il est gratuit pour les résidents de Tenerife et les moins de 14 ans. Il n'en faut pas pour entrer dans le parc, parcourir ses routes ou prendre le téléphérique."
       },
       {
         "q": "Combien de temps faut-il pour visiter le Parc national du Teide ?",
@@ -95,7 +95,7 @@
       },
       {
         "title": "Atteindre le sommet avec un permis",
-        "md": "Le sentier de Telesforo Bravo relie La Rambleta au cratère du Teide, à 3 715 mètres, le point culminant de l'Espagne. Il est court mais raide, et l'accès est limité : il faut un permis gratuit, à demander sur le site des Parcs nationaux et qui, en haute saison, est épuisé des semaines à l'avance. Au sommet, les fumerolles sentent le soufre et la vue embrasse une bonne partie de l'archipel. Allez-y doucement : l'altitude se fait sentir.",
+        "md": "Le sentier de Telesforo Bravo relie La Rambleta au cratère du Teide, à 3 715 mètres, le point culminant de l'Espagne. Il est court mais raide, et l'accès est limité : il faut un permis à réserver sur Tenerife ON, payant pour ceux qui ne résident pas à Tenerife, et qui, en haute saison, est épuisé des semaines à l'avance. Au sommet, les fumerolles sentent le soufre et la vue embrasse une bonne partie de l'archipel. Allez-y doucement : l'altitude se fait sentir.",
         "image": "teide-cumbre"
       },
       {
@@ -110,7 +110,7 @@
       },
       {
         "title": "Marcher jusqu'à la Montaña Blanca",
-        "md": "La Montaña Blanca, couverte de pierre ponce claire et parsemée de gros blocs de lave noire surnommés « œufs du Teide », se gravit par une piste facile qui part de la TF-21. Comptez deux à trois heures aller-retour, avec vue sur Las Cañadas. De son sommet part le sentier qui continue jusqu'au Refugio de Altavista et au sommet du Teide, une ascension difficile de plus de 1 300 mètres de dénivelé depuis la route, réservée aux personnes en bonne forme.",
+        "md": "La Montaña Blanca, couverte de pierre ponce claire et parsemée de gros blocs de lave noire surnommés « œufs du Teide », se gravit par une piste facile qui part de la TF-21. Comptez deux à trois heures aller-retour, avec vue sur Las Cañadas. De son sommet part le sentier qui continue jusqu'au Refugio de Altavista et au sommet du Teide, une ascension difficile de plus de 1 300 mètres de dénivelé depuis la route, réservée aux personnes en bonne forme. Ce sentier de la Montaña Blanca (n° 7) est lui aussi payant pour les non-résidents et se réserve sur Tenerife ON.",
         "image": "teide-montana-blanca"
       },
       {

@@ -51,7 +51,7 @@ Il vantaggio di Los Cristianos è la posizione: Playa de las Américas è a poch
 
 ## Santa Cruz e La Laguna: la movida locale
 
-Se preferisci una notte meno turistica, vai a nord. A **Santa Cruz de Tenerife** i tinerfeñi escono soprattutto il venerdì e il sabato: si comincia con le tapas nelle vie del centro, per esempio nella zona di Calle La Noria, e si prosegue nei bar e nei locali della città. Durante il Carnevale, a febbraio, Santa Cruz diventa una festa enorme all'aperto, con decine di migliaia di persone in strada: ne parliamo nella guida al [Carnevale di Tenerife](/it/blog/carnevale-tenerife-2027).
+Se preferisci una notte meno turistica, vai a nord. A **Santa Cruz de Tenerife** i tinerfeñi escono soprattutto il venerdì e il sabato: si comincia con le tapas nelle vie del centro, per esempio nella zona di Calle La Noria, e si prosegue nei bar e nei locali della città. Durante il Carnevale, a febbraio o marzo a seconda dell'anno, Santa Cruz diventa una festa enorme all'aperto, con decine di migliaia di persone in strada: ne parliamo nella guida al [Carnevale di Tenerife](/it/blog/carnevale-tenerife-2027).
 
 **San Cristóbal de La Laguna** è la città universitaria dell'isola. Nel centro storico, nella zona chiamata comunemente El Cuadrilátero, ci sono bar con musica, pub e piccoli locali dove si riversano studenti e giovani il giovedì, il venerdì e il sabato. È una movida più economica e spontanea, dove si parla quasi solo spagnolo. Info sulla zona: [La Laguna](/it/tenerife/la-laguna).
 

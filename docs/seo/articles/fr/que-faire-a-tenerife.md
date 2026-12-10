@@ -54,7 +54,7 @@ Une voiture ou une moto change la vie : les bus TITSA couvrent bien l'île, mai
 
 **1. Monter au parc national du Teide.** Inscrit au patrimoine mondial de l'UNESCO, le parc offre un paysage lunaire de coulées de lave, de pierre ponce et de cratères, à plus de 2 000 mètres d'altitude. Même sans viser le sommet, la route qui traverse Las Cañadas vaut à elle seule la journée.
 
-**2. Prendre le téléphérique.** Le Teleférico del Teide monte jusqu'à La Rambleta, vers 3 555 mètres. Réservez en ligne, surtout en haute saison, et surveillez la météo : il ne fonctionne pas par grand vent. Pour atteindre le cratère (3 715 m), le dernier sentier, le Telesforo Bravo, exige un permis gratuit délivré par le parc national. Offres et infos pratiques sur notre page [parc national du Teide](/fr/tenerife/teide).
+**2. Prendre le téléphérique.** Le Teleférico del Teide monte jusqu'à La Rambleta, vers 3 555 mètres. Réservez en ligne, surtout en haute saison, et surveillez la météo : il ne fonctionne pas par grand vent. Pour atteindre le cratère (3 715 m), le dernier sentier, le Telesforo Bravo, exige un permis à réserver sur Tenerife ON, payant pour ceux qui ne résident pas à Tenerife. Offres et infos pratiques sur notre page [parc national du Teide](/fr/tenerife/teide).
 
 **3. Faire le tour des Roques de García.** Une boucle facile d'environ une heure et demie autour des rochers les plus photographiés de l'île.
 
@@ -119,7 +119,7 @@ Quatre jours suffisent pour voir le Teide, le nord et une plage. Une semaine per
 Le sud pour le soleil et la plage, le nord pour la randonnée, la cuisine canarienne et l'ambiance locale. Les distances restent courtes : on peut tout voir depuis un seul hébergement.
 
 ### Faut-il un permis pour monter au sommet du Teide ?
-Oui, pour le dernier tronçon jusqu'au cratère, un permis gratuit du parc national est nécessaire, à réserver longtemps à l'avance. Il n'est pas demandé si vous dormez au refuge d'Altavista et montez tôt le matin.
+Oui, pour le dernier tronçon jusqu'au cratère, un permis est nécessaire de 9 h à 17 h, à réserver longtemps à l'avance sur Tenerife ON. Il coûte 15 euros pour les visiteurs venus de l'extérieur des Canaries et 6 euros pour les résidents des autres îles, et il est gratuit pour les résidents de Tenerife et les moins de 14 ans. Il n'est pas demandé si vous dormez au refuge d'Altavista et montez tôt le matin.
 
 ### Peut-on visiter Tenerife sans voiture ?
 Oui, grâce aux bus TITSA et aux excursions organisées, mais une voiture ou une moto de location donne beaucoup plus de liberté, surtout pour Anaga, Teno et le Teide.

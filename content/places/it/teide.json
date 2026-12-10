@@ -17,7 +17,7 @@
       },
       {
         "h2": "Funivia e salita alla vetta",
-        "md": "La funivia del Teide parte dalla stazione a valle, a circa 2.350 metri, e sale in pochi minuti fino a La Rambleta, a circa 3.555 metri. Da lì partono brevi sentieri verso i belvedere di La Fortaleza e del Pico Viejo. Per arrivare al cratere lungo il sentiero di Telesforo Bravo è obbligatorio un permesso gratuito, da richiedere in anticipo sul sito dei Parchi Nazionali; in alta stagione finisce in fretta. L'alternativa è salire a piedi dalla Montaña Blanca, una salita dura con oltre 1.300 metri di dislivello, oppure passare la notte al Refugio de Altavista.\n\nLa funivia chiude con vento forte o ghiaccio, quindi verifica se è in funzione prima di andare. A quella quota l'ossigeno scarseggia: la salita è sconsigliata a chi ha problemi cardiaci o respiratori, alle donne in gravidanza e ai bambini molto piccoli."
+        "md": "La funivia del Teide parte dalla stazione a valle, a circa 2.350 metri, e sale in pochi minuti fino a La Rambleta, a circa 3.555 metri. Da lì partono brevi sentieri verso i belvedere di La Fortaleza e del Pico Viejo. Per arrivare al cratere lungo il sentiero di Telesforo Bravo è obbligatorio, dalle 9:00 alle 17:00, un permesso da prenotare in anticipo su Tenerife ON, a pagamento per chi non risiede a Tenerife (gratis per i residenti e i minori di 14 anni); in alta stagione finisce in fretta. L'alternativa è salire a piedi dalla Montaña Blanca, anch'essa a pagamento per i non residenti, una salita dura con oltre 1.300 metri di dislivello, oppure passare la notte al Refugio de Altavista.\n\nLa funivia chiude con vento forte o ghiaccio, quindi verifica se è in funzione prima di andare. A quella quota l'ossigeno scarseggia: la salita è sconsigliata a chi ha problemi cardiaci o respiratori, alle donne in gravidanza e ai bambini molto piccoli."
       },
       {
         "h2": "Stelle e cielo protetto",
@@ -45,7 +45,7 @@
       { "label": "Comune con la maggior parte del parco", "value": "La Orotava" }
     ],
     "faq": [
-      { "q": "Serve un permesso per salire sul Teide?", "a": "Solo per l'ultimo tratto fino al cratere, il sentiero di Telesforo Bravo, che parte da La Rambleta. Il permesso è gratuito e si richiede online in anticipo. Per entrare nel parco, percorrerne le strade o prendere la funivia non serve." },
+      { "q": "Serve un permesso per salire sul Teide?", "a": "Solo per l'ultimo tratto fino al cratere, il sentiero di Telesforo Bravo, che parte da La Rambleta. Il permesso si prenota in anticipo su Tenerife ON ed è richiesto dalle 9:00 alle 17:00. Costa 15 € per i visitatori che arrivano da fuori le Canarie e 6 € per i residenti delle altre isole; è gratis per i residenti a Tenerife e i minori di 14 anni. Per entrare nel parco, percorrerne le strade o prendere la funivia non serve." },
       { "q": "Quanto tempo serve per visitare il Parco Nazionale del Teide?", "a": "Mezza giornata basta per girarlo in auto con soste ai belvedere e ai Roques de García. Se vuoi salire in funivia o fare qualche sentiero, calcola una giornata intera." },
       { "q": "Nevica sul Teide?", "a": "Sì. Quasi ogni inverno la neve cade in vetta e a volte a Las Cañadas, di solito tra dicembre e marzo. Controlla le condizioni delle strade prima di salire." },
       { "q": "Si può salire sul Teide in moto?", "a": "Sì, le strade del parco sono aperte a tutti i veicoli e sono tra le preferite dei motociclisti. Se preferisci andare con una guida, c'è il [tour guidato in moto sul Teide](/producto/tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife)." }
@@ -65,7 +65,7 @@
       },
       {
         "title": "Arrivare in vetta con il permesso",
-        "md": "Il sentiero di Telesforo Bravo collega La Rambleta al cratere del Teide, a 3.715 metri, il punto più alto della Spagna. È breve ma ripido, e l'accesso è limitato: serve un permesso gratuito, da richiedere sul sito dei Parchi Nazionali, che in alta stagione si esaurisce con settimane di anticipo. In cima si sente l'odore di zolfo delle fumarole e la vista abbraccia buona parte dell'arcipelago. Vai con calma: l'altitudine si fa sentire.",
+        "md": "Il sentiero di Telesforo Bravo collega La Rambleta al cratere del Teide, a 3.715 metri, il punto più alto della Spagna. È breve ma ripido, e l'accesso è limitato: serve un permesso da prenotare su Tenerife ON, a pagamento per chi non risiede a Tenerife, che in alta stagione si esaurisce con settimane di anticipo. In cima si sente l'odore di zolfo delle fumarole e la vista abbraccia buona parte dell'arcipelago. Vai con calma: l'altitudine si fa sentire.",
         "image": "teide-cumbre"
       },
       {
@@ -80,7 +80,7 @@
       },
       {
         "title": "Camminare fino alla Montaña Blanca",
-        "md": "La Montaña Blanca, coperta di pomice chiara e punteggiata di grandi blocchi di lava nera chiamati «uova del Teide», si sale per una pista semplice che parte dalla TF-21. Sono due o tre ore tra andata e ritorno, con vista su Las Cañadas. Dalla sua cima parte il sentiero che prosegue fino al Refugio de Altavista e alla vetta, una salita dura di oltre 1.300 metri di dislivello dalla strada, solo per chi è in buona forma.",
+        "md": "La Montaña Blanca, coperta di pomice chiara e punteggiata di grandi blocchi di lava nera chiamati «uova del Teide», si sale per una pista semplice che parte dalla TF-21. Sono due o tre ore tra andata e ritorno, con vista su Las Cañadas. Dalla sua cima parte il sentiero che prosegue fino al Refugio de Altavista e alla vetta, una salita dura di oltre 1.300 metri di dislivello dalla strada, solo per chi è in buona forma. Anche questo sentiero della Montaña Blanca (n. 7) è a pagamento per i non residenti e si prenota su Tenerife ON.",
         "image": "teide-montana-blanca"
       },
       {

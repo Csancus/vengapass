@@ -17,7 +17,7 @@
       },
       {
         "h2": "Seilbahn und Aufstieg zum Gipfel",
-        "md": "Die Teide-Seilbahn startet an der Talstation auf rund 2.350 Metern und bringt dich in wenigen Minuten nach La Rambleta auf rund 3.555 Metern. Von dort führen kurze Wege zu den Aussichtspunkten La Fortaleza und Pico Viejo. Für den Weg zum Krater über den Sendero de Telesforo Bravo brauchst du zwingend eine kostenlose Genehmigung, die du rechtzeitig auf der Website der Nationalparks beantragst; in der Hochsaison ist sie schnell vergeben. Die Alternative ist der Aufstieg zu Fuß ab der Montaña Blanca, ein harter Anstieg mit mehr als 1.300 Höhenmetern, oder eine Übernachtung im Refugio de Altavista.\n\nBei starkem Wind oder Eis fährt die Seilbahn nicht, prüf also vorher ihren Status. In dieser Höhe ist der Sauerstoff knapp: Für Menschen mit Herz- oder Atemwegsproblemen, Schwangere und sehr kleine Kinder wird die Fahrt nicht empfohlen."
+        "md": "Die Teide-Seilbahn startet an der Talstation auf rund 2.350 Metern und bringt dich in wenigen Minuten nach La Rambleta auf rund 3.555 Metern. Von dort führen kurze Wege zu den Aussichtspunkten La Fortaleza und Pico Viejo. Für den Weg zum Krater über den Sendero de Telesforo Bravo brauchst du zwischen 9 und 17 Uhr zwingend eine Genehmigung, die du rechtzeitig über Tenerife ON reservierst und die für alle, die nicht auf Teneriffa wohnen, kostenpflichtig ist (gratis für Einwohner und Kinder unter 14 Jahren); in der Hochsaison ist sie schnell vergeben. Die Alternative ist der Aufstieg zu Fuß ab der Montaña Blanca, für Nichtresidenten ebenfalls kostenpflichtig, ein harter Anstieg mit mehr als 1.300 Höhenmetern, oder eine Übernachtung im Refugio de Altavista.\n\nBei starkem Wind oder Eis fährt die Seilbahn nicht, prüf also vorher ihren Status. In dieser Höhe ist der Sauerstoff knapp: Für Menschen mit Herz- oder Atemwegsproblemen, Schwangere und sehr kleine Kinder wird die Fahrt nicht empfohlen."
       },
       {
         "h2": "Sterne und geschützter Himmel",
@@ -45,7 +45,7 @@
       { "label": "Gemeinde mit dem größten Anteil am Park", "value": "La Orotava" }
     ],
     "faq": [
-      { "q": "Brauche ich eine Genehmigung für den Teide?", "a": "Nur für das letzte Stück bis zum Krater, den Sendero de Telesforo Bravo, der in La Rambleta beginnt. Die Genehmigung ist kostenlos und wird rechtzeitig online beantragt. Für den Parkbesuch, die Straßen oder die Seilbahn brauchst du keine." },
+      { "q": "Brauche ich eine Genehmigung für den Teide?", "a": "Nur für das letzte Stück bis zum Krater, den Sendero de Telesforo Bravo, der in La Rambleta beginnt. Die Genehmigung wird rechtzeitig über Tenerife ON reserviert und gilt zwischen 9 und 17 Uhr. Sie kostet 15 € für Besucher von außerhalb der Kanaren und 6 € für Bewohner der anderen Inseln; für Einwohner Teneriffas und Kinder unter 14 Jahren ist sie gratis. Für den Parkbesuch, die Straßen oder die Seilbahn brauchst du keine." },
       { "q": "Wie viel Zeit brauche ich für den Teide-Nationalpark?", "a": "Ein halber Tag reicht für eine Rundfahrt mit dem Auto mit Stopps an den Aussichtspunkten und den Roques de García. Wenn du mit der Seilbahn fahren oder wandern willst, plane einen ganzen Tag ein." },
       { "q": "Schneit es auf dem Teide?", "a": "Ja. Fast jeden Winter fällt Schnee auf dem Gipfel und manchmal in Las Cañadas, meist zwischen Dezember und März. Informiere dich vor der Fahrt über den Straßenzustand." },
       { "q": "Kann ich mit dem Motorrad auf den Teide fahren?", "a": "Ja, die Straßen im Park sind für alle Fahrzeuge offen und bei Motorradfahrern sehr beliebt. Wenn du lieber mit Guide fährst, gibt es die [geführte Motorradtour zum Teide](/producto/tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife)." }
@@ -65,7 +65,7 @@
       },
       {
         "title": "Mit Genehmigung auf den Gipfel",
-        "md": "Der Sendero de Telesforo Bravo verbindet La Rambleta mit dem Krater des Teide auf 3.715 Metern, dem höchsten Punkt Spaniens. Er ist kurz, aber steil, und der Zugang ist begrenzt: Du brauchst eine kostenlose Genehmigung, die du auf der Website der Nationalparks beantragst und die in der Hochsaison Wochen im Voraus vergeben ist. Am Gipfel riecht es wegen der Fumarolen nach Schwefel, und der Blick reicht über einen großen Teil des Archipels. Lass es langsam angehen: Die Höhe macht sich bemerkbar.",
+        "md": "Der Sendero de Telesforo Bravo verbindet La Rambleta mit dem Krater des Teide auf 3.715 Metern, dem höchsten Punkt Spaniens. Er ist kurz, aber steil, und der Zugang ist begrenzt: Du brauchst eine Genehmigung, die du über Tenerife ON reservierst, die für Nichtresidenten kostenpflichtig ist und die in der Hochsaison Wochen im Voraus vergeben ist. Am Gipfel riecht es wegen der Fumarolen nach Schwefel, und der Blick reicht über einen großen Teil des Archipels. Lass es langsam angehen: Die Höhe macht sich bemerkbar.",
         "image": "teide-cumbre"
       },
       {
@@ -80,7 +80,7 @@
       },
       {
         "title": "Zur Montaña Blanca wandern",
-        "md": "Die Montaña Blanca, bedeckt mit hellem Bimsstein und übersät mit großen schwarzen Lavablöcken, den sogenannten „Huevos del Teide“ (Teide-Eiern), besteigst du über eine einfache Piste, die an der TF-21 beginnt. Hin und zurück sind es zwei bis drei Stunden, mit Blick über Las Cañadas. Von ihrem Gipfel startet der Weg weiter zum Refugio de Altavista und zum Gipfel, ein harter Aufstieg mit mehr als 1.300 Höhenmetern ab der Straße, nur für gut Trainierte.",
+        "md": "Die Montaña Blanca, bedeckt mit hellem Bimsstein und übersät mit großen schwarzen Lavablöcken, den sogenannten „Huevos del Teide“ (Teide-Eiern), besteigst du über eine einfache Piste, die an der TF-21 beginnt. Hin und zurück sind es zwei bis drei Stunden, mit Blick über Las Cañadas. Von ihrem Gipfel startet der Weg weiter zum Refugio de Altavista und zum Gipfel, ein harter Aufstieg mit mehr als 1.300 Höhenmetern ab der Straße, nur für gut Trainierte. Dieser Weg über die Montaña Blanca (Nr. 7) ist für Nichtresidenten ebenfalls kostenpflichtig und wird über Tenerife ON reserviert.",
         "image": "teide-montana-blanca"
       },
       {

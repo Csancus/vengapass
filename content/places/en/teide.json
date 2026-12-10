@@ -17,7 +17,7 @@
       },
       {
         "h2": "The cable car and climbing to the summit",
-        "md": "The Teide cable car leaves the base station at around 2,350 metres and climbs in a few minutes to La Rambleta, at about 3,555 metres. From there, short paths lead to the La Fortaleza and Pico Viejo viewpoints. To reach the crater on the Telesforo Bravo trail you need a free permit, applied for in advance on the Spanish National Parks website; in high season they go fast. The alternative is to hike up from Montaña Blanca, a tough climb of more than 1,300 metres, or to spend the night at the Altavista mountain refuge.\n\nThe cable car shuts in high winds or icy conditions, so check before you set off. At that altitude the air is thin: the trip isn't recommended for anyone with heart or breathing problems, pregnant women or very young children."
+        "md": "The Teide cable car leaves the base station at around 2,350 metres and climbs in a few minutes to La Rambleta, at about 3,555 metres. From there, short paths lead to the La Fortaleza and Pico Viejo viewpoints. To reach the crater on the Telesforo Bravo trail you need a permit between 9:00 and 17:00, booked in advance on Tenerife ON and paid for anyone who doesn't live on Tenerife (free for residents and under-14s); in high season they go fast. The alternative is to hike up from Montaña Blanca, also paid for non-residents, a tough climb of more than 1,300 metres, or to spend the night at the Altavista mountain refuge.\n\nThe cable car shuts in high winds or icy conditions, so check before you set off. At that altitude the air is thin: the trip isn't recommended for anyone with heart or breathing problems, pregnant women or very young children."
       },
       {
         "h2": "Stargazing and protected skies",
@@ -45,7 +45,7 @@
       { "label": "Municipality with most of the park", "value": "La Orotava" }
     ],
     "faq": [
-      { "q": "Do I need a permit to climb Teide?", "a": "Only for the final stretch to the crater, the Telesforo Bravo trail from La Rambleta. The permit is free and must be booked online in advance. You don't need one to enter the park, drive its roads or ride the cable car." },
+      { "q": "Do I need a permit to climb Teide?", "a": "Only for the final stretch to the crater, the Telesforo Bravo trail from La Rambleta. The permit is booked in advance on Tenerife ON and required between 9:00 and 17:00. It costs €15 for visitors from outside the Canary Islands and €6 for residents of the other islands; it's free for Tenerife residents and under-14s. You don't need one to enter the park, drive its roads or ride the cable car." },
       { "q": "How long do I need to visit Teide National Park?", "a": "Half a day is enough to drive through with stops at the viewpoints and the Roques de García. If you want to take the cable car or walk a trail, allow a full day." },
       { "q": "Does it snow on Teide?", "a": "Yes. Most winters bring snow to the summit and sometimes to Las Cañadas, usually between December and March. Check the road status before heading up." },
       { "q": "Can I ride up Teide on a motorbike?", "a": "Yes, the park roads are open to all vehicles and are a favourite with bikers. If you'd rather go with a guide, there's the [guided motorbike tour to Teide](/producto/tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife)." }
@@ -65,7 +65,7 @@
       },
       {
         "title": "Reach the summit with a permit",
-        "md": "The Telesforo Bravo trail links La Rambleta with Teide's crater at 3,715 metres, the highest point in Spain. It's short but steep, and numbers are capped: you need a free permit from the National Parks website, which in high season is snapped up weeks ahead. At the top there's a whiff of sulphur from the fumaroles, and the view takes in much of the archipelago. Take it slowly: you'll feel the altitude.",
+        "md": "The Telesforo Bravo trail links La Rambleta with Teide's crater at 3,715 metres, the highest point in Spain. It's short but steep, and numbers are capped: you need a permit booked on Tenerife ON, paid for anyone who doesn't live on Tenerife, which in high season is snapped up weeks ahead. At the top there's a whiff of sulphur from the fumaroles, and the view takes in much of the archipelago. Take it slowly: you'll feel the altitude.",
         "image": "teide-cumbre"
       },
       {
@@ -80,7 +80,7 @@
       },
       {
         "title": "Walk up Montaña Blanca",
-        "md": "Montaña Blanca, covered in pale pumice and dotted with great boulders of black lava known as 'Teide's eggs', is climbed on an easy track from the TF-21. Allow two to three hours there and back, with views over Las Cañadas. From the top, the path continues to the Altavista refuge and the summit, a gruelling ascent of more than 1,300 metres from the road, only for the properly fit.",
+        "md": "Montaña Blanca, covered in pale pumice and dotted with great boulders of black lava known as 'Teide's eggs', is climbed on an easy track from the TF-21. Allow two to three hours there and back, with views over Las Cañadas. From the top, the path continues to the Altavista refuge and the summit, a gruelling ascent of more than 1,300 metres from the road, only for the properly fit. This Montaña Blanca trail (no. 7) is also paid for non-residents and booked on Tenerife ON.",
         "image": "teide-montana-blanca"
       },
       {
