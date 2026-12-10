@@ -426,9 +426,34 @@ UNVERIFIABLE (cont.):
 - tacoronte — Agua García laurisilva trails (no source found)
 - area-metropolitana — "unos 60 km" TFN–TFS (about 66 km by road)
 
+### el-sauzal (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + 8 items | Casa del Vino (Finca La Baranda, Cabildo, 17th-c. hacienda, museum, tastings); Casa de la Miel in the same estate (Calle San Simón); Parque de Los Lavaderos (stepped garden with waterfalls, sea views); Mirador de La Garañona on the cliffs; fiestas de San Pedro mid-June to early July | confirmed (Ravelo barrio not found in searches; fiesta dates vary yearly, text says "finales de junio") | https://www.tenerife.es/portalcabtfe/en/themes/agricultura/productos-de-tenerife/el-vino/la-casa-del-vino?view=item , https://www.tenerife.es/portalcabtfe/en/informacion-para/agricultores-y-ganaderos/agricultura/productos-de-tenerife/la-miel/la-casa-de-la-miel , https://www.webtenerife.co.uk/tenerife/the-island/municipalities/sauzal/places-interest/parque-lavaderos/ , https://www.webtenerife.co.uk/events/2023/06/fiestas-de-san-pedro-apostol-el-sauzal-2023/ | none |
+
+### la-matanza-de-acentejo (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + 8 items | battle 1494 (first) and Dec 1495 (second, already fixed); mercadillo del agricultor weekends (8:00–14/15:00); guachinches in the municipality; iglesia de El Salvador and patronal fiestas | confirmed; the patronal fiesta dates are inconsistent between sources (the text gives none) | https://mercadillos.org/es/la-matanza-de-acentejo/mercadillo-la-matanza-de-acentejo , https://www.webtenerife.co.uk/tenerife/the-island/municipalities/matanza-acentejo/ , https://es.hispanopedia.com/wiki/La_Matanza_de_Acentejo | none |
+
+### la-victoria-de-acentejo (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + 8 items | second battle 25 Dec 1495 (settled); patron Nuestra Señora de la Encarnación, fiestas in August (main day 30 Aug 2026); Mirador de Humboldt "en el municipio vecino de Santa Úrsula"; El Bollullo in La Orotava | confirmed; Humboldt viewpoint sits on the boundary (sources list Santa Úrsula or La Orotava), kept | https://fiestas.lavictoriadeacentejo.es/wp-content/uploads/2026/08/AAFF-Programa-2026.pdf , https://www.hellocanaryislands.com/viewpoints/tenerife/mirador-de-humboldt/ , https://www.webtenerife.co.uk/what-see/lookout-points/mirador-humboldt/ | none |
+
+### santa-ursula (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + 8 items | patron Santa Úrsula, fiestas in October; Mirador de Humboldt in Cuesta de la Villa (a barrio of Santa Úrsula per OSM wiki); Humboldt visit 1799; El Bollullo and Los Patos (black sand, in La Orotava, steep access; Los Patos can be closed for rockfall) | confirmed | https://www.hellocanaryislands.com/events/tenerife/patronal-festivities-of-santa-ursula , https://wiki.openstreetmap.org/wiki/ES:Santa_%C3%9Arsula , https://tfgeoturismo.involcan.org/wp-content/uploads/2020/01/Ficha-33.pdf , https://lamaletainquieta.com/el-bollullo/ | none |
+
+UNVERIFIABLE (cont.):
+- la-victoria / santa-ursula / norte / top10/miradores — Mirador de Humboldt municipality (Santa Úrsula vs La Orotava; boundary)
+- santa-ursula — Los Patos closure status (some sites say closed for rockfall; text does not mention)
+- el-sauzal — Ravelo barrio description (no source)
+
 ## Remaining (not yet checked)
 
 - Re-run done in run 2 (3 searches per page): arico, fasnia, arafo, candelaria, guimar, santa-cruz-de-tenerife (todo), el-rosario.
-- Not started: el-sauzal, la-matanza-de-acentejo, la-victoria-de-acentejo, santa-ursula, la-orotava, puerto-de-la-cruz, los-realejos, san-juan-de-la-rambla, la-guancha, icod-de-los-vinos, norte, teide, garachico, el-tanque, los-silos, buenavista-del-norte, santiago-del-teide, guia-de-isora, oeste, tenerife.
+- Not started: la-orotava, puerto-de-la-cruz, los-realejos, san-juan-de-la-rambla, la-guancha, icod-de-los-vinos, norte, teide, garachico, el-tanque, los-silos, buenavista-del-norte, santiago-del-teide, guia-de-isora, oeste, tenerife.
 - All 13 top-10 files (130 items).
 - The known fixes (second battle of Acentejo 1495, Teide permit on Tenerife ON, Barranco del Infierno in top10/senderismo and top10/sur, carnival "febrero o marzo") are **applied** in places, top-10 pages and articles (see "Disputed points settled"). The pages above still need their own full fact-check.
