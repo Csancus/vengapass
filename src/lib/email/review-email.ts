@@ -46,10 +46,10 @@ const TX: Record<Lang, T> = {
     star: (n) => `${n} out of 5 stars`,
   },
   fr: {
-    subject: (v) => `Alors, c’était comment chez ${v} ?`,
+    subject: (v) => `Alors, c’était comment chez ${v} ?`,
     pre: "Votre avis aide d’autres voyageurs à choisir. Cela ne prend qu’une minute.",
     hi: (n) => (n ? `Bonjour ${n},` : "Bonjour,"),
-    p: (t, v) => `Vous avez récemment utilisé votre bon « ${t} » chez ${v}. Comment cela s’est-il passé ?`,
+    p: (t, v) => `Vous avez récemment utilisé votre bon « ${t} » chez ${v}. Comment cela s’est-il passé ?`,
     ask: "Cliquez directement sur une étoile et, si vous le souhaitez, ajoutez quelques mots. Cela ne prend qu’une minute.",
     cta: "Donner mon avis",
     valid: "Ce lien vous est personnel et permet de laisser un seul avis pendant 60 jours.",

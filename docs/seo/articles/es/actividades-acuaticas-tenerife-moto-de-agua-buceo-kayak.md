@@ -64,7 +64,7 @@ Algunas de las zonas más conocidas:
 - **Las Galletas y Montaña Amarilla** (sur): fondos variados y agua tranquila.
 - **Los Cristianos:** inmersiones sencillas cerca del puerto.
 - **El Puertito de Adeje:** famoso por sus tortugas.
-- **Abades** (este): agua tranquila y arena con praderas marinas, ideal para empezar.
+- **Abades** (este): playa de callaos (cantos rodados), agua tranquila y praderas marinas, ideal para empezar.
 - **Radazul y Tabaiba** (este): mucha vida y a un paso de Santa Cruz.
 - **Garachico y Puerto de la Cruz** (norte): más expuestos al mar de fondo, pero espectaculares cuando está en calma.
 

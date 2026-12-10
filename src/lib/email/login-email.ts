@@ -61,7 +61,7 @@ const TX: Record<Lang, T> = {
     pNew: "Dein Konto ist fast fertig. Tippe auf den Button, um deine E-Mail zu bestätigen und dich anzumelden: Dort findest du deine Gutscheine, Bestellungen und Favoriten.",
     cta: "Bei Vengapass anmelden",
     ctaNew: "Bestätigen und anmelden",
-    valid: "Der Link funktioniert einmal und läuft nach 1 Stunde ab.",
+    valid: "Der Link ist nur einmal gültig und läuft nach 1 Stunde ab.",
     alt: "Der Button funktioniert nicht? Kopiere diesen Link in deinen Browser:",
     ignore: "Wenn du das nicht angefordert hast, ignoriere diese E-Mail: Ohne diesen Link kommt niemand in dein Konto.",
     team: "Dein Vengapass-Team",

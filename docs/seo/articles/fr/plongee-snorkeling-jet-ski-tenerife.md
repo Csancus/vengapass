@@ -40,7 +40,7 @@ Conditions habituelles : savoir nager, être en bonne santé (questionnaire mé
 Un masque, un tuba et une mer calme, il n'en faut pas plus. Quelques spots réputés pour le snorkeling à Tenerife :
 
 - **El Puertito de Armeñime (Adeje)** : petite crique célèbre pour ses tortues vertes. Bondée en milieu de journée : venez tôt.
-- **Abades** : un littoral rocheux et peu construit sur la côte est, à l'eau très transparente.
+- **Abades** : une plage de galets peu construite sur la côte est, à l'eau très transparente.
 - **Las Galletas et Costa del Silencio** : fonds rocheux très poissonneux, près de la réserve marine.
 - **La Caleta (Costa Adeje)** : petites criques et rochers, à deux pas des restaurants de poisson.
 - **Los Gigantes et Playa de la Arena** : au pied des falaises, une eau superbe par mer calme.

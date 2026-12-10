@@ -196,7 +196,7 @@ const VT: Record<PdfLang, {
       "Wer reserviert und nicht erscheint, ohne mindestens 24 Stunden vorher abzusagen, verliert den Gutschein (gilt als eingelöst).",
     ],
     status: { canjeado: "EINGELÖST", caducado: "ABGELAUFEN", reembolsado: "ERSTATTET" },
-    foot: "Keine Erstattung, außer in den in den AGB vorgesehenen Fällen.",
+    foot: "Keine Erstattung, außer in den Fällen, die die AGB vorsehen.",
   },
   it: {
     title: "Il tuo buono VENGA!PASS",

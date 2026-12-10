@@ -93,7 +93,7 @@ const T = {
       { t: "Dépensez moins", d: "Des réductions exclusives sur des expériences et des restaurants locaux." },
       { t: "Un large choix", d: "Gastronomie, activités, bien-être, sorties et bien plus encore." },
       { t: "Simple et rapide", d: "Achetez en ligne en quelques secondes et recevez votre code dans la foulée." },
-      { t: "Sans prise de tête", d: "Des codes uniques, valables et faciles à utiliser." },
+      { t: "Sans prise de tête", d: "Des codes uniques, valides et faciles à utiliser." },
       { t: "Idéal à offrir", d: "Un bon cadeau sans mention du prix, prêt à imprimer ou à transférer." },
       { t: "Sûr et fiable", d: "Paiements 100 % sécurisés avec Stripe et établissements vérifiés." },
     ],

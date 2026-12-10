@@ -26,7 +26,7 @@ Zum Schnorcheln auf Teneriffa brauchst du nicht viel: Maske, Schnorchel, eventue
 - **[La Caleta in Costa Adeje](/de/teneriffa/costa-adeje/la-caleta):** felsige Buchten mit vielen Fischen, gut vom Ufer aus erreichbar. Pass auf Seeigel auf und geh nur bei ruhiger See rein.
 - **El Puertito (bei Armeñime, Adeje):** eine kleine Bucht, bekannt für Meeresschildkröten, die oft nah ans Ufer kommen.
 - **Alcalá (Guía de Isora):** kleiner Ort mit Naturbecken und Treppen ins Meer.
-- **Abades (Arico):** eine geschützte Bucht an der Ostküste mit ruhigem Wasser.
+- **Abades (Arico):** eine geschützte Bucht an der Ostküste mit Kieselstrand und ruhigem Wasser.
 - **Las Galletas:** Fischerort im Süden mit klarer Sicht bei gutem Wetter.
 
 Grundregeln: Schnorchel nie allein, mach bei Wind und Wellen lieber einen Strandtag und halt Abstand zu Booten und Hafeneinfahrten. Fass keine Tiere an und füttere sie nicht.

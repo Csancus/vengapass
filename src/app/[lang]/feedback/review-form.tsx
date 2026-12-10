@@ -42,14 +42,14 @@ const T: Record<Lang, Copy> = {
     },
   },
   fr: {
-    rating: "Votre note", comment: "Dites-nous en plus (facultatif)", commentPh: "Qu’avez-vous aimé ? Que pourrait-on améliorer ?",
+    rating: "Votre note", comment: "Dites-nous en plus (facultatif)", commentPh: "Qu’avez-vous aimé ? Que pourrait-on améliorer ?",
     note: "Nous publions votre note avec votre prénom. Votre e-mail n’est jamais affiché.", submit: "Envoyer mon avis", sending: "Envoi…",
-    ok: "Merci pour votre avis !", okP: "Il compte déjà dans la note de l’offre et aide d’autres voyageurs à choisir.",
+    ok: "Merci pour votre avis !", okP: "Il compte déjà dans la note de l’offre et aide d’autres voyageurs à choisir.",
     ratingErr: "Attribuez entre 1 et 5 étoiles.", stars: (n) => `${n} étoile${n > 1 ? "s" : ""} sur 5`, back: "Voir d’autres activités à Tenerife", general: "Accéder au formulaire d’avis",
     states: {
       invalid: ["Ce lien n’est pas valide", "Vérifiez que vous avez ouvert le lien complet de l’e-mail. Si cela ne fonctionne toujours pas, répondez à cet e-mail et nous vous aiderons."],
       expired: ["Ce lien a expiré", "Les liens pour donner son avis sont valables 60 jours. Si vous souhaitez tout de même nous raconter votre expérience, utilisez notre formulaire d’avis."],
-      reviewed: ["Vous avez déjà donné votre avis", "Chaque bon ne peut être noté qu’une fois. Merci pour votre retour !"],
+      reviewed: ["Vous avez déjà donné votre avis", "Chaque bon ne peut être noté qu’une fois. Merci pour votre retour !"],
       unavailable: ["Impossible d’enregistrer votre avis pour le moment", "Un problème est survenu de notre côté. Réessayez un peu plus tard avec le même lien."],
     },
   },

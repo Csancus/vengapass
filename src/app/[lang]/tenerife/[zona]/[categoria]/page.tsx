@@ -82,7 +82,7 @@ const T = {
     home: "Главная",
     listH2: (c: string, z: string) => `${c} в ${z} со скидкой`,
     title: (c: string, z: string) => `${c} в ${z}: предложения и скидки`,
-    desc: (c: string, z: string) => `${c} в ${z}, Тенерифе: выгодные предложения. Купите купон онлайн и платите меньше.`,
+    desc: (c: string, z: string) => `${c} в ${z}, Тенерифе: выгодные предложения. Оформите купон онлайн и платите меньше.`,
     h1: (c: string, z: string) => `${c} в ${z}`,
     intro: (intro: string, z: string) => `${intro} Избранные предложения в ${z}.`,
     empty: (c: string, z: string) => `В категории «${c}» в ${z} пока нет предложений.`,
