@@ -53,7 +53,7 @@ Ein Klassiker unter den Ausflügen im Süden Teneriffas ist der Tagestrip nach *
 
 ## Motorradtouren
 
-Für Motorradfans ist Teneriffa ein kleines Paradies: perfekter Asphalt, unzählige Kurven und über 2.000 Höhenmeter auf wenigen Kilometern. Geführte Touren mit einem einheimischen Guide, der Strecken und Aussichtspunkte kennt, gibt es zum Beispiel hierhin:
+Für Motorradfans ist Teneriffa ein kleines Paradies: perfekter Asphalt, unzählige Kurven und über 2.000 Höhenmeter auf wenigen Kilometern. Geführte Touren mit einem einheimischen Guide, der Strecken und Aussichtspunkte kennt, gibt es zum Beispiel auf diesen Routen:
 
 - **Teide:** von der Küste durch den Kiefernwald in die Vulkanlandschaft.
 - **Anaga:** ein ganzer Tag durch den Lorbeerwald und über die Bergkämme im Nordosten.

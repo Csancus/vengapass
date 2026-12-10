@@ -31,7 +31,7 @@ Denk an die Höhenunterschiede: An der Küste sind es 22 Grad, in Anaga ist es v
 - Sonnenschutz, Kopfbedeckung und mindestens 1,5 Liter Wasser pro Person
 - Proviant, denn unterwegs gibt es oft keine Einkehr
 
-Viele Wege gehören zum offiziellen Netz des Cabildo de Tenerife und mit Farbmarkierungen (PR, SL, GR) ausgeschildert. Check vor jeder Tour, ob der Weg offen ist: Nach Unwettern oder Waldbränden werden Abschnitte gesperrt.
+Viele Wege gehören zum offiziellen Netz des Cabildo de Tenerife und sind mit Farbmarkierungen (PR, SL, GR) ausgeschildert. Prüf vor jeder Tour, ob der Weg offen ist: Nach Unwettern oder Waldbränden werden Abschnitte gesperrt.
 
 ## Anaga: Cruz del Carmen und Taganana
 
@@ -114,7 +114,7 @@ Von Oktober bis Mai ist es am angenehmsten. Im Sommer solltest du früh starten,
 
 ### Ist die Masca-Schlucht geöffnet?
 
-Das ändert sich immer wieder. In den letzten Jahren gab es Sperrungen und eine Reservierungspflicht. Check den aktuellen Stand vor dem Besuch beim Cabildo de Tenerife.
+Das ändert sich immer wieder. In den letzten Jahren gab es Sperrungen und eine Reservierungspflicht. Prüf den aktuellen Stand vor dem Besuch beim Cabildo de Tenerife.
 
 ### Brauche ich eine Genehmigung für den Teide?
 

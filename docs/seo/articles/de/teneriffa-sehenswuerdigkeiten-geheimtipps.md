@@ -88,7 +88,7 @@ Nur ein paar Minuten tiefer liegt **Puerto de la Cruz**, der klassische Urlaubso
 
 **Garachico** war einst der wichtigste Hafen der Insel, bis ein Vulkanausbruch 1706 große Teile davon unter Lava begrub. Heute ist es ein ruhiges, sehr fotogenes Städtchen. Die Lava hat an der Küste Naturbecken geformt, El Caletón, in denen du bei ruhiger See baden kannst. Auf dem Weg liegt Icod de los Vinos mit dem berühmten Drachenbaum (*Drago milenario*).
 
-**Masca** ist ein Bergdorf im Teno-Gebirge, erreichbar über eine spektakuläre, aber sehr enge Serpentinenstraße. Schon die Fahrt und der Blick in die Schlucht lohnen sich. Für die Wanderung durch die Masca-Schlucht gelten seit einigen Jahren Zugangsregeln, zeitweise war sie ganz gesperrt. Check den aktuellen Stand beim Cabildo de Tenerife, bevor du losgehst.
+**Masca** ist ein Bergdorf im Teno-Gebirge, erreichbar über eine spektakuläre, aber sehr enge Serpentinenstraße. Schon die Fahrt und der Blick in die Schlucht lohnen sich. Für die Wanderung durch die Masca-Schlucht gelten seit einigen Jahren Zugangsregeln, zeitweise war sie ganz gesperrt. Prüf den aktuellen Stand beim Cabildo de Tenerife, bevor du losgehst.
 
 ## Los Gigantes
 
@@ -126,7 +126,7 @@ Für den Weg bis zum Gipfel ja. Die Genehmigung wird früh über Tenerife ON res
 
 ### Kann ich die Masca-Schlucht einfach so wandern?
 
-Nicht unbedingt. In den letzten Jahren gab es Sperrungen und eine Reservierungspflicht. Check vor dem Besuch den aktuellen Stand beim Cabildo de Tenerife.
+Nicht unbedingt. In den letzten Jahren gab es Sperrungen und eine Reservierungspflicht. Prüf vor dem Besuch den aktuellen Stand beim Cabildo de Tenerife.
 
 ### Wie viele Tage brauche ich für Teneriffa?
 

@@ -69,7 +69,7 @@ Surfen kannst du auf Teneriffa das ganze Jahr, im Winter sind die Wellen meist g
 
 **El Médano:** das Mekka zum Kitesurfen und Windsurfen auf Teneriffa. Der Passat weht hier fast konstant, besonders im Sommer. Im Ort gibt es zahlreiche Schulen und Verleihe. Rund um die Montaña Roja und an der Playa de La Tejita gibt es verschiedene Bereiche; halt dich an die Regeln, wo Kites und Surfer erlaubt sind. Mehr zum Ort auf unserer [Seite zu El Médano](/de/teneriffa/el-medano).
 
-Für Anfänger gilt: Buch am Anfang lieber eine Stunde mit Surflehrer, statt dich allein in die Wellen zu stürzen. Die Schulen stellen Brett und Neoprenanzug, kennen die Gezeiten und wissen, welcher Strand an welchem Tag passt. Wer schon surft und nur ein Brett leihen will, findet in Las Américas und El Médano mehrere Surfshops.
+Für Anfänger gilt: Buch zum Einstieg lieber eine Stunde bei einem Surflehrer, statt dich allein in die Wellen zu stürzen. Die Schulen stellen Brett und Neoprenanzug, kennen die Gezeiten und wissen, welcher Strand an welchem Tag passt. Wer schon surft und nur ein Brett leihen will, findet in Las Américas und El Médano mehrere Surfshops.
 
 Ein Surfkurs für Einsteiger kostet meist etwa 30–60 € pro Einheit, je nach Dauer und Gruppengröße. Kitesurfen ist deutlich teurer, weil es Einzelunterricht und mehr Ausrüstung braucht.
 
