@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: weekly-tests
+  group: ci-baseline
   cancel-in-progress: false
 
 jobs:
