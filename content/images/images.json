@@ -441,6 +441,23 @@
       "ru": "Улица Либертад в Арафо: белые и цветные двухэтажные дома"
     }
   },
+  "arafo-colada-1705": {
+    "file": "/places/arafo/volcan-siete-fuentes.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Mike Peel (www.mikepeel.net)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:At_Tenerife_2022_009.jpg",
+    "alt": {
+      "es": "Conos negros de Siete Fuentes, primera boca de la erupción de 1704-1705 que acabó con el volcán de Arafo",
+      "en": "Black cones of Siete Fuentes, first vent of the 1704-1705 eruptions that ended with the Arafo volcano",
+      "fr": "Cônes noirs de Siete Fuentes, première bouche des éruptions de 1704-1705 achevées par le volcan d'Arafo",
+      "de": "Schwarze Kegel von Siete Fuentes, erster Schlot der Ausbrüche 1704-1705, die mit dem Arafo-Vulkan endeten",
+      "it": "Coni neri di Siete Fuentes, prima bocca delle eruzioni del 1704-1705 concluse dal vulcano di Arafo",
+      "ru": "Чёрные конусы Сьете-Фуэнтес, первого жерла извержений 1704-1705 гг., завершившихся вулканом Арафо"
+    }
+  },
   "arafo-cover": {
     "file": "/places/arafo/volcan-de-arafo.webp",
     "w": 1600,
@@ -490,6 +507,23 @@
       "de": "Kirche San Juan Degollado in Arafo mit Glockenturm und Laterne",
       "it": "La chiesa di San Juan Degollado ad Arafo, il campanile e un lampione",
       "ru": "Церковь Сан-Хуан-Дегольядо в Арафо, колокольня и фонарь на площади"
+    }
+  },
+  "arafo-pinar": {
+    "file": "/places/arafo/pinar-corona-forestal.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Josefir Instantes",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pinar_subiendo_hacia_el_Teide.jpg",
+    "alt": {
+      "es": "Pinar canario de la Corona Forestal en la subida al Teide, por encima de las nubes",
+      "en": "Canary pine forest of the Corona Forestal on the way up to Teide, above the clouds",
+      "fr": "Pinède canarienne de la Corona Forestal en montant vers le Teide, au-dessus des nuages",
+      "de": "Kanarischer Kiefernwald der Corona Forestal auf dem Weg zum Teide, über den Wolken",
+      "it": "Pineta canaria della Corona Forestal salendo verso il Teide, sopra le nuvole",
+      "ru": "Канарский сосновый лес Корона-Форесталь по дороге к Тейде, над облаками"
     }
   },
   "arafo-ruta-valle": {
@@ -1818,6 +1852,23 @@
       "ru": "Папас арругадас — канарский «морщинистый» картофель с красным и зелёным мохо"
     }
   },
+  "fasnia-volcan": {
+    "file": "/places/fasnia/volcan-de-fasnia.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "El fosilmaníaco",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volc%C3%A1n_de_Fasnia.JPG",
+    "alt": {
+      "es": "El cono oscuro del volcán de Fasnia, que entró en erupción en 1705, en la cumbre bajo el Teide",
+      "en": "The dark cinder cone of the Fasnia volcano, which erupted in 1705, high up below Teide",
+      "fr": "Le cône sombre du volcan de Fasnia, entré en éruption en 1705, sur les hauteurs sous le Teide",
+      "de": "Der dunkle Schlackenkegel des Vulkans von Fasnia, 1705 ausgebrochen, im Hochland unter dem Teide",
+      "it": "Il cono scuro del vulcano di Fasnia, eruttato nel 1705, in quota sotto il Teide",
+      "ru": "Тёмный шлаковый конус вулкана Фасния, извергавшегося в 1705 году, на высоте под Тейде"
+    }
+  },
   "garachico-casco-historico": {
     "file": "/places/garachico/calle-casco.webp",
     "w": 1200,
@@ -2379,6 +2430,23 @@
       "ru": "Вулканический конус и лавовое поле Мальпаис-де-Гуимар с молочаями"
     }
   },
+  "guimar-mirador-don-martin": {
+    "file": "/places/guimar/valle-de-guimar-panoramica.webp",
+    "w": 1024,
+    "h": 408,
+    "author": "Mataparda",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://www.flickr.com/photos/52537477@N00/2345051357",
+    "alt": {
+      "es": "Panorámica del Valle de Güímar, el casco y la costa desde la ladera",
+      "en": "Panorama of the Güímar valley, town and coast seen from the La Ladera hillside",
+      "fr": "Panorama de la vallée de Güímar, du bourg et de la côte depuis le versant de La Ladera",
+      "de": "Panorama des Güímar-Tals mit Ort und Küste vom Hang La Ladera aus",
+      "it": "Panorama della valle di Güímar, del paese e della costa dal versante di La Ladera",
+      "ru": "Панорама долины Гуимар, городка и побережья со склона Ла-Ладера"
+    }
+  },
   "guimar-piramides": {
     "file": "/places/guimar/piramides.webp",
     "w": 1200,
@@ -2683,6 +2751,23 @@
       "de": "Steinturm der Kirche Dulce Nombre de Jesús und ockerfarbene Gebäude, La Guancha",
       "it": "Torre in pietra della chiesa del Dulce Nombre de Jesús ed edifici ocra, La Guancha",
       "ru": "Каменная башня церкви Дульсе-Номбре-де-Хесус и охристые дома, Ла-Гуанча"
+    }
+  },
+  "la-guancha-pinar": {
+    "file": "/places/la-guancha/pinar-teide-nevado.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "barraquito",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pinar_y_Teide.jpg",
+    "alt": {
+      "es": "Pinar canario de la Corona Forestal con el Teide nevado al fondo",
+      "en": "Dense Canary pine forest of the Corona Forestal with snow-capped Teide behind",
+      "fr": "Pinède canarienne dense de la Corona Forestal, avec le Teide enneigé au fond",
+      "de": "Dichter Kanarischer Kiefernwald der Corona Forestal mit schneebedecktem Teide",
+      "it": "Fitta pineta canaria della Corona Forestal con il Teide innevato sullo sfondo",
+      "ru": "Густой канарский сосновый лес Корона-Форесталь и заснеженный Тейде позади"
     }
   },
   "la-guancha-vista-icod": {
@@ -3807,6 +3892,23 @@
       "ru": "Бассейны Лаго-Мартианес и набережная Пуэрто-де-ла-Крус с высоты"
     }
   },
+  "norte-mercadillo-del-agricultor": {
+    "file": "/places/norte/mercadillo-fruta.webp",
+    "w": 1024,
+    "h": 673,
+    "author": "secrettenerife.co.uk",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://www.flickr.com/photos/42727852@N00/1452161601",
+    "alt": {
+      "es": "Cajas de fruta y verdura local en un mercadillo del agricultor del noroeste de Tenerife",
+      "en": "Crates of local fruit and vegetables at a farmers' market in north-west Tenerife",
+      "fr": "Cagettes de fruits et légumes locaux sur un marché de producteurs du nord-ouest de Tenerife",
+      "de": "Kisten mit heimischem Obst und Gemüse auf einem Bauernmarkt im Nordwesten Teneriffas",
+      "it": "Cassette di frutta e verdura locale in un mercato contadino del nord-ovest di Tenerife",
+      "ru": "Ящики местных фруктов и овощей на фермерском рынке на северо-западе Тенерифе"
+    }
+  },
   "norte-mirador-de-humboldt": {
     "file": "/places/norte/mirador-de-humboldt.webp",
     "w": 1200,
@@ -4300,6 +4402,23 @@
       "ru": "Традиционный дом с деревянным балконом в старом квартале Сан-Хуан-де-ла-Рамблы"
     }
   },
+  "san-juan-de-la-rambla-costa": {
+    "file": "/places/san-juan-de-la-rambla/vista-desde-mazape.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Javier Sanchez Portero",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Juan_de_la_Rambla_desde_Mazap%C3%A9.jpg",
+    "alt": {
+      "es": "San Juan de la Rambla y la costa norte vistos desde Mazapé",
+      "en": "San Juan de la Rambla and the north coast seen from Mazapé",
+      "fr": "San Juan de la Rambla et la côte nord vus depuis Mazapé",
+      "de": "San Juan de la Rambla und die Nordküste von Mazapé aus gesehen",
+      "it": "San Juan de la Rambla e la costa nord viste da Mazapé",
+      "ru": "Сан-Хуан-де-ла-Рамбла и северное побережье, вид из Масапе"
+    }
+  },
   "san-juan-de-la-rambla-cover": {
     "file": "/places/san-juan-de-la-rambla/san-juan-de-la-rambla-view.webp",
     "w": 1600,
@@ -4349,6 +4468,23 @@
       "de": "Der Küstenweiler Las Aguas in San Juan de la Rambla mit Meerwasserbecken",
       "it": "Il borgo marinaro di Las Aguas a San Juan de la Rambla, con la piscina sul mare",
       "ru": "Приморский посёлок Лас-Агуас в Сан-Хуан-де-ла-Рамбле с бассейном у моря"
+    }
+  },
+  "san-juan-de-la-rambla-noche-de-san-juan": {
+    "file": "/places/san-juan-de-la-rambla/iglesia-san-juan-bautista.webp",
+    "w": 1200,
+    "h": 918,
+    "author": "jtoledo",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://www.flickr.com/photos/90403911@N00/49281766",
+    "alt": {
+      "es": "Plaza e iglesia de San Juan Bautista, patrón del pueblo, en San Juan de la Rambla",
+      "en": "Square and church of San Juan Bautista, the town's patron saint, in San Juan de la Rambla",
+      "fr": "Place et église de San Juan Bautista, saint patron du village, à San Juan de la Rambla",
+      "de": "Platz und Kirche San Juan Bautista, des Schutzpatrons, in San Juan de la Rambla",
+      "it": "Piazza e chiesa di San Juan Bautista, patrono del paese, a San Juan de la Rambla",
+      "ru": "Площадь и церковь Сан-Хуан-Баутиста, покровителя городка, в Сан-Хуан-де-ла-Рамбла"
     }
   },
   "san-miguel-de-abona-carretera-teide": {
@@ -5386,6 +5522,23 @@
       "de": "Tänzer der traditionellen Danza de Tegueste mit Blumenbögen bei einer Romería in La Laguna",
       "it": "Danzatori della Danza de Tegueste con archi fioriti, a una romería a La Laguna",
       "ru": "Танцоры традиционной Дансы-де-Тегесте с цветочными арками на ромерии в Ла-Лагуне"
+    }
+  },
+  "tegueste-tf-13-costa-norte": {
+    "file": "/places/tegueste/valle-de-guerra.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Joel Palma",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Valle_de_Guerra._Tenerife.jpg",
+    "alt": {
+      "es": "Campos de Valle de Guerra con Tegueste, Tejina y Punta del Hidalgo al fondo",
+      "en": "Valle de Guerra farmland with Tegueste, Tejina and Punta del Hidalgo behind",
+      "fr": "Champs de Valle de Guerra avec Tegueste, Tejina et Punta del Hidalgo au fond",
+      "de": "Felder von Valle de Guerra, dahinter Tegueste, Tejina und Punta del Hidalgo",
+      "it": "Campi di Valle de Guerra con Tegueste, Tejina e Punta del Hidalgo sullo sfondo",
+      "ru": "Поля Валье-де-Герра, вдали Тегесте, Техина и Пунта-дель-Идальго"
     }
   },
   "tegueste-vinedos-del-valle": {
@@ -6559,6 +6712,23 @@
       "de": "Die Felssäule Roque Cinchado vor dem Teide, am Mirador de La Ruleta",
       "it": "Il pilastro di roccia del Roque Cinchado davanti al Teide, presso il belvedere de La Ruleta",
       "ru": "Скала Роке-Синчадо на фоне Тейде у смотровой площадки Ла-Рулета"
+    }
+  },
+  "top10-miradores-10": {
+    "file": "/top10/miradores/valle-de-guimar-ladera.webp",
+    "w": 1024,
+    "h": 437,
+    "author": "Mataparda",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://www.flickr.com/photos/52537477@N00/2345881994",
+    "alt": {
+      "es": "El Valle de Güímar con luz de tarde, visto desde la ladera",
+      "en": "The Güímar valley in evening light, seen from the La Ladera hillside",
+      "fr": "La vallée de Güímar dans la lumière du soir, vue du versant de La Ladera",
+      "de": "Das Güímar-Tal im Abendlicht, vom Hang La Ladera aus gesehen",
+      "it": "La valle di Güímar nella luce della sera, vista dal versante di La Ladera",
+      "ru": "Долина Гуимар в вечернем свете, вид со склона Ла-Ладера"
     }
   },
   "top10-miradores-2": {
