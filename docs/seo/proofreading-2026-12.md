@@ -41,3 +41,20 @@ Italian (about 50 fixes, 25 files)
 - "comarca" was already translated as "regione"/"zona" in most places; "laurisilva" kept (standard Italian term). Accents and apostrophes were consistent (straight apostrophes throughout).
 
 No e2e test strings changed (no heading strings touched). No fact discrepancies with es found in the parts read.
+
+## Places + Top 10 - de/ru
+Scope: content/places/{de,ru} (38 files each) and content/top10/{de,ru} (13 each). Both languages were already near-native. All 13 Top 10 files and the main hubs (tenerife, norte, sur, teide, plus anaga/area-metropolitana/oeste for ru, la-orotava for de) were read in full; the remaining municipality files were checked with mechanical scans (doubled words, punctuation spacing, term variants, case of place names) and spot reads, not line by line.
+
+German (about 25 fixes, 22 files)
+- Compounds/hyphenation: "Teneriffa Reiseführer" -> "Teneriffa-Reiseführer"; hub titles "Teneriffa Norden/Süden/Westen Reiseführer" and "Teide-Nationalpark Reiseführer" rephrased to "Norden Teneriffas: Reiseführer zu ..." (no hyphenless compound; h2 still shares the h1 keyword).
+- Calques and Spanish-isms: "Comarca Abona" -> "Region Abona"; fiestas outro "zu verstehen, wie wir sind" -> "die Insel von ihrer herzlichsten Seite kennenzulernen"; "Wenn Nordsee hereinkommt" -> "wenn aus Norden Grundsee hereinläuft"; "Spa-Circuit" -> "Wasserparcours"; "vom Einheimischen" -> "mit Tipps von Einheimischen".
+- Grammar/typos: "Bummel durch ..." used as an imperative -> "Bummle"; "Rettungsschwimmer" -> "Rettungsschwimmern" (dative plural); "Technisch ist er nicht, aber" -> "nicht schwierig"; "ganzen halben Tag"; "nach der Überlieferung nach der Eroberung" (doubled "nach"); "dann wird es voll" -> "denn dann ..."; "Yachthafen" -> "Jachthafen" (13 vs 2 occurrences); "El Duque" -> "Playa del Duque"; "wie eine Folie" (es "lámina") -> "wie ein glatter Spiegel".
+- Left as is: h1/metaTitle "Teneriffa Sehenswürdigkeiten" in top10 que-ver (deliberate SEO keyword, would normally read "Sehenswürdigkeiten auf Teneriffa"); "Naturpools" vs "Naturschwimmbecken" (mixed, both fine).
+
+Russian (about 75 fixes, 40 files)
+- Consistent place and proper names: "-де-Ла-" -> "-де-ла-" (Сан-Кристобаль-де-ла-Лагуна, Вилья-де-ла-Оротава, Сан-Себастьян-де-ла-Гомера; 20 occurrences), "Сезар" -> "Сесар" Манрике, "Лаго Мартианес" -> "Лаго-Мартианес", "Эль-Болуйо" -> "Эль-Больюльо", "Игесте" -> "Игуэсте", "Пуэрто-Колон" declined ("от Пуэрто-Колона"), "Каса-де-ла-Миэль" -> "Мьель", Santa Cruz carnival terms "мургас/компарсас" -> "мурги/компарсы".
+- Terminology: "биосферный заповедник" -> "биосферный резерват" (UNESCO term, already used for Anaga); "праздник Тела Христова" -> "Тела Господня" and "Корпус-Кристи" -> "Корпус Кристи"; "серферы" -> "сёрферы"; "медианиас — средний высотный пояс" -> "пояс средних высот".
+- Calques/awkward phrasing: "бассейные комплексы" -> "комплексы с бассейнами"; "водный круг" (circuito) -> "водные процедуры"; "какие мы" in the fiestas outro -> "местный характер"; "тинерфеньос" -> "жителей"; "На побережье царит рыба дня"; "Вглубь острова правит природа"; "самый хорошо хранимый секрет"; "со смотровой ... (в Коста-Адехе) "На Коста-Адехе" -> "В Коста-Адехе"; case agreement in link lead-ins ("с подборкой лучших смотровых площадок"), "день на север" -> "на севере", "пол-Европы/пол-севера" -> "полЕвропы/полсевера", "с высотой 3715 метров является" -> apposition, "они быстро заканчиваются" -> "такие разрешения".
+- Decision: kept the hyphenated "Ла-Гомера" (the standard Russian form, used 100+ times); the earlier "Гомера" vs "Ла-Гомера" question is closed, a scan finds no bare "Гомера" left. Regional terms "среднегорье" / "средние высоты" / "средневысотный пояс" stay mixed (all understandable, all used by the source translator); a unification would need grammar changes in about 130 places.
+
+No e2e test strings changed (no h1/h2 asserted strings were touched except the de hub titles above, which are only checked for h1/h2 keyword overlap). No fact discrepancies with es found in the parts read.
