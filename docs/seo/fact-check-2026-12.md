@@ -340,10 +340,65 @@ FILES:
 - none
 
 
+# Run 2 (re-run of southern/eastern topics, 3 searches per page)
+
+Searches in this run are counted per page (3 different queries per page covering its main claims, not 3 per item); items not covered by a query are marked "(low risk, unsearched)".
+
+### fasnia (places) re-run
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + all 8 items | Los Roques beach "callaos y arena oscura"; fiestas San Joaquín (and Santa Ana, July–August); barranco de Herques deep, Monumento Natural Barranco de Fasnia y Güímar; "cardones y tabaibas" | beach confirmed (dark volcanic sand and gravel, ~70 m); fiestas confirmed (San Joaquín y Santa Ana, mid-July to mid-August per the aggregator, the page gives no date); cardones in the barranco not found (tabaiba majorera is listed) | https://www.inspain.org/es/tenerife/fasnia/playas/los-roques/ , https://www.festivalesdeespana.com/festival/fiestas-patronales-de-fasnia-san-joaquin-y-santa-ana-fasnia , https://tenerifeon.es/en/protected-natural-areas/en-monumentos-naturales/monumento-natural-barranco-de-fasnia-y-gueimar | none |
+
+### arico (places) re-run
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + todo (Abades beach, Arico Nuevo, Tajao) | Abades beach "de arena"; Arico Nuevo BIC Conjunto Histórico (Decreto 14/2007), whitewashed houses / wooden doors; Tajao fishing village known for fresh fish | 1 wrong: Abades is a beach of boulders and gravel (callaos), 130 x 17 m (sand is at the neighbouring Los Abriguitos); Tajao confirmed; Arico Nuevo BIC confirmed, "encaladas/puertas de madera" unsourced in text | https://www.miteco.gob.es/content/dam/miteco/es/costas/temas/proteccion-medio-marino/anexoi-fichatecnicaplayaabades_tcm30-533988.pdf , https://www.spain.info/en/beach/abades , https://es.hispanopedia.com/wiki/Arico_el_Nuevo , https://www.webtenerife.co.uk/what-see/beaches/playa-abriguitos/ , https://www.webtenerife.co.uk/what-see/beaches/playa-tajao | "de arena y aguas tranquilas/resguardadas" → "de callaos y aguas ..." (hub section, hub FAQ, todo item; 6 langs) |
+
+### guimar (places) re-run
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + todo (Don Martín, Badajoz, El Puertito/Malpaís) | Mirador de Don Martín on the TF-28 above the casco, view of the valley; "Gran Canaria al fondo"; Barranco de Badajoz access closed/restricted; El Puertito fishing hamlet at the Malpaís reserve, trail to Montaña Grande | Don Martín location confirmed (Carretera General del Sur, Guaza), Gran Canaria not mentioned by any source; Badajoz: no official closure notice found, text already hedges; El Puertito confirmed (fishing port, nautical club, Camino de Samarines to Montaña Grande) | https://lamaletainquieta.com/miradores-tenerife/ , https://bikeclimbs.com/climb/spain/canary-islands/guimar/guaza/mirador-don-martin-del-27-al-29 , https://lamaletainquieta.com/puertito-de-guimar/ , https://tenerifeon.es/noticias/tenerife-on-publica-seis-nuevos-senderos-en-la-reserva-natural-especial-del-malpais-de-gueimar | none |
+
+### arafo (places) re-run
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + all 8 items | 1705 eruption: Siete Fuentes (31 Dec 1704), Fasnia (5 Jan 1705), Arafo (2 Feb 1705) last of the series, flows reached the valley; patron San Juan Degollado, fiestas end of August (with San Agustín and San Bernardo); church 18th c.; band tradition (Numancia 1860), "Pueblo de la Música" | confirmed | https://diariodeavisos.elespanol.com/2026/02/erupcion-arafo-guimar/ , https://www.festivalesdeespana.com/festival/fiestas-patronales-arafo-san-juan-degollado-san-agustin-san-bernardo , https://diariodeavisos.elespanol.com/2017/11/arafo-santa-cecilia/ | none |
+
+### candelaria (places) re-run
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + todo | pilgrimage 14–15 Aug, thousands on foot via Camino Viejo/TF-28; nine bronze menceyes (José Abad, 1993) with names Bencomo, Añaterve, Pelinor, Beneharo; Punta Larga "algo más al sur" of Las Caletillas | pilgrimage and menceyes confirmed; Punta Larga: Repsol places the beach between La Hornilla and Las Caletillas, its three coves are described as part of Las Caletillas, so "más al sur" is unsupported | https://rtvc.es/ceremonia-guanche-y-peregrinacion-en-honor-a-la-virgen-de-candelaria-14-agosto-2026/ , https://en.wikipedia.org/wiki/Plaza_de_la_Patrona_de_Canarias , https://www.spain.info/en/beach/punta-larga-candelaria , https://www.guiarepsol.com/es/fichas/playa/playa-punta-larga-12676/ | "Algo más al sur, Punta Larga" → "Muy cerca, Punta Larga" (todo item "Baño en Las Caletillas y Punta Larga", 6 langs) |
+
+### santa-cruz-de-tenerife (places) re-run, todo items
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Castillo Negro y Museo Militar de Almeyda | Nelson 1797; cannon Tigre kept in the Almeyda museum | 1 outdated: the Tigre cannon is now displayed in the Centro de Interpretación del Castillo de San Cristóbal (under Plaza de España), moved from the Museo Histórico Militar | https://rtvc.es/museos-de-tenerife-invita-a-adentrarse-en-la-historia-de-santa-cruz-9-enero-2026/ , https://diariodeavisos.elespanol.com/2026/07/nuevo-canon-historico-castillo-san-cristobal-santa-cruz/ , https://www.lonelyplanet.com/points-of-interest/museo-militar-de-almeyda/1462945 | sentence on the Tigre cannon rewritten (6 langs) |
+| Igueste y el Semáforo | Igueste de San Andrés with a callaos beach; demanding trail PR-TF 5.1 to the Semáforo; TITSA 945 | confirmed (trail ~7 km loop with ~550 m gain by one listing; sources conflict on difficulty) | https://www.tenerifeon.es/en/routes/hiking/pr-tf-05-1-el-semaforo-spur-trail , https://www.webtenerife.co.uk/what-to-do/nature/hiking/trails/igueste-san-andres-semaforo/ | none |
+| TEA | Herzog & de Meuron, opened 2008, Óscar Domínguez collection, library | confirmed | https://en.wikipedia.org/wiki/Tenerife_Espacio_de_las_Artes , https://www.tenerife.es/portalcabtfe/en/discover-tenerife/que-ver/tea-tenerife-espacio-de-las-artes | none |
+| Auditorio, Recova, García Sanabria, Plaza de España/Concepción, La Noria, MUNA, Palmetum, Carnaval, Taganana | general well-known facts (Calatrava 2003, Hospital Civil, Cruz de la Conquista, carnival Feb or March already fixed) | low risk, unsearched; Recova Sunday rastro not verified | none | none |
+
+### el-rosario (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + all 9 items | town hall in La Esperanza; Las Raíces recreational area inside the municipality (about 1,000 m, barbecues, TF-24 km 8.8); borders with Santa Cruz, La Laguna, Candelaria (also Tacoronte, El Sauzal, La Matanza at the summit); Radazul dive site (easy entry, octopus, rays) | confirmed (border list in the text is incomplete but not wrong); La Nea beach description and "diez minutos de Santa Cruz" not searched | https://es.hispanopedia.com/wiki/El_Rosario_(Tenerife) , https://www.tenerifeon.es/en/facilities/recreational-area/las-raices , https://www.padi.com/dive-site/spain/radazul/ | none |
+
+FIXES (run 2, so far):
+- arico — Abades beach is a callaos/gravel beach, not sand (hub section, FAQ, todo item; 6 langs)
+- candelaria — Punta Larga "algo más al sur" → "muy cerca" (6 langs)
+- santa-cruz-de-tenerife — cañón Tigre now at the Castillo de San Cristóbal interpretation centre, not the Almeyda museum (6 langs)
+
+UNVERIFIABLE (run 2, so far):
+- fasnia — barranco de Herques "cardones y tabaibas" (cardones not documented)
+- arico — Arico Nuevo "casas encaladas, puertas y ventanas de madera, tejados de teja" (only stonework/sober façades sourced)
+- guimar — Mirador de Don Martín "Gran Canaria en días claros" (not in any source)
+- santa-cruz — Recova Sunday rastro (not searched)
+- top10/sur says Abades has "arena clara" (to fix in the top-10 pass); articles es/actividades-acuaticas-tenerife-moto-de-agua-buceo-kayak.md, de/teneriffa-schnorcheln-tauchen-surfen.md, fr/plongee-snorkeling-jet-ski-tenerife.md mention Abades "arena" (not edited)
+
+FILES (run 2, so far): content/places/{es,en,fr,de,it,ru}/{arico,candelaria,santa-cruz-de-tenerife}.json
+
 ## Remaining (not yet checked)
 
-- santa-cruz-de-tenerife: 12 todo items (all except Las Teresitas). el-rosario: hub and all 9 items.
-- Partly checked, need re-running with 3 searches each: arico (most items), fasnia (hub and all items), arafo (hub and items), candelaria (hub and items), guimar (items other than the Pirámides and the Malpaís).
+- Re-run done in run 2 (3 searches per page): arico, fasnia, arafo, candelaria, guimar, santa-cruz-de-tenerife (todo), el-rosario.
 - Not started: la-laguna, tegueste, anaga, area-metropolitana, tacoronte, el-sauzal, la-matanza-de-acentejo, la-victoria-de-acentejo, santa-ursula, la-orotava, puerto-de-la-cruz, los-realejos, san-juan-de-la-rambla, la-guancha, icod-de-los-vinos, norte, teide, garachico, el-tanque, los-silos, buenavista-del-norte, santiago-del-teide, guia-de-isora, oeste, tenerife.
 - All 13 top-10 files (130 items).
 - The known fixes (second battle of Acentejo 1495, Teide permit on Tenerife ON, Barranco del Infierno in top10/senderismo and top10/sur, carnival "febrero o marzo") are **applied** in places, top-10 pages and articles (see "Disputed points settled"). The pages above still need their own full fact-check.
