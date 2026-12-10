@@ -42,7 +42,7 @@
     "faq": [
       { "q": "Si può nuotare a El Caletón tutto l'anno?", "a": "Non sempre. Le piscine chiudono quando c'è mare lungo, cosa frequente in inverno. In estate il mare di solito è più tranquillo." },
       { "q": "Quanto tempo serve per vedere Garachico?", "a": "Mezza giornata basta per il centro e El Caletón. Se vuoi fare il bagno, pranzare con calma e salire a qualche belvedere, dedicagli l'intera giornata." },
-      { "q": "Garachico è nel nord o nell'ovest di Tenerife?", "a": "Sulla costa nord, ma fa parte dell'Isla Baja, la comarca del nord-ovest che raggruppiamo nella regione Ovest e Isla Baja." }
+      { "q": "Garachico è nel nord o nell'ovest di Tenerife?", "a": "Sulla costa nord, ma fa parte dell'Isla Baja, la zona del nord-ovest che raggruppiamo nella regione Ovest e Isla Baja." }
     ]
   },
   "todo": {
@@ -89,7 +89,7 @@
       },
       {
         "title": "Mangiare pesce e bere vino locale",
-        "md": "Garachico è un buon posto per un pranzo lungo con pesce del giorno, patelle con mojo, papas arrugadas e formaggio di capra. Accompagnalo con un vino della denominazione Ycoden-Daute-Isora, quella di questa comarca, e chiudi con un barraquito, il caffè con latte condensato e liquore che si beve in tutta l'isola. Per idee generali, la nostra guida ai [ristoranti a Tenerife](/categoria-producto/restaurantes) ti orienta su piatti e zone senza andare alla cieca.",
+        "md": "Garachico è un buon posto per un pranzo lungo con pesce del giorno, patelle con mojo, papas arrugadas e formaggio di capra. Accompagnalo con un vino della denominazione Ycoden-Daute-Isora, quella di questa zona, e chiudi con un barraquito, il caffè con latte condensato e liquore che si beve in tutta l'isola. Per idee generali, la nostra guida ai [ristoranti a Tenerife](/categoria-producto/restaurantes) ti orienta su piatti e zone senza andare alla cieca.",
         "image": "garachico-pescado-vino"
       },
       {
