@@ -2057,20 +2057,20 @@
     }
   },
   "fasnia-fiestas-san-joaquin": {
-    "file": "/places/fasnia/folk-dancers-stage-stock.webp",
+    "file": "/places/fasnia/bunting-street-stock.webp",
     "w": 1200,
     "h": 800,
-    "author": "Daria Trofimova",
+    "author": "Tom Sekula",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "source": "https://unsplash.com/photos/a-couple-of-women-dancing-FaZsXRg7ANE",
+    "source": "https://unsplash.com/photos/photo-of-assorted-color-buntings-placed-on-buildings-during-daytime-yv6PhKlyJ0s",
     "alt": {
-      "es": "Dos bailarinas con traje folclórico sobre un escenario",
-      "en": "Two dancers in folk costume on a stage",
-      "fr": "Deux danseuses en costume folklorique sur une scène",
-      "de": "Zwei Tänzerinnen in Volkstracht auf einer Bühne",
-      "it": "Due ballerine in costume folcloristico su un palco",
-      "ru": "Две танцовщицы в народных костюмах на сцене"
+      "es": "Calle con banderines de colores entre edificios",
+      "en": "Street with coloured bunting between buildings",
+      "fr": "Rue ornée de fanions colorés entre les immeubles",
+      "de": "Straße mit bunten Wimpeln zwischen Gebäuden",
+      "it": "Strada con festoni colorati tra gli edifici",
+      "ru": "Улица с цветными флажками между зданиями"
     }
   },
   "fasnia-iglesia-san-joaquin": {
@@ -3842,20 +3842,20 @@
     }
   },
   "la-orotava-romeria-san-isidro": {
-    "file": "/places/la-orotava/folk-dancers-motion-stock.webp",
+    "file": "/places/la-orotava/bunting-overhead-stock.webp",
     "w": 1200,
-    "h": 930,
-    "author": "Jennie Clavel",
+    "h": 800,
+    "author": "Alexandr Popadin",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "source": "https://unsplash.com/photos/women-in-green-and-brown-dress-dancing-X7O48jBHzVI",
+    "source": "https://unsplash.com/photos/colorful-triangular-flags-strung-together-overhead-noirIyNKf2I",
     "alt": {
-      "es": "Bailarinas con faldas de colores en movimiento",
-      "en": "Dancers with colourful skirts in motion",
-      "fr": "Danseuses aux jupes colorées en mouvement",
-      "de": "Tänzerinnen mit bunten Röcken in Bewegung",
-      "it": "Ballerine con gonne colorate in movimento",
-      "ru": "Танцовщицы в ярких юбках в движении"
+      "es": "Guirnaldas de banderines de colores sobre una calle",
+      "en": "Garlands of coloured bunting over a street",
+      "fr": "Guirlandes de fanions colorés au-dessus d'une rue",
+      "de": "Girlanden aus bunten Wimpeln über einer Straße",
+      "it": "Ghirlande di festoni colorati sopra una strada",
+      "ru": "Гирлянды цветных флажков над улицей"
     }
   },
   "la-orotava-subida-teide-tf21": {
