@@ -169,6 +169,23 @@
       "ru": "Лодки в марине Пуэрто-Колон, Коста-Адехе, на фоне гор"
     }
   },
+  "adeje-ruta-en-moto": {
+    "file": "/places/adeje/moto-road-dusk-stock.webp",
+    "w": 1200,
+    "h": 675,
+    "author": "Tyler Chandler",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/man-in-black-jacket-riding-motorcycle-on-road-during-daytime-v6A4kYgxpTo",
+    "alt": {
+      "es": "Motorista en una carretera de montaña al atardecer",
+      "en": "Motorcyclist riding along a mountain road at dusk",
+      "fr": "Motard sur une route de montagne au crépuscule",
+      "de": "Motorradfahrer auf einer Bergstraße in der Dämmerung",
+      "it": "Motociclista su una strada di montagna al tramonto",
+      "ru": "Мотоциклист на горной дороге в сумерках"
+    }
+  },
   "adeje-siam-park": {
     "file": "/places/adeje/siam-park-entrada.webp",
     "w": 1200,
@@ -509,6 +526,23 @@
       "ru": "Церковь Сан-Хуан-Дегольядо в Арафо, колокольня и фонарь на площади"
     }
   },
+  "arafo-musica-plaza": {
+    "file": "/places/arafo/plaza-musicians-stock.webp",
+    "w": 1200,
+    "h": 796,
+    "author": "Ivanna K",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/people-performing-on-a-sunny-day-in-a-plaza-WP9r0JH0wmU",
+    "alt": {
+      "es": "Músicos callejeros tocando en una plaza al atardecer",
+      "en": "Street musicians playing in a town square at sunset",
+      "fr": "Musiciens de rue jouant sur une place au coucher du soleil",
+      "de": "Straßenmusiker spielen auf einem Platz bei Sonnenuntergang",
+      "it": "Musicisti di strada che suonano in una piazza al tramonto",
+      "ru": "Уличные музыканты играют на площади на закате"
+    }
+  },
   "arafo-pinar": {
     "file": "/places/arafo/pinar-corona-forestal.webp",
     "w": 1200,
@@ -798,6 +832,23 @@
       "ru": "Белёная часовня с колоколом и деревянной дверью в Арико-эль-Нуэво"
     }
   },
+  "arico-carretera-tf28": {
+    "file": "/places/arico/curving-road-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Euan Cameron",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-curved-road-in-the-middle-of-a-mountain-2yhRVJ4EJ4k",
+    "alt": {
+      "es": "Carretera de curvas junto a una ladera rocosa",
+      "en": "Curving road beside a rocky hillside",
+      "fr": "Route sinueuse le long d'un versant rocheux",
+      "de": "Kurvige Straße an einem felsigen Hang",
+      "it": "Strada con curve lungo un pendio roccioso",
+      "ru": "Извилистая дорога вдоль скалистого склона"
+    }
+  },
   "arico-cover": {
     "file": "/places/arico/arico-view.webp",
     "w": 1600,
@@ -898,6 +949,23 @@
       "de": "Steinerner Glockenturm der Kirche San Juan Bautista in Villa de Arico",
       "it": "Campanile in pietra della chiesa di San Juan Bautista a Villa de Arico",
       "ru": "Каменная колокольня церкви Сан-Хуан-Баутиста в Вилья-де-Арико"
+    }
+  },
+  "arico-vino-queso": {
+    "file": "/places/arico/white-wine-sunset-stock.webp",
+    "w": 1200,
+    "h": 796,
+    "author": "Brandon Hoogenboom",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/clear-glass-govblet-a01v0ZkgwxI",
+    "alt": {
+      "es": "Copa de vino blanco al atardecer",
+      "en": "Glass of white wine at sunset",
+      "fr": "Verre de vin blanc au coucher du soleil",
+      "de": "Glas Weißwein bei Sonnenuntergang",
+      "it": "Calice di vino bianco al tramonto",
+      "ru": "Бокал белого вина на закате"
     }
   },
   "arona-buceo-tortugas": {
@@ -1206,6 +1274,23 @@
       "ru": "Вид со смотровой площадки Альтос-де-Баракан на ущелья Тено, впереди опунции"
     }
   },
+  "buenavista-del-norte-playa-de-las-arenas": {
+    "file": "/places/buenavista-del-norte/black-sand-beach-stock.webp",
+    "w": 1200,
+    "h": 814,
+    "author": "Connor Dugan",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/seashore-in-grayscale-photo-2l9BhKOvSNI",
+    "alt": {
+      "es": "Playa de arena negra con olas y acantilado al fondo",
+      "en": "Black sand beach with waves and a cliff in the distance",
+      "fr": "Plage de sable noir avec des vagues et une falaise au loin",
+      "de": "Schwarzer Sandstrand mit Wellen und Klippe im Hintergrund",
+      "it": "Spiaggia di sabbia nera con onde e una scogliera sullo sfondo",
+      "ru": "Пляж с чёрным песком, волны и скалы вдали"
+    }
+  },
   "buenavista-del-norte-punta-de-teno": {
     "file": "/places/buenavista-del-norte/faro-de-teno.webp",
     "w": 1200,
@@ -1393,6 +1478,23 @@
       "ru": "Большая площадь перед базиликой Канделярии, куда приходят паломники"
     }
   },
+  "candelaria-pescado-fresco": {
+    "file": "/places/candelaria/grilled-fish-lemon-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Karolina Grabowska",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-white-plate-topped-with-fish-and-lemon-slices-5R3CGC2azUU",
+    "alt": {
+      "es": "Pescado a la plancha con limón y perejil",
+      "en": "Grilled fish with lemon and parsley",
+      "fr": "Poisson grillé au citron et au persil",
+      "de": "Gegrillter Fisch mit Zitrone und Petersilie",
+      "it": "Pesce alla griglia con limone e prezzemolo",
+      "ru": "Рыба на гриле с лимоном и петрушкой"
+    }
+  },
   "candelaria-playa": {
     "file": "/places/candelaria/playa-candelaria.webp",
     "w": 1200,
@@ -1408,6 +1510,23 @@
       "de": "Dunkler Sandstrand in Candelaria mit Wellenbrecher und Hafen",
       "it": "Spiaggia di sabbia scura a Candelaria, con scogliera e il porto",
       "ru": "Пляж с тёмным песком в Канделярии, волнорез и порт вдали"
+    }
+  },
+  "candelaria-ruta-costa-este": {
+    "file": "/places/candelaria/coast-road-stock.webp",
+    "w": 1200,
+    "h": 899,
+    "author": "Getty Images",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/cyclist-on-coastal-mountain-road-eFLCioBxdjY",
+    "alt": {
+      "es": "Carretera costera entre el mar y la montaña",
+      "en": "Coastal road between the sea and the mountains",
+      "fr": "Route côtière entre la mer et la montagne",
+      "de": "Küstenstraße zwischen Meer und Bergen",
+      "it": "Strada costiera tra il mare e le montagne",
+      "ru": "Прибрежная дорога между морем и горами"
     }
   },
   "el-rosario-bosque-de-la-esperanza": {
@@ -1442,6 +1561,23 @@
       "de": "Eine Fangzahn-Muräne schaut bei einem Tauchgang auf den Kanaren aus dem Fels",
       "it": "Una murena dai denti a sciabola sbuca dalle rocce in un'immersione alle Canarie",
       "ru": "Клыкастая мурена выглядывает из камней во время погружения на Канарах"
+    }
+  },
+  "el-rosario-carne-a-la-brasa": {
+    "file": "/places/el-rosario/grilled-steak-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Hitesh Dewasi",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/grilled-meat-on-black-charcoal-grill-F-wom_-3mZY",
+    "alt": {
+      "es": "Chuletón haciéndose en una parrilla",
+      "en": "Steak cooking on a grill",
+      "fr": "Steak en train de cuire sur un gril",
+      "de": "Steak auf dem Grill",
+      "it": "Bistecca che cuoce sulla griglia",
+      "ru": "Стейк жарится на гриле"
     }
   },
   "el-rosario-carretera-de-la-dorsal": {
@@ -1495,6 +1631,23 @@
       "ru": "Вид от Корраль-дель-Ниньо на хребтовой дороге на долину Оротава и северный берег"
     }
   },
+  "el-rosario-iglesia-de-la-esperanza": {
+    "file": "/places/el-rosario/white-church-facade-stock.webp",
+    "w": 1200,
+    "h": 727,
+    "author": "SJ Objio",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-large-white-building-with-a-clock-on-the-front-of-it-EnTh6cBCVIo",
+    "alt": {
+      "es": "Fachada blanca de una iglesia con campanarios",
+      "en": "White church facade with bell towers",
+      "fr": "Façade blanche d'une église avec des clochers",
+      "de": "Weiße Kirchenfassade mit Glockentürmen",
+      "it": "Facciata bianca di una chiesa con campanili",
+      "ru": "Белый фасад церкви с колокольнями"
+    }
+  },
   "el-rosario-las-raices": {
     "file": "/places/el-rosario/las-raices.webp",
     "w": 1200,
@@ -1546,6 +1699,23 @@
       "ru": "Жилые дома Радасуль-Бахо на прибрежном обрыве"
     }
   },
+  "el-sauzal-casa-de-la-miel": {
+    "file": "/places/el-sauzal/honey-jar-dipper-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Curated Lifestyle",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/organic-honey-food-photography-recipe-idea-8bCtCUQUUmA",
+    "alt": {
+      "es": "Tarro de miel con cuchara dosificadora y flores",
+      "en": "Jar of honey with a honey dipper and flowers",
+      "fr": "Pot de miel avec une cuillère à miel et des fleurs",
+      "de": "Honigglas mit Honiglöffel und Blumen",
+      "it": "Barattolo di miele con cucchiaio dosatore e fiori",
+      "ru": "Банка мёда с ложкой для мёда и цветами"
+    }
+  },
   "el-sauzal-casa-del-vino": {
     "file": "/places/el-sauzal/casa-del-vino.webp",
     "w": 1200,
@@ -1578,6 +1748,23 @@
       "de": "Gärten mit Palmen vor der Kirche San Pedro Apóstol in El Sauzal",
       "it": "Giardini con palme davanti alla chiesa di San Pedro Apóstol a El Sauzal",
       "ru": "Сад с пальмами перед церковью Сан-Педро-Апостол в Эль-Саусале"
+    }
+  },
+  "el-sauzal-fiestas-san-pedro": {
+    "file": "/places/el-sauzal/fireworks-colourful-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Grégoire Bertaud",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/fireworks-display-during-night-time-3KRgIXYeSbg",
+    "alt": {
+      "es": "Fuegos artificiales de colores sobre un edificio iluminado",
+      "en": "Colourful fireworks over an illuminated building",
+      "fr": "Feux d'artifice colorés au-dessus d'un bâtiment illuminé",
+      "de": "Bunte Feuerwerke über einem beleuchteten Gebäude",
+      "it": "Fuochi d'artificio colorati sopra un edificio illuminato",
+      "ru": "Разноцветный фейерверк над освещённым зданием"
     }
   },
   "el-sauzal-guachinche": {
@@ -1646,6 +1833,40 @@
       "de": "Mesa del Mar und die grünen Klippen vom Parque de Los Lavaderos, El Sauzal",
       "it": "Mesa del Mar e le scogliere verdi viste dal Parque de Los Lavaderos, El Sauzal",
       "ru": "Меса-дель-Мар и зелёные скалы из парка Лос-Лавадерос, Эль-Саусаль"
+    }
+  },
+  "el-sauzal-ravelo-vinedos": {
+    "file": "/places/el-sauzal/vineyard-sunset-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Anita Austvika",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/the-sun-is-setting-over-a-vineyard-vHds06aM3c8",
+    "alt": {
+      "es": "Viñedo al atardecer con el sol entre las cepas",
+      "en": "Vineyard at sunset with the sun low between the vines",
+      "fr": "Vignoble au coucher du soleil, soleil bas entre les ceps",
+      "de": "Weinberg bei Sonnenuntergang, die Sonne tief zwischen den Reben",
+      "it": "Vigneto al tramonto con il sole basso tra i filari",
+      "ru": "Виноградник на закате, солнце низко над лозами"
+    }
+  },
+  "el-tanque-casco": {
+    "file": "/places/el-tanque/green-terraces-stock.webp",
+    "w": 1200,
+    "h": 675,
+    "author": "Barbellay",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/green-rolling-hills-with-scattered-houses-and-misty-mountains-057799YL6JI",
+    "alt": {
+      "es": "Laderas verdes con terrazas de cultivo y casas dispersas",
+      "en": "Green hillsides with farming terraces and scattered houses",
+      "fr": "Collines vertes en terrasses cultivées avec des maisons dispersées",
+      "de": "Grüne Hänge mit Anbauterrassen und verstreuten Häusern",
+      "it": "Colline verdi con terrazzamenti coltivati e case sparse",
+      "ru": "Зелёные склоны с земледельческими террасами и разбросанными домами"
     }
   },
   "el-tanque-charcas-de-erjos": {
@@ -1733,6 +1954,23 @@
       "ru": "Автомобиль на повороте TF-82 среди зелёных холмов у Сантьяго-дель-Тейде"
     }
   },
+  "el-tanque-queso-vino": {
+    "file": "/places/el-tanque/cheese-slices-board-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "olimpia campean",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-wooden-cutting-board-topped-with-slices-of-cheese-QL68rWbpODA",
+    "alt": {
+      "es": "Lonchas de queso sobre una tabla de madera",
+      "en": "Slices of cheese on a wooden board",
+      "fr": "Tranches de fromage sur une planche en bois",
+      "de": "Käsescheiben auf einem Holzbrett",
+      "it": "Fette di formaggio su un tagliere di legno",
+      "ru": "Ломтики сыра на деревянной доске"
+    }
+  },
   "el-tanque-ruta-santiago": {
     "file": "/places/el-tanque/teide-santiago-del-teide.webp",
     "w": 1200,
@@ -1784,6 +2022,23 @@
       "ru": "Гарачико со склонов: крыши, морские бассейны и скала Роке"
     }
   },
+  "fasnia-barranco-de-herques": {
+    "file": "/places/fasnia/green-ravine-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Tom Swinnen",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/lush-green-valley-with-rocky-cliffs-under-a-cloudy-sky-Orwnq-Ovakg",
+    "alt": {
+      "es": "Barranco verde con laderas boscosas bajo un cielo con nubes",
+      "en": "Green ravine with wooded slopes under a cloudy sky",
+      "fr": "Ravin verdoyant aux versants boisés sous un ciel nuageux",
+      "de": "Grüne Schlucht mit bewaldeten Hängen unter wolkigem Himmel",
+      "it": "Burrone verde con pendii boscosi sotto un cielo nuvoloso",
+      "ru": "Зелёное ущелье с лесистыми склонами под облачным небом"
+    }
+  },
   "fasnia-cover": {
     "file": "/places/fasnia/roques-de-fasnia.webp",
     "w": 1600,
@@ -1799,6 +2054,23 @@
       "de": "Die Roques de Fasnia, ein mächtiger Fels am Küstenweiler im blauen Meer",
       "it": "I Roques de Fasnia, grande scoglio accanto al borgo costiero e al mare blu",
       "ru": "Скала Рокес-де-Фасния у прибрежной деревушки и синее море"
+    }
+  },
+  "fasnia-fiestas-san-joaquin": {
+    "file": "/places/fasnia/folk-dancers-stage-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Daria Trofimova",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-couple-of-women-dancing-FaZsXRg7ANE",
+    "alt": {
+      "es": "Dos bailarinas con traje folclórico sobre un escenario",
+      "en": "Two dancers in folk costume on a stage",
+      "fr": "Deux danseuses en costume folklorique sur une scène",
+      "de": "Zwei Tänzerinnen in Volkstracht auf einer Bühne",
+      "it": "Due ballerine in costume folcloristico su un palco",
+      "ru": "Две танцовщицы в народных костюмах на сцене"
     }
   },
   "fasnia-iglesia-san-joaquin": {
@@ -1852,6 +2124,40 @@
       "ru": "Папас арругадас — канарский «морщинистый» картофель с красным и зелёным мохо"
     }
   },
+  "fasnia-pinar": {
+    "file": "/places/fasnia/pine-trail-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Gavin Allanwood",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-winding-forest-path-leads-through-the-trees-qnZbLtKBc3Y",
+    "alt": {
+      "es": "Sendero por un pinar con luz entre los troncos",
+      "en": "Trail through a pine forest with light between the trunks",
+      "fr": "Sentier dans une pinède, lumière entre les troncs",
+      "de": "Pfad durch einen Kiefernwald mit Licht zwischen den Stämmen",
+      "it": "Sentiero in una pineta con la luce tra i tronchi",
+      "ru": "Тропа в сосновом лесу, свет между стволами"
+    }
+  },
+  "fasnia-tf28": {
+    "file": "/places/fasnia/terraced-valley-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Thomas Konings",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-scenic-view-of-a-valley-and-mountains-4FKD3Z3muX0",
+    "alt": {
+      "es": "Valle con laderas aterrazadas y una carretera entre montañas",
+      "en": "Valley with terraced hillsides and a road among mountains",
+      "fr": "Vallée aux versants en terrasses et route entre les montagnes",
+      "de": "Tal mit terrassierten Hängen und einer Straße zwischen Bergen",
+      "it": "Valle con pendii terrazzati e una strada tra le montagne",
+      "ru": "Долина с террасными склонами и дорога среди гор"
+    }
+  },
   "fasnia-volcan": {
     "file": "/places/fasnia/volcan-de-fasnia.webp",
     "w": 1200,
@@ -1867,6 +2173,23 @@
       "de": "Der dunkle Schlackenkegel des Vulkans von Fasnia, 1705 ausgebrochen, im Hochland unter dem Teide",
       "it": "Il cono scuro del vulcano di Fasnia, eruttato nel 1705, in quota sotto il Teide",
       "ru": "Тёмный шлаковый конус вулкана Фасния, извергавшегося в 1705 году, на высоте под Тейде"
+    }
+  },
+  "garachico-carretera-isla-baja": {
+    "file": "/places/garachico/moto-forest-road-stock.webp",
+    "w": 1200,
+    "h": 719,
+    "author": "Casey Horner",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-person-riding-a-motorcycle-down-the-middle-of-a-road-SBvxxbYGe24",
+    "alt": {
+      "es": "Motorista en una carretera entre árboles con luz dorada",
+      "en": "Motorcyclist on a tree-lined road in golden light",
+      "fr": "Motard sur une route bordée d'arbres dans une lumière dorée",
+      "de": "Motorradfahrer auf einer von Bäumen gesäumten Straße im goldenen Licht",
+      "it": "Motociclista su una strada alberata nella luce dorata",
+      "ru": "Мотоциклист на дороге среди деревьев в золотистом свете"
     }
   },
   "garachico-casco-historico": {
@@ -1952,6 +2275,23 @@
       "de": "Naturbecken von El Caletón im Lavagestein von Garachico",
       "it": "Piscine naturali di El Caletón tra le rocce vulcaniche di Garachico",
       "ru": "Природные бассейны Эль-Калетон среди вулканических скал в Гарачико"
+    }
+  },
+  "garachico-pescado-vino": {
+    "file": "/places/garachico/grilled-fish-rosemary-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Karolina Grabowska",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-grill-with-some-fish-and-lemons-on-it-DgmUdy_Xe-Y",
+    "alt": {
+      "es": "Pescado a la parrilla con limón y romero",
+      "en": "Grilled fish with lemon and rosemary",
+      "fr": "Poisson au gril avec citron et romarin",
+      "de": "Gegrillter Fisch mit Zitrone und Rosmarin",
+      "it": "Pesce alla griglia con limone e rosmarino",
+      "ru": "Рыба на гриле с лимоном и розмарином"
     }
   },
   "garachico-puerta-de-tierra": {
@@ -2328,6 +2668,23 @@
       "ru": "Неоготическая колокольня церкви в Гия-де-Исоре"
     }
   },
+  "guia-de-isora-pescado-fresco": {
+    "file": "/places/guia-de-isora/grilled-fish-herbs-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Fellipe Ditadi",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/grilled-fish-with-lemon-and-herbs-ZCTz4pD3jUQ",
+    "alt": {
+      "es": "Filete de pescado a la plancha con hierbas y limón",
+      "en": "Grilled fish fillet with herbs and lemon",
+      "fr": "Filet de poisson grillé aux herbes et au citron",
+      "de": "Gegrilltes Fischfilet mit Kräutern und Zitrone",
+      "it": "Filetto di pesce alla griglia con erbe e limone",
+      "ru": "Филе рыбы на гриле с травами и лимоном"
+    }
+  },
   "guia-de-isora-playa-san-juan": {
     "file": "/places/guia-de-isora/playa-san-juan-aerea.webp",
     "w": 1200,
@@ -2343,6 +2700,23 @@
       "de": "Luftbild von Playa San Juan mit Hafen und umliegenden Bananenplantagen",
       "it": "Veduta aerea di Playa San Juan, del porto e dei bananeti intorno",
       "ru": "Плайя-Сан-Хуан с высоты: городок, гавань и банановые плантации"
+    }
+  },
+  "guia-de-isora-vinedos": {
+    "file": "/places/guia-de-isora/vineyard-rows-hills-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Dan Meyers",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/vineyard-rows-under-warm-low-sun-0AgtPoAARtE",
+    "alt": {
+      "es": "Hileras de viñedo sobre una colina con cielo azul",
+      "en": "Rows of vines on a hillside under a blue sky",
+      "fr": "Rangées de vigne sur une colline sous un ciel bleu",
+      "de": "Rebzeilen an einem Hügel unter blauem Himmel",
+      "it": "Filari di vite su una collina sotto un cielo azzurro",
+      "ru": "Ряды виноградной лозы на холме под голубым небом"
     }
   },
   "guimar-barranco-de-badajoz": {
@@ -2481,6 +2855,23 @@
       "ru": "Волны на пляже Сокорро (Чимисай) с тёмным песком, Гуимар"
     }
   },
+  "guimar-pueblos-vecinos": {
+    "file": "/places/guimar/mountain-bend-stock.webp",
+    "w": 1200,
+    "h": 713,
+    "author": "Pascal Debrunner",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-winding-road-through-a-valley-H7-SCiA9IxY",
+    "alt": {
+      "es": "Carretera de montaña que serpentea entre cumbres",
+      "en": "Mountain road winding between peaks",
+      "fr": "Route de montagne serpentant entre les sommets",
+      "de": "Bergstraße, die sich zwischen Gipfeln windet",
+      "it": "Strada di montagna che serpeggia tra le cime",
+      "ru": "Горная дорога, петляющая между вершинами"
+    }
+  },
   "guimar-romeria-socorro": {
     "file": "/places/guimar/bajada-del-socorro.webp",
     "w": 1200,
@@ -2498,6 +2889,23 @@
       "ru": "Образ Девы несут в процессии Бахада-дель-Сокорро, Гуимар"
     }
   },
+  "guimar-vinedos": {
+    "file": "/places/guimar/vineyard-path-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Lukáš Kulla",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-vineyard-with-rows-of-vines-and-trees-in-the-background-zdbbjqfE-ZI",
+    "alt": {
+      "es": "Camino entre dos hileras de viñedo en otoño",
+      "en": "Path between two rows of vines in autumn",
+      "fr": "Chemin entre deux rangées de vigne en automne",
+      "de": "Weg zwischen zwei Rebzeilen im Herbst",
+      "it": "Sentiero tra due filari di vite in autunno",
+      "ru": "Дорожка между двумя рядами лозы осенью"
+    }
+  },
   "icod-de-los-vinos-arrastre-de-tablas": {
     "file": "/places/icod-de-los-vinos/tablas-san-andres.webp",
     "w": 1200,
@@ -2513,6 +2921,23 @@
       "de": "Junge Leute rutschen zu San Andrés auf Holzbrettern eine steile Straße in Icod hinab",
       "it": "Giovani scendono su tavole di legno per una ripida via di Icod a San Andrés, tra la folla",
       "ru": "Молодёжь съезжает на досках по крутой улице Икода в праздник Сан-Андрес"
+    }
+  },
+  "icod-de-los-vinos-carretera-costa": {
+    "file": "/places/icod-de-los-vinos/moto-aerial-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Joshua Kettle",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/an-aerial-view-of-two-cars-driving-down-a-road-xWTI48sXMtM",
+    "alt": {
+      "es": "Vista aérea de dos motos en una carretera",
+      "en": "Aerial view of two motorbikes on a road",
+      "fr": "Vue aérienne de deux motos sur une route",
+      "de": "Luftaufnahme von zwei Motorrädern auf einer Straße",
+      "it": "Veduta aerea di due moto su una strada",
+      "ru": "Вид сверху на двух мотоциклистов на дороге"
     }
   },
   "icod-de-los-vinos-cover": {
@@ -2651,6 +3076,23 @@
       "ru": "Площадь Лоренсо-Касерес в Икод-де-лос-Винос с белыми балюстрадами и пальмами"
     }
   },
+  "icod-de-los-vinos-vinedos": {
+    "file": "/places/icod-de-los-vinos/vineyard-autumn-rows-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Lukáš Kulla",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/rows-of-vines-in-a-vineyard-with-trees-in-the-background-vyOpe3tvwxU",
+    "alt": {
+      "es": "Viñedo con hileras de cepas de hojas amarillas",
+      "en": "Vineyard with rows of vines with yellow leaves",
+      "fr": "Vignoble aux rangées de ceps à feuilles jaunes",
+      "de": "Weinberg mit Rebzeilen und gelben Blättern",
+      "it": "Vigneto con filari di viti dalle foglie gialle",
+      "ru": "Виноградник с рядами лоз с жёлтыми листьями"
+    }
+  },
   "la-guancha-charco-del-viento": {
     "file": "/places/la-guancha/charco-del-viento.webp",
     "w": 1200,
@@ -2753,6 +3195,23 @@
       "ru": "Каменная башня церкви Дульсе-Номбре-де-Хесус и охристые дома, Ла-Гуанча"
     }
   },
+  "la-guancha-medianias": {
+    "file": "/places/la-guancha/farmland-sunset-stock.webp",
+    "w": 1200,
+    "h": 960,
+    "author": "Viktorija Demjanenko",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/terraced-fields-with-distant-mountains-under-a-clear-sky-12TloLkY3s8",
+    "alt": {
+      "es": "Campos de cultivo en una ladera al atardecer con montañas al fondo",
+      "en": "Farmland on a hillside at sunset with mountains behind",
+      "fr": "Champs cultivés sur un versant au coucher du soleil, montagnes au fond",
+      "de": "Ackerland an einem Hang bei Sonnenuntergang, Berge im Hintergrund",
+      "it": "Campi coltivati su un pendio al tramonto con montagne sullo sfondo",
+      "ru": "Поля на склоне на закате, на заднем плане горы"
+    }
+  },
   "la-guancha-pinar": {
     "file": "/places/la-guancha/pinar-teide-nevado.webp",
     "w": 1200,
@@ -2802,6 +3261,23 @@
       "de": "Meerwasserbecken von Bajamar, Atlantikwellen brechen über die Mauer",
       "it": "Piscine di acqua di mare di Bajamar con le onde che superano il muro",
       "ru": "Морские бассейны Бахамара, атлантические волны перехлёстывают стенку"
+    }
+  },
+  "la-laguna-casa-de-carta": {
+    "file": "/places/la-laguna/timber-framed-house-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Yunus Tuğ",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/an-old-building-with-a-wooden-balcony-and-flower-boxes-g-GQXzcNkJU",
+    "alt": {
+      "es": "Casa rural de piedra y madera con flores en el jardín",
+      "en": "Rural stone and timber house with flowers in the garden",
+      "fr": "Maison rurale en pierre et bois avec des fleurs dans le jardin",
+      "de": "Ländliches Haus aus Stein und Holz mit Blumen im Garten",
+      "it": "Casa rurale in pietra e legno con fiori nel giardino",
+      "ru": "Сельский дом из камня и дерева с цветами в саду"
     }
   },
   "la-laguna-casa-lercaro": {
@@ -3025,6 +3501,23 @@
       "ru": "Кустарник в ущелье Барранко-де-Асентехо"
     }
   },
+  "la-matanza-de-acentejo-carretera-general": {
+    "file": "/places/la-matanza-de-acentejo/forest-road-stock.webp",
+    "w": 1200,
+    "h": 675,
+    "author": "Stefan Gogov",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/gray-concrete-road-between-green-trees-under-blue-sky-during-daytime-j3InYyRMPOA",
+    "alt": {
+      "es": "Carretera con quitamiedos entre bosque verde",
+      "en": "Road with a guardrail through green forest",
+      "fr": "Route avec glissière à travers une forêt verdoyante",
+      "de": "Straße mit Leitplanke durch grünen Wald",
+      "it": "Strada con guardrail attraverso un bosco verde",
+      "ru": "Дорога с ограждением среди зелёного леса"
+    }
+  },
   "la-matanza-de-acentejo-cover": {
     "file": "/places/la-matanza-de-acentejo/la-matanza-san-salvador.webp",
     "w": 1600,
@@ -3040,6 +3533,23 @@
       "de": "La Matanza de Acentejo über Weinbergen, mit den Türmen der Kirche San Salvador",
       "it": "La Matanza de Acentejo sopra i vigneti, con le torri della chiesa di San Salvador",
       "ru": "Ла-Матанса-де-Асентехо над виноградниками, башни церкви Сан-Сальвадор"
+    }
+  },
+  "la-matanza-de-acentejo-fiestas": {
+    "file": "/places/la-matanza-de-acentejo/street-festival-bunting-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Héctor J. Rivas",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/people-decorating-street-with-colorful-designs-for-festival-MHANMaBqRwg",
+    "alt": {
+      "es": "Calle con banderines de colores y alfombras decorativas en el suelo",
+      "en": "Street decorated with coloured bunting and decorative carpets on the ground",
+      "fr": "Rue ornée de fanions colorés et de tapis décoratifs au sol",
+      "de": "Straße mit bunten Wimpeln und dekorativen Teppichen auf dem Boden",
+      "it": "Strada decorata con festoni colorati e tappeti decorativi sul selciato",
+      "ru": "Улица, украшенная цветными флажками и декоративными узорами на мостовой"
     }
   },
   "la-matanza-de-acentejo-guachinche": {
@@ -3091,6 +3601,40 @@
       "de": "Kiefernwald und umgestürzte Stämme in Las Lagunetas oberhalb von La Matanza",
       "it": "Pineta e tronchi caduti a Las Lagunetas, sopra La Matanza de Acentejo",
       "ru": "Сосновый лес и поваленные стволы в Лас-Лагунетас над Ла-Матансой"
+    }
+  },
+  "la-matanza-de-acentejo-mercadillo": {
+    "file": "/places/la-matanza-de-acentejo/market-vegetables-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Ahmed",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-bunch-of-vegetables-that-are-on-a-table-uxJ1Sb0nwYw",
+    "alt": {
+      "es": "Puesto de mercado con verduras frescas",
+      "en": "Market stall with fresh vegetables",
+      "fr": "Étal de marché avec des légumes frais",
+      "de": "Marktstand mit frischem Gemüse",
+      "it": "Banco del mercato con verdure fresche",
+      "ru": "Рыночный прилавок со свежими овощами"
+    }
+  },
+  "la-matanza-de-acentejo-vinedos": {
+    "file": "/places/la-matanza-de-acentejo/grapes-vine-stock.webp",
+    "w": 1200,
+    "h": 760,
+    "author": "Alex Gorbi",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/green-leafed-plant-1u5pF1qzKn4",
+    "alt": {
+      "es": "Racimos de uva verde en la cepa",
+      "en": "Bunches of green grapes on the vine",
+      "fr": "Grappes de raisin vert sur le cep",
+      "de": "Grüne Trauben am Rebstock",
+      "it": "Grappoli d'uva verde sulla vite",
+      "ru": "Грозди зелёного винограда на лозе"
     }
   },
   "la-orotava-aguamansa-la-caldera": {
@@ -3297,6 +3841,23 @@
       "ru": "Тёмная скала на чёрном песке пляжа Больюльо"
     }
   },
+  "la-orotava-romeria-san-isidro": {
+    "file": "/places/la-orotava/folk-dancers-motion-stock.webp",
+    "w": 1200,
+    "h": 930,
+    "author": "Jennie Clavel",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/women-in-green-and-brown-dress-dancing-X7O48jBHzVI",
+    "alt": {
+      "es": "Bailarinas con faldas de colores en movimiento",
+      "en": "Dancers with colourful skirts in motion",
+      "fr": "Danseuses aux jupes colorées en mouvement",
+      "de": "Tänzerinnen mit bunten Röcken in Bewegung",
+      "it": "Ballerine con gonne colorate in movimento",
+      "ru": "Танцовщицы в ярких юбках в движении"
+    }
+  },
   "la-orotava-subida-teide-tf21": {
     "file": "/places/la-orotava/tf21-teide.webp",
     "w": 1200,
@@ -3312,6 +3873,23 @@
       "de": "Der verschneite Teide von der TF-21 zwischen Pinolere und Aguamansa",
       "it": "Il Teide innevato visto dalla strada TF-21 tra Pinolere e Aguamansa",
       "ru": "Заснеженный Тейде с дороги TF-21 между Пинолере и Агуамансой"
+    }
+  },
+  "la-victoria-de-acentejo-carretera-general": {
+    "file": "/places/la-victoria-de-acentejo/country-road-dusk-stock.webp",
+    "w": 1200,
+    "h": 846,
+    "author": "Zoshua Colah",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-rural-road-leads-towards-a-distant-industrial-structure-JGcYfQ7SkmM",
+    "alt": {
+      "es": "Camino rural con postes de luz entre campos al atardecer",
+      "en": "Country road with utility poles among fields at dusk",
+      "fr": "Chemin de campagne avec poteaux électriques entre les champs au crépuscule",
+      "de": "Feldweg mit Strommasten zwischen Feldern in der Dämmerung",
+      "it": "Strada di campagna con pali della luce tra i campi al crepuscolo",
+      "ru": "Просёлочная дорога со столбами среди полей в сумерках"
     }
   },
   "la-victoria-de-acentejo-cover": {
@@ -3448,6 +4026,23 @@
       "de": "Das Orotava-Tal vom Mirador de Humboldt mit Bananenplantagen und Orten",
       "it": "La valle de La Orotava dal Mirador de Humboldt, con bananeti e paesi",
       "ru": "Долина Оротава со смотровой площадки Гумбольдта: банановые плантации и городки"
+    }
+  },
+  "los-realejos-chanajiga": {
+    "file": "/places/los-realejos/green-forest-path-stock.webp",
+    "w": 1200,
+    "h": 798,
+    "author": "Myles Bloomfield",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-dirt-path-through-a-forest-xeTAoNgmVEE",
+    "alt": {
+      "es": "Sendero estrecho entre árboles de un bosque verde",
+      "en": "Narrow path between trees in a green forest",
+      "fr": "Sentier étroit entre les arbres d'une forêt verdoyante",
+      "de": "Schmaler Pfad zwischen Bäumen in einem grünen Wald",
+      "it": "Sentiero stretto tra gli alberi di un bosco verde",
+      "ru": "Узкая тропа между деревьями в зелёном лесу"
     }
   },
   "los-realejos-cover": {
@@ -3671,6 +4266,23 @@
       "ru": "Зелёное ущелье на тропе Куэвас-Неграс между Эрхосом и Лос-Силосом"
     }
   },
+  "los-silos-festival-del-cuento": {
+    "file": "/places/los-silos/open-book-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Clay Banks",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/person-reading-book-on-brown-and-beige-textile-w_qTfiPbjbg",
+    "alt": {
+      "es": "Libro abierto entre las manos sobre una manta de colores",
+      "en": "Open book held in the hands over a colourful blanket",
+      "fr": "Livre ouvert entre les mains sur une couverture colorée",
+      "de": "Aufgeschlagenes Buch in den Händen über einer bunten Decke",
+      "it": "Libro aperto tra le mani su una coperta colorata",
+      "ru": "Раскрытая книга в руках на цветном пледе"
+    }
+  },
   "los-silos-monte-del-agua": {
     "file": "/places/los-silos/monte-del-agua.webp",
     "w": 1200,
@@ -3686,6 +4298,23 @@
       "de": "Pfad durch den Lorbeerwald Monte del Agua unter bemoosten Stämmen",
       "it": "Sentiero nella laurisilva del Monte del Agua, tronchi coperti di muschio",
       "ru": "Тропа через лавровый лес Монте-дель-Агуа под замшелыми стволами"
+    }
+  },
+  "los-silos-pescado-isla-baja": {
+    "file": "/places/los-silos/grilled-fish-plate-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Facundo Luca",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/pan-seared-fish-fillet-dinner-5hQwVrLUiUI",
+    "alt": {
+      "es": "Plato de pescado a la plancha con ensalada",
+      "en": "Plate of grilled fish with salad",
+      "fr": "Assiette de poisson grillé avec salade",
+      "de": "Teller mit gegrilltem Fisch und Salat",
+      "it": "Piatto di pesce alla griglia con insalata",
+      "ru": "Тарелка с рыбой на гриле и салатом"
     }
   },
   "los-silos-piscinas": {
@@ -3754,6 +4383,23 @@
       "de": "Los Silos in der Abenddämmerung unter den Felswänden des Teno-Gebirges",
       "it": "Los Silos al crepuscolo, sotto le pareti del massiccio di Teno",
       "ru": "Лос-Силос в сумерках под скалами массива Тено"
+    }
+  },
+  "norte-agua-garcia-laurisilva": {
+    "file": "/places/norte/misty-trees-stock.webp",
+    "w": 1200,
+    "h": 674,
+    "author": "Derek Davalos",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-foggy-forest-with-green-trees-and-a-winding-path-uj_MR1cnASc",
+    "alt": {
+      "es": "Árboles retorcidos entre la niebla en un bosque húmedo",
+      "en": "Gnarled trees in the mist in a damp forest",
+      "fr": "Arbres noueux dans la brume d'une forêt humide",
+      "de": "Knorrige Bäume im Nebel in einem feuchten Wald",
+      "it": "Alberi contorti nella nebbia di un bosco umido",
+      "ru": "Кривые деревья в тумане во влажном лесу"
     }
   },
   "norte-alfombras-corpus-la-orotava": {
@@ -3943,6 +4589,23 @@
       "ru": "Зелёное скалистое побережье Рамбла-де-Кастро в Лос-Реалехосе, волны у лавовых камней"
     }
   },
+  "norte-ruta-en-moto": {
+    "file": "/places/norte/moto-hairpin-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Ben Kupke",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/motorcyclist-riding-on-a-scenic-mountain-road-y4zALBX6lLE",
+    "alt": {
+      "es": "Motorista tomando una curva en una carretera de montaña",
+      "en": "Motorcyclist taking a bend on a mountain road",
+      "fr": "Motard dans un virage sur une route de montagne",
+      "de": "Motorradfahrer in einer Kurve auf einer Bergstraße",
+      "it": "Motociclista in curva su una strada di montagna",
+      "ru": "Мотоциклист на повороте горной дороги"
+    }
+  },
   "oeste-acantilados-los-gigantes": {
     "file": "/places/oeste/acantilados-los-gigantes-costa.webp",
     "w": 1200,
@@ -4111,6 +4774,23 @@
       "de": "Felsküste der Punta de Teno mit dem Leuchtturm auf der Landspitze",
       "it": "Costa rocciosa di Punta de Teno con il faro sul promontorio",
       "ru": "Скалистый берег мыса Тено с маяком на оконечности"
+    }
+  },
+  "oeste-ruta-moto": {
+    "file": "/places/oeste/moto-above-clouds-stock.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Volodymyr Diadechko",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/two-motorcyclists-ride-on-a-road-above-clouds-lTWn2Ei2QQ8",
+    "alt": {
+      "es": "Motoristas en una carretera de montaña por encima de un mar de nubes",
+      "en": "Motorcyclists on a mountain road above a sea of clouds",
+      "fr": "Motards sur une route de montagne au-dessus d'une mer de nuages",
+      "de": "Motorradfahrer auf einer Bergstraße über einem Wolkenmeer",
+      "it": "Motociclisti su una strada di montagna sopra un mare di nuvole",
+      "ru": "Мотоциклисты на горной дороге над морем облаков"
     }
   },
   "oeste-teno-alto": {
@@ -4402,6 +5082,23 @@
       "ru": "Традиционный дом с деревянным балконом в старом квартале Сан-Хуан-де-ла-Рамблы"
     }
   },
+  "san-juan-de-la-rambla-charco-de-la-laja": {
+    "file": "/places/san-juan-de-la-rambla/rock-pool-cliff-stock.webp",
+    "w": 1200,
+    "h": 747,
+    "author": "Rafael Peier",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/natural-volcanic-rock-pools-along-a-rugged-coastline-24AFwtS-iM4",
+    "alt": {
+      "es": "Piscina natural entre rocas volcánicas junto al mar",
+      "en": "Natural pool among volcanic rocks beside the sea",
+      "fr": "Piscine naturelle entre des roches volcaniques au bord de la mer",
+      "de": "Natürliches Becken zwischen Vulkanfelsen am Meer",
+      "it": "Piscina naturale tra rocce vulcaniche in riva al mare",
+      "ru": "Естественный бассейн среди вулканических скал у моря"
+    }
+  },
   "san-juan-de-la-rambla-costa": {
     "file": "/places/san-juan-de-la-rambla/vista-desde-mazape.webp",
     "w": 1200,
@@ -4468,6 +5165,23 @@
       "de": "Der Küstenweiler Las Aguas in San Juan de la Rambla mit Meerwasserbecken",
       "it": "Il borgo marinaro di Las Aguas a San Juan de la Rambla, con la piscina sul mare",
       "ru": "Приморский посёлок Лас-Агуас в Сан-Хуан-де-ла-Рамбле с бассейном у моря"
+    }
+  },
+  "san-juan-de-la-rambla-medianias": {
+    "file": "/places/san-juan-de-la-rambla/vineyard-landscape-stock.webp",
+    "w": 1200,
+    "h": 899,
+    "author": "Dan Meyers",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-large-field-of-green-plants-with-trees-in-the-background-IHOSOqpm3b8",
+    "alt": {
+      "es": "Viñedo en ladera con árboles y cielo con nubes",
+      "en": "Hillside vineyard with trees and a cloudy sky",
+      "fr": "Vignoble en coteau avec des arbres et un ciel nuageux",
+      "de": "Weinberg am Hang mit Bäumen und wolkigem Himmel",
+      "it": "Vigneto in collina con alberi e cielo nuvoloso",
+      "ru": "Виноградник на склоне с деревьями и облачным небом"
     }
   },
   "san-juan-de-la-rambla-noche-de-san-juan": {
@@ -4572,6 +5286,23 @@
       "ru": "Церковь Сан-Мигель-Арканхель с колокольней среди деревьев, Сан-Мигель-де-Абона"
     }
   },
+  "san-miguel-de-abona-golf": {
+    "file": "/places/san-miguel-de-abona/golf-course-beach-stock.webp",
+    "w": 1200,
+    "h": 899,
+    "author": "Getty Images",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/aerial-view-of-the-cliff-and-beach-with-ocean-in-santa-barbara-california-usa-c_g9G4QpbNM",
+    "alt": {
+      "es": "Campo de golf junto a una playa y el mar",
+      "en": "Golf course next to a beach and the sea",
+      "fr": "Terrain de golf au bord d'une plage et de la mer",
+      "de": "Golfplatz neben einem Strand und dem Meer",
+      "it": "Campo da golf accanto a una spiaggia e al mare",
+      "ru": "Поле для гольфа рядом с пляжем и морем"
+    }
+  },
   "san-miguel-de-abona-marina": {
     "file": "/places/san-miguel-de-abona/marina-san-miguel.webp",
     "w": 1200,
@@ -4604,6 +5335,23 @@
       "de": "Der Felsgipfel Roque de Jama über trockenen Hängen, San Miguel de Abona",
       "it": "Il picco roccioso del Roque de Jama sopra pendii aridi, San Miguel de Abona",
       "ru": "Скалистая вершина Роке-де-Хама над сухими склонами, Сан-Мигель-де-Абона"
+    }
+  },
+  "san-miguel-de-abona-vinedos": {
+    "file": "/places/san-miguel-de-abona/vineyard-hillside-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Getty Images",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-large-field-of-green-plants-on-a-hillside-rmtHY5BOYp8",
+    "alt": {
+      "es": "Hileras de viñedo en una ladera suave",
+      "en": "Rows of vines on a gentle hillside",
+      "fr": "Rangées de vigne sur un versant doux",
+      "de": "Rebzeilen an einem sanften Hang",
+      "it": "Filari di vite su un dolce pendio",
+      "ru": "Ряды виноградной лозы на пологом склоне"
     }
   },
   "santa-cruz-de-tenerife-auditorio": {
@@ -4861,6 +5609,23 @@
       "ru": "Заснеженный Тейде за пальмами и домами в Санта-Урсуле"
     }
   },
+  "santa-ursula-fiestas-patronales": {
+    "file": "/places/santa-ursula/fireworks-night-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Elisha Terada",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/fireworks-at-nighttime-_b4ppn1Ssgw",
+    "alt": {
+      "es": "Fuegos artificiales de colores en el cielo nocturno",
+      "en": "Colourful fireworks in the night sky",
+      "fr": "Feux d'artifice colorés dans le ciel nocturne",
+      "de": "Bunte Feuerwerke am Nachthimmel",
+      "it": "Fuochi d'artificio colorati nel cielo notturno",
+      "ru": "Разноцветный фейерверк в ночном небе"
+    }
+  },
   "santa-ursula-guachinche": {
     "file": "/places/la-orotava/placa-guachinche.webp",
     "w": 1200,
@@ -4895,6 +5660,40 @@
       "ru": "Каменный фасад церкви Санта-Урсула в центре городка"
     }
   },
+  "santa-ursula-la-quinta-atardecer": {
+    "file": "/places/santa-ursula/sunset-rocky-coast-stock.webp",
+    "w": 1200,
+    "h": 801,
+    "author": "Tasha Marie",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-rocky-beach-with-a-sunset-Vm9g0iA9nOs",
+    "alt": {
+      "es": "Atardecer sobre el mar con rocas en primer plano",
+      "en": "Sunset over the sea with rocks in the foreground",
+      "fr": "Coucher de soleil sur la mer avec des rochers au premier plan",
+      "de": "Sonnenuntergang über dem Meer mit Felsen im Vordergrund",
+      "it": "Tramonto sul mare con rocce in primo piano",
+      "ru": "Закат над морем, на переднем плане скалы"
+    }
+  },
+  "santa-ursula-medianias": {
+    "file": "/places/santa-ursula/green-hills-fields-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Zosia Szopka",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/green-rolling-hills-with-mown-grass-1IWJfxRon-4",
+    "alt": {
+      "es": "Colinas verdes con campos segados y árboles dispersos",
+      "en": "Green hills with mown fields and scattered trees",
+      "fr": "Collines vertes avec des champs fauchés et des arbres dispersés",
+      "de": "Grüne Hügel mit gemähten Feldern und verstreuten Bäumen",
+      "it": "Colline verdi con campi falciati e alberi sparsi",
+      "ru": "Зелёные холмы с покошенными полями и разбросанными деревьями"
+    }
+  },
   "santa-ursula-mirador-de-humboldt": {
     "file": "/places/santa-ursula/estatua-humboldt.webp",
     "w": 1200,
@@ -4927,6 +5726,23 @@
       "de": "Dunkler Felsen am schwarzen Sandstrand Playa del Bollullo",
       "it": "Scoglio scuro sulla sabbia nera della spiaggia del Bollullo",
       "ru": "Тёмная скала на чёрном песке пляжа Больюльо"
+    }
+  },
+  "santa-ursula-vinedos": {
+    "file": "/places/santa-ursula/grapes-red-vine-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Molly Bailey",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-bunch-of-grapes-that-are-growing-in-a-vineyard-EebQpPr_fU4",
+    "alt": {
+      "es": "Racimos de uva tinta en la vid entre hileras",
+      "en": "Bunches of red grapes on the vine between rows",
+      "fr": "Grappes de raisin rouge sur la vigne entre les rangs",
+      "de": "Rote Trauben am Rebstock zwischen den Reihen",
+      "it": "Grappoli d'uva rossa sulla vite tra i filari",
+      "ru": "Грозди красного винограда на лозе между рядами"
     }
   },
   "santiago-del-teide-acantilados-los-gigantes": {
@@ -5337,6 +6153,23 @@
       "ru": "Сиам-парк сверху: павильоны в тайском стиле, горки и бассейны, позади Коста-Адехе"
     }
   },
+  "tacoronte-agua-garcia": {
+    "file": "/places/tacoronte/forest-trail-sun-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Lucas",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/green-trees-on-brown-soil-Jlba19sPjdM",
+    "alt": {
+      "es": "Sendero por un bosque con luz cálida entre los árboles",
+      "en": "Forest trail with warm light between the trees",
+      "fr": "Sentier forestier avec une lumière chaude entre les arbres",
+      "de": "Waldpfad mit warmem Licht zwischen den Bäumen",
+      "it": "Sentiero nel bosco con luce calda tra gli alberi",
+      "ru": "Лесная тропа с тёплым светом между деревьями"
+    }
+  },
   "tacoronte-cover": {
     "file": "/places/tacoronte/iglesia-santa-catalina.webp",
     "w": 1600,
@@ -5420,6 +6253,23 @@
       "de": "Die Kirche Santa Catalina de Alejandría mit Steinturm und Brunnen auf dem Platz, Tacoronte",
       "it": "La chiesa di Santa Catalina de Alejandría, la torre in pietra e la fontana della piazza, Tacoronte",
       "ru": "Церковь Санта-Каталина-де-Алехандрия с каменной башней и фонтаном на площади, Такоронте"
+    }
+  },
+  "tacoronte-mercadillo-del-agricultor": {
+    "file": "/places/tacoronte/market-greens-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Bovia & Co. Photography",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-bunch-of-lettuce-that-are-on-a-table-nkWb-z035v8",
+    "alt": {
+      "es": "Lechugas y cebolletas frescas en un puesto de mercado",
+      "en": "Fresh lettuce and spring onions at a market stall",
+      "fr": "Laitues et oignons nouveaux frais sur un étal de marché",
+      "de": "Frischer Salat und Frühlingszwiebeln an einem Marktstand",
+      "it": "Lattuga e cipollotti freschi su un banco del mercato",
+      "ru": "Свежий салат и зелёный лук на рыночном прилавке"
     }
   },
   "tacoronte-mesa-del-mar": {
@@ -5524,6 +6374,23 @@
       "ru": "Улица Тегесте с традиционными домами и башней церкви Сан-Маркос"
     }
   },
+  "tegueste-mercadillo-del-agricultor": {
+    "file": "/places/tegueste/market-courgettes-stock.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Bishwajit Ghose",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/fresh-yellow-and-green-zucchini-squash-displayed-in-market-containers-sQnOfm35MYQ",
+    "alt": {
+      "es": "Calabacines amarillos y verdes en un puesto de mercado",
+      "en": "Yellow and green courgettes at a market stall",
+      "fr": "Courgettes jaunes et vertes sur un étal de marché",
+      "de": "Gelbe und grüne Zucchini an einem Marktstand",
+      "it": "Zucchine gialle e verdi su un banco del mercato",
+      "ru": "Жёлтые и зелёные кабачки на рыночном прилавке"
+    }
+  },
   "tegueste-mesa-de-tejina": {
     "file": "/places/tegueste/mesa-de-tejina.webp",
     "w": 1200,
@@ -5556,6 +6423,23 @@
       "de": "Tänzer der traditionellen Danza de Tegueste mit Blumenbögen bei einer Romería in La Laguna",
       "it": "Danzatori della Danza de Tegueste con archi fioriti, a una romería a La Laguna",
       "ru": "Танцоры традиционной Дансы-де-Тегесте с цветочными арками на ромерии в Ла-Лагуне"
+    }
+  },
+  "tegueste-senderos-anaga": {
+    "file": "/places/tegueste/mountain-trail-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Hans",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-dirt-path-in-the-middle-of-a-forest-Y50pJCr2DP0",
+    "alt": {
+      "es": "Sendero por una ladera con vegetación junto a un acantilado",
+      "en": "Trail along a vegetated slope beside a cliff",
+      "fr": "Sentier sur un versant végétalisé le long d'une falaise",
+      "de": "Pfad an einem bewachsenen Hang neben einer Felswand",
+      "it": "Sentiero su un pendio verde accanto a una parete rocciosa",
+      "ru": "Тропа по поросшему склону рядом со скалой"
     }
   },
   "tegueste-tf-13-costa-norte": {
@@ -6272,6 +7156,23 @@
       "ru": "Труппа в розовых костюмах с перьями на ночном шествии карнавала в Санта-Крусе"
     }
   },
+  "top10-fiestas-10": {
+    "file": "/top10/fiestas/folk-costume-feet-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Theodor Vasile",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/woman-in-black-leather-boots-jHZgP878gUY",
+    "alt": {
+      "es": "Detalle de bailarines con trajes tradicionales sobre un escenario de madera",
+      "en": "Detail of dancers in traditional costume on a wooden stage",
+      "fr": "Détail de danseurs en costume traditionnel sur une scène en bois",
+      "de": "Detail von Tänzern in Tracht auf einer Holzbühne",
+      "it": "Dettaglio di ballerini in costume tradizionale su un palco di legno",
+      "ru": "Фрагмент: танцоры в традиционных костюмах на деревянной сцене"
+    }
+  },
   "top10-fiestas-2": {
     "file": "/top10/fiestas/alfombra-flores.webp",
     "w": 1200,
@@ -6731,6 +7632,23 @@
       "ru": "Пирамиды Гуимара в зелёных полях, на склоне дома города"
     }
   },
+  "top10-lluvia-9": {
+    "file": "/top10/lluvia/spa-towel-lavender-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Anita Austvika",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-pile-of-white-towels-sitting-on-top-of-a-table-XHnlLSKAtx4",
+    "alt": {
+      "es": "Toalla blanca con lavanda y pétalos de flores",
+      "en": "White towel with lavender and flower petals",
+      "fr": "Serviette blanche avec de la lavande et des pétales de fleurs",
+      "de": "Weißes Handtuch mit Lavendel und Blütenblättern",
+      "it": "Asciugamano bianco con lavanda e petali di fiori",
+      "ru": "Белое полотенце с лавандой и лепестками цветов"
+    }
+  },
   "top10-miradores-1": {
     "file": "/top10/miradores/roque-cinchado-teide.webp",
     "w": 1200,
@@ -6882,6 +7800,23 @@
       "de": "Las Teresitas vom Aussichtspunkt: goldener Sand und türkises Wasser hinter der Mole",
       "it": "Las Teresitas dal belvedere: sabbia dorata e acqua turchese dietro il frangiflutti",
       "ru": "Пляж Лас-Тереситас со смотровой: золотой песок и бирюзовая вода за волнорезом"
+    }
+  },
+  "top10-miradores-9": {
+    "file": "/top10/miradores/cliff-viewpoint-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Benjamin BEGIN",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/a-scenic-view-of-the-ocean-from-a-cliff--DFBG73aZOE",
+    "alt": {
+      "es": "Mirador sobre un acantilado con vistas al mar y a un pueblo costero",
+      "en": "Viewpoint over a cliff with views of the sea and a coastal town",
+      "fr": "Point de vue sur une falaise avec vue sur la mer et une ville côtière",
+      "de": "Aussichtspunkt über einer Klippe mit Blick auf das Meer und eine Küstenstadt",
+      "it": "Punto panoramico su una scogliera con vista sul mare e su una città costiera",
+      "ru": "Смотровая площадка над обрывом с видом на море и прибрежный город"
     }
   },
   "top10-ninos-1": {
@@ -7290,6 +8225,23 @@
       "de": "Badende im Charco del Viento, einem lavageschützten Naturbecken an der Küste von La Guancha",
       "it": "Bagnanti nel Charco del Viento, piscina naturale riparata dalla lava sulla costa di La Guancha",
       "ru": "Купающиеся в Чарко-дель-Вьенто — природном бассейне среди лавы на побережье Ла-Гуанчи"
+    }
+  },
+  "top10-piscinas-naturales-4": {
+    "file": "/top10/piscinas-naturales/rock-pool-aerial-stock.webp",
+    "w": 1200,
+    "h": 675,
+    "author": "Junel Mujar",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/aerial-view-of-a-rock-pool-on-a-rugged-coastline-fKQmNYVwwyc",
+    "alt": {
+      "es": "Vista aérea de una piscina natural excavada en la roca junto al mar",
+      "en": "Aerial view of a natural rock pool beside the sea",
+      "fr": "Vue aérienne d'une piscine taillée dans la roche au bord de la mer",
+      "de": "Luftaufnahme eines in den Fels gehauenen Beckens am Meer",
+      "it": "Veduta aerea di una piscina scavata nella roccia in riva al mare",
+      "ru": "Вид сверху на бассейн, высеченный в скале у моря"
     }
   },
   "top10-piscinas-naturales-5": {
@@ -8244,6 +9196,23 @@
       "ru": "Вилафлор сверху: белые дома, красные крыши и далёкое южное побережье"
     }
   },
+  "vilaflor-de-chasna-estrellas": {
+    "file": "/places/vilaflor-de-chasna/milky-way-stock.webp",
+    "w": 1200,
+    "h": 740,
+    "author": "Nathan Anderson",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/the-night-sky-is-filled-with-stars-and-milky-EIde7yMNSE0",
+    "alt": {
+      "es": "Vía Láctea sobre siluetas de montañas",
+      "en": "Milky Way above silhouetted mountains",
+      "fr": "Voie lactée au-dessus de montagnes en silhouette",
+      "de": "Milchstraße über den Silhouetten von Bergen",
+      "it": "Via Lattea sopra le sagome delle montagne",
+      "ru": "Млечный Путь над силуэтами гор"
+    }
+  },
   "vilaflor-de-chasna-iglesia-san-pedro": {
     "file": "/places/vilaflor-de-chasna/iglesia-san-pedro.webp",
     "w": 1200,
@@ -8312,6 +9281,23 @@
       "ru": "Пино-Гордо у Вилафлора — огромная вековая канарская сосна"
     }
   },
+  "vilaflor-de-chasna-rosetas": {
+    "file": "/places/vilaflor-de-chasna/white-lace-trim-stock.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Andrew Petrischev",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/intricate-grey-crochet-lace-with-floral-patterns-Rf25qMkSG3o",
+    "alt": {
+      "es": "Encaje blanco con motivos florales bordados",
+      "en": "White lace with embroidered floral motifs",
+      "fr": "Dentelle blanche aux motifs floraux brodés",
+      "de": "Weiße Spitze mit gestickten Blütenmotiven",
+      "it": "Pizzo bianco con motivi floreali ricamati",
+      "ru": "Белое кружево с вышитыми цветочными мотивами"
+    }
+  },
   "vilaflor-de-chasna-tf21-teide": {
     "file": "/places/vilaflor-de-chasna/teide-desde-vilaflor.webp",
     "w": 1200,
@@ -8327,6 +9313,23 @@
       "de": "Der verschneite Teide-Gipfel zwischen Kiefern, gesehen oberhalb von Vilaflor",
       "it": "La cima innevata del Teide tra i pini, vista dalle alture di Vilaflor",
       "ru": "Заснеженная вершина Тейде среди канарских сосен, вид над Вилафлором"
+    }
+  },
+  "vilaflor-de-chasna-vinedos": {
+    "file": "/places/vilaflor-de-chasna/vineyard-green-rows-stock.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Rudolf-Peter Bakker",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/green-trees-on-green-grass-field-during-daytime-r32FYH11FaE",
+    "alt": {
+      "es": "Viñedo verde con hileras que se pierden en el horizonte",
+      "en": "Green vineyard with rows fading into the distance",
+      "fr": "Vignoble verdoyant aux rangées qui se perdent à l'horizon",
+      "de": "Grüner Weinberg mit Reihen, die sich in der Ferne verlieren",
+      "it": "Vigneto verde con filari che si perdono all'orizzonte",
+      "ru": "Зелёный виноградник с рядами, уходящими вдаль"
     }
   }
 }
