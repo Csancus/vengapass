@@ -479,9 +479,37 @@ UNVERIFIABLE (cont.):
 - san-juan-de-la-rambla — fish restaurants at Las Aguas
 - puerto-de-la-cruz — Virgen del Carmen sea procession (not searched)
 
+### la-guancha (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + 8 items | fiestas patronales "del Dulce Nombre de Jesús"; Charco del Viento in La Guancha (Santa Catalina); Corona Forestal in the municipality; church of Dulce Nombre de Jesús | 1 wrong: the patron of La Guancha is the Virgen de la Esperanza, with the patronal fiestas in August (Bajada de las Hayas, Papada, Baile de Magos); Dulce Nombre de Jesús is the name of the parish church | https://www.festivalesdeespana.com/festival/fiestas-patronales-virgen-de-la-esperanza-la-guancha-la-guancha , https://www.hellocanaryislands.com/events/tenerife/patronal-festivities-of-la-guancha , https://www.guiarepsol.com/es/fichas/monumento/parroquia-del-dulce-nombre-de-jesus-13372 , https://www.webtenerife.co.uk/what-see/pools/charco-del-viento/ | "fiestas patronales del Dulce Nombre de Jesús" → "fiestas patronales de la Virgen de la Esperanza, en agosto" (hub culture section and todo item "Las fiestas patronales"; 6 langs) |
+
+### icod-de-los-vinos (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + 10 items | Cueva del Viento: lava tube from Pico Viejo, 17–18.5 km, guided visits with prior booking, ~27,000 years old; Drago Milenario Monumento Nacional 1917, Parque del Drago paid entry; Noche de San Andrés and tablas (29 Nov), new wine and chestnuts; DO Ycoden-Daute-Isora | confirmed (San Marcos church silver cross not covered by results) | https://www.tenerife.es/portalcabtfe/en/themes/cultura-en-tenerife/museos-tenerife/cueva-del-viento/48-ocio-y-cultura-en-tenerife/651-cueva-del-viento , https://www.wikipedia.org/wiki/El_Drago , https://rtvc.es/san-andres-reune-a-miles-de-personas-en-torno-a-las-tradicionales-tablas-en-icod-de-los-vinos | none |
+
+### norte (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + 12 items | access roads: TF-5 to Los Realejos "then TF-42 along the coast to San Juan de la Rambla, Icod and Garachico"; 11 municipalities; Tacoronte-Acentejo first Canarian DO; Corpus carpets and San Isidro; Humboldt viewpoint in Santa Úrsula | 1 wrong: the TF-5 runs on to Icod de los Vinos; the TF-42 only starts in Icod (Icod–Garachico–Los Silos–Buenavista); other claims confirmed | https://diariodeavisos.elespanol.com/2026/03/reabren-carretera-tf-42/ , https://www.gobiernodecanarias.org/boc/2013/222/005.html , https://wiki.openstreetmap.org/wiki/ES:Carreteras_del_Cabildo_de_Tenerife | "Desde allí la TF-42 continúa por la costa hacia San Juan de la Rambla, Icod y Garachico" → "la TF-5 continúa ... hacia San Juan de la Rambla e Icod, y desde Icod la TF-42 sigue hasta Garachico" (hub "Dónde está", 6 langs) |
+
+### teide (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + 12 items | 3,715 m; parque nacional 1954 (decree 22 Jan 1954); UNESCO 2 July 2007; ~19,000 ha (18,990 ha); cable car base 2,356 m, Rambleta 3,555 m, about 8 min; Narices del Teide eruption 1798 on the Pico Viejo flank; summit permit and Montaña Blanca fee (settled, already applied) | confirmed (La Orotava as the municipality with most park area: not broken down in sources, plausible since the 1954 park was created from La Orotava land) | https://www.gobiernodecanarias.org/parquesnacionales/teide/el_parque/ficha_tecnica/index.html , https://whc.unesco.org/ES/list/1258 , https://www.barcelo.com/guia-turismo/es/espana/tenerife/que-ver/teleferico-teide/ , https://tfgeoturismo.involcan.org/wp-content/uploads/2020/01/Ficha-32.pdf | none |
+
+FIXES (cont.):
+- la-guancha — patronal fiestas are of the Virgen de la Esperanza (August), not "del Dulce Nombre de Jesús" (6 langs)
+- norte — TF-5 reaches Icod; TF-42 only starts in Icod (6 langs)
+
+UNVERIFIABLE (cont.):
+- teide — La Orotava "abarca la mayor parte" of the park surface (no breakdown found)
+- icod-de-los-vinos — San Marcos church silver filigree cross (not searched)
+
 ## Remaining (not yet checked)
 
 - Re-run done in run 2 (3 searches per page): arico, fasnia, arafo, candelaria, guimar, santa-cruz-de-tenerife (todo), el-rosario.
-- Not started: la-guancha, icod-de-los-vinos, norte, teide, garachico, el-tanque, los-silos, buenavista-del-norte, santiago-del-teide, guia-de-isora, oeste, tenerife.
+- Not started: garachico, el-tanque, los-silos, buenavista-del-norte, santiago-del-teide, guia-de-isora, oeste, tenerife.
 - All 13 top-10 files (130 items).
 - The known fixes (second battle of Acentejo 1495, Teide permit on Tenerife ON, Barranco del Infierno in top10/senderismo and top10/sur, carnival "febrero o marzo") are **applied** in places, top-10 pages and articles (see "Disputed points settled"). The pages above still need their own full fact-check.
