@@ -203,6 +203,23 @@
       "ru": "Пляж Тамадисте в устье ущелья Афур, Анага"
     }
   },
+  "anaga-carretera-tf-12": {
+    "file": "/places/anaga/tf12-mirador-jardina.webp",
+    "w": 1200,
+    "h": 801,
+    "author": "Flocci Nivis",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20250702_Mirador_de_Jardina_03.jpg",
+    "alt": {
+      "es": "La carretera TF-12 junto al mirador de Jardina entre la niebla, camino de Anaga",
+      "en": "The TF-12 road curving past the Mirador de Jardina in fog, on the way into Anaga",
+      "fr": "La route TF-12 près du mirador de Jardina dans le brouillard, en direction d'Anaga",
+      "de": "Die Straße TF-12 am Mirador de Jardina im Nebel, auf dem Weg nach Anaga",
+      "it": "La strada TF-12 presso il belvedere di Jardina nella nebbia, verso Anaga",
+      "ru": "Дорога TF-12 у смотровой площадки Хардина в тумане, по пути в Анагу"
+    }
+  },
   "anaga-chamorga": {
     "file": "/places/anaga/chamorga.webp",
     "w": 1200,
@@ -424,6 +441,23 @@
       "ru": "Вулкан Арафо над морем облаков, на горизонте Гран-Канария"
     }
   },
+  "arafo-fiestas-san-juan": {
+    "file": "/places/arafo/iglesia-san-juan-plaza.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Noemi M. M",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Juan_Degollado.JPG",
+    "alt": {
+      "es": "Iglesia de San Juan Degollado en Arafo, centro de las fiestas del patrón",
+      "en": "San Juan Degollado church in Arafo, heart of the patron saint's fiestas",
+      "fr": "L'église San Juan Degollado à Arafo, cœur des fêtes patronales",
+      "de": "Die Kirche San Juan Degollado in Arafo, Mittelpunkt der Patronatsfeste",
+      "it": "La chiesa di San Juan Degollado ad Arafo, cuore delle feste patronali",
+      "ru": "Церковь Сан-Хуан-Деголладо в Арафо — центр праздника покровителя"
+    }
+  },
   "arafo-iglesia-san-juan-degollado": {
     "file": "/places/arafo/iglesia-san-juan-degollado.webp",
     "w": 1200,
@@ -439,6 +473,40 @@
       "de": "Kirche San Juan Degollado in Arafo mit Glockenturm und Laterne",
       "it": "La chiesa di San Juan Degollado ad Arafo, il campanile e un lampione",
       "ru": "Церковь Сан-Хуан-Дегольядо в Арафо, колокольня и фонарь на площади"
+    }
+  },
+  "arafo-ruta-valle": {
+    "file": "/places/arafo/vista-arafo-valle.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Noemi M.M",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vista_panor%C3%A1mica_de_Arafo.JPG",
+    "alt": {
+      "es": "Vista sobre Arafo y el valle de Güímar hasta la costa",
+      "en": "View over Arafo and the Güímar Valley down to the coast",
+      "fr": "Vue sur Arafo et la vallée de Güímar jusqu'à la côte",
+      "de": "Blick über Arafo und das Güímar-Tal bis zur Küste",
+      "it": "Vista su Arafo e la valle di Güímar fino alla costa",
+      "ru": "Вид на Арафо и долину Гуимар до побережья"
+    }
+  },
+  "arafo-vinedos": {
+    "file": "/places/arafo/muro-vinedos.webp",
+    "w": 1200,
+    "h": 715,
+    "author": "Michal Klajban",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DIY_wall._Arafo,_Tenerife,_Spain_05.jpg",
+    "alt": {
+      "es": "Muro de piedra seca junto a los viñedos de Arafo",
+      "en": "Dry-stone wall running along vineyards in Arafo",
+      "fr": "Mur de pierres sèches le long des vignes d'Arafo",
+      "de": "Trockenmauer entlang der Weinberge in Arafo",
+      "it": "Muretto a secco lungo i vigneti di Arafo",
+      "ru": "Сухая каменная стена вдоль виноградников в Арафо"
     }
   },
   "area-metropolitana-auditorio": {
@@ -728,6 +796,40 @@
       "de": "Der Küstenort Abades mit weißen Häusern am Meer, Arico",
       "it": "Il paese costiero di Abades, con case bianche sul mare, Arico",
       "ru": "Прибрежная деревня Абадес с белыми домами у моря, Арико"
+    }
+  },
+  "arico-poris-de-abona": {
+    "file": "/places/arico/poris-de-abona.webp",
+    "w": 1200,
+    "h": 720,
+    "author": "Axel Cotón Gutiérrez",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Playa_de_Por%C3%ADs_de_Abona_-_Zona_de_Ba%C3%B1o_(Tenerife).jpg",
+    "alt": {
+      "es": "Zona de baño junto al muelle de Porís de Abona, con gente tomando el sol",
+      "en": "Bathing area by the harbour wall of Porís de Abona, with sunbathers",
+      "fr": "Zone de baignade le long du quai de Porís de Abona, avec des baigneurs",
+      "de": "Badestelle an der Hafenmauer von Porís de Abona mit Sonnenbadenden",
+      "it": "Zona di balneazione presso il molo di Porís de Abona, con bagnanti al sole",
+      "ru": "Место для купания у причала Порис-де-Абона, загорающие люди"
+    }
+  },
+  "arico-tajao": {
+    "file": "/places/arico/costa-de-tajao.webp",
+    "w": 1200,
+    "h": 675,
+    "author": "Jose Luis Espinosa",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tajao_Paisaje_Lunar_(95510349).jpeg",
+    "alt": {
+      "es": "Rocas claras erosionadas y mar en calma en la costa de Tajao, Arico",
+      "en": "Pale eroded rocks and calm sea on the coast at Tajao, Arico",
+      "fr": "Roches claires érodées et mer calme sur la côte de Tajao, Arico",
+      "de": "Helle, verwitterte Felsen und ruhiges Meer an der Küste von Tajao, Arico",
+      "it": "Rocce chiare erose e mare calmo sulla costa di Tajao, Arico",
+      "ru": "Светлые выветренные скалы и спокойное море у Тахао, Арико"
     }
   },
   "arico-villa-de-arico": {
@@ -1053,6 +1155,23 @@
       "ru": "Красно-белый маяк на мысе Тено на вулканической скале"
     }
   },
+  "buenavista-del-norte-queso-de-cabra": {
+    "file": "/places/buenavista-del-norte/queso-blanco.webp",
+    "w": 1024,
+    "h": 768,
+    "author": "marcus.buchwald",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://www.flickr.com/photos/72135299@N00/17039443978",
+    "alt": {
+      "es": "Lonchas de queso blanco fresco de cabra con pan en un plato, en Tenerife",
+      "en": "Slices of fresh white goat's cheese with bread on a plate in Tenerife",
+      "fr": "Tranches de fromage de chèvre frais avec du pain dans une assiette, à Tenerife",
+      "de": "Scheiben frischer weißer Ziegenkäse mit Brot auf einem Teller, Teneriffa",
+      "it": "Fette di formaggio fresco di capra con pane in un piatto, a Tenerife",
+      "ru": "Ломтики свежего белого козьего сыра с хлебом на тарелке, Тенерифе"
+    }
+  },
   "buenavista-del-norte-teno-alto": {
     "file": "/places/buenavista-del-norte/teno-alto.webp",
     "w": 1200,
@@ -1376,6 +1495,23 @@
       "ru": "Вид со смотровой площадки Ла-Гараньона на скалы Эль-Саусаля"
     }
   },
+  "el-sauzal-parque-los-lavaderos": {
+    "file": "/places/el-sauzal/vista-desde-los-lavaderos.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Jaume Escofet",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mesa_del_Mar_desde_El_Sauzal.jpg",
+    "alt": {
+      "es": "Mesa del Mar y los acantilados verdes vistos desde el Parque de Los Lavaderos, El Sauzal",
+      "en": "Mesa del Mar and the green cliffs seen from the Parque de Los Lavaderos, El Sauzal",
+      "fr": "Mesa del Mar et les falaises vertes vues depuis le parc de Los Lavaderos, El Sauzal",
+      "de": "Mesa del Mar und die grünen Klippen vom Parque de Los Lavaderos, El Sauzal",
+      "it": "Mesa del Mar e le scogliere verdi viste dal Parque de Los Lavaderos, El Sauzal",
+      "ru": "Меса-дель-Мар и зелёные скалы из парка Лос-Лавадерос, Эль-Саусаль"
+    }
+  },
   "el-tanque-charcas-de-erjos": {
     "file": "/places/el-tanque/charcas-de-erjos.webp",
     "w": 1200,
@@ -1442,6 +1578,23 @@
       "de": "Pfad durch den Lorbeerwald Monte del Agua unter bemoosten Stämmen",
       "it": "Sentiero nella laurisilva del Monte del Agua, tronchi coperti di muschio",
       "ru": "Тропа через лавровый лес Монте-дель-Агуа под замшелыми стволами"
+    }
+  },
+  "el-tanque-puerto-de-erjos": {
+    "file": "/places/el-tanque/tf82-curva.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ESP_Tenerife,_Santiago_del_Teide,_TF-82,_Mirador_por_Teide_0004.jpg",
+    "alt": {
+      "es": "Un coche en una curva de la TF-82 entre colinas verdes cerca de Santiago del Teide",
+      "en": "A car on a bend of the TF-82 between green hills near Santiago del Teide",
+      "fr": "Une voiture dans un virage de la TF-82 entre des collines vertes près de Santiago del Teide",
+      "de": "Ein Auto in einer Kurve der TF-82 zwischen grünen Hügeln bei Santiago del Teide",
+      "it": "Un'auto in una curva della TF-82 tra colline verdi vicino a Santiago del Teide",
+      "ru": "Автомобиль на повороте TF-82 среди зелёных холмов у Сантьяго-дель-Тейде"
     }
   },
   "el-tanque-ruta-santiago": {
@@ -1527,6 +1680,23 @@
       "de": "Die Felsinseln Roques de Fasnia, gesehen vom Küstenweiler",
       "it": "Gli isolotti dei Roques de Fasnia visti dal borgo costiero",
       "ru": "Скалистые островки Рокес-де-Фасния, вид из прибрежной деревушки"
+    }
+  },
+  "fasnia-papas-queso-vino": {
+    "file": "/places/fasnia/papas-arrugadas.webp",
+    "w": 1024,
+    "h": 768,
+    "author": "Eljay",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://www.flickr.com/photos/74534949@N00/49451843982",
+    "alt": {
+      "es": "Papas arrugadas con mojo rojo y verde",
+      "en": "Papas arrugadas, Canarian wrinkled potatoes, with red and green mojo",
+      "fr": "Papas arrugadas, pommes de terre ridées canariennes, avec mojos rouge et vert",
+      "de": "Papas arrugadas, kanarische Runzelkartoffeln, mit rotem und grünem Mojo",
+      "it": "Papas arrugadas, patate rugose canarie, con mojo rosso e verde",
+      "ru": "Папас арругадас — канарский «морщинистый» картофель с красным и зелёным мохо"
     }
   },
   "garachico-casco-historico": {
@@ -1801,6 +1971,23 @@
       "ru": "Пляж Эль-Медано: низкие скалы, гора Монтанья-Роха и кайты над морем"
     }
   },
+  "granadilla-de-abona-vinedos": {
+    "file": "/places/granadilla-de-abona/uvas-blancas.webp",
+    "w": 1023,
+    "h": 673,
+    "author": "secrettenerife.co.uk",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://www.flickr.com/photos/42727852@N00/79833154",
+    "alt": {
+      "es": "Racimos de uva blanca entre las hojas de una parra en Tenerife",
+      "en": "Bunches of white grapes hanging among vine leaves in Tenerife",
+      "fr": "Grappes de raisin blanc parmi les feuilles de vigne à Tenerife",
+      "de": "Weiße Trauben zwischen Weinlaub auf Teneriffa",
+      "it": "Grappoli di uva bianca tra le foglie di vite a Tenerife",
+      "ru": "Гроздья белого винограда среди листьев лозы на Тенерифе"
+    }
+  },
   "guia-de-isora-alcala": {
     "file": "/places/guia-de-isora/playa-de-alcala.webp",
     "w": 1200,
@@ -1954,6 +2141,23 @@
       "ru": "Грунтовая дорога в зелёное ущелье Бадахос над Гуимаром"
     }
   },
+  "guimar-casco": {
+    "file": "/places/guimar/iglesia-san-pedro.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "ArticCynda",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Pedro,_Guimar_2.jpg",
+    "alt": {
+      "es": "La iglesia blanca de San Pedro, con su portada de piedra, en la plaza de Güímar",
+      "en": "The white San Pedro church with its stone doorway on the square in Güímar",
+      "fr": "L'église blanche San Pedro et son portail de pierre sur la place de Güímar",
+      "de": "Die weiße Kirche San Pedro mit Steinportal am Platz von Güímar",
+      "it": "La chiesa bianca di San Pedro con il portale in pietra sulla piazza di Güímar",
+      "ru": "Белая церковь Сан-Педро с каменным порталом на площади Гуимара"
+    }
+  },
   "guimar-cover": {
     "file": "/places/guimar/piramides-de-guimar.webp",
     "w": 1600,
@@ -1969,6 +2173,23 @@
       "de": "Die gestuften Trockenstein-Pyramiden von Güímar vor den Bergen des Tals",
       "it": "Le piramidi a gradoni di Güímar in pietra a secco, con i monti della valle",
       "ru": "Ступенчатые пирамиды Гуимара из сухой кладки на фоне гор долины"
+    }
+  },
+  "guimar-el-puertito": {
+    "file": "/places/guimar/mirador-puertito.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "ArticCynda",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mirador_del_Puertito_de_G%C3%BCimar_3.jpg",
+    "alt": {
+      "es": "Vista desde el mirador del Puertito de Güímar sobre la costa y las laderas del valle",
+      "en": "View from the Mirador del Puertito de Güímar over the coast and valley slopes",
+      "fr": "Vue depuis le mirador du Puertito de Güímar sur la côte et les pentes de la vallée",
+      "de": "Blick vom Mirador del Puertito de Güímar über Küste und Talhänge",
+      "it": "Vista dal belvedere del Puertito de Güímar sulla costa e i pendii della valle",
+      "ru": "Вид со смотровой площадки Пуэртито-де-Гуимар на побережье и склоны долины"
     }
   },
   "guimar-malpais": {
@@ -2260,6 +2481,23 @@
       "ru": "Народные музыканты в традиционных канарских костюмах на ромерии в Буэнависта-дель-Норте"
     }
   },
+  "la-guancha-guachinche": {
+    "file": "/places/la-guancha/puchero-canario.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "jtoledo",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Puchero_canario.jpg",
+    "alt": {
+      "es": "Un plato de puchero canario: carne, chorizo, millo, papa, garbanzos y verduras",
+      "en": "A plate of puchero canario: beef, chorizo, corn, potato, chickpeas and vegetables",
+      "fr": "Une assiette de puchero canario : bœuf, chorizo, maïs, pomme de terre, pois chiches et légumes",
+      "de": "Ein Teller Puchero canario: Rind, Chorizo, Mais, Kartoffel, Kichererbsen und Gemüse",
+      "it": "Un piatto di puchero canario: manzo, chorizo, mais, patata, ceci e verdure",
+      "ru": "Тарелка пучеро канарио: говядина, чоризо, кукуруза, картофель, нут и овощи"
+    }
+  },
   "la-guancha-iglesia-dulce-nombre": {
     "file": "/places/la-guancha/iglesia-dulce-nombre-plaza.webp",
     "w": 1200,
@@ -2411,6 +2649,23 @@
       "de": "Kirchenschiff der Concepción in La Laguna mit Mudéjar-Holzdecke",
       "it": "Navata della chiesa della Concepción a La Laguna con soffitto mudéjar in legno",
       "ru": "Неф церкви Консепсьон в Ла-Лагуне с деревянным потолком в стиле мудехар"
+    }
+  },
+  "la-laguna-mercado-municipal": {
+    "file": "/places/la-laguna/mercado-plaza-del-cristo.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Mataparda",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Plaza_del_Cristo_Mercado.jpg",
+    "alt": {
+      "es": "El mercado municipal de techos blancos en la Plaza del Cristo de La Laguna",
+      "en": "The white-roofed municipal market on the Plaza del Cristo in La Laguna",
+      "fr": "Le marché municipal aux toits blancs sur la Plaza del Cristo à La Laguna",
+      "de": "Die Markthalle mit weißem Dach an der Plaza del Cristo in La Laguna",
+      "it": "Il mercato municipale dal tetto bianco sulla Plaza del Cristo a La Laguna",
+      "ru": "Муниципальный рынок с белой крышей на площади Плаза-дель-Кристо в Ла-Лагуне"
     }
   },
   "la-laguna-museo-de-la-ciencia-y-el-cosmos": {
@@ -2921,6 +3176,23 @@
       "de": "Feuerwerk über den Dächern bei der Fiesta de la Cruz in Los Realejos",
       "it": "Fuochi d'artificio sopra i tetti durante la Fiesta de la Cruz a Los Realejos",
       "ru": "Фейерверк над крышами на празднике Креста в Лос-Реалехосе"
+    }
+  },
+  "los-realejos-guachinche": {
+    "file": "/places/los-realejos/queso-asado-guachinche.webp",
+    "w": 1024,
+    "h": 683,
+    "author": "jtoledo",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://www.flickr.com/photos/90403911@N00/57988090",
+    "alt": {
+      "es": "Queso asado con mojo rojo y verde y vino de la casa en un guachinche del valle de La Orotava",
+      "en": "Grilled cheese with red and green mojo and house wine at an Orotava Valley guachinche",
+      "fr": "Fromage grillé aux mojos rouge et vert et vin maison dans un guachinche de la vallée de La Orotava",
+      "de": "Gegrillter Käse mit rotem und grünem Mojo und Hauswein in einem Guachinche im Orotava-Tal",
+      "it": "Formaggio arrosto con mojo rosso e verde e vino della casa in un guachinche della valle de La Orotava",
+      "ru": "Жареный сыр с красным и зелёным мохо и домашнее вино в гуачинче долины Оротава"
     }
   },
   "los-realejos-iglesia-santiago-apostol": {
@@ -3841,6 +4113,23 @@
       "ru": "Приморский посёлок Лас-Агуас в Сан-Хуан-де-ла-Рамбле с бассейном у моря"
     }
   },
+  "san-miguel-de-abona-carretera-teide": {
+    "file": "/places/san-miguel-de-abona/tf21-canadas.webp",
+    "w": 1200,
+    "h": 799,
+    "author": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de",
+    "source": "https://commons.wikimedia.org/wiki/File:Caldera_Las_Ca%C3%B1adas_mit_Roques_de_Garc%C3%ADa_und_TF-21.jpg",
+    "alt": {
+      "es": "La carretera TF-21 cruzando Las Cañadas junto a los Roques de García, Parque Nacional del Teide",
+      "en": "The TF-21 road crossing Las Cañadas near the Roques de García, Teide National Park",
+      "fr": "La route TF-21 traversant Las Cañadas près des Roques de García, parc national du Teide",
+      "de": "Die Straße TF-21 durch Las Cañadas bei den Roques de García, Teide-Nationalpark",
+      "it": "La strada TF-21 che attraversa Las Cañadas presso i Roques de García, Parco del Teide",
+      "ru": "Дорога TF-21 через Лас-Каньядас у Рокес-де-Гарсия, национальный парк Тейде"
+    }
+  },
   "san-miguel-de-abona-casco": {
     "file": "/places/san-miguel-de-abona/calle-casco.webp",
     "w": 1200,
@@ -4113,6 +4402,23 @@
       "ru": "Фонтан среди пальм и газонов в парке Гарсиа-Санабрия, Санта-Крус"
     }
   },
+  "santa-cruz-de-tenerife-taganana": {
+    "file": "/places/santa-cruz-de-tenerife/vinas-taganana.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Beneharo Hdez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vi%C3%B1as_en_Taganana_(Tenerife).JPG",
+    "alt": {
+      "es": "Viñas en las laderas empinadas de Taganana, en Anaga",
+      "en": "Vineyards on the steep slopes of Taganana, Anaga",
+      "fr": "Vignes sur les pentes raides de Taganana, Anaga",
+      "de": "Weinreben an den steilen Hängen von Taganana, Anaga",
+      "it": "Vigne sui ripidi pendii di Taganana, Anaga",
+      "ru": "Виноградники на крутых склонах Тагананы, Анага"
+    }
+  },
   "santa-cruz-de-tenerife-tea": {
     "file": "/places/santa-cruz-de-tenerife/tea-espacio-de-las-artes.webp",
     "w": 1200,
@@ -4368,6 +4674,23 @@
       "ru": "Пляж Плайя-де-ла-Арена с чёрным песком, вдали скалы Лос-Гигантес"
     }
   },
+  "santiago-del-teide-ruta-en-moto": {
+    "file": "/places/santiago-del-teide/tf82-paisaje.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ESP_Tenerife,_Santiago_del_Teide,_TF-82,_Mirador_por_Teide_0003.jpg",
+    "alt": {
+      "es": "La carretera TF-82 serpentea entre colinas verdes cerca de Santiago del Teide",
+      "en": "The TF-82 road winding through green hills near Santiago del Teide",
+      "fr": "La route TF-82 serpente entre des collines vertes près de Santiago del Teide",
+      "de": "Die Straße TF-82 schlängelt sich durch grüne Hügel bei Santiago del Teide",
+      "it": "La strada TF-82 si snoda tra colline verdi vicino a Santiago del Teide",
+      "ru": "Дорога TF-82 петляет среди зелёных холмов у Сантьяго-дель-Тейде"
+    }
+  },
   "sur-avistamiento-cetaceos": {
     "file": "/places/sur/calderon.webp",
     "w": 1200,
@@ -4555,6 +4878,23 @@
       "ru": "Каменистая тропа на Роке-дель-Конде среди молочаев и сухого кустарника"
     }
   },
+  "sur-ruta-moto": {
+    "file": "/places/sur/moto-curva.webp",
+    "w": 1200,
+    "h": 596,
+    "author": "Paweł 'pbm' Szubert",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tenerife_-_mountains_05.jpg",
+    "alt": {
+      "es": "Motorista inclinado en una curva de una carretera de montaña de Tenerife",
+      "en": "Motorcyclist leaning into a bend on a Tenerife mountain road",
+      "fr": "Motard penché dans un virage sur une route de montagne de Tenerife",
+      "de": "Motorradfahrer in Schräglage in einer Kurve einer Bergstraße auf Teneriffa",
+      "it": "Motociclista piegato in curva su una strada di montagna di Tenerife",
+      "ru": "Мотоциклист в наклоне на повороте горной дороги Тенерифе"
+    }
+  },
   "sur-siam-park": {
     "file": "/places/sur/siam-park.webp",
     "w": 1200,
@@ -4657,6 +4997,23 @@
       "ru": "Каменный фасад святилища Кристо-де-лос-Долорес в Такоронте"
     }
   },
+  "tacoronte-vinedos": {
+    "file": "/places/tacoronte/uvas-listan-negro.webp",
+    "w": 1200,
+    "h": 789,
+    "author": "Pamela Heywood",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Listan_Negro_grapes_in_Tenerife.jpg",
+    "alt": {
+      "es": "Racimos de uva listán negro madurando en la parra en Tenerife",
+      "en": "Bunches of Listán Negro grapes ripening on the vine in Tenerife",
+      "fr": "Grappes de listán negro mûrissant sur la vigne à Tenerife",
+      "de": "Trauben der Sorte Listán Negro reifen am Rebstock auf Teneriffa",
+      "it": "Grappoli di listán negro che maturano sulla vite a Tenerife",
+      "ru": "Гроздья винограда листан негро созревают на лозе на Тенерифе"
+    }
+  },
   "tegueste-cover": {
     "file": "/places/tegueste/tegueste-village.webp",
     "w": 1600,
@@ -4672,6 +5029,23 @@
       "de": "Das Dorf Tegueste mit Kirchturm zwischen grünen Feldern und Hügeln",
       "it": "Il paese di Tegueste con il campanile tra campi verdi e colline",
       "ru": "Деревня Тегесте с колокольней среди зелёных полей и холмов"
+    }
+  },
+  "tegueste-guachinche": {
+    "file": "/places/tegueste/chuleta-guachinche.webp",
+    "w": 1024,
+    "h": 768,
+    "author": "marcus.buchwald",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://www.flickr.com/photos/72135299@N00/17052290537",
+    "alt": {
+      "es": "Chuleta de cerdo a la brasa con papas fritas y vino tinto en un guachinche de Tenerife",
+      "en": "Grilled pork chop with chips and red wine at a Tenerife guachinche",
+      "fr": "Côte de porc grillée, frites et vin rouge dans un guachinche de Tenerife",
+      "de": "Gegrilltes Schweinekotelett mit Pommes und Rotwein in einem Guachinche auf Teneriffa",
+      "it": "Braciola di maiale alla brace con patatine e vino rosso in un guachinche di Tenerife",
+      "ru": "Свиная отбивная на гриле с картофелем и красным вином в тенерифском гуачинче"
     }
   },
   "tegueste-iglesia-de-san-marcos": {
@@ -6304,6 +6678,23 @@
       "de": "Palmen an den Klippen der Rambla de Castro, dahinter die Nordküste",
       "it": "Palme sulle scogliere della Rambla de Castro, con la costa nord in lontananza",
       "ru": "Пальмы на скалах Рамбла-де-Кастро, вдали северное побережье"
+    }
+  },
+  "top10-norte-8": {
+    "file": "/top10/norte/degustacion-vino-queso.webp",
+    "w": 1024,
+    "h": 681,
+    "author": "bea & txm & alan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://www.flickr.com/photos/54821630@N00/6372120869",
+    "alt": {
+      "es": "Copa de vino tinto de Tenerife, botella y queso local en una cata en El Sauzal",
+      "en": "Tenerife red wine, a bottle and slices of local cheese at a tasting in El Sauzal",
+      "fr": "Verre de vin rouge de Tenerife, bouteille et fromage local lors d'une dégustation à El Sauzal",
+      "de": "Rotwein aus Teneriffa, Flasche und Käse bei einer Verkostung in El Sauzal",
+      "it": "Calice di rosso di Tenerife, bottiglia e formaggio locale a una degustazione a El Sauzal",
+      "ru": "Бокал тенерифского красного вина и местный сыр на дегустации в Эль-Саусале"
     }
   },
   "top10-norte-9": {
