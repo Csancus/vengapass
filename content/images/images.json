@@ -84,6 +84,23 @@
       "ru": "Ла-Калета в Адехе: белые дома у воды и маленькая бухта"
     }
   },
+  "adeje-la-pasion": {
+    "file": "/places/adeje/iglesia-santa-ursula.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Adeje_(Tenerife,_Spain),_Iglesia_de_Santa_%C3%9Arsula_--_2026_--_5663.jpg",
+    "alt": {
+      "es": "La iglesia de Santa Úrsula y su escalinata en el casco de Adeje, escenario de la Pasión",
+      "en": "Santa Úrsula church and its steps in Adeje's old centre, setting of the Passion play",
+      "fr": "L'église Santa Úrsula et ses marches dans le vieux centre d'Adeje, cadre de la Passion",
+      "de": "Die Kirche Santa Úrsula mit Treppe im Ortskern von Adeje, Schauplatz der Passion",
+      "it": "La chiesa di Santa Úrsula e la sua scalinata nel centro di Adeje, scenario della Passione",
+      "ru": "Церковь Санта-Урсула и лестница в старом центре Адехе, где ставят Страсти"
+    }
+  },
   "adeje-paseo-maritimo-costa-adeje": {
     "file": "/places/adeje/paseo-maritimo.webp",
     "w": 1200,
@@ -849,6 +866,23 @@
       "ru": "Каменная колокольня церкви Сан-Хуан-Баутиста в Вилья-де-Арико"
     }
   },
+  "arona-buceo-tortugas": {
+    "file": "/places/arona/tortuga-buceo.webp",
+    "w": 1024,
+    "h": 768,
+    "author": "Philippe Guillaume",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://www.flickr.com/photos/37071060@N06/4042601125",
+    "alt": {
+      "es": "Una tortuga verde nada junto a un buceador en aguas de Canarias",
+      "en": "A green sea turtle swimming beside a diver in Canary Islands waters",
+      "fr": "Une tortue verte nage à côté d'un plongeur dans les eaux des Canaries",
+      "de": "Eine Grüne Meeresschildkröte schwimmt neben einem Taucher in kanarischen Gewässern",
+      "it": "Una tartaruga verde nuota accanto a un sub nelle acque delle Canarie",
+      "ru": "Зелёная морская черепаха плывёт рядом с дайвером в водах Канарских островов"
+    }
+  },
   "arona-casco-iglesia-san-antonio-abad": {
     "file": "/places/arona/iglesia-san-antonio-abad.webp",
     "w": 1200,
@@ -1172,6 +1206,23 @@
       "ru": "Ломтики свежего белого козьего сыра с хлебом на тарелке, Тенерифе"
     }
   },
+  "buenavista-del-norte-ruta-isla-baja": {
+    "file": "/places/buenavista-del-norte/plataneras-buenavista.webp",
+    "w": 1200,
+    "h": 1600,
+    "author": "A11w1ss3nd",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Buenavista_del_Norte_cerca_de_Playa_de_las_Barqueras.jpg",
+    "alt": {
+      "es": "Plataneras y casas bajo los riscos de Teno, cerca de la playa de Las Barqueras, Buenavista del Norte",
+      "en": "Banana plantations and houses below the Teno cliffs near Las Barqueras, Buenavista del Norte",
+      "fr": "Bananeraies et maisons sous les falaises de Teno près de Las Barqueras, Buenavista del Norte",
+      "de": "Bananenplantagen und Häuser unter den Teno-Felsen bei Las Barqueras, Buenavista del Norte",
+      "it": "Bananeti e case sotto le pareti di Teno vicino a Las Barqueras, Buenavista del Norte",
+      "ru": "Банановые плантации и дома под скалами Тено у пляжа Лас-Баркерас, Буэнависта-дель-Норте"
+    }
+  },
   "buenavista-del-norte-teno-alto": {
     "file": "/places/buenavista-del-norte/teno-alto.webp",
     "w": 1200,
@@ -1257,6 +1308,23 @@
       "ru": "Базилика Канделярии ночью в праздничной подсветке"
     }
   },
+  "candelaria-las-caletillas": {
+    "file": "/places/candelaria/las-caletillas.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Ronny Siegel",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tenerife_Las_Caletillas_02.JPG",
+    "alt": {
+      "es": "La playa oscura de Las Caletillas al atardecer, con edificios junto a la orilla",
+      "en": "The dark beach of Las Caletillas at dusk, with apartment blocks along the shore",
+      "fr": "La plage sombre de Las Caletillas au crépuscule, immeubles le long du rivage",
+      "de": "Der dunkle Strand von Las Caletillas in der Dämmerung, Apartmenthäuser am Ufer",
+      "it": "La spiaggia scura di Las Caletillas al tramonto, con palazzi lungo la riva",
+      "ru": "Тёмный пляж Лас-Калетильяс в сумерках, жилые дома вдоль берега"
+    }
+  },
   "candelaria-menceyes": {
     "file": "/places/candelaria/estatuas-menceyes.webp",
     "w": 1200,
@@ -1325,6 +1393,23 @@
       "ru": "Тропа в сосновом лесу Ла-Эсперанса, солнечный свет между деревьями"
     }
   },
+  "el-rosario-buceo-radazul": {
+    "file": "/places/el-rosario/morena-buceo.webp",
+    "w": 1024,
+    "h": 768,
+    "author": "Philippe Guillaume",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://www.flickr.com/photos/37071060@N06/3711785987",
+    "alt": {
+      "es": "Una morena picopato asoma entre las rocas en una inmersión en Canarias",
+      "en": "A fangtooth moray eel peering out from the rocks on a Canary Islands dive",
+      "fr": "Une murène à dents de chien sort la tête des rochers lors d'une plongée aux Canaries",
+      "de": "Eine Fangzahn-Muräne schaut bei einem Tauchgang auf den Kanaren aus dem Fels",
+      "it": "Una murena dai denti a sciabola sbuca dalle rocce in un'immersione alle Canarie",
+      "ru": "Клыкастая мурена выглядывает из камней во время погружения на Канарах"
+    }
+  },
   "el-rosario-carretera-de-la-dorsal": {
     "file": "/places/el-rosario/carretera-la-esperanza.webp",
     "w": 1200,
@@ -1391,6 +1476,23 @@
       "de": "Holzzaun und Wege im Kiefernwald des Rastplatzes Las Raíces",
       "it": "Staccionata e sentieri nella pineta dell'area di sosta di Las Raíces",
       "ru": "Деревянная ограда и тропы в сосняке зоны отдыха Лас-Раисес"
+    }
+  },
+  "el-rosario-playa-de-la-nea": {
+    "file": "/places/el-rosario/playa-de-la-nea.webp",
+    "w": 1200,
+    "h": 891,
+    "author": "Pablo Jones. Peejayem",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Playa_de_La_Nea.JPG",
+    "alt": {
+      "es": "Arena oscura y callaos de la playa de La Nea, con casas sobre el acantilado",
+      "en": "Dark sand and pebbles of Playa de La Nea, with houses on the cliff behind",
+      "fr": "Sable sombre et galets de la plage de La Nea, maisons sur la falaise derrière",
+      "de": "Dunkler Sand und Kiesel der Playa de La Nea, dahinter Häuser auf der Klippe",
+      "it": "Sabbia scura e ciottoli della spiaggia di La Nea, con case sulla scogliera",
+      "ru": "Тёмный песок и галька пляжа Ла-Неа, дома на обрыве позади"
     }
   },
   "el-rosario-radazul": {
@@ -1612,6 +1714,23 @@
       "de": "Der Teide über dem Dorf Santiago del Teide, von der Straße TF-436 aus",
       "it": "Il Teide sopra il paese di Santiago del Teide, visto dalla strada TF-436",
       "ru": "Тейде над посёлком Сантьяго-дель-Тейде, вид с дороги TF-436"
+    }
+  },
+  "el-tanque-san-jose-de-los-llanos": {
+    "file": "/places/el-tanque/iglesia-san-jose-de-los-llanos.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Dreizung",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Jos%C3%A9_de_los_Llanos_2024.jpg",
+    "alt": {
+      "es": "La iglesia blanca de San José de los Llanos, barrio de cumbre de El Tanque",
+      "en": "The white church of San José de los Llanos, an upland hamlet of El Tanque",
+      "fr": "L'église blanche de San José de los Llanos, hameau d'altitude d'El Tanque",
+      "de": "Die weiße Kirche von San José de los Llanos, einem Bergweiler von El Tanque",
+      "it": "La chiesa bianca di San José de los Llanos, frazione d'altura di El Tanque",
+      "ru": "Белая церковь Сан-Хосе-де-лос-Льянос, горной деревушки Эль-Танке"
     }
   },
   "el-tanque-vista-garachico": {
@@ -1852,6 +1971,40 @@
       "ru": "Гарачико со склонов: крыши, морские бассейны и скала Роке"
     }
   },
+  "granadilla-de-abona-atardecer": {
+    "file": "/places/granadilla-de-abona/atardecer-el-medano.webp",
+    "w": 1200,
+    "h": 674,
+    "author": "Stéphane Molano",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Medano_(163155603).jpeg",
+    "alt": {
+      "es": "Sol de tarde sobre la playa de El Médano, con la silueta de Montaña Roja",
+      "en": "Evening sun over the beach of El Médano, with Montaña Roja in silhouette",
+      "fr": "Soleil du soir sur la plage d'El Médano, avec la silhouette de Montaña Roja",
+      "de": "Abendsonne über dem Strand von El Médano, Montaña Roja als Silhouette",
+      "it": "Sole della sera sulla spiaggia di El Médano, con la sagoma di Montaña Roja",
+      "ru": "Вечернее солнце над пляжем Эль-Медано, силуэт Монтанья-Роха"
+    }
+  },
+  "granadilla-de-abona-casco": {
+    "file": "/places/granadilla-de-abona/casco-granadilla.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "ArticCynda",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Granadilla_de_Abona_4.jpg",
+    "alt": {
+      "es": "Una pequeña capilla blanca en una plaza del centro de Granadilla de Abona",
+      "en": "A small white chapel on a square in the centre of Granadilla de Abona",
+      "fr": "Une petite chapelle blanche sur une place du centre de Granadilla de Abona",
+      "de": "Eine kleine weiße Kapelle an einem Platz im Zentrum von Granadilla de Abona",
+      "it": "Una piccola cappella bianca su una piazza del centro di Granadilla de Abona",
+      "ru": "Небольшая белая часовня на площади в центре Гранадильи-де-Абона"
+    }
+  },
   "granadilla-de-abona-cover": {
     "file": "/places/granadilla-de-abona/montana-roja.webp",
     "w": 1600,
@@ -1969,6 +2122,23 @@
       "de": "Strand von El Médano mit flachen Felsen, Montaña Roja und Kites über dem Meer",
       "it": "La spiaggia di El Médano con scogli bassi, la Montaña Roja e kite sul mare",
       "ru": "Пляж Эль-Медано: низкие скалы, гора Монтанья-Роха и кайты над морем"
+    }
+  },
+  "granadilla-de-abona-tf21": {
+    "file": "/places/granadilla-de-abona/pinar-vilaflor.webp",
+    "w": 1024,
+    "h": 768,
+    "author": "vasile23",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://www.flickr.com/photos/20696814@N02/8833329058",
+    "alt": {
+      "es": "Pinar canario en Vilaflor sobre el mar de nubes, en la subida hacia el Teide",
+      "en": "Canary pine forest at Vilaflor above the sea of clouds, on the way up to Teide",
+      "fr": "Pinède canarienne à Vilaflor au-dessus de la mer de nuages, sur la route du Teide",
+      "de": "Kanarischer Kiefernwald bei Vilaflor über dem Wolkenmeer, auf dem Weg zum Teide",
+      "it": "Pineta canaria a Vilaflor sopra il mare di nuvole, salendo verso il Teide",
+      "ru": "Канарский сосновый лес у Вилафлора над морем облаков по дороге к Тейде"
     }
   },
   "granadilla-de-abona-vinedos": {
@@ -2549,6 +2719,23 @@
       "ru": "Морские бассейны Бахамара, атлантические волны перехлёстывают стенку"
     }
   },
+  "la-laguna-casa-lercaro": {
+    "file": "/places/la-laguna/museo-historia-sala.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Mike Peel (www.mikepeel.net)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Museo_de_Historia_y_Antropolog%C3%ADa_de_Tenerife_2019_025.jpg",
+    "alt": {
+      "es": "Sala con vitrinas y suelo de madera del Museo de Historia y Antropología, La Laguna",
+      "en": "Exhibition room with display cases in the Museum of History and Anthropology, La Laguna",
+      "fr": "Salle d'exposition avec vitrines au musée d'Histoire et d'Anthropologie, La Laguna",
+      "de": "Ausstellungsraum mit Vitrinen im Museum für Geschichte und Anthropologie, La Laguna",
+      "it": "Sala espositiva con vetrine nel Museo di Storia e Antropologia, La Laguna",
+      "ru": "Выставочный зал с витринами в Музее истории и антропологии, Ла-Лагуна"
+    }
+  },
   "la-laguna-casco-historico": {
     "file": "/places/la-laguna/calle-san-agustin.webp",
     "w": 1200,
@@ -3059,6 +3246,23 @@
       "ru": "Шпиль церкви Нуэстра-Сеньора-де-ла-Виктория на фоне северного побережья"
     }
   },
+  "la-victoria-de-acentejo-fiestas": {
+    "file": "/places/la-victoria-de-acentejo/organo-iglesia-encarnacion.webp",
+    "w": 1200,
+    "h": 900,
+    "author": "Bartelt Immer",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Victoria_de_Acentejo_Iglesia_Nuestra_Se%C3%B1ora_Organ.JPG",
+    "alt": {
+      "es": "Órgano histórico pintado en el interior de la iglesia de la Encarnación de La Victoria de Acentejo",
+      "en": "Painted historic organ inside the Encarnación church of La Victoria de Acentejo",
+      "fr": "Orgue historique peint dans l'église de l'Encarnación de La Victoria de Acentejo",
+      "de": "Bemalte historische Orgel in der Kirche der Encarnación in La Victoria de Acentejo",
+      "it": "Organo storico dipinto nella chiesa dell'Encarnación di La Victoria de Acentejo",
+      "ru": "Расписной старинный орган в церкви Энкарнасьон в Ла-Виктория-де-Асентехо"
+    }
+  },
   "la-victoria-de-acentejo-guachinche": {
     "file": "/places/la-orotava/placa-guachinche.webp",
     "w": 1200,
@@ -3108,6 +3312,23 @@
       "de": "Der Teide über den grünen Nordhängen, gesehen von La Victoria de Acentejo",
       "it": "Il Teide sopra i pendii verdi del nord, visto da La Victoria de Acentejo",
       "ru": "Тейде над зелёными северными склонами, вид из Ла-Виктории-де-Асентехо"
+    }
+  },
+  "la-victoria-de-acentejo-paisaje-acentejo": {
+    "file": "/places/la-victoria-de-acentejo/montes-de-la-victoria.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Ele.photo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Montes_de_la_Victoria_de_Acentejo.jpg",
+    "alt": {
+      "es": "Nubes bajas sobre los montes verdes por encima de La Victoria de Acentejo",
+      "en": "Low clouds over the green wooded hills above La Victoria de Acentejo",
+      "fr": "Nuages bas sur les collines boisées au-dessus de La Victoria de Acentejo",
+      "de": "Tiefe Wolken über den grünen Waldhängen oberhalb von La Victoria de Acentejo",
+      "it": "Nuvole basse sulle verdi colline boscose sopra La Victoria de Acentejo",
+      "ru": "Низкие облака над зелёными лесистыми холмами над Ла-Виктория-де-Асентехо"
     }
   },
   "la-victoria-de-acentejo-vinedos": {
@@ -3909,6 +4130,23 @@
       "ru": "Дорожки, пальмы и саговники в Ботаническом саду Пуэрто-де-ла-Крус"
     }
   },
+  "puerto-de-la-cruz-la-ranilla": {
+    "file": "/places/puerto-de-la-cruz/arte-urbano-gatos.webp",
+    "w": 1024,
+    "h": 768,
+    "author": "alljengi",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://www.flickr.com/photos/27718315@N02/31302380567",
+    "alt": {
+      "es": "Tapa de alcantarilla pintada con gatos de colores, arte urbano en Puerto de la Cruz",
+      "en": "Drain cover painted with colourful cats, street art in Puerto de la Cruz",
+      "fr": "Plaque d'égout peinte de chats colorés, art urbain à Puerto de la Cruz",
+      "de": "Mit bunten Katzen bemalter Kanaldeckel, Street-Art in Puerto de la Cruz",
+      "it": "Tombino dipinto con gatti colorati, street art a Puerto de la Cruz",
+      "ru": "Канализационный люк, расписанный яркими кошками, стрит-арт в Пуэрто-де-ла-Крус"
+    }
+  },
   "puerto-de-la-cruz-lago-martianez": {
     "file": "/places/puerto-de-la-cruz/lago-martianez.webp",
     "w": 1200,
@@ -4147,6 +4385,23 @@
       "ru": "Мощёная улочка старого центра Сан-Мигель-де-Абоны с белыми домами"
     }
   },
+  "san-miguel-de-abona-costa": {
+    "file": "/places/san-miguel-de-abona/costa-golf-del-sur.webp",
+    "w": 1024,
+    "h": 768,
+    "author": "delightso.me",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://www.flickr.com/photos/93645542@N08/8565206306",
+    "alt": {
+      "es": "Costa de lava oscura vista desde Los Abrigos hacia Golf del Sur",
+      "en": "Dark lava coastline seen from Los Abrigos towards Golf del Sur",
+      "fr": "Côte de lave sombre vue depuis Los Abrigos vers Golf del Sur",
+      "de": "Dunkle Lavaküste von Los Abrigos in Richtung Golf del Sur",
+      "it": "Costa di lava scura vista da Los Abrigos verso Golf del Sur",
+      "ru": "Тёмный лавовый берег от Лос-Абригос в сторону Гольф-дель-Сур"
+    }
+  },
   "san-miguel-de-abona-cover": {
     "file": "/places/san-miguel-de-abona/iglesia-san-miguel.webp",
     "w": 1600,
@@ -4162,6 +4417,23 @@
       "de": "Die Kirche San Miguel Arcángel im Ortskern von San Miguel de Abona",
       "it": "La chiesa di San Miguel Arcángel nel centro storico di San Miguel de Abona",
       "ru": "Церковь Сан-Мигель-Арканхель в старом центре Сан-Мигель-де-Абоны"
+    }
+  },
+  "san-miguel-de-abona-fiestas": {
+    "file": "/places/san-miguel-de-abona/iglesia-san-miguel-arcangel.webp",
+    "w": 1200,
+    "h": 677,
+    "author": "Mihailschwarz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Miguel_Arc%C3%A1ngel,_en_San_Miguel_de_Abona_(Tenerife,_Espa%C3%B1a).jpg",
+    "alt": {
+      "es": "La iglesia de San Miguel Arcángel y su campanario entre árboles, San Miguel de Abona",
+      "en": "San Miguel Arcángel church and its bell tower between trees, San Miguel de Abona",
+      "fr": "L'église San Miguel Arcángel et son clocher entre les arbres, San Miguel de Abona",
+      "de": "Die Kirche San Miguel Arcángel mit Glockenturm zwischen Bäumen, San Miguel de Abona",
+      "it": "La chiesa di San Miguel Arcángel e il campanile tra gli alberi, San Miguel de Abona",
+      "ru": "Церковь Сан-Мигель-Арканхель с колокольней среди деревьев, Сан-Мигель-де-Абона"
     }
   },
   "san-miguel-de-abona-marina": {
@@ -4536,6 +4808,23 @@
       "de": "Dächer und Palmen von Los Gigantes vor den hohen Klippen",
       "it": "Tetti e palme di Los Gigantes con le alte scogliere sullo sfondo",
       "ru": "Крыши и пальмы Лос-Гигантеса на фоне высоких скал"
+    }
+  },
+  "santiago-del-teide-almendro-en-flor": {
+    "file": "/places/santiago-del-teide/almendros-en-flor.webp",
+    "w": 1024,
+    "h": 683,
+    "author": "javiersanp",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://www.flickr.com/photos/26072666@N04/3227816579",
+    "alt": {
+      "es": "Almendros en flor rosa y blanca en una ladera del oeste de Tenerife, en Guía de Isora",
+      "en": "Almond trees in pink and white blossom on a hillside in Guía de Isora, west Tenerife",
+      "fr": "Amandiers en fleurs roses et blanches sur un coteau de Guía de Isora, ouest de Tenerife",
+      "de": "Blühende Mandelbäume an einem Hang in Guía de Isora im Westen Teneriffas",
+      "it": "Mandorli in fiore rosa e bianchi su un pendio di Guía de Isora, ovest di Tenerife",
+      "ru": "Цветущий миндаль на склоне в Гия-де-Исора на западе Тенерифе"
     }
   },
   "santiago-del-teide-arguayo-alfareria": {
@@ -6202,6 +6491,23 @@
       "de": "Betonfassade und Eingang des TEA Tenerife Espacio de las Artes",
       "it": "Facciata in cemento e ingresso del TEA Tenerife Espacio de las Artes",
       "ru": "Бетонный фасад и вход в центр искусств TEA в Санта-Крусе"
+    }
+  },
+  "top10-lluvia-6": {
+    "file": "/top10/lluvia/museo-historia-patio.webp",
+    "w": 1200,
+    "h": 800,
+    "author": "Mike Peel (www.mikepeel.net)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Museo_de_Historia_y_Antropolog%C3%ADa_de_Tenerife_2019_042.jpg",
+    "alt": {
+      "es": "Patio con un drago y plantas en el Museo de Historia y Antropología de Tenerife",
+      "en": "Courtyard with a dragon tree and plants at the Museum of History and Anthropology",
+      "fr": "Patio avec un dragonnier et des plantes au musée d'Histoire et d'Anthropologie de Tenerife",
+      "de": "Innenhof mit Drachenbaum und Pflanzen im Museum für Geschichte und Anthropologie",
+      "it": "Cortile con un dragoniere e piante nel Museo di Storia e Antropologia di Tenerife",
+      "ru": "Внутренний дворик с драконовым деревом в Музее истории и антропологии Тенерифе"
     }
   },
   "top10-lluvia-7": {
