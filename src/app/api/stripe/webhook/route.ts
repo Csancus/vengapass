@@ -1,6 +1,7 @@
 import { failOrder, fulfillOrder } from "@/lib/commerce/orders";
-import { findOrderBySession, getOrder } from "@/lib/commerce/store";
-import { stripeEnabled, verifyWebhook } from "@/lib/commerce/stripe";
+import { findOrderBySession, getOrder, save } from "@/lib/commerce/store";
+import { sessionStripeFee, stripeEnabled, verifyWebhook } from "@/lib/commerce/stripe";
+import type { Order } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
 
@@ -20,9 +21,13 @@ export async function POST(req: Request) {
   if (!order) return Response.json({ received: true, ignored: "unknown order" });
   switch (event.type) {
     case "checkout.session.completed":
-      if (s.payment_status === "paid" || s.payment_status === "no_payment_required") await fulfillOrder(order.id);
+      if (s.payment_status === "paid" || s.payment_status === "no_payment_required") {
+        await recordFee(order, s.id);
+        await fulfillOrder(order.id);
+      }
       break;
     case "checkout.session.async_payment_succeeded":
+      await recordFee(order, s.id);
       await fulfillOrder(order.id);
       break;
     case "checkout.session.async_payment_failed":
@@ -31,4 +36,11 @@ export async function POST(req: Request) {
       break;
   }
   return Response.json({ received: true });
+}
+
+/** Stores the real Stripe fee on the order: payouts deduct it before the commission split (contract clause 5). */
+async function recordFee(order: Order, sessionId: string) {
+  if (order.stripeFee != null) return;
+  const fee = await sessionStripeFee(sessionId);
+  if (fee != null) await save("order", { ...order, stripeFee: fee });
 }

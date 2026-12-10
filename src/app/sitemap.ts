@@ -7,7 +7,7 @@ import { postPath } from "@/lib/blog/types";
 import { LANGS, type Lang } from "@/lib/i18n/config";
 import { catalogLangs, hasCatalogText, landingLangs } from "@/lib/i18n/localize";
 import { lp } from "@/lib/i18n/paths";
-import { MIN_OFFERS_INDEX, SITE, filterOffers } from "@/lib/queries";
+import { MIN_OFFERS_INDEX, SITE, filterOffers, onSale } from "@/lib/queries";
 import {
   ISLAND, hubPath, islandLangs, newest, placeLangs, placeModified, places, placesWithText, todoLangs, todoPath, top10IndexLangs, topicLangs,
   topicModified, topics, topicsWithText,
@@ -60,7 +60,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ["/tenerife/top-10", 0.7, "weekly", (l) => newest(topics().map((t) => topicModified(t.key, l))), top10IndexLangs()],
     ...topicsWithText().map((t): Page => [`/tenerife/top-10/${t.slugs.es}`, 0.7, "weekly", (l) => topicModified(t.key, l), topicLangs(t.key)]),
     ...landings.map((l): Page => [`/${l.slug}`, l.kind === "negocio" ? 0.6 : 0.8, "weekly", undefined, landingLangs(l.slug)]),
-    ...offers.filter((o) => o.status === "publicada").map((o): Page => [`/producto/${o.slug}`, 0.7, "daily", o.createdAt, catalogLangs("offers", o.id)]),
+    ...offers.filter(onSale).map((o): Page => [`/producto/${o.slug}`, 0.7, "daily", o.createdAt, catalogLangs("offers", o.id)]),
     ...vendors.filter((v) => v.status === "activo").map((v): Page => [`/vendors/${v.slug}`, 0.5, "weekly", undefined, catalogLangs("vendors", v.slug)]),
   ];
   const now = new Date();

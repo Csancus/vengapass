@@ -14,7 +14,7 @@ import { seedPosts } from "@/lib/blog/seed";
 import { BUSINESS_CATEGORY, postPath, readingMinutes, type BlogPost } from "@/lib/blog/types";
 import type { Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
-import { SITE, fmtDate, getOffer } from "@/lib/queries";
+import { SITE, fmtDate, getOffer, onSale } from "@/lib/queries";
 import { clip, pageMeta } from "@/lib/seo";
 import type { Offer } from "@/lib/types";
 
@@ -135,7 +135,7 @@ export default async function PostPage({ params }: PageProps<"/[lang]/blog/[slug
   const related = [...new Set(p.relatedOffers)]
     .filter((s) => !inBlocks.has(s))
     .map((s) => getOffer(s, lang))
-    .filter((o): o is Offer => !!o && o.status === "publicada")
+    .filter((o): o is Offer => !!o && onSale(o))
     .slice(0, 4);
   const more = (await livePosts(lang)).filter((x) => x.id !== p.id).slice(0, 3);
   const isBusiness = p.category === BUSINESS_CATEGORY[lang];

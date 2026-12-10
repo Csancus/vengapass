@@ -93,7 +93,7 @@ await step("RLS: the partner's own session cannot change commission / status / o
 
 await step("offer editor: photo upload to Storage (validated) → published offer image", async () => {
   await partner.goto(base + "/panel/ofertas/nueva");
-  const up = partner.locator("input[aria-label='Subir foto']");
+  const up = partner.locator("input[aria-label='Subir fotos']");
   await up.setInputFiles({ name: "falsa.png", mimeType: "image/png", buffer: Buffer.from("esto no es una imagen") });
   await partner.waitForSelector("text=El archivo no es una imagen válida.");
   ok(true, "a non-image named .png is refused");
@@ -101,8 +101,8 @@ await step("offer editor: photo upload to Storage (validated) → published offe
   await partner.waitForSelector("text=Formato no admitido");
   ok(true, "wrong type refused");
   await up.setInputFiles({ name: "foto.png", mimeType: "image/png", buffer: PNG });
-  photoUrl = await waitFor(async () => { const x = await partner.inputValue("input[name=image]"); return x.includes("/storage/v1/object/public/media/") ? x : null; });
-  ok(!!photoUrl && photoUrl.includes(`/media/offers/${vendorSlug}/`) && photoUrl.endsWith(".png"), "public URL offers/<vendor>/<random>.png in the image field");
+  photoUrl = await waitFor(async () => { const x = (await partner.locator("input[name=images]").first().inputValue().catch(() => "")); return x.includes("/storage/v1/object/public/media/") ? x : null; });
+  ok(!!photoUrl && photoUrl.includes(`/media/offers/${vendorSlug}/`) && photoUrl.endsWith(".png"), "public URL offers/<vendor>/<random>.png added to the gallery");
   const { data: files } = await db.storage.from("media").list(`offers/${vendorSlug}`);
   ok(files?.length === 1, "one object in the bucket");
   const r = await partner.request.get(photoUrl);

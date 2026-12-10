@@ -143,7 +143,7 @@ export default async function Login({ params, searchParams }: PageProps<"/[lang]
             <h2 className="mt-2 text-3xl font-extrabold">{t.tryH}</h2>
             <p className="mt-2 text-black/60">{t.tryP}</p>
             <div className="mt-6 space-y-3">
-              {users.map((u) => {
+              {users.filter((u) => u.id !== "u-owner").map((u) => {
                 const Icon = ICON[u.role];
                 return (
                   <form key={u.id} action={demoLogin}>

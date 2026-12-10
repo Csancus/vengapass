@@ -27,6 +27,7 @@ Demó belépés: `/acceder`, szerepkörönként egy kattintással (jelszó minde
 
 | Szerepkör | E-mail | Kezdőoldal |
 |---|---|---|
+| Admin (tulajdonos) | contact@vengapass.com | /admin – ide jönnek a jelentkezések és az aláírt szerződések (PDF) |
 | Admin | admin@vengapass.com | /admin |
 | Szerkesztő | contenido@vengapass.com | /admin |
 | Partner | info@teidemotoexperience.com | /panel |

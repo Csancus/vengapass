@@ -2,7 +2,7 @@ import Link from "next/link";
 import { OfferCard, OfferGrid } from "./offer-card";
 import { sanitizePostHtml, splitBlocks, type Block } from "@/lib/blog/sanitize";
 import type { Lang } from "@/lib/i18n/config";
-import { filterOffers, getOffer } from "@/lib/queries";
+import { filterOffers, getOffer, onSale } from "@/lib/queries";
 
 const safeHref = (h?: string) => (h && (/^\/(?!\/)/.test(h) || /^https:\/\//.test(h)) ? h : undefined);
 const safeImg = (s?: string) => (s && /^https:\/\//.test(s) ? s : undefined);
@@ -10,7 +10,7 @@ const safeImg = (s?: string) => (s && /^https:\/\//.test(s) ? s : undefined);
 function BlockView({ block, lang }: { block: Block; lang: Lang }) {
   if (block.type === "offer-card") {
     const o = getOffer(block.slug, lang);
-    if (!o || o.status !== "publicada") return null;
+    if (!o || !onSale(o)) return null;
     return (
       <div className="my-8 max-w-sm">
         <OfferCard offer={o} lang={lang} />

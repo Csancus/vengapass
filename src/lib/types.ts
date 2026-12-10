@@ -79,6 +79,8 @@ export interface Offer {
   featured?: boolean;
   demo?: boolean;
   createdAt: string;
+  /** Scheduled publication (YYYY-MM-DD, Canary time). Before this day the offer is not shown or sold. */
+  publishAt?: string;
 }
 
 export interface User {
@@ -145,6 +147,8 @@ export interface Order {
   refundedBy?: string;
   refundReason?: string;
   stripeRefundId?: string;
+  /** Real Stripe fee of this payment in € (from its balance transaction). Missing = estimated (payouts.ts). */
+  stripeFee?: number;
   accessKey?: string; // lets the buyer open the confirmation page / PDFs without an account
   lang?: Lang;
   phone?: string;
@@ -195,6 +199,9 @@ export interface Payout {
   vendor: string;
   period: string;
   gross: number;
+  /** Stripe processing fees, deducted before the commission split (contract clause 5). */
+  stripeFee?: number;
+  /** Commission on (gross - stripeFee). */
   commission: number;
   net: number;
   vouchers: number;

@@ -6,6 +6,9 @@ const SECRET = process.env.EMAIL_UNSUB_SECRET || process.env.SUPABASE_SERVICE_RO
 export const emailEnabled = !!process.env.RESEND_API_KEY;
 export const EMAIL_FROM = process.env.EMAIL_FROM ?? "Vengapass <hola@vengapass.com>";
 export const EMAIL_REPLY_TO = process.env.EMAIL_REPLY_TO ?? "";
+/** Partner communication (applications, contract, approvals, offers, payouts) goes out from its own address. */
+export const PARTNER_EMAIL_FROM = process.env.PARTNER_EMAIL_FROM ?? "Vengapass <contact@vengapass.com>";
+export const PARTNER_EMAIL_REPLY_TO = process.env.PARTNER_EMAIL_REPLY_TO ?? "contact@vengapass.com";
 
 /** Signed unsubscribe token, so nobody can unsubscribe someone else by guessing the URL. */
 export function unsubToken(email: string) {
@@ -17,6 +20,12 @@ export function checkUnsubToken(email: string, token: string) {
   return a.length === b.length && timingSafeEqual(a, b);
 }
 
+export interface Attachment {
+  filename: string;
+  /** File content, base64. */
+  content: string;
+}
+
 export interface OutMail {
   to: string;
   subject: string;
@@ -26,6 +35,11 @@ export interface OutMail {
   unsubUrl?: string;
   /** RFC 8058 one-click target for the List-Unsubscribe header (must unsubscribe on POST). */
   oneClickUrl?: string;
+  /** Sender / reply-to for this email (default EMAIL_FROM / EMAIL_REPLY_TO). */
+  from?: string;
+  replyTo?: string;
+  /** Files (Resend's batch endpoint has no attachments: these mails go one by one through /emails). */
+  attachments?: Attachment[];
 }
 
 /**
@@ -36,14 +50,23 @@ export async function sendMany(mails: OutMail[]): Promise<{ sent: number; failed
   let sent = 0;
   let failed = 0;
   let error: string | undefined;
+  for (const m of mails.filter((x) => x.attachments?.length)) {
+    const r = await sendOne(m);
+    if (r.ok) sent++;
+    else {
+      failed++;
+      error = r.error;
+    }
+  }
+  mails = mails.filter((x) => !x.attachments?.length);
   for (let i = 0; i < mails.length; i += 100) {
     const chunk = mails.slice(i, i + 100).map((m) => ({
-      from: EMAIL_FROM,
+      from: m.from || EMAIL_FROM,
       to: [m.to],
       subject: m.subject,
       html: m.html,
       text: m.text,
-      ...(EMAIL_REPLY_TO ? { reply_to: EMAIL_REPLY_TO } : {}),
+      ...(m.replyTo || EMAIL_REPLY_TO ? { reply_to: m.replyTo || EMAIL_REPLY_TO } : {}),
       ...(m.oneClickUrl
         ? { headers: { "List-Unsubscribe": `<${m.oneClickUrl}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" } }
         : m.unsubUrl
@@ -85,4 +108,33 @@ export async function sendMany(mails: OutMail[]): Promise<{ sent: number; failed
     }
   }
   return { sent, failed, error };
+}
+
+/** One email with attachments through Resend's single-send endpoint. */
+async function sendOne(m: OutMail): Promise<{ ok: boolean; error?: string }> {
+  const body = JSON.stringify({
+    from: m.from || EMAIL_FROM,
+    to: [m.to],
+    subject: m.subject,
+    html: m.html,
+    text: m.text,
+    ...(m.replyTo || EMAIL_REPLY_TO ? { reply_to: m.replyTo || EMAIL_REPLY_TO } : {}),
+    attachments: m.attachments,
+  });
+  const post = () =>
+    fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, "Content-Type": "application/json" },
+      body,
+    });
+  try {
+    let res = await post();
+    if (res.status === 429) {
+      await new Promise((r) => setTimeout(r, Math.min(Number(res.headers.get("retry-after")) || 1, 10) * 1000));
+      res = await post();
+    }
+    return res.ok ? { ok: true } : { ok: false, error: `${m.to}: ${res.status} ${(await res.text()).slice(0, 200)}` };
+  } catch (e) {
+    return { ok: false, error: e instanceof Error ? e.message : String(e) };
+  }
 }

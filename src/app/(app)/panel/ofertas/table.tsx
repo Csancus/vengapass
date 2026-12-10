@@ -8,9 +8,9 @@ import { Archive, ExternalLink, Pause, Pencil, Play } from "lucide-react";
 import { setOfferStatus } from "@/app/actions/partners";
 import { StatusPill, Table } from "@/components/dash-ui";
 import { toast } from "@/components/toast";
-import { eur } from "@/lib/format";
+import { eur, fmtDate, unoptimizedSrc } from "@/lib/format";
 
-type Row = { id: number; slug: string; title: string; image: string; price: number; original: number; discount: number; sold: number; status: string; inReview?: boolean };
+type Row = { id: number; slug: string; title: string; image: string; price: number; original: number; discount: number; sold: number; status: string; inReview?: boolean; publishAt?: string; photos?: number };
 
 export function OffersTable({ rows, canSell = true }: { rows: Row[]; canSell?: boolean }) {
   const router = useRouter();
@@ -30,10 +30,12 @@ export function OffersTable({ rows, canSell = true }: { rows: Row[]; canSell?: b
         <tr key={r.id}>
           <td className="px-5 py-3">
             <div className="flex items-center gap-3">
-              <span className="relative size-12 shrink-0 overflow-hidden rounded-xl"><Image src={r.image} alt="" fill sizes="48px" className="object-cover" /></span>
+              <span className="relative size-12 shrink-0 overflow-hidden rounded-xl"><Image src={r.image} alt="" fill sizes="48px" unoptimized={unoptimizedSrc(r.image)} className="object-cover" /></span>
               <span>
                 <span className="font-medium">{r.title}</span>
                 {r.inReview && <span className="chip ml-2 bg-amber-100 px-2 py-0.5 text-[11px] text-amber-800">Cambios en revisión</span>}
+                {r.publishAt && <span className="chip ml-2 bg-brand-50 px-2 py-0.5 text-[11px] text-brand-700">Programada · {fmtDate(r.publishAt)}</span>}
+                {r.photos != null && r.photos > 1 && <span className="ml-2 text-[11px] text-black/40">{r.photos} fotos</span>}
               </span>
             </div>
           </td>

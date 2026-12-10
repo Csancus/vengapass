@@ -5,6 +5,7 @@ import { offers, vendors } from "@/lib/data/catalog";
 import { allOrders, allVouchers } from "@/lib/commerce/store";
 import { list } from "@/lib/partners/store";
 import { eur, fmtDate, getVendor } from "@/lib/queries";
+import { orderStripeFee } from "@/lib/commerce/payouts";
 import { staff } from "./guard";
 
 const SOURCE_LABEL: Record<string, string> = { seo: "SEO orgánico", "google-ads": "Google Ads", "meta-ads": "Meta Ads", directo: "Directo", email: "Email" };
@@ -22,7 +23,8 @@ export default async function AdminHome() {
     const sub = o.items.reduce((s, i) => s + i.price * i.qty, 0) || 1;
     return o.items.reduce((s, i) => {
       const v = getVendor(offers.find((x) => x.id === i.offerId)?.vendor ?? "");
-      return s + ((i.price * i.qty * o.total) / sub) * ((v?.commission ?? 0) / 100);
+      // Stripe fee first, commission on the rest (contract clause 5)
+      return s + ((i.price * i.qty * (o.total - orderStripeFee(o))) / sub) * ((v?.commission ?? 0) / 100);
     }, 0);
   };
   const in30 = orders.filter((o) => o.status === "pagado" && now - new Date(o.createdAt).getTime() < 30 * 86400000);

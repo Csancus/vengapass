@@ -4,7 +4,8 @@ import { lp } from "@/lib/i18n/paths";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { users } from "./data/ops";
-import { createClient, supabaseEnabled } from "./supabase/server";
+import { createAdminClient, createClient, supabaseEnabled } from "./supabase/server";
+import { isOwnerAdmin } from "./admins";
 import type { Role, User } from "./types";
 
 export const SESSION_COOKIE = "vp_session";
@@ -19,11 +20,12 @@ export async function getUser(): Promise<User | null> {
     const { data } = await supabase.auth.getUser();
     if (!data.user) return null;
     const { data: p } = await supabase.from("profiles").select("name, role, city, marketing_opt_in, created_at, vendors(slug)").eq("id", data.user.id).maybeSingle();
+    const role = await ownerAdminRole(data.user.id, data.user.email, (p?.role as Role) ?? "cliente");
     return {
       id: data.user.id,
       email: data.user.email ?? "",
       name: p?.name || (data.user.email ?? "").split("@")[0],
-      role: (p?.role as Role) ?? "cliente",
+      role,
       vendor: (p?.vendors as { slug?: string } | null)?.slug ?? undefined,
       city: p?.city ?? undefined,
       marketing: !!p?.marketing_opt_in,
@@ -32,6 +34,19 @@ export async function getUser(): Promise<User | null> {
   }
   const id = (await cookies()).get(SESSION_COOKIE)?.value;
   return users.find((u) => u.id === id) ?? null;
+}
+
+/**
+ * Owner admin emails (src/lib/admins.ts) are always admins: the first sign-in sets profiles.role = admin
+ * (service role), so the account works in database mode without editing the table by hand.
+ */
+export async function ownerAdminRole(id: string, email: string | null | undefined, role: Role): Promise<Role> {
+  if (role === "admin" || !isOwnerAdmin(email)) return role;
+  if (supabaseEnabled && process.env.SUPABASE_SERVICE_ROLE_KEY) {
+    const { error } = await createAdminClient().from("profiles").update({ role: "admin", vendor_id: null }).eq("id", id);
+    if (error) console.error("[auth] owner admin promotion failed:", error.message);
+  }
+  return "admin";
 }
 
 export const loginPath = (next: string) => `${lp(langOfPath(next), "/acceder")}?next=${encodeURIComponent(next)}`;

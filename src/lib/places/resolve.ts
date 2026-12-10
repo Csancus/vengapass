@@ -4,6 +4,7 @@ import { landings } from "../data/landings";
 import { districtGuideLangs, getDistrict } from "../data/zone-guides";
 import type { Lang } from "../i18n/config";
 import { hasCatalogText } from "../i18n/localize";
+import { onSale } from "../queries";
 import {
   categoryIndexable,
   islandIndexable,
@@ -35,7 +36,7 @@ export function linkStatus(esHref: string, lang: Lang): LinkStatus {
   if (STATIC.has(a) && !b) return "ok";
   if (a === "categoria-producto" && b && !c) return categories.some((x) => x.slug === b) ? yes(categoryIndexable(b, lang)) : "unknown";
   if (a === "producto" && b && !c) {
-    const o = offers.find((x) => x.slug === b && x.status === "publicada");
+    const o = offers.find((x) => x.slug === b && onSale(x));
     return o ? yes(hasCatalogText("offers", o.id, lang)) : "unknown";
   }
   if (a === "vendors" && b && !c) {
