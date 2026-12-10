@@ -67,7 +67,7 @@ export default async function Emails() {
               <li key={i} className="flex flex-wrap items-start justify-between gap-2 py-2.5">
                 <div className="min-w-0">
                   <p className="font-medium">{m.subject}</p>
-                  <p className="text-xs text-black/50">Para {m.to} · {new Date(m.at).toLocaleString("es-ES", { timeZone: "Atlantic/Canary" })} {m.sent ? "· enviado" : "· simulado"}{m.attachments?.length ? ` · adjunto: ${m.attachments.join(", ")}` : ""}</p>
+                  <p className="text-xs text-black/50">{m.from && <>De {m.from} · </>}Para {m.to} · {new Date(m.at).toLocaleString("es-ES", { timeZone: "Atlantic/Canary" })} {m.sent ? "· enviado" : "· simulado"}{m.attachments?.length ? ` · adjunto: ${m.attachments.join(", ")}` : ""}</p>
                 </div>
                 <div className="flex flex-wrap gap-2">
                   {m.links.slice(0, 1).map((l) => (

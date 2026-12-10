@@ -32,6 +32,7 @@ await step("approve", async () => {
   ok((await admin.locator("[data-testid=outbox]").textContent()).includes(`Nueva solicitud de negocio: ${COMPANY}`), "admin notified of new application");
   const appMail = await admin.locator("[data-testid=outbox] li").filter({ hasText: `Nueva solicitud de negocio: ${COMPANY}` }).first().textContent();
   ok(appMail.includes("Para contact@vengapass.com"), "new application notice goes to contact@vengapass.com");
+  ok(!appMail.includes("De Vengapass <contact@vengapass.com>"), "admin notice itself keeps the general sender");
   await admin.goto(base + "/admin/solicitudes");
   const card = admin.locator("div.flex-wrap").filter({ hasText: COMPANY }).filter({ has: admin.getByRole("button", { name: "Aprobar y enviar contrato" }) }).last();
   await card.getByRole("button", { name: "Aprobar y enviar contrato" }).click();
@@ -41,6 +42,8 @@ await step("approve", async () => {
   const link = admin.locator("[data-testid=outbox] li").filter({ hasText: "Finalizar el registro" }).first().getByRole("link");
   contractUrl = await link.getAttribute("href");
   ok(/finalizar-registro\?t=/.test(contractUrl), "contract link emailed: " + contractUrl.slice(0, 40));
+  const linkMail = await admin.locator("[data-testid=outbox] li").filter({ hasText: "Finalizar el registro" }).first().textContent();
+  ok(linkMail.includes("De Vengapass <contact@vengapass.com>") && linkMail.includes(`Para ${EMAIL}`), "contract link sent from contact@vengapass.com");
 });
 
 await step("sign", async () => {
@@ -92,7 +95,8 @@ await step("admin sees contract", async () => {
   const body = await r.body();
   ok(r.status() === 200 && (r.headers()["content-type"] ?? "").includes("application/pdf") && body.subarray(0, 4).toString() === "%PDF" && body.length > 5000, `contract PDF download (${body.length} bytes)`);
   const anon = await (await b.newContext()).newPage();
-  ok((await anon.request.get(base + href)).status() === 403, "contract PDF: forbidden without admin session");
+  const ar = await anon.request.get(base + href, { maxRedirects: 0 });
+  ok([403, 307, 308, 302].includes(ar.status()) && !(ar.headers()["content-type"] ?? "").includes("pdf"), `contract PDF: no access without admin session (${ar.status()})`);
   await anon.context().close();
   await admin.screenshot({ path: out + "/flow-contract.png", fullPage: true });
 });

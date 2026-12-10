@@ -247,7 +247,7 @@ export async function rejectApplication(id: string, reason: string): Promise<For
     subject: t.rejectSubject,
     heading: t.rejectHeading,
     body: t.rejectBody(a.company) + (reason.trim() ? `\n\n${reason.trim().slice(0, 1000)}` : "") + `\n\n${t.rejectQuestions}`,
-  }, a.firstName);
+  }, a.firstName, { partner: true });
   revalidatePath("/admin/solicitudes");
   return { status: "ok", message: "Solicitud rechazada y aviso enviado." };
 }
