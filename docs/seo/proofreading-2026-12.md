@@ -25,3 +25,19 @@ General finding: the existing texts were already near-native. Fixes are small an
 
 ## Files
 See git log (commits prefixed "Proofread").
+
+## Places + Top 10 - fr/it
+Scope: content/places/{fr,it} (38 files each) and content/top10/{fr,it} (13 each). Both languages were already near-native; fixes were mostly global terminology/consistency (mechanical scans over all strings) plus a spot read of the hubs and several top-10 files (tenerife, piscinas-naturales, fiestas, ninos, lluvia, miradores). Not every place file was read line by line.
+
+French (about 55 fixes, 20 files)
+- "comarque" -> "région" (31 occurrences; Acentejo, Isla Baja), "laurisilva" -> "laurisylve" (same choice as the earlier pass).
+- Consistency: "la couronne forestière" -> "la Corona Forestal" (name used 19 times elsewhere); "plaza del/de la" -> "Plaza", "barranco de X" -> "Barranco de X", "mirador de X" -> "Mirador de X" when part of a proper name.
+- Wording: "pinède de pins des Canaries" (redundant) -> "forêt de pins des Canaries"; "l'embarcation de la Virgen del Carmen" -> "l'embarquement" (fiestas.json).
+- Typography already consistent (nbsp before ; : ! ? and inside « », straight apostrophes), no change.
+
+Italian (about 50 fixes, 25 files)
+- "valle de La Orotava / Güímar" -> "valle di ..." (kept official "DO Valle de Güímar" and "denominazione d'origine Valle de La Orotava"); same Plaza/Barranco/Mirador capitalisation as French.
+- Grammar: "Delle piramidi a gradoni ... incuriosiscono chiunque" -> "Le piramidi ..." (top10/it/ninos.json).
+- "comarca" was already translated as "regione"/"zona" in most places; "laurisilva" kept (standard Italian term). Accents and apostrophes were consistent (straight apostrophes throughout).
+
+No e2e test strings changed (no heading strings touched). No fact discrepancies with es found in the parts read.
