@@ -284,7 +284,7 @@ export const landings: Landing[] = [
     title: "Cómo captar turistas para tu negocio en Tenerife",
     h1: "Más turistas en tu negocio, sin pagar por adelantado",
     h2: "Cómo captar turistas para tu negocio en Tenerife",
-    description: "Publica tu oferta gratis en Vengapass y llega a turistas en español, inglés y alemán. Solo pagas comisión cuando vendes.",
+    description: "Publica tu oferta gratis en Vengapass y llega a turistas en seis idiomas. Solo pagas comisión cuando vendes.",
     intro: "Los turistas deciden dónde comer o qué hacer en el móvil, muchas veces el mismo día. Vengapass pone tu negocio delante de ellos.",
     blocks: [
       { title: "Visibilidad en seis idiomas", body: "Tu oferta aparece en español, inglés, alemán, francés, italiano y ruso, en las búsquedas de la zona donde está tu negocio." },

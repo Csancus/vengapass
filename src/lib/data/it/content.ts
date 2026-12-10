@@ -224,7 +224,7 @@ export const landings: Record<string, LandingT> = {
     title: "Come attirare turisti nella tua attività a Tenerife",
     h1: "Più turisti nella tua attività, senza pagare nulla in anticipo",
     h2: "Come attirare turisti nella tua attività a Tenerife",
-    description: "Pubblica gratis la tua offerta su Vengapass e parla ai turisti in spagnolo, inglese e tedesco. Paghi la commissione solo quando vendi.",
+    description: "Pubblica gratis la tua offerta su Vengapass e parla ai turisti in sei lingue. Paghi la commissione solo quando vendi.",
     intro: "I turisti decidono dove mangiare o cosa fare dal telefono, spesso il giorno stesso. Vengapass mette la tua attività proprio sotto i loro occhi.",
     blocks: [
       { title: "Visibilità in sei lingue", body: "La tua offerta compare in spagnolo, inglese, tedesco, francese, italiano e russo, nelle ricerche della zona in cui si trova la tua attività." },

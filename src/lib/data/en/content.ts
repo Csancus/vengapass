@@ -243,7 +243,7 @@ export const landingsEn: Record<string, LandingEn> = {
     title: "How to Attract Tourists to Your Business in Tenerife",
     h1: "More tourists in your business, nothing to pay upfront",
     h2: "How to attract tourists to your business in Tenerife",
-    description: "List your offer free on Vengapass and reach tourists in Spanish, English and German. You only pay commission when you sell.",
+    description: "List your offer free on Vengapass and reach tourists in six languages. You only pay commission when you sell.",
     intro: "Tourists decide where to eat or what to do on their phone, often the same day. Vengapass puts your business in front of them.",
     blocks: [
       { title: "Visibility in six languages", body: "Your offer appears in Spanish, English, German, French, Italian and Russian, in searches for the area where your business is." },
