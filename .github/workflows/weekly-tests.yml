@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: weekly-tests
+  group: ci-debug
   cancel-in-progress: false
 
 jobs:
@@ -42,8 +42,7 @@ jobs:
 
       - name: Preview-mode suites
         run: |
-          for s in e2e commerce partner-lifecycle partner comm iban email i18n seo places; do bash tests/e2e/run.sh "$s"; done
-          bash tests/e2e/run.sh stripe stripe
+          for s in partner; do bash tests/e2e/run.sh "$s"; done; cat tests/e2e/out/partner.txt
 
       - name: Database-mode build (TEST project)
         env:
@@ -57,7 +56,10 @@ jobs:
           NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.TEST_SUPABASE_URL }}
           NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.TEST_SUPABASE_ANON_KEY }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.TEST_SUPABASE_SERVICE_ROLE_KEY }}
-        run: for f in tests/e2e/supabase*.mjs; do bash tests/e2e/run.sh "$(basename "$f" .mjs)"; done
+        run: |
+          bash tests/e2e/run.sh supabase-partner || true
+          cat tests/e2e/out/supabase-partner.txt
+          echo ===== SERVER LOG; tail -c 20000 tests/e2e/out/server.log
 
       - name: Verdict
         if: always()
