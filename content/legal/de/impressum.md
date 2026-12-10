@@ -33,7 +33,7 @@ VENGAPASS kann den Inhalt dieses Impressums sowie alle sonstigen Informationen a
 
 Der Zugang zur Website ist kostenlos. Einige über die Plattform angebotene Leistungen sind kostenpflichtig, wie im jeweiligen Fall angegeben.
 
-VENGAPASS handelt als technischer Vermittler zwischen dem Nutzer und den Partnerbetrieben und ist nicht für die Ausführung, die Qualität oder die tatsächliche Erbringung der mit diesen vereinbarten Leistung verantwortlich.
+VENGAPASS handelt als technischer Vermittler zwischen dem Nutzer und den Partnerbetrieben und ist nicht für die Ausführung, die Qualität oder die tatsächliche Erbringung der mit diesen vereinbarten Leistungen verantwortlich.
 
 ## 3.2 Nutzerkonto
 
@@ -55,7 +55,7 @@ Der Nutzer verpflichtet sich, die Website, ihre Inhalte und Dienste im Einklang 
 
 - die Nutzung der Inhalte zu rechtswidrigen Zwecken oder entgegen diesem Impressum;
 - das Einbringen oder Verbreiten von Viren, Malware oder schädlicher Software;
-- der unbefugte Zugriff auf Daten Dritter sowie deren Beeinträchtigung, Veränderung oder Änderung;
+- der unbefugte Zugriff auf Daten Dritter sowie deren Beeinträchtigung oder Veränderung;
 - das Auftreten unter der Identität anderer Nutzer, von Partnern oder von VENGAPASS;
 - die Nutzung der Website zu kommerziellen Zwecken ohne ausdrückliche Genehmigung von VENGAPASS.
 
