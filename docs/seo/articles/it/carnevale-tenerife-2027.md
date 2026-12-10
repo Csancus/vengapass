@@ -31,7 +31,7 @@ Il programma ufficiale con date e orari esatti viene pubblicato ogni anno dal Co
 
 ## Cosa vedere: i momenti principali
 
-Il **Carnevale di Santa Cruz de Tenerife** non è un evento solo, ma tanti appuntamenti diversi. Questi sono i principali:
+Il **Carnevale di Santa Cruz de Tenerife** non è un solo evento, ma tanti appuntamenti diversi. Questi sono i principali:
 
 - **Concorsi di murgas**: le *murgas* sono gruppi in costume che cantano canzoni satiriche sull'attualità, la politica locale e la vita di tutti i giorni. La gente del posto le adora; per capire i testi serve un buon spagnolo, ma l'energia arriva lo stesso. Ci sono anche le *murgas infantiles*, fatte di bambini.
 - **Comparsas**: gruppi numerosi che ballano ritmi latini e brasiliani con costumi coloratissimi. Sono il volto più «tropicale» del carnevale.

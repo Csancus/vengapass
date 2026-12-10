@@ -72,7 +72,7 @@ Feste a parte, ecco qualche idea su **cosa fare a Tenerife a dicembre**:
 
 - **Salire sul Teide**: con l'aria limpida dell'inverno la vista è spettacolare e, se ha nevicato, il vulcano imbiancato sopra le palme è una scena rara. Vestiti pesante e controlla lo stato delle strade. Funivia, permessi e prezzi sono nella nostra guida alle [escursioni a Tenerife](/it/blog/escursioni-tenerife-prezzi).
 - **Avvistamento di cetacei**: delfini e globicefali si vedono tutto l'anno, con uscite in barca da Los Gigantes, Puerto Colón e Los Cristianos.
-- **Camminate ad Anaga** o nella valle de La Orotava: in questi mesi il clima è perfetto per camminare.
+- **Camminate ad Anaga** o nella valle di La Orotava: in questi mesi il clima è perfetto per camminare.
 - **Un giro in moto**: dicembre e gennaio sono ideali per le strade dell'isola, con temperature gradevoli sulla costa. Se ti tenta, abbiamo una guida al noleggio di moto e scooter.
 
 **Tenerife a gennaio** è simile a dicembre, forse un grado più fresca. E le feste non finiscono a Capodanno: la sera del **5 gennaio** in molti paesi sfila la **Cabalgata de Reyes**, la parata dei Re Magi con carri e caramelle lanciate ai bambini, e il **6 gennaio**, giorno festivo, è quello dei regali per i bambini spagnoli. Subito dopo partono i saldi e a fine mese cominciano prove e preselezioni del Carnevale: ne parliamo nella guida al [Carnevale di Tenerife 2027](/it/blog/carnevale-tenerife-2027).
