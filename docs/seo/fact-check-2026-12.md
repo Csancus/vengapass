@@ -451,9 +451,37 @@ UNVERIFIABLE (cont.):
 - santa-ursula — Los Patos closure status (some sites say closed for rockfall; text does not mention)
 - el-sauzal — Ravelo barrio description (no source)
 
+### la-orotava (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + 13 items | Corpus carpets and sand tapestry (volcanic sand from the Teide) in the Plaza del Ayuntamiento; Romería de San Isidro on the Sunday closing the fiestas patronales (14 Jun 2026), about a week after the Corpus weekend; Concepción church Baroque, 18th c., rebuilt after the 1704–05 earthquakes; Pinolere crafts fair in early September; largest municipality of the island | confirmed | https://rtvc.es/orotava-fiestas-patronales-alfombras-corpus-romeria-baile-magos-15-mayo-2026/ , https://diariodeavisos.elespanol.com/2026/08/feria-pinolere-2026-artesania-canaria/ , https://www.ecured.cu/Iglesia_de_la_Concepci%C3%B3n | none |
+
+### puerto-de-la-cruz (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + 13 items | Jardín Botánico founded by order of Carlos III in 1788, about 2 ha, in Puerto de la Cruz; Loro Parque shows (orcas, dolphins, sea lions), Planet Penguin, free train from the centre; Castillo de San Felipe 17th c. (1630/1641) beside Playa Jardín; Lago Martiánez by Manrique with entrance fee | confirmed (Virgen del Carmen sea procession in July not found in searches, but long-established) | https://www.spain.info/es/lugares-interes/jardin-aclimatacion-orotava/ , https://www.loroparque.com/en , https://www.gobiernodecanarias.org/boc/archivo/2010/246/pda/011.html | none |
+
+### los-realejos (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + 10 items | Fiestas de Mayo: fireworks around 3 May between calle El Sol and ... "parroquia de la Concepción"; Mirador de El Lance with the Bentor sculpture (1996, bronze, Carmen Luis León); Rambla de Castro protected landscape, Fortín de San Fernando; Socorro beach; Chanajiga | 1 wrong: the fireworks "pique" is between calle El Sol and calle El Medio (the procession starts from the church of Santiago Apóstol); the rest confirmed (Chanajiga not covered by results) | https://diariodeavisos.elespanol.com/2017/05/cruces-por-el-dia-fuegos-por-la-noche/ , https://diariodeavisos.elespanol.com/2019/05/flores-en-la-tierra-luces-y-fuegos-en-el-cielo-para-manana/ , https://losrealejos.travel/en/what-to-see/sculptures/mencey-bentor , https://www.tenerifeon.es/en/protected-natural-areas/en-paisajes-protegidos/paisaje-protegido-de-la-rambla-de-castro | "la calle El Sol y la parroquia de la Concepción" → "la calle El Sol y la calle El Medio" (hub culture section and todo item "Fiestas de Mayo y fuegos de la Cruz"; 6 langs) |
+
+### san-juan-de-la-rambla (places)
+| Topic | Claims checked | Verdict | Sources | Change |
+|---|---|---|---|---|
+| Hub + 8 items | Charco de la Laja reached by steep stairs (dangerous with swell; access has been closed in the past); Barranco de Ruiz on the border with Los Realejos, protected (Site of Scientific Interest, 1994), laurisilva; Charco del Viento in La Guancha | confirmed (Las Aguas fish restaurants not specifically found; one source mentions three bar-restaurants near the Charco de la Laja) | https://www.webtenerife.co.uk/what-see/pools/charco-de-la-laja/ , https://www.tenerifeon.es/en/protected-natural-areas/site-of-scientific-interest/sitio-de-interes-cientifico-de-barranco-de-ruiz , https://www.webtenerife.co.uk/what-see/pools/charco-del-viento/ | none |
+
+FIXES (cont.):
+- los-realejos — fireworks of the Fiestas de Mayo are between calle El Sol and calle El Medio, not "la parroquia de la Concepción" (6 langs)
+
+UNVERIFIABLE (cont.):
+- los-realejos — Chanajiga recreation area details
+- san-juan-de-la-rambla — fish restaurants at Las Aguas
+- puerto-de-la-cruz — Virgen del Carmen sea procession (not searched)
+
 ## Remaining (not yet checked)
 
 - Re-run done in run 2 (3 searches per page): arico, fasnia, arafo, candelaria, guimar, santa-cruz-de-tenerife (todo), el-rosario.
-- Not started: la-orotava, puerto-de-la-cruz, los-realejos, san-juan-de-la-rambla, la-guancha, icod-de-los-vinos, norte, teide, garachico, el-tanque, los-silos, buenavista-del-norte, santiago-del-teide, guia-de-isora, oeste, tenerife.
+- Not started: la-guancha, icod-de-los-vinos, norte, teide, garachico, el-tanque, los-silos, buenavista-del-norte, santiago-del-teide, guia-de-isora, oeste, tenerife.
 - All 13 top-10 files (130 items).
 - The known fixes (second battle of Acentejo 1495, Teide permit on Tenerife ON, Barranco del Infierno in top10/senderismo and top10/sur, carnival "febrero o marzo") are **applied** in places, top-10 pages and articles (see "Disputed points settled"). The pages above still need their own full fact-check.
