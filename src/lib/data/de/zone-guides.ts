@@ -242,7 +242,7 @@ export const guides: ZoneGuidesT = {
         {
           h: "Unternehmungen am Teide",
           p: [
-            "Die Seilbahn bringt dich bis kurz unter den Gipfel. Für den Aufstieg bis ganz nach oben brauchst du eine kostenlose Genehmigung des Parks, die Wochen im Voraus ausgebucht ist.",
+            "Die Seilbahn bringt dich bis kurz unter den Gipfel. Für den Aufstieg bis ganz nach oben brauchst du eine kostenlose Genehmigung des Parks, die oft schon Wochen im Voraus ausgebucht ist.",
             "An den Roques de García führt ein kurzer Rundweg zu den bekanntesten Aussichten des Parks. Weitere markierte Wege gibt es für jedes Niveau.",
             "Nachts ist der Himmel einer der klarsten Europas. Geführte Sternbeobachtungstouren bringen Teleskope mit.",
           ],
@@ -255,7 +255,7 @@ export const guides: ZoneGuidesT = {
           h: "So kommst du hinauf",
           p: [
             "Vier Straßen führen in den Park: die TF-21 von La Orotava und von Vilaflor, die TF-24 von La Esperanza und die TF-38 von Chío. Aus dem Süden dauert es etwa eine Stunde.",
-            "TITSA fährt täglich einen Bus aus dem Süden und einen aus Puerto de la Cruz in den Park. Check vorher die Abfahrtszeiten, denn es gibt nur wenige Fahrten.",
+            "TITSA fährt täglich einen Bus aus dem Süden und einen aus Puerto de la Cruz in den Park. Prüf vorher die Abfahrtszeiten, denn es gibt nur wenige Fahrten.",
           ],
         },
         {
@@ -524,7 +524,7 @@ export const guides: ZoneGuidesT = {
       ],
       faq: [
         { q: "Welche ist die leichteste Wanderung in Anaga?", a: "Der Sendero de los Sentidos in Cruz del Carmen. Er ist kurz, ausgeschildert und gut für Kinder geeignet." },
-        { q: "Kann man Anaga ohne Auto besuchen?", a: "Ja, mit TITSA-Bussen ab La Laguna oder Santa Cruz, aber es fahren nur wenige am Tag. Check vorher die Abfahrtszeiten." },
+        { q: "Kann man Anaga ohne Auto besuchen?", a: "Ja, mit TITSA-Bussen ab La Laguna oder Santa Cruz, aber es fahren nur wenige am Tag. Prüf vorher die Abfahrtszeiten." },
         { q: "Kann man an den Stränden von Anaga baden?", a: "In Benijo und Roque de las Bodegas gibt es starke Wellen. Geh nur bei ruhiger See ins Wasser." },
       ],
     },

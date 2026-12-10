@@ -23,7 +23,7 @@ export const guides: ZoneGuidesT = {
         {
           h: "Ristoranti e dove mangiare",
           p: [
-            "Trovi cucina canaria, pesce fresco, italiani, steakhouse e terrazze d'hotel. I prezzi sono più alti intorno a Playa del Duque e calano un po' verso Torviscas.",
+            "Trovi cucina canaria, pesce fresco, ristoranti italiani, steakhouse e terrazze d'hotel. I prezzi sono più alti intorno a Playa del Duque e calano un po' verso Torviscas.",
             "Per il pesce in riva al mare, La Caleta è la scelta classica. Per una cena con vista, scegli una terrazza rivolta verso La Gomera e arriva prima del tramonto.",
           ],
           links: [
@@ -244,7 +244,7 @@ export const guides: ZoneGuidesT = {
           p: [
             "La funivia ti porta vicino alla vetta. Per salire fino in cima serve un permesso gratuito del parco, che si esaurisce con settimane di anticipo.",
             "I Roques de García hanno un breve sentiero ad anello con i panorami più famosi del parco. Ci sono altri sentieri segnalati per tutti i livelli.",
-            "Di notte il cielo è tra i più limpidi d'Europa. Le escursioni guidate di osservazione delle stelle portano i telescopi.",
+            "Di notte il cielo è tra i più limpidi d'Europa. Le escursioni guidate di osservazione delle stelle mettono a disposizione i telescopi.",
           ],
           links: [
             { href: "/tenerife/teide/experiencias", label: "Escursioni al Teide" },
@@ -381,7 +381,7 @@ export const guides: ZoneGuidesT = {
         {
           h: "Nei dintorni",
           p: [
-            "Icod de los Vinos, con il suo drago millenario (il Drago Milenario), è a 10 minuti. La strada che passa per El Tanque sale verso Masca e Los Gigantes.",
+            "Icod de los Vinos, con il suo Drago Milenario, è a 10 minuti. La strada che passa per El Tanque sale verso Masca e Los Gigantes.",
           ],
           links: [
             { href: "/tenerife/los-gigantes", label: "Los Gigantes" },
@@ -629,7 +629,7 @@ export const guides: ZoneGuidesT = {
         {
           h: "Mangiare a Fañabé",
           p: [
-            "Sul lungomare e nei centri commerciali alle sue spalle trovi di tutto: cucina canaria, italiani, steakhouse e fast food. Un po' più economico di Playa del Duque.",
+            "Sul lungomare e nei centri commerciali alle sue spalle trovi di tutto: cucina canaria, ristoranti italiani, steakhouse e fast food. Un po' più economico di Playa del Duque.",
           ],
           links: [
             { href: "/tenerife/costa-adeje/restaurantes", label: "Ristoranti a Costa Adeje" },
