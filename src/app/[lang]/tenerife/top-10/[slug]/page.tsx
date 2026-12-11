@@ -9,6 +9,8 @@ import { topMeta } from "@/lib/places/meta";
 // language generates its own slugs. Languages without their own file show the fallback text, noindex.
 
 export const dynamicParams = false;
+// Related blog guides come from the blog store; refresh hourly without a redeploy.
+export const revalidate = 3600;
 export const generateStaticParams = async ({ params }: { params: Promise<{ lang: string }> | { lang: string } }) => {
   const { lang } = await params;
   return topicsWithText().map((t) => ({ slug: topicSlug(t, lang as Lang) }));

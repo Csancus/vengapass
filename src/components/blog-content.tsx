@@ -1,6 +1,8 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import { OfferCard, OfferGrid } from "./offer-card";
 import { sanitizePostHtml, splitBlocks, type Block } from "@/lib/blog/sanitize";
+import { withHeadingIds } from "@/lib/blog/outline";
 import type { Lang } from "@/lib/i18n/config";
 import { filterOffers, getOffer, onSale } from "@/lib/queries";
 
@@ -49,11 +51,18 @@ function BlockView({ block, lang }: { block: Block; lang: Lang }) {
 }
 
 /** Renders stored post HTML: sanitized rich text with the embeddable blocks as real components. */
-export function BlogContent({ html, lang }: { html: string; lang: Lang }) {
-  const pieces = splitBlocks(sanitizePostHtml(html));
+export function BlogContent({ html, lang, midSlot }: { html: string; lang: Lang; midSlot?: ReactNode }) {
+  const clean = withHeadingIds(sanitizePostHtml(html)).html;
+  // midSlot (e.g. matching offers) goes before the middle H2, so readers meet it halfway through the article.
+  const starts = [...clean.matchAll(/<h2 id=/g)].map((m) => m.index ?? 0);
+  const cut = midSlot && starts.length >= 4 ? starts[Math.floor(starts.length / 2)] : clean.length;
+  const render = (part: string, k: string) =>
+    splitBlocks(part).map((p, i) => ("html" in p ? <div key={k + i} className="prose-vp" dangerouslySetInnerHTML={{ __html: p.html }} /> : <BlockView key={k + i} block={p.block} lang={lang} />));
   return (
     <div>
-      {pieces.map((p, i) => ("html" in p ? <div key={i} className="prose-vp" dangerouslySetInnerHTML={{ __html: p.html }} /> : <BlockView key={i} block={p.block} lang={lang} />))}
+      {render(clean.slice(0, cut), "a")}
+      {cut < clean.length && midSlot}
+      {render(clean.slice(cut), "b")}
     </div>
   );
 }

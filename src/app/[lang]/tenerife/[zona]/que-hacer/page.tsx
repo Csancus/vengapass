@@ -9,6 +9,8 @@ import { todoMeta } from "@/lib/places/meta";
 // next.config rewrites the localized segment). A static segment, so it wins over /tenerife/[zona]/[categoria].
 
 export const dynamicParams = false;
+// Related blog guides come from the blog store; refresh hourly without a redeploy.
+export const revalidate = 3600;
 export const generateStaticParams = () => placesWithText().filter((p) => todoText(p.slug, "es")).map((p) => ({ zona: p.slug }));
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/tenerife/[zona]/que-hacer">): Promise<Metadata> {

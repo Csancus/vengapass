@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { RelatedLinks } from "@/components/listing";
 import { JsonLd } from "@/components/ui";
+import { ArticlesAbout } from "./articles-about";
 import type { Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
 import { landingLinks, placeIndexable, placeLinks, placeName, regionSlugs, tenerifeLinks, top10Links, topicIndexable } from "@/lib/links";
@@ -71,6 +72,7 @@ export function Top10Page({ lang, topicKey }: { lang: Lang; topicKey: string }) 
         {text.outro && <PlaceMd md={text.outro} lang={lang} ctx={ctx} className="prose-vp mt-10 max-w-3xl text-lg" />}
       </section>
       <PlaceFaq lang={lang} items={text.faq} />
+      <ArticlesAbout lang={lang} paths={[lp(lang, `/tenerife/top-10/${topic.slugs.es}`)]} />
       <RelatedLinks
         groups={[
           { title: t.moreTop10, links: top10Links(lang, undefined, 6, topicKey) },

@@ -18,6 +18,7 @@ import { ancestors, childrenOf, getPlace, hubPath, neighbours, placeText, todoPa
 import { PT } from "@/lib/places/i18n";
 import { absUrl, imageUrl, placeCrumbs } from "@/lib/places/nav";
 import { filterOffers } from "@/lib/queries";
+import { ArticlesAbout } from "./articles-about";
 import { mdText, PlaceMd } from "./place-md";
 import { CtaLink, FactsBox, PlaceCards, PlaceFaq, PlaceHero, PlaceImage } from "./ui";
 
@@ -107,6 +108,7 @@ export function PlaceHubPage({ lang, slug }: { lang: Lang; slug: string }) {
       <ChildCards lang={lang} slug={slug} name={text.name} />
       <Offers lang={lang} slug={slug} name={text.name} />
       <PlaceFaq lang={lang} items={h.faq} />
+      <ArticlesAbout lang={lang} paths={[lp(lang, hubPath(slug)), lp(lang, todoPath(slug))]} name={text.name} />
       <RelatedLinks
         groups={[
           { title: t.near(text.name), links: [...placeLinks(lang, near, 3), ...todoLinks(lang, near, 3)] },
@@ -202,6 +204,7 @@ export function TodoPage({ lang, slug }: { lang: Lang; slug: string }) {
       </section>
       <Offers lang={lang} slug={slug} name={text.name} />
       <PlaceFaq lang={lang} items={td.faq} />
+      <ArticlesAbout lang={lang} paths={[hubHref, lp(lang, todoPath(slug))]} name={text.name} />
       <RelatedLinks
         groups={[
           { title: t.explore, links: [...placeLinks(lang, [slug, ...up], 3), ...todoLinks(lang, up, 1)] },

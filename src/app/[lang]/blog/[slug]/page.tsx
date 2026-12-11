@@ -4,11 +4,13 @@ import { notFound } from "next/navigation";
 import { BlogContent } from "@/components/blog-content";
 import { Cover } from "@/components/cover";
 import { OfferGrid } from "@/components/offer-card";
-import { Breadcrumbs, JsonLd } from "@/components/ui";
+import { Breadcrumbs, JsonLd, faqJsonLd } from "@/components/ui";
 import { RelatedLinks } from "@/components/listing";
 import { COMMON } from "@/lib/i18n/common";
 import { exploreGroups, landingLinks, topZonesOf } from "@/lib/links";
-import { blockOfferSlugs } from "@/lib/blog/sanitize";
+import { blockOfferSlugs, sanitizePostHtml } from "@/lib/blog/sanitize";
+import { faqOf, withHeadingIds } from "@/lib/blog/outline";
+import { shopListingHref, shopOffersFor } from "@/lib/blog/shop-match";
 import { getLivePost, livePosts, translationsOf } from "@/lib/blog/store";
 import { seedPosts } from "@/lib/blog/seed";
 import { BUSINESS_CATEGORY, postPath, readingMinutes, type BlogPost } from "@/lib/blog/types";
@@ -30,6 +32,13 @@ const T = {
     bizCta: "Registra tu negocio",
     related: "Ofertas relacionadas",
     more: "Más guías",
+    toc: "En esta guía",
+    shopMid: "Ofertas para este plan",
+    shopAll: "Ver todas las ofertas",
+    ctaTitle: "Ahorra en tu próximo plan en Tenerife",
+    ctaText: "Cupones y experiencias de negocios locales de toda la isla.",
+    ctaShop: "Ver ofertas",
+    bizLine: "¿Tienes un negocio relacionado con esta guía? Publica tu oferta gratis.",
   },
   en: {
     home: "Home",
@@ -42,6 +51,13 @@ const T = {
     bizCta: "List your business",
     related: "Related deals",
     more: "More guides",
+    toc: "In this guide",
+    shopMid: "Deals for this plan",
+    shopAll: "See all deals",
+    ctaTitle: "Save on your next plan in Tenerife",
+    ctaText: "Vouchers and experiences from local businesses across the island.",
+    ctaShop: "See deals",
+    bizLine: "Run a business related to this guide? List your deal for free.",
   },
   fr: {
     home: "Accueil",
@@ -54,6 +70,13 @@ const T = {
     bizCta: "Inscrire mon établissement",
     related: "Offres associées",
     more: "Plus de guides",
+    toc: "Dans ce guide",
+    shopMid: "Offres pour ce plan",
+    shopAll: "Voir toutes les offres",
+    ctaTitle: "Économisez sur votre prochaine sortie à Tenerife",
+    ctaText: "Bons et expériences de commerces locaux dans toute l'île.",
+    ctaShop: "Voir les offres",
+    bizLine: "Vous avez un commerce lié à ce guide ? Publiez votre offre gratuitement.",
   },
   de: {
     home: "Startseite",
@@ -66,6 +89,13 @@ const T = {
     bizCta: "Betrieb registrieren",
     related: "Passende Angebote",
     more: "Weitere Reiseführer",
+    toc: "In diesem Reiseführer",
+    shopMid: "Angebote zu diesem Thema",
+    shopAll: "Alle Angebote ansehen",
+    ctaTitle: "Sparen Sie bei Ihrem nächsten Ausflug auf Teneriffa",
+    ctaText: "Gutscheine und Erlebnisse von lokalen Betrieben auf der ganzen Insel.",
+    ctaShop: "Angebote ansehen",
+    bizLine: "Sie haben ein passendes Geschäft? Veröffentlichen Sie Ihr Angebot kostenlos.",
   },
   it: {
     home: "Home",
@@ -78,6 +108,13 @@ const T = {
     bizCta: "Registra la tua attività",
     related: "Offerte correlate",
     more: "Altre guide",
+    toc: "In questa guida",
+    shopMid: "Offerte per questo piano",
+    shopAll: "Vedi tutte le offerte",
+    ctaTitle: "Risparmia sul tuo prossimo piano a Tenerife",
+    ctaText: "Buoni ed esperienze di attività locali in tutta l'isola.",
+    ctaShop: "Vedi le offerte",
+    bizLine: "Hai un'attività legata a questa guida? Pubblica la tua offerta gratis.",
   },
   ru: {
     home: "Главная",
@@ -90,6 +127,13 @@ const T = {
     bizCta: "Зарегистрировать заведение",
     related: "Похожие предложения",
     more: "Другие путеводители",
+    toc: "В этом путеводителе",
+    shopMid: "Предложения по теме",
+    shopAll: "Все предложения",
+    ctaTitle: "Экономьте на следующем плане на Тенерифе",
+    ctaText: "Купоны и впечатления от местных заведений по всему острову.",
+    ctaShop: "Смотреть предложения",
+    bizLine: "У вас бизнес по теме? Разместите предложение бесплатно.",
   },
 };
 
@@ -137,7 +181,15 @@ export default async function PostPage({ params }: PageProps<"/[lang]/blog/[slug
     .map((s) => getOffer(s, lang))
     .filter((o): o is Offer => !!o && onSale(o))
     .slice(0, 4);
-  const more = (await livePosts(lang)).filter((x) => x.id !== p.id).slice(0, 3);
+  // Buy CTAs: offers of partners that fit this topic (empty until such a partner has a live offer).
+  const shop = isBusinessPost(p) ? [] : shopOffersFor(p.group, lang, [...inBlocks, ...related.map((o) => o.slug)]);
+  const midShop = inBlocks.size === 0 ? shop.slice(0, 3) : [];
+  const endShop = shop.filter((o) => !midShop.includes(o)).slice(0, 4);
+  const shopHref = shopListingHref(p.group, lang);
+  const more = relatedPosts(p, await livePosts(lang), 3);
+  const clean = sanitizePostHtml(p.html);
+  const { toc } = withHeadingIds(clean);
+  const faq = faqOf(clean, lang);
   const isBusiness = p.category === BUSINESS_CATEGORY[lang];
   // Keyword links to the category / zone / landing pages the post is about (from the offers it features).
   const featured = [...p.relatedOffers, ...inBlocks].map((s) => getOffer(s, lang)).filter((o): o is Offer => !!o);
@@ -165,6 +217,7 @@ export default async function PostPage({ params }: PageProps<"/[lang]/blog/[slug
           ...(p.category ? { articleSection: p.category } : {}),
         }}
       />
+      {faq.length > 0 && <JsonLd data={faqJsonLd(faq)} />}
       <article className="container-x max-w-3xl py-10">
         <Breadcrumbs lang={lang} items={[{ href: lp(lang, "/"), label: t.home }, { href: lp(lang, "/blog"), label: t.crumb }, { label: p.title }]} />
         {p.category && <p className="mt-6 text-xs font-bold uppercase tracking-wider text-magenta-500">{p.category}</p>}
@@ -178,8 +231,34 @@ export default async function PostPage({ params }: PageProps<"/[lang]/blog/[slug
             <Cover src={p.coverUrl} alt={p.coverAlt} priority sizes="(max-width:800px) 100vw, 768px" />
           </div>
         )}
+        {toc.length >= 4 && (
+          <nav aria-label={t.toc} className="mt-8 rounded-3xl bg-mist p-6">
+            <p className="text-xs font-bold uppercase tracking-wider text-black/45">{t.toc}</p>
+            <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm">
+              {toc.map((h) => (
+                <li key={h.id}>
+                  <a href={`#${h.id}`} className="text-black/75 hover:text-brand-600">{h.label}</a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )}
         <div className="mt-8">
-          <BlogContent html={p.html} lang={lang} />
+          <BlogContent
+            html={p.html}
+            lang={lang}
+            midSlot={
+              midShop.length > 0 ? (
+                <section className="my-10 rounded-[2rem] bg-mist p-6">
+                  <div className="mb-5 flex flex-wrap items-baseline justify-between gap-3">
+                    <h2 className="text-xl font-extrabold">{t.shopMid}</h2>
+                    <Link href={shopHref} className="text-sm font-bold text-brand-600 hover:underline">{t.shopAll} →</Link>
+                  </div>
+                  <OfferGrid offers={midShop} lang={lang} />
+                </section>
+              ) : undefined
+            }
+          />
         </div>
         {p.tags.length > 0 && (
           <ul className="mt-10 flex flex-wrap gap-2">
@@ -200,6 +279,29 @@ export default async function PostPage({ params }: PageProps<"/[lang]/blog/[slug
           <OfferGrid offers={related} lang={lang} />
         </section>
       )}
+      {endShop.length > 0 && (
+        <section className="container-x pb-10">
+          <div className="mb-6 flex flex-wrap items-baseline justify-between gap-3">
+            <h2 className="text-2xl font-extrabold">{t.shopMid}</h2>
+            <Link href={shopHref} className="text-sm font-bold text-brand-600 hover:underline">{t.shopAll} →</Link>
+          </div>
+          <OfferGrid offers={endShop} lang={lang} />
+        </section>
+      )}
+      {!isBusiness && (
+        <section className="container-x pb-14">
+          <div className="rounded-[2rem] bg-ink p-8 text-white sm:flex sm:items-center sm:justify-between sm:gap-8">
+            <div>
+              <h2 className="text-2xl font-bold">{t.ctaTitle}</h2>
+              <p className="mt-2 text-white/70">{t.ctaText}</p>
+              <p className="mt-4 text-sm text-white/55">
+                <Link href={lp(lang, "/para-negocios")} className="underline hover:text-white">{t.bizLine}</Link>
+              </p>
+            </div>
+            <Link href={shopHref} className="btn-primary mt-6 shrink-0 sm:mt-0">{t.ctaShop}</Link>
+          </div>
+        </section>
+      )}
       {more.length > 0 && (
         <section className="container-x pb-14">
           <h2 className="mb-6 text-2xl font-extrabold">{t.more}</h2>
@@ -218,3 +320,21 @@ export default async function PostPage({ params }: PageProps<"/[lang]/blog/[slug
     </>
   );
 }
+
+/** Most related live posts: articles this one links to, then shared category and tags, then the newest. */
+function relatedPosts(p: BlogPost, live: BlogPost[], n: number): BlogPost[] {
+  const tags = new Set(p.tags.map((t) => t.toLowerCase()));
+  const score = (m: BlogPost) =>
+    (p.html.includes(`${postPath(m)}"`) ? 4 : 0) +
+    (m.html.includes(`${postPath(p)}"`) ? 2 : 0) +
+    (m.category && m.category === p.category ? 2 : 0) +
+    m.tags.filter((t) => tags.has(t.toLowerCase())).length;
+  return live
+    .filter((m) => m.id !== p.id)
+    .map((m, i) => ({ m, s: score(m), i }))
+    .sort((a, b) => b.s - a.s || a.i - b.i)
+    .slice(0, n)
+    .map((x) => x.m);
+}
+
+const isBusinessPost = (p: BlogPost) => p.category === BUSINESS_CATEGORY[p.lang];

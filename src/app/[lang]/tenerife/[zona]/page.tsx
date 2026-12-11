@@ -4,6 +4,7 @@ import { hasCatalogText } from "@/lib/i18n/localize";
 import { districtGuideLangs, districtsOf, zoneGuide, zoneGuideLangs } from "@/lib/data/zone-guides";
 import { placeTextOwn, zoneCatIndexable, zoneCategoryLinks, zoneLinks, zonePlaceLinks } from "@/lib/links";
 import { PlaceHubPage, PlaceSummary, placeFaq } from "@/components/places/place-pages";
+import { ArticlesAbout } from "@/components/places/articles-about";
 import { placeText, placesWithText } from "@/lib/places/data";
 import { PT } from "@/lib/places/i18n";
 import { placeHubMeta } from "@/lib/places/meta";
@@ -113,6 +114,8 @@ const T = {
 const placeHub = (zone: string, lang: Lang) => (placeTextOwn(zone, lang) ? placeText(zone, lang)?.text.hub : undefined);
 
 export const dynamicParams = false;
+// Related blog guides come from the blog store; refresh hourly without a redeploy.
+export const revalidate = 3600;
 // Catalogue zones, plus the regions and municipalities of the Places section that are not zones (place hubs).
 // A slug that is both (la-orotava, anaga, teide…) stays the zone page with the place-hub summary merged in.
 export const generateStaticParams = () => [
@@ -209,6 +212,7 @@ export default async function ZonePage({ params }: PageProps<"/[lang]/tenerife/[
       >
         <PlaceSummary lang={lang} slug={z.slug} />
         {g && <GuideSections sections={g.sections} lang={lang} title={t.guide(z.name)} />}
+        <ArticlesAbout lang={lang} paths={[lp(lang, `/tenerife/${z.slug}`)]} name={z.name} className="py-10" />
       </ListingBody>
     </>
   );
