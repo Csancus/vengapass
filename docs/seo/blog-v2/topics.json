@@ -268,5 +268,41 @@
    "en": "post-invierno-en"
   },
   "masterExists": false
+ },
+ {
+  "group": "g-siam-park",
+  "topic": "Siam Park: tickets and types, Twin Ticket with Loro Parque, attractions, best time, getting there, with kids",
+  "existingSlugs": {
+   "es": "siam-park-tenerife-entradas-y-consejos"
+  },
+  "keepIds": {},
+  "masterExists": true
+ },
+ {
+  "group": "g-loro-parque",
+  "topic": "Loro Parque: what to see, tickets, how long, getting there, tips, animal welfare",
+  "existingSlugs": {
+   "es": "loro-parque-tenerife-que-ver-y-entradas"
+  },
+  "keepIds": {},
+  "masterExists": true
+ },
+ {
+  "group": "g-masca",
+  "topic": "Masca village and Barranco de Masca: route, access rules, booking, boat, TF-436 road, viewpoints, safety",
+  "existingSlugs": {
+   "es": "masca-tenerife-pueblo-y-barranco"
+  },
+  "keepIds": {},
+  "masterExists": true
+ },
+ {
+  "group": "g-papas-mojo",
+  "topic": "Papas arrugadas and mojo (rojo, verde, picón): what they are, recipe, where to eat them, buying mojo",
+  "existingSlugs": {
+   "es": "papas-arrugadas-con-mojo-receta"
+  },
+  "keepIds": {},
+  "masterExists": true
  }
 ]
