@@ -13,7 +13,8 @@ import { emailEnabled, sendMany } from "@/lib/email/send";
 import type { Lang } from "@/lib/i18n/config";
 
 const opts = { path: "/", sameSite: "lax" as const, maxAge: 60 * 60 * 24 * 7 };
-const safeNext = (next?: string | null) => (next && next.startsWith("/") && !next.startsWith("//") ? next : null);
+// Same-site paths only: "//host" and "/\\host" both leave the site in browsers, control characters are refused too.
+const safeNext = (next?: string | null) => (next && /^\/(?![/\\])[^\\\u0000-\u001f]*$/.test(next) ? next : null);
 const langOf = (next?: string | null) => langOfPath(next);
 
 async function startDemoSession(userId: string, next?: string) {

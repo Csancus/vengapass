@@ -6,7 +6,7 @@ import { Breadcrumbs, JsonLd } from "@/components/ui";
 import { RelatedLinks } from "@/components/listing";
 import { exploreGroups } from "@/lib/links";
 import { blogLangs, livePosts } from "@/lib/blog/store";
-import { postPath, readingMinutes } from "@/lib/blog/types";
+import { postPath } from "@/lib/blog/types";
 import type { Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
 import { SITE, fmtDate } from "@/lib/queries";
@@ -137,7 +137,7 @@ export default async function Blog({ params }: PageProps<"/[lang]/blog">) {
             <p className="text-xs font-bold uppercase tracking-wider text-magenta-500">{first.category}</p>
             <h3 className="mt-2 text-3xl font-extrabold group-hover:text-brand-600">{first.title}</h3>
             <p className="mt-3 text-black/60">{first.excerpt}</p>
-            <p className="mt-6 text-xs text-black/45">{fmtDate(first.publishedAt, lang)} · {t.read(readingMinutes(first.html))}</p>
+            <p className="mt-6 text-xs text-black/45">{fmtDate(first.publishedAt, lang)} · {t.read(first.minutes)}</p>
           </div>
         </Link>
       )}

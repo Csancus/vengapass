@@ -112,7 +112,7 @@ export function Redeemer({ recent: initialRecent }: { recent: RecentRedeem[] }) 
               className="input h-14 flex-1 font-mono text-lg tracking-wider"
               aria-label="Código del bono"
             />
-            <button disabled={pending} className="btn-dark h-14 px-6"><Search className="size-5" /></button>
+            <button disabled={pending} aria-label="Buscar bono" className="btn-dark h-14 px-6"><Search className="size-5" /></button>
           </form>
           <button onClick={scanning ? stop : scan} className="btn-primary mt-3 h-14 w-full text-base">
             <Camera className="size-5" /> {scanning ? "Cancelar escaneo" : "Escanear QR con la cámara"}

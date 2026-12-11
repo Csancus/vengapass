@@ -2,7 +2,7 @@ import Image from "next/image";
 import { clsx } from "clsx";
 
 // Local photos and hosts allowed in next.config.ts images.remotePatterns; other editor-provided URLs render as a plain lazy <img>.
-const OPTIMIZABLE = [/^\/(blog|places|top10)\/[^?#]+\.(webp|jpe?g|png|avif)$/, /^https:\/\/images\.unsplash\.com\//, /^https:\/\/vengapass\.com\/wp-content\/uploads\//];
+const OPTIMIZABLE = [/^\/(blog|places|top10)\/[^?#]+\.(webp|jpe?g|png|avif)$/, /^https:\/\/images\.unsplash\.com\//, /^https:\/\/vengapass\.com\/wp-content\/uploads\//, /^https:\/\/[a-z0-9]+\.supabase\.co\/storage\/v1\/object\/public\/media\//];
 
 /** Fill-mode cover image for blog posts (parent must be relative and sized). */
 export function Cover({ src, alt, sizes, priority, className }: { src: string; alt: string; sizes: string; priority?: boolean; className?: string }) {

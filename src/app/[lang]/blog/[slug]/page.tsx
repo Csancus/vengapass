@@ -11,9 +11,9 @@ import { exploreGroups, landingLinks, topZonesOf } from "@/lib/links";
 import { blockOfferSlugs, sanitizePostHtml } from "@/lib/blog/sanitize";
 import { faqOf, withHeadingIds } from "@/lib/blog/outline";
 import { shopListingHref, shopOffersFor } from "@/lib/blog/shop-match";
-import { getLivePost, livePosts, translationsOf } from "@/lib/blog/store";
+import { getLivePost, livePosts, translationsOf, type LivePost } from "@/lib/blog/store";
 import { seedPosts } from "@/lib/blog/seed";
-import { BUSINESS_CATEGORY, postPath, readingMinutes, type BlogPost } from "@/lib/blog/types";
+import { BUSINESS_CATEGORY, postPath, type BlogPost } from "@/lib/blog/types";
 import type { Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
 import { SITE, fmtDate, getOffer, onSale } from "@/lib/queries";
@@ -224,7 +224,7 @@ export default async function PostPage({ params }: PageProps<"/[lang]/blog/[slug
         <h1 className="mt-2 text-4xl font-extrabold leading-tight sm:text-5xl">{p.title}</h1>
         {p.excerpt && <p className="mt-4 text-lg text-black/65">{p.excerpt}</p>}
         <p className="mt-4 text-sm text-black/45">
-          {t.by} {p.author} · <time dateTime={p.publishedAt}>{fmtDate(p.publishedAt, lang)}</time> · {t.read(readingMinutes(p.html))}
+          {t.by} {p.author} · <time dateTime={p.publishedAt}>{fmtDate(p.publishedAt, lang)}</time> · {t.read(p.minutes)}
         </p>
         {p.coverUrl && (
           <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-[2rem]">
@@ -321,12 +321,12 @@ export default async function PostPage({ params }: PageProps<"/[lang]/blog/[slug
   );
 }
 
-/** Most related live posts: articles this one links to, then shared category and tags, then the newest. */
-function relatedPosts(p: BlogPost, live: BlogPost[], n: number): BlogPost[] {
+/** Most related live posts: articles this one links to or that link back, then shared category and tags, then the newest. */
+function relatedPosts(p: LivePost, live: LivePost[], n: number): LivePost[] {
   const tags = new Set(p.tags.map((t) => t.toLowerCase()));
-  const score = (m: BlogPost) =>
-    (p.html.includes(`${postPath(m)}"`) ? 4 : 0) +
-    (m.html.includes(`${postPath(p)}"`) ? 2 : 0) +
+  const score = (m: LivePost) =>
+    (p.links.includes(postPath(m)) ? 4 : 0) +
+    (m.links.includes(postPath(p)) ? 2 : 0) +
     (m.category && m.category === p.category ? 2 : 0) +
     m.tags.filter((t) => tags.has(t.toLowerCase())).length;
   return live

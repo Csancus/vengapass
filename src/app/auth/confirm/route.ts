@@ -17,7 +17,7 @@ export async function GET(req: NextRequest) {
   const rawNext = url.searchParams.get("next") ?? "";
   const qLang = url.searchParams.get("lang");
   const lang = isLang(qLang) ? qLang : langOfPath(rawNext);
-  const validNext = rawNext.startsWith("/") && !rawNext.startsWith("//");
+  const validNext = /^\/(?![/\\])[^\\\u0000-\u001f]*$/.test(rawNext); // no "//host", "/\\host" or control characters
   const next = validNext ? rawNext : lp(lang, "/mi-cuenta");
   const loginUrl = new URL(`${lp(langOfPath(next), "/acceder")}?error=link&next=${encodeURIComponent(next)}`, url.origin);
   if (!supabaseEnabled) return NextResponse.redirect(loginUrl);

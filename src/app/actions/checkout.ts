@@ -8,6 +8,7 @@ import { priceCart, type CouponError } from "@/lib/commerce/pricing";
 import { createCheckoutSession, stripeEnabled } from "@/lib/commerce/stripe";
 import { getOrder, save, vouchersOfOrder } from "@/lib/commerce/store";
 import { isLang, type Lang } from "@/lib/i18n/config";
+import { supabaseEnabled } from "@/lib/supabase/server";
 import { lp } from "@/lib/i18n/paths";
 import { SITE } from "@/lib/queries";
 
@@ -110,7 +111,13 @@ export async function placeOrder(input: PlaceOrderInput): Promise<PlaceOrderResu
     }
   }
 
-  // Simulated payment (no Stripe keys) or a 100 % coupon: paid right away.
+  // Simulated payment: only in the in-memory preview or when explicitly allowed (tests). With a real database and
+  // no Stripe keys the checkout fails closed: real vouchers are never issued without a payment. A 100 % coupon
+  // (total 0) needs no payment.
+  if (priced.total > 0 && !simulatedPaymentAllowed()) {
+    await save("order", { ...order, status: "fallido", failedAt: new Date().toISOString() });
+    return { ok: false, error: "payment" };
+  }
   const done = await fulfillOrder(order.id);
   if (!done) return { ok: false, error: "invalid" };
   return { ok: true, redirect: confirm, orderId: order.id, key: order.accessKey!, vouchers: done.vouchers.map((v) => voucherView(v, lang, true)) };
@@ -125,4 +132,9 @@ export async function orderConfirmation(orderId: string, key: string, langIn: st
   if (!okKey && !canSeeOrder(order, await getUser())) return null;
   const vouchers = order.status === "pagado" ? (await vouchersOfOrder(order.id)).map((v) => voucherView(v, lang, true)) : [];
   return { status: order.status, email: order.email, vouchers };
+}
+
+function simulatedPaymentAllowed() {
+  if (process.env.ALLOW_SIMULATED_PAYMENT === "1") return true;
+  return !(supabaseEnabled && process.env.SUPABASE_SERVICE_ROLE_KEY);
 }

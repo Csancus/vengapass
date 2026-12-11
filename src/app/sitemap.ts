@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { categories, offers, vendors, zones } from "@/lib/data/catalog";
 import { landings } from "@/lib/data/landings";
 import { districtGuideLangs, districts, zoneGuideLangs } from "@/lib/data/zone-guides";
-import { allPosts } from "@/lib/blog/store";
+import { allLivePosts } from "@/lib/blog/store";
 import { postPath } from "@/lib/blog/types";
 import { LANGS, type Lang } from "@/lib/i18n/config";
 import { catalogLangs, hasCatalogText, landingLangs } from "@/lib/i18n/localize";
@@ -27,7 +27,7 @@ const abs = (p: string) => `${SITE.url}${p === "/" ? "" : p}`;
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Blog posts first: the blog index is listed only in languages that have posts.
   const today = new Date().toISOString().slice(0, 10);
-  const live = (await allPosts()).filter((p) => p.status === "publicado" && !p.deletedAt && p.publishedAt <= today);
+  const live = await allLivePosts();
   const blogLangs = LANGS.filter((l) => live.some((p) => p.lang === l));
 
   // lastModified per language (content file mtimes) for the Places & Top 10 pages; other pages use one date.

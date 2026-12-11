@@ -72,8 +72,9 @@ export function Breadcrumbs({ items, lang = "es", className }: { items: { href?:
   );
 }
 
+/** JSON-LD script. "<" is escaped so user text (vendor descriptions, titles) can never close the script tag. */
 export function JsonLd({ data }: { data: object }) {
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />;
 }
 
 export function SectionTitle({ eyebrow, title, sub, center }: { eyebrow?: string; title: React.ReactNode; sub?: string; center?: boolean }) {

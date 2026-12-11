@@ -2,7 +2,7 @@ import "server-only";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { cache } from "react";
-import { allPosts } from "../blog/store";
+import { allLivePosts } from "../blog/store";
 import { postPath, type BlogPost } from "../blog/types";
 import { LANGS, type Lang } from "../i18n/config";
 
@@ -33,10 +33,7 @@ const articleGroups = cache((): Map<string, string> => {
   return out;
 });
 
-const livePosts = cache(async (): Promise<BlogPost[]> => {
-  const today = new Date().toISOString().slice(0, 10);
-  return (await allPosts()).filter((p) => p.status === "publicado" && !p.deletedAt && p.publishedAt <= today);
-});
+const livePosts = (): Promise<BlogPost[]> => allLivePosts();
 
 export const isBlogHref = (href: string) => /^\/(?:(?:en|fr|de|it|ru)\/)?blog\/[^/?#]+$/.test(href);
 

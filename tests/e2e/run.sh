@@ -28,7 +28,7 @@ export CRON_SECRET=testcron
 # Admin › Emails outbox (no Resend key) and payments are simulated (no Stripe keys) unless the 2nd arg is stripe.
 case "$1" in supabase*) DBSUITE=1 ;; *) DBSUITE= ;; esac
 if [ -n "$DBSUITE" ] && [ -f .env.test ]; then set -a; . ./.env.test; set +a; fi
-if [ -n "$DBSUITE" ]; then export RESEND_API_KEY= STRIPE_SECRET_KEY= STRIPE_WEBHOOK_SECRET=; fi
+if [ -n "$DBSUITE" ]; then export RESEND_API_KEY= STRIPE_SECRET_KEY= STRIPE_WEBHOOK_SECRET= ALLOW_SIMULATED_PAYMENT=1; fi  # test project only: simulated payment
 if [ -z "$DBSUITE" ]; then export NEXT_PUBLIC_SUPABASE_URL= NEXT_PUBLIC_SUPABASE_ANON_KEY= SUPABASE_SERVICE_ROLE_KEY= RESEND_API_KEY= STRIPE_SECRET_KEY= STRIPE_WEBHOOK_SECRET=; fi
 # supabase-stripe always needs the fake keys (the weekly CI runs every supabase*.mjs without a 2nd argument).
 if [ "$2" = stripe ] || [ "$1" = supabase-stripe ]; then export STRIPE_SECRET_KEY=sk_test_invalid STRIPE_WEBHOOK_SECRET=whsec_test123; fi

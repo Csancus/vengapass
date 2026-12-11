@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { livePosts } from "@/lib/blog/store";
-import { postPath, type BlogPost } from "@/lib/blog/types";
+import { livePosts, type LivePost } from "@/lib/blog/store";
+import { postPath } from "@/lib/blog/types";
 import type { Lang } from "@/lib/i18n/config";
 
 const TITLE: Record<Lang, string> = {
@@ -19,7 +19,7 @@ const norm = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g
  * Closes the loop of the internal linking (articles → place pages → articles). Renders nothing without a match.
  */
 export async function ArticlesAbout({ lang, paths, name, max = 3, className = "container-x py-10" }: { lang: Lang; paths: string[]; name?: string; max?: number; className?: string }) {
-  let posts: BlogPost[] = [];
+  let posts: LivePost[] = [];
   try {
     posts = await livePosts(lang);
   } catch {
@@ -28,7 +28,7 @@ export async function ArticlesAbout({ lang, paths, name, max = 3, className = "c
   const n = name ? norm(name) : "";
   const scored = posts
     .map((p, i) => {
-      const links = paths.some((path) => p.html.includes(`href="${path}"`) || p.html.includes(`href="${path}#`)) ? 3 : 0;
+      const links = paths.some((path) => p.links.includes(path)) ? 3 : 0;
       const named = n && (norm(p.title).includes(n) || p.tags.some((t) => norm(t).includes(n))) ? 1 : 0;
       return { p, s: links + named, i };
     })
