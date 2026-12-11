@@ -2,9 +2,9 @@
 group: g-h-south
 lang: it
 slug: los-cristianos-playa-de-las-americas-cosa-fare
-title: "Los Cristianos (Tenerife) e Las Américas: cosa vedere e dove mangiare"
-metaTitle: "Los Cristianos e Las Américas: cosa vedere e fare"
-metaDescription: "Los Cristianos, Tenerife, e Playa de las Américas: spiagge, porto, traghetto per La Gomera, Montaña de Guaza, surf, vita serale e dove mangiare, con prezzi."
+title: "Los Cristianos e Las Américas: guida, spiagge e dove mangiare"
+metaTitle: "Los Cristianos e Las Américas: guida e dove mangiare"
+metaDescription: "Guida a Los Cristianos e Playa de las Américas: spiagge, porto, traghetto per La Gomera, Montaña de Guaza, surf, locali, serate e dove mangiare, con prezzi."
 excerpt: "Un vecchio paese di pescatori con il suo porto e una città delle vacanze attaccata. Cosa fare in ciascuno, dove fare il bagno e dove mangiare senza spendere troppo."
 cover: /blog/g-h-south/las-vistas-los-cristianos.webp
 coverAlt: "Playa de las Vistas con lettini e ombrelloni blu, i palazzi bianchi di Los Cristianos e le colline aride dietro"
@@ -16,7 +16,7 @@ primaryKeyword: "los cristianos tenerife"
 secondaryKeywords: ["los cristianos", "playa de las americas", "playa de los cristianos", "cosa vedere a los cristianos", "ristoranti los cristianos", "playa de las americas cosa fare", "cosa vedere a tenerife sud"]
 ---
 
-Los Cristianos è nato come paese di pescatori e oggi è uno dei centri turistici del sud, ma non ha perso la sua aria di porto. Partono i traghetti per La Gomera, le barche restano ormeggiate al molo e il lungomare è vivo dalla colazione fino a sera. Se cerchi cosa vedere a **Los Cristianos, Tenerife**, qui trovi spiagge, passeggiate ed escursioni, e anche quello che offre Playa de las Américas, che comincia proprio dove finisce il paese.
+Los Cristianos è nato come paese di pescatori e oggi è uno dei centri turistici del sud, ma non ha perso la sua aria di porto. Partono i traghetti per La Gomera, le barche restano ormeggiate al molo e il lungomare è vivo dalla colazione fino a sera. In questa guida di **Los Cristianos, Tenerife** trovi spiagge, passeggiate ed escursioni, e anche quello che offre Playa de las Américas, che comincia proprio dove finisce il paese.
 
 Alla fine vedrai dove mangiare in ogni zona, cosa ordinare e quanto si spende, più qualche consiglio per muoverti senza auto.
 
@@ -35,7 +35,7 @@ Per orientarti, quattro punti fermi:
 
 L'aeroporto Tenerife Sud è a circa 20 minuti sulla TF-1. Altre informazioni nella nostra guida di [Los Cristianos](/it/tenerife/los-cristianos).
 
-## Cosa vedere a Los Cristianos: porto e spiagge
+## Los Cristianos: porto e spiagge
 
 **Il porto.** È il cuore del paese. Al mattino si vedono i pescherecci, i traghetti che vanno e vengono da La Gomera e le barche per le escursioni. È un buon punto da cui iniziare la passeggiata.
 
@@ -69,7 +69,7 @@ Altre idee nel comune in [cosa fare ad Arona](/it/tenerife/arona/cosa-fare).
 
 <figure><img src="/places/arona/montana-de-guaza.webp" alt="La Montaña de Guaza, dalla cima piatta, sopra la costa sud" width="1200" height="546"><figcaption>La Montaña de Guaza protegge dal vento la baia di Los Cristianos. Foto: <a href="https://commons.wikimedia.org/wiki/File:Monta%C3%B1a_de_Guaza,_Tenerife,_Espa%C3%B1a,_2022-01-07,_DD_01.jpg">Diego Delso</a> · CC BY-SA 4.0</figcaption></figure>
 
-## Cosa fare a Playa de las Américas
+## Cosa offre Playa de las Américas
 
 Las Américas è più grande, più animata e più pensata per il turismo di massa, ma ha le sue attrattive:
 

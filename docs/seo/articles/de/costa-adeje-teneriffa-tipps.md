@@ -2,8 +2,8 @@
 group: g-costa-adeje
 lang: de
 slug: costa-adeje-teneriffa-tipps
-title: "Costa Adeje auf Teneriffa: Viertel, Strände und Unternehmungen"
-metaTitle: "Costa Adeje: Viertel, Strände und Tipps"
+title: "Costa Adeje Viertel für Viertel: La Caleta, Fañabé, Puerto Colón"
+metaTitle: "Costa Adeje Viertel für Viertel: Guide und Strände"
 metaDescription: "Costa Adeje Viertel für Viertel: La Caleta, Playa del Duque, Fañabé, Puerto Colón und San Eugenio, mit Stränden, Bootstouren, Wasserparks und Ausflügen."
 excerpt: "Costa Adeje ist nicht ein einziger Ort, sondern mehrere Viertel an einer Promenade, jedes mit eigener Stimmung. So verteilen sich Strände, Boote, Parks und Ausflüge."
 cover: /places/tenerife/playas-de-fanabe.webp
@@ -12,11 +12,11 @@ category: "Regionen"
 tags: ["Costa Adeje", "Unternehmungen", "Strände", "Süden Teneriffas", "Adeje"]
 publishedAt: "2026-12-11"
 relatedOffers: ["tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife"]
-primaryKeyword: "costa adeje"
+primaryKeyword: "costa adeje viertel"
 secondaryKeywords: ["costa adeje teneriffa", "costa adeje strände", "siam park costa adeje", "aqualand costa adeje", "costa adeje altstadt", "teneriffa süden sehenswürdigkeiten", "teneriffa paragliding"]
 ---
 
-**Costa Adeje** erstreckt sich über mehrere Kilometer Küste im Südwesten Teneriffas, zwischen Playa de las Américas und La Caleta. Von außen wirkt es wie eine einzige Hotelzone, aber jeder Abschnitt hat seine eigene Stimmung. Wenn du wissen willst, was du hier sehen und unternehmen kannst, musst du zuerst wissen, was in welchem Teil liegt: wo du mit Kindern badest, wo die Boote ablegen, wo das Fischerdorf ist und wo es in die Berge geht.
+**Costa Adeje** erstreckt sich über mehrere Kilometer Küste im Südwesten Teneriffas, zwischen Playa de las Américas und La Caleta. Von außen wirkt es wie eine einzige Hotelzone, aber jeder Abschnitt hat seine eigene Stimmung. Deshalb lohnt es sich, Costa Adeje Viertel für Viertel kennenzulernen und zu wissen, was in welchem Teil liegt: wo du mit Kindern badest, wo die Boote ablegen, wo das Fischerdorf ist und wo es in die Berge geht.
 
 Hier findest du die Viertel von Süden nach Norden, die Strände, die Aktivitäten am Meer und an Land, die Ausflüge, die hier starten, und ein paar praktische Tipps mit Richtpreisen.
 

@@ -2,9 +2,9 @@
 group: g-g-north
 lang: es
 slug: que-ver-norte-tenerife-orotava-puerto-garachico
-title: "Qué ver en el norte de Tenerife: La Orotava, Puerto y Garachico"
-metaTitle: "Qué ver en el norte de Tenerife: ruta de un día"
-metaDescription: "Qué ver en el norte de Tenerife en un día: La Orotava, Puerto de la Cruz, el Drago de Icod y Garachico, con tiempos, entradas, dónde comer y la ruta en moto."
+title: "Ruta por el norte de Tenerife: La Orotava, Puerto y Garachico"
+metaTitle: "Ruta por el norte de Tenerife en un día"
+metaDescription: "Ruta por el norte de Tenerife en un día: La Orotava, Puerto de la Cruz, el Drago de Icod y Garachico, con tiempos, entradas, dónde comer y versión en moto."
 excerpt: "Balcones de madera, piscinas junto al mar, un drago enorme y un pueblo levantado sobre la lava: la ruta clásica del norte de Tenerife, parada a parada."
 cover: /blog/g-g-north/puerto-de-la-cruz-aerial.webp
 coverAlt: "Vista aérea de Playa Jardín y Puerto de la Cruz, con las laderas del Valle de La Orotava detrás"
@@ -12,11 +12,11 @@ category: Qué hacer
 tags: ["norte de Tenerife", "La Orotava", "Puerto de la Cruz", "Garachico", "Icod de los Vinos", "ruta en coche"]
 publishedAt: "2026-12-11"
 relatedOffers: ["tour-guiado-en-moto-a-icod-de-los-vinos-y-garachico-la-ruta-mas-autentica-de-tenerife", "alquiler-de-moto-voge-525-dsx-en-tenerife"]
-primaryKeyword: "que ver en el norte de tenerife"
+primaryKeyword: "ruta por el norte de tenerife"
 secondaryKeywords: ["que ver en la orotava", "que ver en puerto de la cruz", "que ver en garachico", "que hacer en el norte de tenerife", "donde comer en puerto de la cruz", "restaurantes norte de tenerife", "drago milenario icod"]
 ---
 
-El norte de Tenerife parece otra isla. Es más verde y más fresco, con pueblos históricos, viñas en bancales y un Atlántico que rompe fuerte contra la lava. Si te preguntas qué ver en el norte de Tenerife y solo tienes un día, la ruta clásica une cuatro paradas: La Orotava, Puerto de la Cruz, Icod de los Vinos y Garachico. Aquí tienes el orden, los tiempos, qué no perderte en cada sitio y dónde comer por el camino.
+El norte de Tenerife parece otra isla. Es más verde y más fresco, con pueblos históricos, viñas en bancales y un Atlántico que rompe fuerte contra la lava. Si solo tienes un día, la **ruta por el norte de Tenerife** más clásica une cuatro paradas: La Orotava, Puerto de la Cruz, Icod de los Vinos y Garachico. Aquí tienes el orden, los tiempos, qué no perderte en cada sitio y dónde comer por el camino.
 
 Entre La Orotava y Garachico hay apenas 40 kilómetros. Desde el sur, súmale algo más de una hora de coche, por la autopista o cruzando por el Teide.
 
@@ -33,7 +33,7 @@ Este es el orden que mejor funciona. Empiezas en La Orotava con las calles tranq
 
 Para moverte: la TF-5 sale de Santa Cruz, pasa por La Orotava y Puerto de la Cruz y sigue hasta Icod. Desde Icod, la TF-42 baja a Garachico. Si vienes del sur, puedes subir por Santiago del Teide y bajar a Icod por el puerto de Erjos, una carretera de montaña con muchas curvas.
 
-## Qué ver en La Orotava: casco histórico y valle
+## La Orotava: casco histórico y valle
 
 La Orotava tiene uno de los cascos históricos mejor conservados de Canarias. Sus calles empinadas y empedradas están llenas de casonas de los siglos XVII y XVIII, con balcones de madera tallada y patios interiores. Es el municipio más grande de la isla y llega desde la costa hasta las Cañadas del Teide.
 
@@ -51,7 +51,7 @@ Antes de bajar a la costa, para en el Mirador de Humboldt, ya en Santa Úrsula: 
 
 <figure><img src="/blog/g-g-north/la-orotava-old-town.webp" alt="Calle peatonal del casco de La Orotava junto a la Casa de los Balcones, con terrazas y balcones de madera" width="1200" height="1201"><figcaption>El entorno de la Casa de los Balcones, en pleno casco histórico de La Orotava. Foto: <a href="https://commons.wikimedia.org/wiki/File:La_Casa_de_Los_Balcones,_La_Orotava._Tenerife,_Canary_Islands,_Spain._%D0%9B%D0%B0-%D0%9E%D1%80%D0%BE%D1%82%D0%B0%D0%B2%D0%B0_-_panoramio.jpg">Николай Максимович</a> · CC BY 3.0</figcaption></figure>
 
-## Qué ver en Puerto de la Cruz: Lago Martiánez y casco
+## Puerto de la Cruz: Lago Martiánez y casco
 
 Puerto de la Cruz fue el primer gran destino turístico de Tenerife, mucho antes que el sur. Conserva un casco antiguo con casas canarias, un muelle pesquero pequeño y paseos junto al mar.
 
@@ -73,7 +73,7 @@ En Icod está también la Cueva del Viento, uno de los tubos volcánicos más la
 
 El vino también manda aquí: Icod pertenece a la denominación de origen Ycoden-Daute-Isora. A finales de noviembre, en la noche de San Andrés, los jóvenes bajan en tablas de madera por las calles más empinadas. Más ideas en [Icod de los Vinos](/tenerife/icod-de-los-vinos).
 
-## Qué ver en Garachico: El Caletón y el pueblo renacido
+## Garachico: El Caletón y el pueblo renacido
 
 Garachico fue el puerto más importante de Tenerife hasta 1706. Aquel año, una erupción volcánica sepultó buena parte del pueblo y cegó el puerto. Se reconstruyó sobre la lava y hoy es uno de los pueblos más bonitos de la isla.
 

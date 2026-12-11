@@ -2,9 +2,9 @@
 group: g-i-hiking
 lang: it
 slug: trekking-tenerife-migliori-sentieri
-title: "Trekking a Tenerife: i sentieri più belli, permessi e consigli"
-metaTitle: "Trekking a Tenerife: sentieri più belli e permessi"
-metaDescription: "Trekking a Tenerife: i sentieri migliori tra Anaga, Masca, Teide, Teno e il sud, quali percorsi richiedono prenotazione o tariffa, quando andare e cosa portare."
+title: "Trekking a Tenerife: permessi, Masca, Teide e consigli pratici"
+metaTitle: "Trekking a Tenerife: permessi, prenotazioni e consigli"
+metaDescription: "Trekking a Tenerife senza sorprese: quali sentieri richiedono prenotazione o tariffa, le regole di Masca e del Teide, quando andare, cosa portare e i percorsi."
 excerpt: "Laurisilva ad Anaga, barrancos a Teno e lava sul Teide: i migliori percorsi di trekking a Tenerife, con permessi, difficoltà e consigli per organizzarli."
 cover: /blog/g-i-hiking/masca-gorge.webp
 coverAlt: "Il barranco di Masca visto dall'alto, con creste ripide, pendii verdi e la strada a tornanti verso il borgo"
@@ -12,7 +12,7 @@ category: "Cosa fare"
 tags: ["trekking", "Anaga", "Masca", "Teide", "sentieri"]
 publishedAt: "2026-12-11"
 relatedOffers: []
-primaryKeyword: "trekking tenerife"
+primaryKeyword: "trekking tenerife permessi"
 secondaryKeywords: ["masca trekking", "masca tenerife cosa vedere", "trekking teide", "anaga trekking", "cosa fare a masca", "escursioni tenerife"]
 ---
 

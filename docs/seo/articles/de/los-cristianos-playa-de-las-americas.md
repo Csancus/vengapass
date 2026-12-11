@@ -2,9 +2,9 @@
 group: g-h-south
 lang: de
 slug: los-cristianos-playa-de-las-americas
-title: "Los Cristianos und Playa de las Américas: was tun, wo essen"
-metaTitle: "Los Cristianos und Playa de las Américas: Tipps"
-metaDescription: "Los Cristianos und Playa de las Américas: Strände, Hafen, Fähre nach La Gomera, Montaña de Guaza, Surfen, Nachtleben und wo du isst, mit Richtpreisen."
+title: "Los Cristianos und Las Américas: Guide, Strände und wo essen"
+metaTitle: "Los Cristianos und Las Américas: Guide und Restaurants"
+metaDescription: "Los Cristianos und Playa de las Américas im Überblick: Strände, Hafen, Fähre nach La Gomera, Montaña de Guaza, Surfen, Bars und wo du isst, mit Richtpreisen."
 excerpt: "Ein ehemaliges Fischerdorf mit Hafen und eine Ferienstadt direkt daneben. Was du in beiden unternimmst, wo du badest und wo du isst, ohne zu viel zu zahlen."
 cover: /blog/g-h-south/las-vistas-los-cristianos.webp
 coverAlt: "Liegen und blaue Sonnenschirme auf dem breiten Sandstrand Playa de Las Vistas, dahinter Los Cristianos"
@@ -12,7 +12,7 @@ category: "Regionen"
 tags: ["Los Cristianos", "Playa de las Américas", "Süden Teneriffas", "Arona", "Strände"]
 publishedAt: "2026-12-11"
 relatedOffers: ["tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas"]
-primaryKeyword: "los cristianos"
+primaryKeyword: "los cristianos tipps"
 secondaryKeywords: ["los cristianos teneriffa", "playa de las americas", "playa de los cristianos", "teneriffa playa de las americas", "los cristianos market", "teneriffa süden sehenswürdigkeiten"]
 ---
 
@@ -35,7 +35,7 @@ Zur Orientierung vier feste Punkte:
 
 Der Flughafen Teneriffa Süd liegt rund 20 Minuten entfernt über die TF-1. Mehr Infos in unserem Ratgeber zu [Los Cristianos](/de/teneriffa/los-cristianos).
 
-## Was du in Los Cristianos sehen solltest: Hafen und Strände
+## Los Cristianos: Hafen und Strände
 
 **Der Hafen.** Er ist das Herz des Ortes. Morgens siehst du die Fischerboote, die Fähren von und nach La Gomera und die Ausflugsboote. Ein guter Startpunkt für den Spaziergang.
 
@@ -69,7 +69,7 @@ Weitere Ideen in der Gemeinde findest du unter [Unternehmungen in Arona](/de/ten
 
 <figure><img src="/places/arona/montana-de-guaza.webp" alt="Der flache Tafelberg Montaña de Guaza über der Südküste" width="1200" height="546"><figcaption>Die Montaña de Guaza schützt die Bucht von Los Cristianos vor dem Wind. Foto: <a href="https://commons.wikimedia.org/wiki/File:Monta%C3%B1a_de_Guaza,_Tenerife,_Espa%C3%B1a,_2022-01-07,_DD_01.jpg">Diego Delso</a> · CC BY-SA 4.0</figcaption></figure>
 
-## Was du in Playa de las Américas unternehmen kannst
+## Was Playa de las Américas bietet
 
 Las Américas ist größer, lebhafter und stärker auf Massentourismus ausgelegt, hat aber seine eigenen Reize:
 

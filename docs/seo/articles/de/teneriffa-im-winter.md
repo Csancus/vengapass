@@ -101,7 +101,7 @@ In sieben Tagen kannst du Sonne, Berge und Dörfer ohne Eile kombinieren. Eine e
 
 Heb dir die Tage mit der klarsten Vorhersage für den Teide und lange Touren auf, und lass die bewölkten Tage für Museen, Märkte und Altstädte wie La Laguna oder La Orotava. Wechsle einen intensiven Tag mit einem ruhigen Strand- oder Pooltag ab. Und hab immer einen Plan B: Im Winter ändert sich das Wetter von einer Inselseite zur anderen schnell, und ein paar Kilometer reichen meist, um Sonne zu finden.
 
-## Was du auf Teneriffa im Winter bei Regen machen kannst
+## Regentage im Winter: Ideen für drinnen
 
 Wenn es im Norden regnet, scheint im Süden oft weiter die Sonne, und umgekehrt. Schau in die Vorhersage nach Gegenden und fahr los: In einer Stunde Autofahrt wechselst du das Wetter.
 

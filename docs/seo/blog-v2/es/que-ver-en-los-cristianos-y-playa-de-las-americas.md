@@ -2,9 +2,9 @@
 group: g-h-south
 lang: es
 slug: que-ver-en-los-cristianos-y-playa-de-las-americas
-title: "Qué ver en Los Cristianos y Playa de las Américas: planes y comida"
-metaTitle: "Qué ver en Los Cristianos y Las Américas"
-metaDescription: "Qué ver en Los Cristianos y Playa de las Américas: playas, puerto, ferry a La Gomera, Montaña de Guaza, surf, noche y dónde comer, con precios orientativos."
+title: "Los Cristianos y Las Américas: guía por zonas, playas y dónde comer"
+metaTitle: "Los Cristianos y Las Américas: guía y dónde comer"
+metaDescription: "Guía de Los Cristianos y Playa de las Américas: playas, puerto, ferry a La Gomera, Montaña de Guaza, surf, bares, noche y dónde comer, con precios orientativos."
 excerpt: "Un antiguo pueblo de pescadores con puerto y una ciudad de vacaciones pegada a él. Qué hacer en cada uno, dónde bañarte y dónde comer sin pagar de más."
 cover: /blog/g-h-south/las-vistas-los-cristianos.webp
 coverAlt: "Hamacas y sombrillas azules en la amplia arena de la playa de Las Vistas, con Los Cristianos detrás"
@@ -12,11 +12,11 @@ category: Zonas
 tags: ["Los Cristianos", "Playa de las Américas", "sur de Tenerife", "Arona", "playas"]
 publishedAt: "2026-12-11"
 relatedOffers: ["tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas"]
-primaryKeyword: "que ver en los cristianos"
+primaryKeyword: "los cristianos y las américas"
 secondaryKeywords: ["que hacer en los cristianos", "restaurantes los cristianos", "donde comer en los cristianos", "que hacer en playa de las americas", "restaurantes las americas", "que ver en el sur de tenerife"]
 ---
 
-Los Cristianos empezó como un pueblo de pescadores y hoy es uno de los centros turísticos del sur, pero no ha perdido su aire de puerto. Salen ferris hacia La Gomera, las barcas siguen amarradas en el muelle y el paseo tiene vida desde el desayuno hasta la noche. Si buscas qué ver en Los Cristianos, aquí tienes sus playas, sus paseos y excursiones, y también lo que ofrece Playa de las Américas, que empieza justo donde acaba el pueblo.
+Los Cristianos empezó como un pueblo de pescadores y hoy es uno de los centros turísticos del sur, pero no ha perdido su aire de puerto. Salen ferris hacia La Gomera, las barcas siguen amarradas en el muelle y el paseo tiene vida desde el desayuno hasta la noche. En esta guía tienes sus playas, sus paseos y excursiones, y también lo que ofrece Playa de las Américas, que empieza justo donde acaba el pueblo.
 
 Al final verás dónde comer en cada zona, qué pedir y cuánto cuesta, además de unos consejos para moverte sin coche.
 
@@ -35,7 +35,7 @@ Para orientarte, cuatro puntos fijos:
 
 El aeropuerto Tenerife Sur queda a unos 20 minutos por la TF-1. Más datos en nuestra guía de [Los Cristianos](/tenerife/los-cristianos).
 
-## Qué ver en Los Cristianos: puerto y playas
+## Los Cristianos: puerto y playas
 
 **El puerto.** Es el corazón del pueblo. Por la mañana se ven las barcas de pesca, los ferris que van y vienen de La Gomera y los barcos de excursión. Es un buen sitio para empezar el paseo.
 
@@ -69,7 +69,7 @@ Hay más planes del municipio en [qué hacer en Arona](/tenerife/arona/que-hacer
 
 <figure><img src="/places/arona/montana-de-guaza.webp" alt="La Montaña de Guaza, de cima plana, sobre la costa sur de Tenerife junto a Los Cristianos"><figcaption>La Montaña de Guaza protege la bahía de Los Cristianos del viento</figcaption></figure>
 
-## Qué hacer en Playa de las Américas
+## Lo que ofrece Playa de las Américas
 
 Las Américas es más grande, más animada y más pensada para el turismo de masas, pero tiene sus planes:
 

@@ -3,9 +3,9 @@ group: g-costa-adeje
 lang: en
 slug: things-to-do-in-costa-adeje-guide
 id: post-costa-adeje-en
-title: "Things to do in Costa Adeje: areas, beaches and days out"
-metaTitle: "Things to do in Costa Adeje: area and beach guide"
-metaDescription: "Things to do in Costa Adeje area by area: La Caleta, Playa del Duque, Fañabé, Puerto Colón and San Eugenio, with beaches, boat trips, water parks and excursions."
+title: "Costa Adeje area guide: La Caleta, Fañabé, Puerto Colón and more"
+metaTitle: "Costa Adeje area guide: neighbourhoods and beaches"
+metaDescription: "Costa Adeje area guide: La Caleta, Playa del Duque, Fañabé, Puerto Colón and San Eugenio, what each offers for beaches, boat trips and water parks, with prices."
 excerpt: "Costa Adeje isn't one place. It's several areas joined by a promenade, each with its own feel. Here's where to find the beaches, boats, parks and excursions."
 cover: /places/tenerife/playas-de-fanabe.webp
 coverAlt: "The Fañabé beaches and hotels of Costa Adeje seen from above"
@@ -13,11 +13,11 @@ category: "Areas"
 tags: ["Costa Adeje", "things to do", "beaches", "south Tenerife", "Adeje"]
 publishedAt: "2026-12-11"
 relatedOffers: ["tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife"]
-primaryKeyword: "things to do in costa adeje"
+primaryKeyword: "costa adeje area guide"
 secondaryKeywords: ["best things to do in costa adeje", "costa adeje", "siam park costa adeje", "aqualand costa adeje", "whale watching tenerife", "jet ski tenerife", "markets costa adeje"]
 ---
 
-Costa Adeje stretches for several kilometres along Tenerife's south-west coast, between Playa de las Américas and La Caleta. From the outside it looks like one big hotel zone, but each stretch has its own atmosphere. If you're looking for things to do in Costa Adeje, start by knowing what's in each part: where to swim with children, where the boats leave from, where the old fishing village is and which way to head for the mountains.
+Costa Adeje stretches for several kilometres along Tenerife's south-west coast, between Playa de las Américas and La Caleta. From the outside it looks like one big hotel zone, but each stretch has its own atmosphere. So the best way to get to know **Costa Adeje** is area by area, starting with what's in each part: where to swim with children, where the boats leave from, where the old fishing village is and which way to head for the mountains.
 
 Here are the areas from south to north, the beaches, the sea and land activities, the excursions that start here and some practical tips with rough prices.
 

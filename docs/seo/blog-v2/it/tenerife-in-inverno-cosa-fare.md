@@ -101,7 +101,7 @@ Con sette giorni c'è tempo per mescolare sole, montagna e paesi senza fretta. U
 
 Tieni i giorni con le previsioni più limpide per il Teide e i percorsi lunghi, e lascia quelli nuvolosi per musei, mercati e centri storici come La Laguna o La Orotava. Alterna un giorno intenso con uno tranquillo di spiaggia o piscina. E abbi sempre un piano B: in inverno il tempo cambia in fretta da una parte all'altra dell'isola, e spostarsi di qualche chilometro di solito basta per trovare il sole.
 
-## Cosa fare a Tenerife se piove in inverno
+## Se piove in inverno: idee al coperto
 
 Quando piove al nord, spesso al sud c'è ancora il sole, e viceversa. Guarda le previsioni per zona e spostati: in un'ora di auto cambi meteo.
 

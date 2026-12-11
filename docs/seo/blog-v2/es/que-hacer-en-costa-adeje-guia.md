@@ -3,9 +3,9 @@ group: g-costa-adeje
 lang: es
 slug: que-hacer-en-costa-adeje-guia
 id: post-costa-adeje-es
-title: "Qué ver en Costa Adeje: zonas, playas y planes"
-metaTitle: "Qué ver en Costa Adeje: guía por zonas y playas"
-metaDescription: "Qué ver en Costa Adeje zona por zona: La Caleta, Playa del Duque, Fañabé, Puerto Colón y San Eugenio, con playas, barcos, parques acuáticos y excursiones."
+title: "Costa Adeje por zonas: guía de La Caleta, Fañabé, Puerto Colón y más"
+metaTitle: "Costa Adeje por zonas: guía de barrios y playas"
+metaDescription: "Costa Adeje por zonas: La Caleta, Playa del Duque, Fañabé, Puerto Colón y San Eugenio, qué ofrece cada una en playas, barcos y parques acuáticos, con precios."
 excerpt: "Costa Adeje no es un solo sitio. Son varias zonas unidas por un paseo, cada una con su ambiente. Así se reparten playas, barcos, parques y excursiones."
 cover: /places/tenerife/playas-de-fanabe.webp
 coverAlt: "Las playas de Fañabé y los hoteles de Costa Adeje vistos desde lo alto"
@@ -13,11 +13,11 @@ category: Zonas
 tags: ["Costa Adeje", "qué hacer", "playas", "sur de Tenerife", "Adeje"]
 publishedAt: "2026-12-11"
 relatedOffers: ["tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife"]
-primaryKeyword: "que ver en costa adeje"
+primaryKeyword: "costa adeje por zonas"
 secondaryKeywords: ["que hacer en costa adeje", "playa del duque", "la caleta adeje", "siam park", "barranco del infierno", "excursion al teide desde costa adeje", "parapente tenerife costa adeje"]
 ---
 
-Costa Adeje ocupa varios kilómetros de costa en el suroeste de Tenerife, entre Playa de las Américas y La Caleta. Desde fuera parece una sola zona hotelera, pero cada tramo tiene su ambiente. Si buscas qué ver en Costa Adeje, lo primero es saber qué hay en cada parte: dónde bañarte con niños, de dónde salen los barcos, dónde está el pueblo de pescadores y por dónde se sube a la montaña.
+Costa Adeje ocupa varios kilómetros de costa en el suroeste de Tenerife, entre Playa de las Américas y La Caleta. Desde fuera parece una sola zona hotelera, pero cada tramo tiene su ambiente. Por eso conviene conocer **Costa Adeje por zonas** y saber qué hay en cada parte: dónde bañarte con niños, de dónde salen los barcos, dónde está el pueblo de pescadores y por dónde se sube a la montaña.
 
 Aquí tienes las zonas de sur a norte, las playas, los planes de mar y de tierra, las excursiones que salen de aquí y unos consejos prácticos con precios orientativos.
 

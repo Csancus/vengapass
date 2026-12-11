@@ -2,9 +2,9 @@
 group: g-i-hiking
 lang: de
 slug: wandern-teneriffa-schoenste-routen
-title: "Wandern auf Teneriffa: die schönsten Routen, Genehmigungen und Tipps"
-metaTitle: "Wandern auf Teneriffa: schönste Routen, Genehmigungen"
-metaDescription: "Wandern auf Teneriffa: die schönsten Routen in Anaga, Masca, am Teide und in Teno, welche Wege eine Reservierung brauchen und was in den Rucksack gehört."
+title: "Wandern auf Teneriffa: Genehmigungen, Masca, Teide und Tipps"
+metaTitle: "Wandern auf Teneriffa: Genehmigungen, Regeln, Tipps"
+metaDescription: "Wandern auf Teneriffa ohne Überraschungen: welche Wege Reservierung oder Gebühr brauchen, Regeln für Masca und den Teide, beste Zeit, Ausrüstung und Routen."
 excerpt: "Lorbeerwald in Anaga, Schluchten in Teno und Lava am Teide: die schönsten Wanderungen auf Teneriffa, mit Genehmigungen, Schwierigkeit und Tipps für die Planung."
 cover: /blog/g-i-hiking/masca-gorge.webp
 coverAlt: "Blick hinab in die Masca-Schlucht mit steilen Graten, grünen Hängen und der Serpentinenstraße zum Dorf"
@@ -12,7 +12,7 @@ category: "Unternehmungen"
 tags: ["Wandern", "Anaga", "Masca", "Teide", "Wanderrouten"]
 publishedAt: "2026-12-11"
 relatedOffers: []
-primaryKeyword: "wandern auf teneriffa"
+primaryKeyword: "wandern teneriffa genehmigung"
 secondaryKeywords: ["teneriffa wanderungen", "wandern teneriffa masca schlucht", "teide wanderung", "teide genehmigung", "masca schlucht genehmigung", "beste zeit wandern teneriffa", "wandern auf eigene faust"]
 ---
 

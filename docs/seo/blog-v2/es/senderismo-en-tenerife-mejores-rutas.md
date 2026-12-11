@@ -2,9 +2,9 @@
 group: g-i-hiking
 lang: es
 slug: senderismo-en-tenerife-mejores-rutas
-title: "Senderismo en Tenerife: las mejores rutas, permisos y consejos"
-metaTitle: "Senderismo en Tenerife: mejores rutas y permisos"
-metaDescription: "Senderismo en Tenerife: las mejores rutas por Anaga, Masca, el Teide, Teno y el sur, qué senderos piden reserva o tasa, cuándo ir y qué llevar en la mochila."
+title: "Senderismo en Tenerife: permisos, Masca, el Teide y consejos prácticos"
+metaTitle: "Senderismo en Tenerife: permisos, reservas y consejos"
+metaDescription: "Senderismo en Tenerife sin sorpresas: qué senderos piden reserva o tasa, normas de Masca y el Teide, cuándo ir, qué llevar y las rutas de cada zona de la isla."
 excerpt: "Laurisilva en Anaga, barrancos en Teno y lava en el Teide: las mejores rutas de senderismo en Tenerife, con permisos, dificultad y consejos para planificarlas."
 cover: /blog/g-i-hiking/masca-gorge.webp
 coverAlt: "Vista desde arriba del barranco de Masca, con crestas abruptas, laderas verdes y la carretera de curvas hacia el caserío"
@@ -12,7 +12,7 @@ category: "Qué hacer"
 tags: ["senderismo", "Anaga", "Masca", "Teide", "rutas"]
 publishedAt: "2026-12-11"
 relatedOffers: []
-primaryKeyword: "senderismo tenerife"
+primaryKeyword: "permisos senderismo tenerife"
 secondaryKeywords: ["rutas anaga", "masca", "que ver en masca tenerife", "excursiones senderismo tenerife", "que hacer en anaga", "excursiones a masca tenerife"]
 ---
 

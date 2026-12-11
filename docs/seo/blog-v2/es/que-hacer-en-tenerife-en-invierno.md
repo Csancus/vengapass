@@ -102,7 +102,7 @@ Con siete días da tiempo a mezclar sol, montaña y pueblos sin prisas. Una form
 
 Reserva los días de previsión más limpia para el Teide y las rutas largas, y deja los días nublados para museos, mercados y cascos históricos como La Laguna o La Orotava. Alterna un día intenso con uno tranquilo de playa o piscina. Y ten siempre un plan B: en invierno el tiempo cambia rápido de un lado a otro de la isla, y moverse unos kilómetros suele bastar para encontrar sol.
 
-## Qué hacer en Tenerife si llueve en invierno
+## Si llueve en invierno: planes a cubierto
 
 Cuando llueve en el norte, muchas veces el sur sigue soleado, y al revés. Mira la previsión por zonas y muévete: en una hora de coche cambias de tiempo.
 

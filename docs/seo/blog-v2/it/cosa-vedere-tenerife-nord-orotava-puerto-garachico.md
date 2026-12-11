@@ -2,9 +2,9 @@
 group: g-g-north
 lang: it
 slug: cosa-vedere-tenerife-nord-orotava-puerto-garachico
-title: "Cosa vedere a Tenerife nord: La Orotava, Puerto de la Cruz e Garachico"
-metaTitle: "Cosa vedere a Tenerife nord: itinerario di un giorno"
-metaDescription: "Cosa vedere a Tenerife nord in un giorno: La Orotava, Puerto de la Cruz, il Drago di Icod e Garachico, con tempi, ingressi, dove mangiare e il giro in moto."
+title: "Tenerife nord in un giorno: La Orotava, Puerto de la Cruz e Garachico"
+metaTitle: "Tenerife nord in un giorno: l'itinerario"
+metaDescription: "Tenerife nord in un giorno: La Orotava, Puerto de la Cruz, il Drago di Icod e Garachico, con tappe, tempi, ingressi, dove mangiare e il giro in moto."
 excerpt: "Balconi di legno, piscine sul mare, un drago gigantesco e un paese costruito sulla lava: il classico giro del nord di Tenerife, tappa per tappa."
 cover: /blog/g-g-north/puerto-de-la-cruz-aerial.webp
 coverAlt: "Veduta aerea di Playa Jardín e Puerto de la Cruz, con i pendii della valle de La Orotava alle spalle"
@@ -12,11 +12,11 @@ category: "Cosa fare"
 tags: ["Tenerife nord", "La Orotava", "Puerto de la Cruz", "Garachico", "Icod de los Vinos", "itinerario in auto"]
 publishedAt: "2026-12-11"
 relatedOffers: ["tour-guiado-en-moto-a-icod-de-los-vinos-y-garachico-la-ruta-mas-autentica-de-tenerife", "alquiler-de-moto-voge-525-dsx-en-tenerife"]
-primaryKeyword: "cosa vedere a tenerife nord"
+primaryKeyword: "tenerife nord in un giorno"
 secondaryKeywords: ["tenerife nord", "tenerife nord cosa vedere", "cosa vedere a puerto de la cruz", "cosa fare a puerto de la cruz", "puerto de la cruz tenerife", "piscine naturali tenerife nord", "spiagge tenerife nord"]
 ---
 
-Il nord di Tenerife sembra un'altra isola. È più verde e più fresco, con paesi storici, vigne a terrazze e un Atlantico che si infrange con forza sulla lava. Se ti chiedi cosa vedere a Tenerife nord e hai un solo giorno, il giro classico unisce quattro tappe: La Orotava, Puerto de la Cruz, Icod de los Vinos e Garachico. Qui trovi l'ordine, i tempi, cosa non perdere in ogni posto e dove mangiare lungo la strada.
+Il nord di Tenerife sembra un'altra isola. È più verde e più fresco, con paesi storici, vigne a terrazze e un Atlantico che si infrange con forza sulla lava. Se hai un solo giorno per **Tenerife nord**, il giro classico unisce quattro tappe: La Orotava, Puerto de la Cruz, Icod de los Vinos e Garachico. Qui trovi l'ordine, i tempi, cosa non perdere in ogni posto e dove mangiare lungo la strada.
 
 Tra La Orotava e Garachico ci sono appena 40 chilometri. Dal sud aggiungi poco più di un'ora di auto, in autostrada oppure attraversando il Teide.
 
@@ -33,7 +33,7 @@ Questo è l'ordine che funziona meglio. Cominci a La Orotava con le strade ancor
 
 Per spostarti: la TF-5 parte da Santa Cruz, passa per La Orotava e Puerto de la Cruz e prosegue fino a Icod. Da Icod, la TF-42 scende a Garachico. Se arrivi dal sud, puoi salire per Santiago del Teide e scendere a Icod dal passo di Erjos, una strada di montagna con molte curve.
 
-## Cosa vedere a La Orotava: centro storico e valle
+## La Orotava: centro storico e valle
 
 La Orotava ha uno dei centri storici meglio conservati delle Canarie. Le sue strade ripide e lastricate sono piene di palazzi del XVII e XVIII secolo, con balconi in legno intagliato e patii interni. È il comune più grande dell'isola e va dalla costa fino a Las Cañadas del Teide.
 
@@ -51,7 +51,7 @@ Prima di scendere sulla costa, fermati al Mirador de Humboldt, già a Santa Úrs
 
 <figure><img src="/blog/g-g-north/la-orotava-old-town.webp" alt="Strada pedonale del centro di La Orotava accanto alla Casa de los Balcones, con tavolini all'aperto e balconi in legno"><figcaption>Intorno alla Casa de los Balcones, nel cuore del centro storico di La Orotava</figcaption></figure>
 
-## Cosa vedere a Puerto de la Cruz: Lago Martiánez e centro
+## Puerto de la Cruz: Lago Martiánez e centro
 
 Puerto de la Cruz è stata la prima grande meta turistica di Tenerife, molto prima del sud. Conserva un centro antico con case canarie, un piccolo molo di pescatori e passeggiate sul mare.
 
@@ -73,7 +73,7 @@ A Icod c'è anche la Cueva del Viento, uno dei tubi vulcanici più lunghi al mon
 
 Anche qui comanda il vino: Icod fa parte della denominazione d'origine Ycoden-Daute-Isora. A fine novembre, nella notte di San Andrés, i ragazzi scendono su tavole di legno lungo le strade più ripide. Altre idee su [Icod de los Vinos](/tenerife/icod-de-los-vinos).
 
-## Cosa vedere a Garachico: El Caletón e il paese rinato
+## Garachico: El Caletón e il paese rinato
 
 Garachico è stato il porto più importante di Tenerife fino al 1706. Quell'anno un'eruzione vulcanica seppellì buona parte del paese e chiuse il porto. Fu ricostruito sulla lava e oggi è uno dei paesi più belli dell'isola.
 

@@ -2,9 +2,9 @@
 group: g-costa-adeje
 lang: fr
 slug: que-faire-costa-adeje
-title: "Que faire à Costa Adeje : quartiers, plages et activités"
-metaTitle: "Que faire à Costa Adeje : guide par quartier et plage"
-metaDescription: "Que faire à Costa Adeje par quartier : La Caleta, Playa del Duque, Fañabé, Puerto Colón et San Eugenio, avec plages, bateaux, parcs aquatiques et excursions."
+title: "Costa Adeje quartier par quartier : La Caleta, Fañabé, Puerto Colón"
+metaTitle: "Costa Adeje quartier par quartier : guide et plages"
+metaDescription: "Costa Adeje quartier par quartier : La Caleta, Playa del Duque, Fañabé, Puerto Colón et San Eugenio, ce que chacun offre en plages, bateaux et parcs aquatiques."
 excerpt: "Costa Adeje n’est pas un seul endroit. Ce sont plusieurs quartiers reliés par une promenade, chacun avec son ambiance. Voici où trouver plages, bateaux, parcs et excursions."
 cover: /places/tenerife/playas-de-fanabe.webp
 coverAlt: "Les plages de Fañabé et les hôtels de Costa Adeje vus d’en haut"
@@ -12,11 +12,11 @@ category: "Régions"
 tags: ["Costa Adeje", "que faire", "plages", "sud de Tenerife", "Adeje"]
 publishedAt: "2026-12-11"
 relatedOffers: ["tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife"]
-primaryKeyword: "costa adeje"
+primaryKeyword: "costa adeje quartiers"
 secondaryKeywords: ["costa adeje tenerife", "siam park costa adeje", "aqualand costa adeje", "restaurant la caleta tenerife", "que faire tenerife sud", "excursion teide", "tenerife sud"]
 ---
 
-**Costa Adeje** s’étire sur plusieurs kilomètres de littoral au sud-ouest de Tenerife, entre Playa de las Américas et La Caleta. Vu de loin, on dirait une seule zone hôtelière, mais chaque portion a son ambiance. Si vous vous demandez que faire à Costa Adeje, commencez par savoir ce qu’il y a dans chaque partie : où se baigner avec des enfants, d’où partent les bateaux, où se trouve le village de pêcheurs et par où monter vers la montagne.
+**Costa Adeje** s’étire sur plusieurs kilomètres de littoral au sud-ouest de Tenerife, entre Playa de las Américas et La Caleta. Vu de loin, on dirait une seule zone hôtelière, mais chaque portion a son ambiance. Mieux vaut donc découvrir Costa Adeje quartier par quartier et savoir ce qu’il y a dans chaque partie : où se baigner avec des enfants, d’où partent les bateaux, où se trouve le village de pêcheurs et par où monter vers la montagne.
 
 Voici les quartiers du sud au nord, les plages, les activités en mer et à terre, les excursions qui partent d’ici et quelques conseils pratiques avec des prix indicatifs.
 

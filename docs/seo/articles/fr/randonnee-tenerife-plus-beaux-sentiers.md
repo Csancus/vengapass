@@ -2,9 +2,9 @@
 group: g-i-hiking
 lang: fr
 slug: randonnee-tenerife-plus-beaux-sentiers
-title: "Randonnée à Tenerife : les plus beaux sentiers, permis et conseils"
-metaTitle: "Randonnée à Tenerife : plus beaux sentiers et permis"
-metaDescription: "Randonnée à Tenerife : les meilleurs sentiers d’Anaga, Masca, le Teide, Teno et le sud, ceux qui exigent réservation ou taxe, quand partir et quoi emporter."
+title: "Randonnée à Tenerife : permis, Masca, Teide et conseils pratiques"
+metaTitle: "Randonnée à Tenerife : permis, réservations et conseils"
+metaDescription: "Randonnée à Tenerife sans surprise : sentiers avec réservation ou taxe, règles de Masca et du Teide, quand partir, quoi emporter et les itinéraires par zone."
 excerpt: "Forêt de lauriers à Anaga, ravins à Teno et lave au Teide : les plus belles randonnées de Tenerife, avec permis, difficulté et conseils pour les préparer."
 cover: /blog/g-i-hiking/masca-gorge.webp
 coverAlt: "Vue plongeante sur le ravin de Masca, ses crêtes abruptes, ses pentes vertes et la route en lacets qui descend au village"
@@ -12,7 +12,7 @@ category: "Que faire"
 tags: ["randonnée", "Anaga", "Masca", "Teide", "sentiers"]
 publishedAt: "2026-12-11"
 relatedOffers: []
-primaryKeyword: "randonnée à tenerife"
+primaryKeyword: "randonnée tenerife permis"
 secondaryKeywords: ["randonnée masca tenerife", "randonnée teide", "permis teide", "randonnée teide facile", "plus belle randonnée tenerife", "randonnée tenerife gratuite", "randonner à tenerife"]
 ---
 

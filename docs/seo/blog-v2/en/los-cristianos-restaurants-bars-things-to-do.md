@@ -2,9 +2,9 @@
 group: g-h-south
 lang: en
 slug: los-cristianos-restaurants-bars-things-to-do
-title: "Things to do in Los Cristianos and Playa de las Américas, plus food"
-metaTitle: "Things to do in Los Cristianos and Las Américas"
-metaDescription: "Things to do in Los Cristianos and Playa de las Américas: beaches, harbour, La Gomera ferry, Montaña de Guaza, surf, nightlife and restaurants, with rough prices."
+title: "Los Cristianos and Las Américas guide: restaurants, bars and beaches"
+metaTitle: "Los Cristianos guide: restaurants, bars and beaches"
+metaDescription: "Los Cristianos and Playa de las Américas guide: beaches, harbour, La Gomera ferry, Montaña de Guaza, surf, bars and restaurants, with rough prices for each."
 excerpt: "A former fishing village with a harbour and a holiday town right next door. What to do in each, where to swim and where to eat without overpaying."
 cover: /blog/g-h-south/las-vistas-los-cristianos.webp
 coverAlt: "Blue sunbeds and parasols on the wide sands of Playa de Las Vistas, with Los Cristianos behind"
@@ -12,11 +12,11 @@ category: "Areas"
 tags: ["Los Cristianos", "Playa de las Américas", "south Tenerife", "Arona", "beaches"]
 publishedAt: "2026-12-11"
 relatedOffers: ["tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas"]
-primaryKeyword: "things to do in los cristianos"
+primaryKeyword: "los cristianos guide"
 secondaryKeywords: ["los cristianos restaurants", "best restaurants in los cristianos", "los cristianos bars", "things to do in playa de las americas", "restaurants in playa de las americas", "things to do in south tenerife"]
 ---
 
-Los Cristianos started out as a fishing village and is now one of the south's main resorts, but it hasn't lost its harbour-town feel. Ferries leave for La Gomera, fishing boats are still moored at the quay and the promenade is busy from breakfast until late. If you're looking for things to do in Los Cristianos, here are its beaches, walks and excursions, plus what Playa de las Américas has to offer, starting right where the town ends.
+Los Cristianos started out as a fishing village and is now one of the south's main resorts, but it hasn't lost its harbour-town feel. Ferries leave for La Gomera, fishing boats are still moored at the quay and the promenade is busy from breakfast until late. This guide covers its beaches, walks and excursions, plus what Playa de las Américas has to offer, starting right where the town ends.
 
 At the end you'll find where to eat in each area, what to order and what it costs, along with some tips for getting around without a car.
 
@@ -35,7 +35,7 @@ To get your bearings, four fixed points:
 
 Tenerife South airport is about 20 minutes away on the TF-1. More details in our guide to [Los Cristianos](/tenerife/los-cristianos).
 
-## What to see in Los Cristianos: harbour and beaches
+## Los Cristianos: harbour and beaches
 
 **The harbour.** It's the heart of the town. In the morning you'll see fishing boats, ferries coming and going from La Gomera and excursion boats. It's a good place to start your walk.
 
@@ -69,7 +69,7 @@ There are more ideas for the municipality in [things to do in Arona](/tenerife/a
 
 <figure><img src="/places/arona/montana-de-guaza.webp" alt="The flat-topped Montaña de Guaza above the south coast"><figcaption>Montaña de Guaza shelters the bay of Los Cristianos from the wind</figcaption></figure>
 
-## Things to do in Playa de las Américas
+## What Playa de las Américas has to offer
 
 Las Américas is bigger, livelier and more geared to mass tourism, but it has its moments:
 

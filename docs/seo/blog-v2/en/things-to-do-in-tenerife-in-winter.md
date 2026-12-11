@@ -102,7 +102,7 @@ Seven days is enough to mix sunshine, mountains and villages without rushing. A 
 
 Save the clearest forecast days for Teide and longer walks, and keep the cloudy days for museums, markets and old towns such as La Laguna or La Orotava. Alternate a busy day with a quiet one at the beach or pool. And always have a plan B: in winter the weather changes quickly from one side of the island to the other, and moving a few kilometres is usually enough to find sunshine.
 
-## Things to do in Tenerife if it rains in winter
+## If it rains in winter: indoor plans
 
 When it rains in the north, the south is often still sunny, and vice versa. Check the forecast by area and move: an hour in the car can change your weather.
 

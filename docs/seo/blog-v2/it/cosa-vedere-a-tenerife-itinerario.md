@@ -2,9 +2,9 @@
 group: g-b-sights
 lang: it
 slug: cosa-vedere-a-tenerife-itinerario
-title: "Cosa vedere a Tenerife: luoghi imperdibili e itinerari da 3 a 7 giorni"
-metaTitle: "Cosa vedere a Tenerife: imperdibili e itinerari"
-metaDescription: "Cosa vedere a Tenerife zona per zona: Teide, Los Gigantes, Masca, La Laguna, La Orotava, Anaga e il sud, con itinerari di 3, 5 e 7 giorni e consigli pratici."
+title: "Itinerario a Tenerife: percorsi di 3, 5 e 7 giorni zona per zona"
+metaTitle: "Itinerario a Tenerife: percorsi di 3, 5 e 7 giorni"
+metaDescription: "Itinerario a Tenerife di 3, 5 o 7 giorni: come collegare Teide, Los Gigantes, Masca, La Laguna, La Orotava, Anaga e il sud, con consigli per gli spostamenti."
 excerpt: "I luoghi di Tenerife che valgono davvero il viaggio, divisi per zona, con i tempi in auto e itinerari di 3, 5 e 7 giorni per non correre."
 cover: /blog/g-b-sights/teide-roque-cinchado.webp
 coverAlt: "Il Teide dietro il Roque Cinchado ai Roques de García, nel Parco Nazionale del Teide, sotto un cielo limpido"
@@ -12,11 +12,11 @@ category: "Cosa fare"
 tags: ["cosa vedere a Tenerife", "Teide", "Anaga", "La Orotava", "itinerario"]
 publishedAt: "2026-12-11"
 relatedOffers: ["tour-guiado-en-moto-a-icod-de-los-vinos-y-garachico-la-ruta-mas-autentica-de-tenerife"]
-primaryKeyword: "cosa vedere a tenerife"
+primaryKeyword: "itinerario tenerife"
 secondaryKeywords: ["tenerife cosa vedere", "cosa vedere a tenerife in 7 giorni", "cosa vedere a tenerife in 5 giorni", "cosa vedere a tenerife in 3 giorni", "cosa vedere a tenerife nord", "cosa vedere a tenerife sud", "itinerario tenerife 7 giorni"]
 ---
 
-Tenerife misura 2.034 chilometri quadrati, eppure nello stesso giorno puoi fare il bagno su una spiaggia di sabbia nera, camminare in un bosco di laurisilva e vedere la lava del Teide a oltre 2.000 metri. Se ti chiedi **cosa vedere a Tenerife**, la risposta breve è questa: il Teide, la costa ovest con Los Gigantes e Masca, il nord storico di La Orotava, Garachico e La Laguna, e il massiccio di Anaga.
+Tenerife misura 2.034 chilometri quadrati, eppure nello stesso giorno puoi fare il bagno su una spiaggia di sabbia nera, camminare in un bosco di laurisilva e vedere la lava del Teide a oltre 2.000 metri. Se stai preparando un **itinerario a Tenerife**, le tappe fisse sono queste: il Teide, la costa ovest con Los Gigantes e Masca, il nord storico di La Orotava, Garachico e La Laguna, e il massiccio di Anaga.
 
 Qui trovi gli imperdibili divisi per zona, quanto tempo dedicare a ciascuno e tre itinerari di 3, 5 e 7 giorni. L'idea è che tu scelga la base giusta, calcoli tempi di viaggio reali e non passi la vacanza chiuso in macchina.
 
@@ -44,7 +44,7 @@ Calcola almeno mezza giornata. Da Costa Adeje ci vuole circa un'ora di auto, pas
 
 Se puoi, resta fino al tramonto. Dal bordo della caldera il sole scende sopra il mare di nuvole, poi il cielo si riempie di stelle: l'aria secca e l'altitudine fanno delle cime di Tenerife uno dei posti migliori d'Europa per osservare il cielo. In inverno, dopo una nevicata, il paesaggio cambia del tutto, anche se a volte chiudono le strade d'accesso.
 
-## Cosa vedere a ovest: Los Gigantes, Masca e Teno
+## L'ovest: Los Gigantes, Masca e Teno
 
 Le scogliere di [Los Gigantes](/tenerife/los-gigantes) si ammirano meglio dal mare o dalla spiaggia de la Arena, a Puerto de Santiago. Nel pomeriggio il sole le tinge d'arancione. Dal porto partono le barche per vedere globicefali e delfini, che vivono tutto l'anno in questo tratto di costa.
 
@@ -54,7 +54,7 @@ Da Santiago del Teide la strada TF-436 sale verso il Mirador de Cherfe e scende 
 
 Più a nord, la Punta de Teno e il suo faro segnano l'estremità nord-occidentale. L'accesso con l'auto privata è limitato, quindi informati prima su come arrivarci.
 
-## Cosa vedere a Tenerife nord: La Orotava, Puerto de la Cruz e Garachico
+## Il nord: La Orotava, Puerto de la Cruz e Garachico
 
 Il nord è più verde e più fresco del sud, e concentra il patrimonio storico. [La Orotava](/tenerife/la-orotava) ha uno dei centri meglio conservati delle Canarie: strade in salita, la chiesa della Concepción e la Casa de los Balcones, con le sue gallerie in legno intagliato. Dal belvedere di Humboldt si vede tutta la valle che scende verso il mare.
 
@@ -76,7 +76,7 @@ Santa Cruz, a circa 35 minuti di tram, ha l'Auditorio de Tenerife, il Mercado de
 
 Più in alto comincia [Anaga](/tenerife/anaga), Riserva della Biosfera dal 2015. La strada di cresta passa per Cruz del Carmen e il Pico del Inglés, tra la laurisilva, e scende a Taganana e alle spiagge di Benijo e Roque de las Bodegas. Capita spesso di trovarla avvolta nella nebbia: fa parte del suo fascino.
 
-## Cosa vedere a Tenerife sud
+## Il sud di Tenerife
 
 Il sud è la zona di sole e mare, ed è qui che alloggia la maggior parte dei visitatori. Oltre alle spiagge di Costa Adeje e Los Cristianos, vale la pena vedere:
 
@@ -88,7 +88,7 @@ Il sud è la zona di sole e mare, ed è qui che alloggia la maggior parte dei vi
 
 Se cerchi qualcosa di tranquillo, la costa tra La Caleta e Playa del Duque ha un lungomare continuo, belle terrazze e tramonti di fronte a La Gomera. Sul lato est, le spiagge di El Médano e La Tejita sono più selvagge e di solito ventose.
 
-## Itinerari: cosa vedere a Tenerife in 3, 5 e 7 giorni
+## Itinerari di 3, 5 e 7 giorni a Tenerife
 
 Con questi programmi non ripeti le stesse strade e ti resta tempo per il mare:
 

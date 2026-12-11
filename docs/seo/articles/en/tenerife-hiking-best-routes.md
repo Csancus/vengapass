@@ -2,9 +2,9 @@
 group: g-i-hiking
 lang: en
 slug: tenerife-hiking-best-routes
-title: "Tenerife hiking: the best routes, permits and practical tips"
-metaTitle: "Tenerife hiking: best routes, permits and tips"
-metaDescription: "Tenerife hiking guide: the best routes in Anaga, Masca, Teide, Teno and the south, which trails need a booking or fee, when to go and what to pack."
+title: "Tenerife hiking guide: permits, Masca and Teide rules, practical tips"
+metaTitle: "Tenerife hiking guide: permits, rules and tips"
+metaDescription: "Tenerife hiking without surprises: which trails need a booking or fee, the rules for Masca and Teide, when to go, what to pack and the main routes in each area."
 excerpt: "Laurel forest in Anaga, ravines in Teno and lava on Teide: the best Tenerife hiking routes, with permits, difficulty and tips to help you plan them."
 cover: /blog/g-i-hiking/masca-gorge.webp
 coverAlt: "Looking down into the Masca gorge, with jagged ridges, green slopes and the winding road to the hamlet"
@@ -12,7 +12,7 @@ category: "Things to do"
 tags: ["hiking", "Anaga", "Masca", "Teide", "walking routes"]
 publishedAt: "2026-12-11"
 relatedOffers: []
-primaryKeyword: "tenerife hiking"
+primaryKeyword: "tenerife hiking permits"
 secondaryKeywords: ["masca gorge", "anaga hiking", "things to do in masca tenerife", "teide national park tour", "tenerife activities", "tenerife day trips"]
 ---
 

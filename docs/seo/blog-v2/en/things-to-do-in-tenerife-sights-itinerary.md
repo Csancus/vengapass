@@ -2,9 +2,9 @@
 group: g-b-sights
 lang: en
 slug: things-to-do-in-tenerife-sights-itinerary
-title: "Things to do in Tenerife: the must-see sights and 3 to 7-day routes"
-metaTitle: "Things to do in Tenerife: top sights and day-by-day routes"
-metaDescription: "Things to do in Tenerife area by area: Teide, Los Gigantes, Masca, La Laguna, La Orotava, Anaga and the south, with 3, 5 and 7-day itineraries and tips."
+title: "Tenerife itinerary: 3, 5 and 7-day routes, area by area"
+metaTitle: "Tenerife itinerary: 3, 5 and 7-day routes"
+metaDescription: "A Tenerife itinerary for 3, 5 or 7 days: how to link Mount Teide, Los Gigantes, Masca, La Laguna, La Orotava, Anaga and the south, plus tips for getting around."
 excerpt: "The places in Tenerife that really justify the trip, grouped by area, with driving times and 3, 5 and 7-day itineraries so you are never rushing."
 cover: /blog/g-b-sights/teide-roque-cinchado.webp
 coverAlt: "Mount Teide rising behind the Roque Cinchado at the Roques de García, under a blue sky"
@@ -12,11 +12,11 @@ category: "Things to do"
 tags: ["things to do in Tenerife", "Teide", "Anaga", "La Orotava", "itinerary"]
 publishedAt: "2026-12-11"
 relatedOffers: ["tour-guiado-en-moto-a-icod-de-los-vinos-y-garachico-la-ruta-mas-autentica-de-tenerife"]
-primaryKeyword: "things to do in tenerife"
+primaryKeyword: "tenerife itinerary"
 secondaryKeywords: ["best things to do in tenerife", "things to do in north tenerife", "things to do in south tenerife", "tenerife activities", "los gigantes tenerife", "tenerife day trips"]
 ---
 
-Tenerife covers 2,034 square kilometres, yet in a single day you can swim off a black-sand beach, walk through laurel forest and stand on Teide's lava fields more than 2,000 metres up. If you are wondering about the best **things to do in Tenerife**, the short answer is: Mount Teide, the west coast with Los Gigantes and Masca, the historic north of La Orotava, Garachico and La Laguna, and the Anaga mountains.
+Tenerife covers 2,034 square kilometres, yet in a single day you can swim off a black-sand beach, walk through laurel forest and stand on Teide's lava fields more than 2,000 metres up. If you are planning a **Tenerife itinerary**, the fixed stops are: Mount Teide, the west coast with Los Gigantes and Masca, the historic north of La Orotava, Garachico and La Laguna, and the Anaga mountains.
 
 Below you will find the must-sees grouped by area, how much time to give each one and three itineraries for 3, 5 and 7 days. The idea is to help you pick a base, work out real driving times and avoid spending your holiday stuck in the car.
 
@@ -44,7 +44,7 @@ Allow at least half a day. From Costa Adeje it takes around an hour by car, via 
 
 If you can, stay for sunset. From the rim of the caldera the sun sinks over the sea of clouds, and then the sky fills with stars: the dry air and altitude make Tenerife's high peaks one of the best places in Europe for stargazing. In winter, after snowfall, the landscape changes completely, although the access roads are sometimes closed.
 
-## What to see in the west: Los Gigantes, Masca and Teno
+## The west: Los Gigantes, Masca and Teno
 
 The cliffs of [Los Gigantes](/tenerife/los-gigantes) look best from the sea or from Playa de la Arena in Puerto de Santiago. In the afternoon the sun turns them orange. Boats leave the harbour to see pilot whales and dolphins, which live along this stretch of coast all year round.
 
@@ -54,7 +54,7 @@ From Santiago del Teide the TF-436 climbs to the Mirador de Cherfe and then drop
 
 Further north, Punta de Teno and its lighthouse mark the island's north-western tip. Access by private car is restricted, so check beforehand how to get there.
 
-## Things to do in north Tenerife: La Orotava, Puerto de la Cruz and Garachico
+## The north: La Orotava, Puerto de la Cruz and Garachico
 
 The north is greener and cooler than the south, and it holds most of the island's heritage. [La Orotava](/tenerife/la-orotava) has one of the best-preserved old towns in the Canaries: steep streets, the Concepción church and the Casa de los Balcones, with its carved wooden galleries. From the Mirador de Humboldt you can see the whole valley sloping down to the sea.
 
@@ -76,7 +76,7 @@ Santa Cruz, about 35 minutes away by tram, has the Auditorio de Tenerife, the Me
 
 Above the city lies [Anaga](/tenerife/anaga), a Biosphere Reserve since 2015. The summit road passes Cruz del Carmen and Pico del Inglés through laurel forest, then drops down to Taganana and the beaches of Benijo and Roque de las Bodegas. It is often wrapped in mist, which is part of its charm.
 
-## Things to do in south Tenerife
+## The south of Tenerife
 
 The south is the sun-and-beach side of the island, and it is where most visitors stay. Beyond the beaches of Costa Adeje and Los Cristianos, these are worth your time:
 
@@ -88,7 +88,7 @@ The south is the sun-and-beach side of the island, and it is where most visitors
 
 For something gentler, the coast between La Caleta and Playa del Duque has an unbroken seafront promenade, good terraces and sunsets facing La Gomera. On the east side, the beaches of El Médano and La Tejita are wilder and usually windy.
 
-## Itineraries: what to see in Tenerife in 3, 5 and 7 days
+## Tenerife itineraries for 3, 5 and 7 days
 
 With these plans you won't drive the same road twice and you'll still have time for the beach:
 

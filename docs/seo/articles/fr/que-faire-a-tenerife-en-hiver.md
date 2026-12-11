@@ -101,7 +101,7 @@ Sept jours suffisent pour mêler soleil, montagne et villages sans se presser. U
 
 Gardez les jours aux meilleures prévisions pour le Teide et les longues randonnées, et laissez les jours nuageux aux musées, aux marchés et aux centres historiques comme La Laguna ou La Orotava. Alternez une journée intense et une journée tranquille de plage ou de piscine. Et ayez toujours un plan B : en hiver, le temps change vite d’un côté à l’autre de l’île, et se déplacer de quelques kilomètres suffit souvent pour trouver le soleil.
 
-## Que faire à Tenerife s’il pleut en hiver
+## S’il pleut en hiver : idées à l’abri
 
 Quand il pleut dans le nord, le sud reste souvent ensoleillé, et inversement. Regardez les prévisions par zone et bougez : en une heure de voiture, vous changez de météo.
 

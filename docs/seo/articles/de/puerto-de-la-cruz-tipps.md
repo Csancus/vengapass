@@ -2,7 +2,7 @@
 group: g-g-north
 lang: de
 slug: puerto-de-la-cruz-tipps
-title: "Teneriffa Norden: La Orotava, Puerto de la Cruz und Garachico"
+title: "Teneriffa Norden an einem Tag: La Orotava, Puerto und Garachico"
 metaTitle: "Teneriffa Norden: die Route an einem Tag"
 metaDescription: "Teneriffa Norden an einem Tag: La Orotava, Puerto de la Cruz, der Drachenbaum von Icod und Garachico, mit Zeiten, Eintritten, Essenstipps und der Motorradroute."
 excerpt: "Holzbalkone, Meerwasserbecken, ein riesiger Drachenbaum und ein Städtchen auf der Lava: die klassische Route durch den Norden Teneriffas, Stopp für Stopp."
@@ -33,7 +33,7 @@ Diese Reihenfolge funktioniert am besten. Du startest in La Orotava, solange die
 
 Zur Orientierung: Die TF-5 startet in Santa Cruz, führt an La Orotava und Puerto de la Cruz vorbei und weiter bis Icod. Von Icod geht die TF-42 hinunter nach Garachico. Kommst du aus dem Süden, kannst du über Santiago del Teide hinauffahren und über den Pass von Erjos nach Icod hinunter, eine sehr kurvige Bergstraße.
 
-## Sehenswürdigkeiten in La Orotava: Altstadt und Tal
+## La Orotava: Altstadt und Tal
 
 La Orotava hat eine der am besten erhaltenen Altstädte der Kanaren. Die steilen Pflastergassen säumen Herrenhäuser aus dem 17. und 18. Jahrhundert mit geschnitzten Holzbalkonen und Innenhöfen. Es ist die flächenmäßig größte Gemeinde der Insel und reicht von der Küste bis hinauf in die Cañadas des Teide.
 
@@ -51,7 +51,7 @@ Bevor du an die Küste fährst, halt am Mirador de Humboldt, schon in Santa Úrs
 
 <figure><img src="/blog/g-g-north/la-orotava-old-town.webp" alt="Fußgängergasse in der Altstadt von La Orotava neben der Casa de los Balcones, mit Terrassen und Holzbalkonen" width="1200" height="1201"><figcaption>Rund um die Casa de los Balcones, mitten in der Altstadt von La Orotava. Foto: <a href="https://commons.wikimedia.org/wiki/File:La_Casa_de_Los_Balcones,_La_Orotava._Tenerife,_Canary_Islands,_Spain._%D0%9B%D0%B0-%D0%9E%D1%80%D0%BE%D1%82%D0%B0%D0%B2%D0%B0_-_panoramio.jpg">Николай Максимович</a> · CC BY 3.0</figcaption></figure>
 
-## Puerto de la Cruz: Sehenswürdigkeiten, Lago Martiánez und Altstadt
+## Puerto de la Cruz: Lago Martiánez und Altstadt
 
 Puerto de la Cruz war das erste große Urlaubsziel Teneriffas, lange vor dem Süden. Es hat eine Altstadt mit kanarischen Häusern, einen kleinen Fischerhafen und Promenaden am Meer bewahrt.
 
