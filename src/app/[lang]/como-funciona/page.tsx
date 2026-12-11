@@ -146,14 +146,14 @@ const T = {
   },
   it: {
     title: "Come funziona Vengapass: compra, ricevi, divertiti",
-    description: "Scegli un’offerta, paga in sicurezza con Stripe e ricevi subito il tuo buono con codice unico e QR. Ecco come funziona Vengapass.",
+    description: "Scegli un'offerta, paga in sicurezza con Stripe e ricevi subito il tuo buono con codice unico e QR. Ecco come funziona Vengapass.",
     eyebrow: "Facile, veloce e senza complicazioni",
     h1: "Come funziona Vengapass",
     lead: "Ecco come funziona: bastano tre passi per vivere Tenerife spendendo meno.",
     steps: [
       { t: "Esplora e scopri", d: "Sfoglia le offerte e filtra per categoria, zona o tipo di esperienza." },
       { t: "Acquisto sicuro", d: "Pagamento sicuro al 100% gestito da Stripe. Ricevi subito il codice e la fattura." },
-      { t: "Divertiti e risparmia", d: "Mostra il codice al locale e goditi l’esperienza a prezzo scontato." },
+      { t: "Divertiti e risparmia", d: "Mostra il codice al locale e goditi l'esperienza a prezzo scontato." },
     ],
     advantages: "Vantaggi",
     benefits: "I vantaggi per te",
@@ -170,12 +170,12 @@ const T = {
     seeDeals: "Vedi le offerte",
     writeUs: "Scrivici",
     faq: [
-      { q: "Come ricevo il mio buono?", a: "Appena completato l’acquisto, ricevi subito il tuo codice unico all’indirizzo email che ci hai indicato. Lo trovi anche nel tuo account, in «I miei buoni»." },
+      { q: "Come ricevo il mio buono?", a: "Appena completato l'acquisto, ricevi subito il tuo codice unico all'indirizzo email che ci hai indicato. Lo trovi anche nel tuo account, in «I miei buoni»." },
       { q: "Dove e come uso il mio buono?", a: "Mostra il codice al locale al momento di pagare o di prenotare. Il personale lo convalida dal suo pannello e applica lo sconto." },
-      { q: "Per quanto tempo è valido il buono?", a: "La validità di ogni buono è indicata nell’offerta. In genere vale 90 giorni dalla data di acquisto." },
+      { q: "Per quanto tempo è valido il buono?", a: "La validità di ogni buono è indicata nell'offerta. In genere vale 90 giorni dalla data di acquisto." },
       { q: "Posso regalare un buono?", a: "Certo! Al pagamento seleziona «È un regalo» e scrivi il nome della persona. Ti inviamo un buono senza prezzo indicato, pronto da consegnare." },
-      { q: "Cosa succede se il locale chiude?", a: "Se l’attività chiude o non fornisce il servizio, ti rimborsiamo l’importo come credito Vengapass, valido 12 mesi." },
-      { q: "Devo prenotare?", a: "Sì, se l’offerta lo indica. Quando prenoti comunica il numero d’ordine; il codice del buono va mostrato solo il giorno del servizio." },
+      { q: "Cosa succede se il locale chiude?", a: "Se l'attività chiude o non fornisce il servizio, ti rimborsiamo l'importo come credito Vengapass, valido 12 mesi." },
+      { q: "Devo prenotare?", a: "Sì, se l'offerta lo indica. Quando prenoti comunica il numero d'ordine; il codice del buono va mostrato solo il giorno del servizio." },
     ],
   },
   ru: {
