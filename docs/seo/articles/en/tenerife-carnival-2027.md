@@ -130,6 +130,6 @@ It isn't compulsory, but almost everyone dresses up, visitors included, and you'
 
 Yes, with a ticket at the Recinto Ferial, although the most popular ones sell out fast. Many are broadcast on Canarian television, and the street party is free.
 
-Carnival or not, VengaPass has [deals in Tenerife](/en/tenerife-deals) for eating, going out and exploring the island between one party and the next, plus more plans for after dark in [things to do in Tenerife at night](/en/tenerife-nightlife).
+Carnival or not, VengaPass has [deals in Tenerife](/en/tenerife-deals) for eating, going out and exploring the island between one party and the next, plus more plans for after dark in [things to do in Tenerife at night](/en/nightlife-deals-tenerife).
 
 *Cover photo: [Carlos Teixidor Cadenas](https://commons.wikimedia.org/wiki/File:Desfile_del_S%C3%A1bado_de_Carnaval,_en_Santa_Cruz_de_Tenerife.JPG) · CC BY-SA 4.0*

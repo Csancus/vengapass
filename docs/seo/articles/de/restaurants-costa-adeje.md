@@ -103,7 +103,7 @@ Zwei lokale Dinge, die du probieren solltest:
 - **Barraquito:** Schichtkaffee mit Kondensmilch, Milch, Zimt und Zitronenschale, mit oder ohne Likör.
 - **Bocadillo de pata asada** (Brötchen mit Schweinebraten) oder mit Käse und Mojo, am Vormittag in einer einfachen Bar von früher.
 
-Am Wochenende sind die Brunch-Lokale zwischen 10 und 12 Uhr voll, steh also früh auf oder reservier, wenn möglich. Mehr Ideen findest du unter [Brunch auf Teneriffa](/de/brunch-teneriffa).
+Am Wochenende sind die Brunch-Lokale zwischen 10 und 12 Uhr voll, steh also früh auf oder reservier, wenn möglich. Mehr Ideen findest du unter [Brunch auf Teneriffa](/de/brunch-angebote-teneriffa).
 
 ## Richtpreise in Costa Adeje
 

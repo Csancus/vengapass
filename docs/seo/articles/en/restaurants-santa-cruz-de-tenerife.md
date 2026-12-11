@@ -102,7 +102,7 @@ Tenerife has several Michelin-starred restaurants, spread between the south, the
 
 More ideas in [romantic dinners in Tenerife](/en/romantic-dinner-tenerife) or, if it's a present, in [gifts in Tenerife](/en/gifts-tenerife).
 
-Brunch is now a weekend fixture in the capital. There are speciality coffee shops and brunch spots in the centre, around the Rambla and near Parque García Sanabria, serving eggs, toasts, pancakes, fresh juices and good coffee. They fill up mid-morning on Saturdays and Sundays: book if the place allows it. More in [brunch in Tenerife](/en/brunch-tenerife).
+Brunch is now a weekend fixture in the capital. There are speciality coffee shops and brunch spots in the centre, around the Rambla and near Parque García Sanabria, serving eggs, toasts, pancakes, fresh juices and good coffee. They fill up mid-morning on Saturdays and Sundays: book if the place allows it. More in [brunch in Tenerife](/en/brunch-deals-tenerife).
 
 ## Breakfast and afternoon treats, capital style
 

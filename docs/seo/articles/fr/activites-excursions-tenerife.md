@@ -118,7 +118,7 @@ Les enfants paient en général moins et les prix montent en haute saison. Compa
 - Vérifiez les conditions d’annulation et le remboursement en cas de mauvais temps.
 - Alternez : une journée montagne, une journée mer et une journée libre, c’est souvent l’équilibre parfait.
 
-Pour d’autres idées, consultez notre page [que faire à Tenerife](/fr/que-faire-a-tenerife).
+Pour d’autres idées, consultez notre page [que faire à Tenerife](/fr/offres-activites-tenerife).
 
 ## Questions fréquentes
 

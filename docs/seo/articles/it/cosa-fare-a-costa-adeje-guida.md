@@ -72,7 +72,7 @@ San Eugenio è la zona più residenziale, nella parte alta, con appartamenti e p
 
 A pochi minuti d'auto c'è Siam Park, il grande parco acquatico del sud, in stile thailandese. Ha un'enorme piscina a onde, un fiume lento e scivoli per tutti i livelli, dalle aree per bambini fino alla Tower of Power, con una caduta quasi verticale di 28 metri. Compra il biglietto prima e arriva all'apertura: in alta stagione si riempie.
 
-Con i bambini, Costa Adeje è tra le zone più comode dell'isola. Le spiagge di Fañabé e del Duque hanno acqua tranquilla quasi sempre, il lungomare è piatto per il passeggino e ci sono parchi giochi in diversi tratti. Una buona giornata tipo: spiaggia al mattino, pranzo presto e parco acquatico nel pomeriggio, quando il sole picchia. Se il tempo si guasta, cosa rara al sud, trovi idee in [cosa fare con i bambini a Tenerife](/it/tenerife-con-bambini).
+Con i bambini, Costa Adeje è tra le zone più comode dell'isola. Le spiagge di Fañabé e del Duque hanno acqua tranquilla quasi sempre, il lungomare è piatto per il passeggino e ci sono parchi giochi in diversi tratti. Una buona giornata tipo: spiaggia al mattino, pranzo presto e parco acquatico nel pomeriggio, quando il sole picchia. Se il tempo si guasta, cosa rara al sud, trovi idee in [cosa fare con i bambini a Tenerife](/it/offerte-famiglie-tenerife).
 
 ## Il centro di Adeje e il Barranco del Infierno
 

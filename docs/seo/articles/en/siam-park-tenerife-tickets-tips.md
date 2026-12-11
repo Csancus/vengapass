@@ -144,6 +144,6 @@ Towels can be hired inside, but you can bring your own. There are plenty of plac
 
 Yes, the park is open all year and it's usually quieter in winter. Pick a sunny day, bring a sweatshirt for the shady hours and bear in mind that it closes earlier than in summer.
 
-If you want to round off the day with more family activities, you'll find ideas and discounts in [things to do with kids in Tenerife](/en/tenerife-with-kids).
+If you want to round off the day with more family activities, you'll find ideas and discounts in [things to do with kids in Tenerife](/en/family-deals-tenerife).
 
 *Cover photo: [Wouter Hagens](https://commons.wikimedia.org/wiki/File:A0455_Tenerife,_Siam_Park_aerial_view.jpg) · CC BY-SA 4.0*

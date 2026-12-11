@@ -43,7 +43,7 @@ Where to see in the **New Year in Tenerife**:
 
 <figure><img src="/blog/g-capodanno/plaza-espana-night.webp" alt="Plaza de España in Santa Cruz at night, with the lights reflected in the pool" width="1200" height="571"><figcaption>Plaza de España in Santa Cruz, the usual setting for New Year's Eve in the capital. Photo: <a href="https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a,_Santa_Cruz_de_Tenerife,_Espa%C3%B1a,_2012-12-15,_DD_05.jpg">Diego Delso</a> · CC BY-SA 3.0</figcaption></figure>
 
-A practical tip: on New Year's Eve finding a taxi or a parking space is almost impossible in any party area. Choose somewhere you can walk to from your accommodation. There are more ideas for going out in [things to do in Tenerife at night](/en/tenerife-nightlife).
+A practical tip: on New Year's Eve finding a taxi or a parking space is almost impossible in any party area. Choose somewhere you can walk to from your accommodation. There are more ideas for going out in [things to do in Tenerife at night](/en/nightlife-deals-tenerife).
 
 ## Christmas Eve and New Year's Eve dinners
 

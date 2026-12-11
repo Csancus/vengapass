@@ -58,7 +58,7 @@ Tapas you'll see a lot:
 - **Octopus** and **squid**.
 - **Padrón peppers** with coarse salt.
 
-A tapa usually costs €3–7, and a sharing plate €8–15. At night the action moves to the Cuadrilátero and a few streets in the old town. During the week the city is quiet; at weekends and during term time it fills up. For a drink afterwards, see [things to do in Tenerife at night](/en/tenerife-nightlife).
+A tapa usually costs €3–7, and a sharing plate €8–15. At night the action moves to the Cuadrilátero and a few streets in the old town. During the week the city is quiet; at weekends and during term time it fills up. For a drink afterwards, see [things to do in Tenerife at night](/en/nightlife-deals-tenerife).
 
 <figure><img src="/blog/g-es-donde/calle-san-agustin.webp" alt="Pedestrianised Calle San Agustín with colourful colonial houses, in La Laguna's historic centre" width="1200" height="798"><figcaption>Calle San Agustín, one of the main tapas streets in the old town. Photo: <a href="https://commons.wikimedia.org/wiki/File:Calle_San_Agustin_(2011).jpg">bea&txm</a> · CC BY 2.0</figcaption></figure>
 

@@ -118,7 +118,7 @@ Children usually pay less and prices rise in high season. Always compare what ea
 - Check the cancellation policy and whether you get a refund for bad weather.
 - Mix it up: one mountain day, one sea day and one free day is usually the perfect balance.
 
-For more ideas, see our page on [things to do in Tenerife](/en/things-to-do-in-tenerife).
+For more ideas, see our page on [things to do in Tenerife](/en/tenerife-activity-deals).
 
 ## Frequently asked questions
 

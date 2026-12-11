@@ -154,6 +154,6 @@ En général de 9 h ou 10 h jusqu’à 14 h ou 15 h. Certains établissements le
 
 Oui. Vous pouvez offrir un bon brunch ou une carte cadeau pour que l’autre personne choisisse sa sortie. C’est l’un des cadeaux d’expérience les plus pratiques à Noël et pour les anniversaires.
 
-Vous cherchez une idée pour le week-end ? Découvrez les [offres de brunch à Tenerife](/fr/brunch-tenerife) et la catégorie [douceurs et cafés](/fr/categorie/dulces) : cafés, pâtisseries et restaurants locaux avec des bons pour prendre le petit-déjeuner en payant moins.
+Vous cherchez une idée pour le week-end ? Découvrez les [offres de brunch à Tenerife](/fr/offres-brunch-tenerife) et la catégorie [douceurs et cafés](/fr/categorie/dulces) : cafés, pâtisseries et restaurants locaux avec des bons pour prendre le petit-déjeuner en payant moins.
 
 *Photo de couverture : [Constance Chen theskyandthesea](https://commons.wikimedia.org/wiki/File:Eggs_Benedict_(Unsplash).jpg) · CC0*

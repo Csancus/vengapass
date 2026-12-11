@@ -154,6 +154,6 @@ Normalerweise ab 9 oder 10 Uhr bis 14 oder 15 Uhr. Manche Lokale servieren ihn d
 
 Ja. Du kannst einen Brunch-Gutschein oder eine Geschenkkarte verschenken, damit die andere Person das Programm selbst aussucht. Es ist eines der beliebtesten Erlebnisgeschenke zu Weihnachten und zum Geburtstag.
 
-Suchst du noch etwas fürs Wochenende? Schau dir die [Brunch-Angebote auf Teneriffa](/de/brunch-teneriffa) und die Kategorie [Süßes und Kaffee](/de/kategorie/dulces) an: Cafés, Konditoreien und lokale Restaurants mit Gutschein, damit du beim Frühstück weniger zahlst.
+Suchst du noch etwas fürs Wochenende? Schau dir die [Brunch-Angebote auf Teneriffa](/de/brunch-angebote-teneriffa) und die Kategorie [Süßes und Kaffee](/de/kategorie/dulces) an: Cafés, Konditoreien und lokale Restaurants mit Gutschein, damit du beim Frühstück weniger zahlst.
 
 *Titelbild: [Constance Chen theskyandthesea](https://commons.wikimedia.org/wiki/File:Eggs_Benedict_(Unsplash).jpg) · CC0*

@@ -105,7 +105,7 @@ Gardez les jours aux meilleures prévisions pour le Teide et les longues randonn
 
 Quand il pleut dans le nord, le sud reste souvent ensoleillé, et inversement. Regardez les prévisions par zone et bougez : en une heure de voiture, vous changez de météo.
 
-Si la journée est grise sur toute l’île, il y a de bonnes idées à l’abri : le Musée de la Science et du Cosmos de La Laguna, le Musée de la Nature et de l’Archéologie à Santa Cruz, l’Auditorio de Tenerife, le pavillon des manchots du Loro Parque ou le Mercado de Nuestra Señora de África pour manger un morceau. D’autres idées dans [que faire à Tenerife quand il pleut](/fr/tenerife-quand-il-pleut).
+Si la journée est grise sur toute l’île, il y a de bonnes idées à l’abri : le Musée de la Science et du Cosmos de La Laguna, le Musée de la Nature et de l’Archéologie à Santa Cruz, l’Auditorio de Tenerife, le pavillon des manchots du Loro Parque ou le Mercado de Nuestra Señora de África pour manger un morceau. D’autres idées dans [que faire à Tenerife quand il pleut](/fr/offres-jour-de-pluie-tenerife).
 
 <figure><img src="/top10/lluvia/museo-ciencia-sala.webp" alt="Salle interactive du Musée de la Science et du Cosmos, La Laguna" width="1200" height="800"><figcaption>Le Musée de la Science et du Cosmos de La Laguna, une valeur sûre un jour de pluie. Photo : <a href="https://commons.wikimedia.org/wiki/File:Museo_de_la_Ciencia_y_El_Cosmos_exposition.jpg">ArticCynda</a> · CC BY-SA 4.0</figcaption></figure>
 
@@ -139,7 +139,7 @@ Pas tous, mais il est fréquent qu’il neige au moins une fois entre décembre 
 
 Février, c’est le carnaval de Santa Cruz, les amandiers en fleurs de l’ouest et un temps idéal pour randonner. C’est un bon mois pour combiner plage dans le sud, randonnée et quelques soirées de fête.
 
-Par les journées claires de l’hiver, parcourir l’Anaga et ses belvédères est l’une des plus belles choses à faire sur l’île, et notre circuit guidé à moto vous facilite la tâche. Pour le reste du voyage, d’autres idées dans [que faire à Tenerife](/fr/que-faire-a-tenerife).
+Par les journées claires de l’hiver, parcourir l’Anaga et ses belvédères est l’une des plus belles choses à faire sur l’île, et notre circuit guidé à moto vous facilite la tâche. Pour le reste du voyage, d’autres idées dans [que faire à Tenerife](/fr/offres-activites-tenerife).
 
 <div data-block="offer-card" data-slug="tour-guiado-en-moto-por-anaga-bosques-miradores-y-carreteras-unicas"></div>
 

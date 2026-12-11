@@ -121,8 +121,8 @@ await step("seo", async () => {
   await p.goto(base + "/en/product/" + TEIDE);
   ok((await p.locator("html").getAttribute("lang")) === "en" && (await p.locator("h1").textContent())?.length > 5, "EN product renders: " + (await p.locator("h1").textContent()));
   ok((await p.locator('link[rel="canonical"]').getAttribute("href"))?.endsWith("/en/product/" + TEIDE), "EN canonical");
-  await p.goto(base + "/en/things-to-do-in-tenerife");
-  ok((await p.locator("h1").count()) > 0 && p.url().endsWith("/en/things-to-do-in-tenerife"), "EN landing slug works");
+  await p.goto(base + "/en/tenerife-activity-deals");
+  ok((await p.locator("h1").count()) > 0 && p.url().endsWith("/en/tenerife-activity-deals"), "EN landing slug works");
   await p.goto(base + "/en/blog/guachinches-tenerife-what-are-they");
   ok((await p.locator("h1").count()) > 0, "EN blog post works");
   await p.goto(base + "/es/tienda");

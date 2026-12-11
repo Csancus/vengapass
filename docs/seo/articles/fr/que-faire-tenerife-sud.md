@@ -124,7 +124,7 @@ Conseils pour bien tomber :
 - **Stationnement :** dans le centre de Los Cristianos, il y a peu de places dans la rue et plusieurs parkings payants. Si vous logez à proximité, gardez la voiture pour les excursions.
 - **Marché :** le mardi et le dimanche matin, un marché se tient sur l’avenue Juan Carlos I, près de la mer, avec artisanat, vêtements et souvenirs.
 
-D’autres idées dans le coin avec [que voir dans le sud de Tenerife](/fr/tenerife/top-10/que-voir-dans-le-sud-de-tenerife) et, si vous voyagez avec des enfants, dans nos [sorties en famille à Tenerife](/fr/tenerife-en-famille).
+D’autres idées dans le coin avec [que voir dans le sud de Tenerife](/fr/tenerife/top-10/que-voir-dans-le-sud-de-tenerife) et, si vous voyagez avec des enfants, dans nos [sorties en famille à Tenerife](/fr/offres-famille-tenerife).
 
 ## Questions fréquentes
 

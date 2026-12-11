@@ -83,7 +83,7 @@ Im Norden ist es manchmal morgens grau, und im Winter kann es regnen. Ein paar I
 - **Pirámides de Güímar**, mit Gärten und Ausstellung.
 - **Pinguinhaus im Loro Parque**, überdacht.
 
-Und ein Tipp der Einheimischen: Wenn es im Norden regnet, scheint im Süden oft weiter die Sonne. Mehr Ideen in [was man auf Teneriffa bei Regen unternehmen kann](/de/teneriffa-bei-regen).
+Und ein Tipp der Einheimischen: Wenn es im Norden regnet, scheint im Süden oft weiter die Sonne. Mehr Ideen in [was man auf Teneriffa bei Regen unternehmen kann](/de/regentag-angebote-teneriffa).
 
 <figure><img src="/places/puerto-de-la-cruz/loro-parque-pinguinos.webp" alt="Königspinguine im Schnee des Pinguinhauses im Loro Parque, Puerto de la Cruz" width="1200" height="800"><figcaption>Das Pinguinhaus im Loro Parque, auch an grauen Tagen ein gutes Programm. Foto: <a href="https://commons.wikimedia.org/wiki/File:King_penguins_at_Loro_Parque_2.jpg">AnatolyPm</a> · CC BY-SA 4.0</figcaption></figure>
 
@@ -141,6 +141,6 @@ In den Nationalpark und auf die kurzen Wanderwege ja, ohne Probleme. Die Seilbah
 
 Jede. Im Frühling und Herbst ist es angenehm warm, ohne drückend zu sein; im Sommer ist es im Süden sehr heiß, und im Winter ist das Meer frischer, aber man kann fast jeden Tag an den Strand.
 
-Damit der Urlaub rund wird, buch das eine oder andere besondere Erlebnis rechtzeitig: Ideen und Rabatte findest du bei den [Unternehmungen mit Kindern auf Teneriffa](/de/teneriffa-mit-kindern).
+Damit der Urlaub rund wird, buch das eine oder andere besondere Erlebnis rechtzeitig: Ideen und Rabatte findest du bei den [Unternehmungen mit Kindern auf Teneriffa](/de/familien-angebote-teneriffa).
 
 *Titelbild: [Carlos Teixidor Cadenas](https://commons.wikimedia.org/wiki/File:La_playa_de_Las_Teresitas,_en_la_isla_de_Tenerife._España._Spain.jpg) · CC BY 4.0*

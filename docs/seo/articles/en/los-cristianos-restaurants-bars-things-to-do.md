@@ -86,7 +86,7 @@ The whole area is on our [Playa de las Américas](/en/tenerife/playa-de-las-amer
 
 Los Cristianos is relaxed at night: terraces on the promenade, pubs with football on the telly, bars with live music and the odd cocktail bar by the harbour. Most close around midnight or a little after.
 
-If you want to dance until late, the Las Verónicas area in Las Américas is packed with clubs and bars, busiest at weekends and in high season. More ideas in [things to do in Tenerife at night](/en/tenerife-nightlife) and in our [nightlife guide](/en/blog/veronicas-tenerife-nightlife-guide).
+If you want to dance until late, the Las Verónicas area in Las Américas is packed with clubs and bars, busiest at weekends and in high season. More ideas in [things to do in Tenerife at night](/en/nightlife-deals-tenerife) and in our [nightlife guide](/en/blog/veronicas-tenerife-nightlife-guide).
 
 ## Los Cristianos restaurants and where to eat in Las Américas
 
@@ -124,7 +124,7 @@ Tips for choosing well:
 - **Parking:** there's little street parking in central Los Cristianos and several pay car parks. If you're staying nearby, keep the car for excursions.
 - **Market:** on Tuesday and Sunday mornings there's a street market on Avenida Juan Carlos I, near the sea, with crafts, clothes and souvenirs.
 
-More ideas for the area in [what to see in south Tenerife](/en/tenerife/top-10/what-to-see-in-south-tenerife), and if you're travelling with children, in [things to do with kids in Tenerife](/en/tenerife-with-kids).
+More ideas for the area in [what to see in south Tenerife](/en/tenerife/top-10/what-to-see-in-south-tenerife), and if you're travelling with children, in [things to do with kids in Tenerife](/en/family-deals-tenerife).
 
 ## Frequently asked questions
 

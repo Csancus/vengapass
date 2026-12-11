@@ -154,6 +154,6 @@ Di solito dalle 9:00 o 10:00 fino alle 14:00 o 15:00. Alcuni locali lo servono t
 
 Sì. Puoi regalare un voucher brunch o una carta regalo, così l'altra persona sceglie cosa fare. È uno dei regali esperienza più gettonati a Natale e per i compleanni.
 
-Cerchi un'idea per il fine settimana? Guarda le [offerte brunch a Tenerife](/it/brunch-tenerife) e la categoria [dolci e caffè](/it/categoria/dulces): caffetterie, pasticcerie e ristoranti locali con voucher per fare colazione spendendo meno.
+Cerchi un'idea per il fine settimana? Guarda le [offerte brunch a Tenerife](/it/offerte-brunch-tenerife) e la categoria [dolci e caffè](/it/categoria/dulces): caffetterie, pasticcerie e ristoranti locali con voucher per fare colazione spendendo meno.
 
 *Foto di copertina: [Constance Chen theskyandthesea](https://commons.wikimedia.org/wiki/File:Eggs_Benedict_(Unsplash).jpg) · CC0*

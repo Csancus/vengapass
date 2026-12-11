@@ -124,7 +124,7 @@ Consigli per andare sul sicuro:
 - **Parcheggio:** nel centro di Los Cristianos c'è poco posto in strada e diversi parcheggi a pagamento. Se alloggi vicino, usa l'auto solo per le gite.
 - **Mercatino:** il martedì e la domenica mattina c'è il mercatino in avenida Juan Carlos I, vicino al mare, con artigianato, vestiti e souvenir.
 
-Altre idee in zona su [cosa vedere a Tenerife sud](/it/tenerife/top-10/cosa-vedere-nel-sud-di-tenerife) e, se viaggi con i bambini, in [cosa fare con i bambini a Tenerife](/it/tenerife-con-bambini).
+Altre idee in zona su [cosa vedere a Tenerife sud](/it/tenerife/top-10/cosa-vedere-nel-sud-di-tenerife) e, se viaggi con i bambini, in [cosa fare con i bambini a Tenerife](/it/offerte-famiglie-tenerife).
 
 ## Domande frequenti
 

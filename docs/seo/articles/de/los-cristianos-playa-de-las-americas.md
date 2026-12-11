@@ -86,7 +86,7 @@ Die ganze Gegend findest du auf unserer Seite zu [Playa de las Américas](/de/te
 
 Los Cristianos ist abends ruhig: Terrassen an der Promenade, Pubs mit Fußball im Fernsehen, Bars mit Livemusik und ein paar Cocktailbars am Hafen. Die meisten schließen gegen Mitternacht oder etwas später.
 
-Wenn du bis spät tanzen willst, findest du im Viertel Las Verónicas in Las Américas Diskotheken und Bars, mit der meisten Stimmung am Wochenende und in der Hochsaison. Mehr Ideen unter [Teneriffa bei Nacht](/de/teneriffa-nachtleben) und in unserem Ratgeber zum [Nachtleben](/de/blog/teneriffa-nachtleben-party).
+Wenn du bis spät tanzen willst, findest du im Viertel Las Verónicas in Las Américas Diskotheken und Bars, mit der meisten Stimmung am Wochenende und in der Hochsaison. Mehr Ideen unter [Teneriffa bei Nacht](/de/nachtleben-angebote-teneriffa) und in unserem Ratgeber zum [Nachtleben](/de/blog/teneriffa-nachtleben-party).
 
 ## Essen gehen in Los Cristianos und Las Américas
 
@@ -124,7 +124,7 @@ Tipps für die richtige Wahl:
 - **Parken:** Im Zentrum von Los Cristianos gibt es wenig Platz auf der Straße und mehrere kostenpflichtige Parkhäuser. Wenn du in der Nähe wohnst, nimm das Auto nur für Ausflüge.
 - **Markt:** Dienstags und sonntags vormittags gibt es den Markt (Los Cristianos Market) an der Avenida Juan Carlos I nahe dem Meer, mit Kunsthandwerk, Kleidung und Souvenirs.
 
-Weitere Ideen in der Gegend findest du unter [Sehenswürdigkeiten im Süden Teneriffas](/de/teneriffa/top-10/sehenswuerdigkeiten-im-sueden-teneriffas), und wenn du mit Kindern reist, unter [Teneriffa mit Kindern](/de/teneriffa-mit-kindern).
+Weitere Ideen in der Gegend findest du unter [Sehenswürdigkeiten im Süden Teneriffas](/de/teneriffa/top-10/sehenswuerdigkeiten-im-sueden-teneriffas), und wenn du mit Kindern reist, unter [Teneriffa mit Kindern](/de/familien-angebote-teneriffa).
 
 ## Häufige Fragen
 

@@ -30,7 +30,7 @@ Grob gesagt:
 - **Santa Cruz und La Laguna** sind die Nacht der Einheimischen, mit der meisten Stimmung donnerstags, freitags und samstags.
 - **Puerto de la Cruz** hat ein kleineres, gemischtes Nachtleben aus Musikbars, Terrassen und dem einen oder anderen Lokal zum Tanzen.
 
-Mehr Ideen für den Abend, auch ohne Club, findest du unter [was man auf Teneriffa abends unternehmen kann](/de/teneriffa-nachtleben).
+Mehr Ideen für den Abend, auch ohne Club, findest du unter [was man auf Teneriffa abends unternehmen kann](/de/nachtleben-angebote-teneriffa).
 
 ## Las Verónicas und Playa de las Américas
 

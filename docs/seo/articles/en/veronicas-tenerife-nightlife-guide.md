@@ -30,7 +30,7 @@ Broadly speaking:
 - **Santa Cruz and La Laguna** are where locals go out, busiest on Thursdays, Fridays and Saturdays.
 - **Puerto de la Cruz** has a smaller, mixed scene, with music bars, terraces and the odd place to dance.
 
-There are more ideas for evenings, clubbing or not, in [things to do in Tenerife at night](/en/tenerife-nightlife).
+There are more ideas for evenings, clubbing or not, in [things to do in Tenerife at night](/en/nightlife-deals-tenerife).
 
 ## Veronicas and Playa de las Américas
 

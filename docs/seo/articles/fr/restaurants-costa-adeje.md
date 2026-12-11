@@ -103,7 +103,7 @@ Deux spécialités locales à goûter :
 - **Barraquito :** café en couches avec lait concentré, lait, cannelle et zeste de citron, avec ou sans liqueur.
 - **Sandwich de pata asada** (porc rôti) ou de fromage au mojo, en milieu de matinée, dans un petit bar de toujours.
 
-Le week-end, les adresses de brunch sont pleines entre 10 h et midi : venez tôt ou réservez si possible. D’autres idées dans [brunch à Tenerife](/fr/brunch-tenerife).
+Le week-end, les adresses de brunch sont pleines entre 10 h et midi : venez tôt ou réservez si possible. D’autres idées dans [brunch à Tenerife](/fr/offres-brunch-tenerife).
 
 ## Prix indicatifs à Costa Adeje
 

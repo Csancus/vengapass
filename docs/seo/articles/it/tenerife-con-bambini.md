@@ -83,7 +83,7 @@ Al nord qualche giorno si sveglia grigio, e d'inverno può piovere. Alcune idee 
 - **Pirámides de Güímar**, con giardini e mostra.
 - **Pinguinario del Loro Parque**, al coperto.
 
-E un trucco locale: quando piove al nord, molte volte al sud c'è ancora il sole. Altre idee in [cosa fare a Tenerife quando piove](/it/tenerife-quando-piove).
+E un trucco locale: quando piove al nord, molte volte al sud c'è ancora il sole. Altre idee in [cosa fare a Tenerife quando piove](/it/offerte-giorno-di-pioggia-tenerife).
 
 <figure><img src="/places/puerto-de-la-cruz/loro-parque-pinguinos.webp" alt="Pinguini reali sulla neve del pinguinario del Loro Parque, Puerto de la Cruz" width="1200" height="800"><figcaption>Il pinguinario del Loro Parque, un'ottima idea anche per le giornate grigie. Foto: <a href="https://commons.wikimedia.org/wiki/File:King_penguins_at_Loro_Parque_2.jpg">AnatolyPm</a> · CC BY-SA 4.0</figcaption></figure>
 
@@ -141,6 +141,6 @@ Al Parco Nazionale e sui sentieri brevi sì, senza problemi. La funivia arriva a
 
 Qualsiasi. In primavera e in autunno fa un caldo piacevole senza esagerare; d'estate il sud è molto caldo e d'inverno il mare è più fresco, anche se si può andare in spiaggia quasi tutti i giorni.
 
-Perché la vacanza riesca alla perfezione, prenota in anticipo qualche attività speciale: trovi idee e sconti in [attività con bambini a Tenerife](/it/tenerife-con-bambini).
+Perché la vacanza riesca alla perfezione, prenota in anticipo qualche attività speciale: trovi idee e sconti in [attività con bambini a Tenerife](/it/offerte-famiglie-tenerife).
 
 *Foto di copertina: [Carlos Teixidor Cadenas](https://commons.wikimedia.org/wiki/File:La_playa_de_Las_Teresitas,_en_la_isla_de_Tenerife._España._Spain.jpg) · CC BY 4.0*

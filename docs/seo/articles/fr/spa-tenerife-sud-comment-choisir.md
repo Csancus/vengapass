@@ -107,7 +107,7 @@ Serviette et peignoir sont généralement inclus, mais vérifiez-le à la réser
 
 ## Quand y aller et combien ça coûte
 
-En semaine et le matin, il y a généralement moins de monde. Le week-end, les spas se remplissent de résidents, et les jours nuageux de visiteurs qui ne vont pas à la plage. Si vous cherchez la tranquillité, évitez le samedi après-midi. Le spa est aussi une bonne idée quand il pleut ou qu’il y a du vent ; vous trouverez d’autres idées dans [que faire à Tenerife quand il pleut](/fr/tenerife-quand-il-pleut) et dans le guide [Tenerife en hiver](/fr/blog/que-faire-a-tenerife-en-hiver).
+En semaine et le matin, il y a généralement moins de monde. Le week-end, les spas se remplissent de résidents, et les jours nuageux de visiteurs qui ne vont pas à la plage. Si vous cherchez la tranquillité, évitez le samedi après-midi. Le spa est aussi une bonne idée quand il pleut ou qu’il y a du vent ; vous trouverez d’autres idées dans [que faire à Tenerife quand il pleut](/fr/offres-jour-de-pluie-tenerife) et dans le guide [Tenerife en hiver](/fr/blog/que-faire-a-tenerife-en-hiver).
 
 Les prix varient beaucoup selon l’hôtel, la saison et le jour. À titre de repère approximatif :
 

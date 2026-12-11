@@ -103,7 +103,7 @@ Due cose del posto da provare:
 - **Barraquito:** caffè a strati con latte condensato, latte, cannella e scorza di limone, con o senza liquore.
 - **Panino con pata asada** o con formaggio e mojo, a metà mattina, in un bar semplice di quelli di una volta.
 
-Nel fine settimana i locali da brunch si riempiono tra le 10 e le 12, quindi arriva presto o prenota se si può. Trovi altre idee in [brunch a Tenerife](/it/brunch-tenerife).
+Nel fine settimana i locali da brunch si riempiono tra le 10 e le 12, quindi arriva presto o prenota se si può. Trovi altre idee in [brunch a Tenerife](/it/offerte-brunch-tenerife).
 
 ## Prezzi indicativi a Costa Adeje
 

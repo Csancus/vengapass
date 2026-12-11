@@ -83,7 +83,7 @@ Dans le nord, il arrive qu’une journée commence grise, et en hiver il peut pl
 - **Pyramides de Güímar**, avec jardins et exposition.
 - **Pavillon des manchots du Loro Parque**, couvert.
 
-Et une astuce locale : quand il pleut dans le nord, le sud reste souvent ensoleillé. D’autres idées dans [que faire à Tenerife quand il pleut](/fr/tenerife-quand-il-pleut).
+Et une astuce locale : quand il pleut dans le nord, le sud reste souvent ensoleillé. D’autres idées dans [que faire à Tenerife quand il pleut](/fr/offres-jour-de-pluie-tenerife).
 
 <figure><img src="/places/puerto-de-la-cruz/loro-parque-pinguinos.webp" alt="Manchots royaux sur la neige du pavillon des manchots du Loro Parque" width="1200" height="800"><figcaption>Le pavillon des manchots du Loro Parque, une bonne idée aussi les jours gris. Photo : <a href="https://commons.wikimedia.org/wiki/File:King_penguins_at_Loro_Parque_2.jpg">AnatolyPm</a> · CC BY-SA 4.0</figcaption></figure>
 
@@ -141,6 +141,6 @@ Au parc national et sur les sentiers courts, oui, sans problème. Le téléphér
 
 N’importe laquelle. Au printemps et en automne, il fait agréablement chaud sans excès ; en été, le sud est très chaud, et en hiver la mer est plus fraîche, même si l’on peut aller à la plage presque tous les jours.
 
-Pour des vacances réussies, réservez une activité spéciale à l’avance : vous trouverez des idées et des réductions dans [activités avec enfants à Tenerife](/fr/tenerife-en-famille).
+Pour des vacances réussies, réservez une activité spéciale à l’avance : vous trouverez des idées et des réductions dans [activités avec enfants à Tenerife](/fr/offres-famille-tenerife).
 
 *Photo de couverture : [Carlos Teixidor Cadenas](https://commons.wikimedia.org/wiki/File:La_playa_de_Las_Teresitas,_en_la_isla_de_Tenerife._España._Spain.jpg) · CC BY 4.0*

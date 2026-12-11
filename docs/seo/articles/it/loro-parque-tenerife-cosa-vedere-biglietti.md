@@ -145,6 +145,6 @@ Sì, soprattutto per pinguini, pappagalli e spettacoli. Porta il passeggino, per
 
 Sì, con il Twin Ticket, che comprende una visita a ciascun parco in giorni diversi. Sono ai due estremi opposti dell'isola, quindi non farli lo stesso giorno.
 
-Se viaggi in famiglia e cerchi altre idee per il resto della settimana, trovi attività e sconti in [attività con bambini a Tenerife](/it/tenerife-con-bambini).
+Se viaggi in famiglia e cerchi altre idee per il resto della settimana, trovi attività e sconti in [attività con bambini a Tenerife](/it/offerte-famiglie-tenerife).
 
 *Foto di copertina: [RaSlaMa](https://commons.wikimedia.org/wiki/File:Eingang_zum_Park.JPG) · CC BY 3.0*

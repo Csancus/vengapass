@@ -318,7 +318,7 @@ export const seedPosts: BlogPost[] = [
 <li>For the mountains: Teide via the TF-51.</li>
 <li>For a rainy day: a spa or indoor attractions.</li>
 </ul>
-<p>More ideas in <a href="/en/tenerife/costa-adeje">things to do in Costa Adeje</a> and <a href="/en/things-to-do-in-tenerife">things to do in Tenerife</a>.</p>
+<p>More ideas in <a href="/en/tenerife/costa-adeje">things to do in Costa Adeje</a> and <a href="/en/tenerife-activity-deals">things to do in Tenerife</a>.</p>
 <div data-block="promo" data-image="${IMG.seaTerrace}" data-alt="Seafront terrace in Costa Adeje" data-title="Deals in the south" data-text="Restaurants, spas and trips from local businesses. Buy the voucher and pay less." data-cta-label="See all deals" data-cta-href="/en/shop"></div>`,
   }),
   es({

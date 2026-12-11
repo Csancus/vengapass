@@ -33,6 +33,48 @@ const todoRedirects = [
   ),
 ];
 
+// Localized landing slugs retired in the 2026-12 cannibalization fix (they repeated the head term or the slug of the
+// blog guide / top-10 list that owns the informational query). Old public slug → Spanish landing key; the redirect
+// goes to the current slug in slugs.ts and is only emitted once slugs.ts no longer uses the old one (no self-loop).
+const RETIRED_LANDING_SLUGS: Record<(typeof PREFIXED_LANGS)[number], Record<string, string>> = {
+  en: {
+    "things-to-do-in-tenerife": "que-hacer-en-tenerife",
+    "tenerife-with-kids": "planes-con-ninos-tenerife",
+    "tenerife-nightlife": "que-hacer-en-tenerife-de-noche",
+    "brunch-tenerife": "brunch-tenerife",
+  },
+  fr: {
+    "que-faire-a-tenerife": "que-hacer-en-tenerife",
+    "tenerife-en-famille": "planes-con-ninos-tenerife",
+    "tenerife-quand-il-pleut": "que-hacer-en-tenerife-cuando-llueve",
+    "brunch-tenerife": "brunch-tenerife",
+  },
+  de: {
+    "teneriffa-mit-kindern": "planes-con-ninos-tenerife",
+    "teneriffa-bei-regen": "que-hacer-en-tenerife-cuando-llueve",
+    "teneriffa-nachtleben": "que-hacer-en-tenerife-de-noche",
+    "brunch-teneriffa": "brunch-tenerife",
+    "spa-teneriffa": "spa-tenerife",
+  },
+  it: {
+    "cosa-fare-a-tenerife": "que-hacer-en-tenerife",
+    "tenerife-con-bambini": "planes-con-ninos-tenerife",
+    "tenerife-quando-piove": "que-hacer-en-tenerife-cuando-llueve",
+    "brunch-tenerife": "brunch-tenerife",
+  },
+  ru: {
+    "tenerife-s-detmi": "planes-con-ninos-tenerife",
+    "tenerife-v-dozhd": "que-hacer-en-tenerife-cuando-llueve",
+    "nochnaya-zhizn-tenerife": "que-hacer-en-tenerife-de-noche",
+    "branch-na-tenerife": "brunch-tenerife",
+  },
+};
+const retiredLandingRedirects = PREFIXED_LANGS.flatMap((lang) =>
+  Object.entries(RETIRED_LANDING_SLUGS[lang])
+    .filter(([old, es]) => LANDING_SLUGS[lang][es] && LANDING_SLUGS[lang][es] !== old)
+    .map(([old, es]) => ({ source: `/${lang}/${old}`, destination: `/${lang}/${LANDING_SLUGS[lang][es]}`, permanent: true })),
+);
+
 const nextConfig: NextConfig = {
   images: {
     remotePatterns: [
@@ -61,6 +103,7 @@ const nextConfig: NextConfig = {
       // …except the generated share image, which only exists at /es/opengraph-image.
       { source: "/es/:path((?!opengraph-image).*)", destination: "/:path", permanent: true },
       ...todoRedirects,
+      ...retiredLandingRedirects,
       // Prefixed languages use localized segments; the Spanish segment under /<lang> is not public.
       ...segmentPairs.map(({ lang, es, loc }) => ({ source: `/${lang}/${es}/:path*`, destination: `/${lang}/${loc}/:path*`, permanent: true })),
       ...segmentPairs.map(({ lang, es, loc }) => ({ source: `/${lang}/${es}`, destination: `/${lang}/${loc}`, permanent: true })),

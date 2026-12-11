@@ -154,6 +154,6 @@ Usually from 9 or 10am until 2 or 3pm. Some places serve it all day, especially 
 
 Yes. You can give a brunch voucher or a gift card so the other person picks the plan. It's one of the go-to experience gifts at Christmas and for birthdays.
 
-Looking for a weekend plan? Have a look at the [brunch deals in Tenerife](/en/brunch-tenerife) and the [sweets and coffee](/en/category/dulces) category: local cafés, patisseries and restaurants with vouchers so you can have breakfast for less.
+Looking for a weekend plan? Have a look at the [brunch deals in Tenerife](/en/brunch-deals-tenerife) and the [sweets and coffee](/en/category/dulces) category: local cafés, patisseries and restaurants with vouchers so you can have breakfast for less.
 
 *Cover photo: [Constance Chen theskyandthesea](https://commons.wikimedia.org/wiki/File:Eggs_Benedict_(Unsplash).jpg) · CC0*

@@ -107,7 +107,7 @@ Asciugamano e accappatoio di solito sono inclusi, ma verifica al momento della p
 
 ## Quando andare e quanto costa
 
-In settimana e di mattina c'è di solito meno gente. Nel fine settimana si riempiono di residenti, e nei giorni nuvolosi di turisti che non vanno in spiaggia. Se cerchi tranquillità, evita il sabato pomeriggio. La spa è anche un'ottima idea quando piove o tira vento; trovi altre idee in [cosa fare a Tenerife quando piove](/it/tenerife-quando-piove) e nella guida a [Tenerife in inverno](/it/blog/tenerife-in-inverno-cosa-fare).
+In settimana e di mattina c'è di solito meno gente. Nel fine settimana si riempiono di residenti, e nei giorni nuvolosi di turisti che non vanno in spiaggia. Se cerchi tranquillità, evita il sabato pomeriggio. La spa è anche un'ottima idea quando piove o tira vento; trovi altre idee in [cosa fare a Tenerife quando piove](/it/offerte-giorno-di-pioggia-tenerife) e nella guida a [Tenerife in inverno](/it/blog/tenerife-in-inverno-cosa-fare).
 
 I prezzi cambiano molto in base all'hotel, alla stagione e al giorno. Come riferimento approssimativo:
 

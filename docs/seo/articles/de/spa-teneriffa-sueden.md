@@ -107,7 +107,7 @@ Handtuch und Bademantel sind meist inklusive, aber frag bei der Buchung nach. Im
 
 ## Wann hingehen und was es kostet
 
-Unter der Woche und vormittags ist meist weniger los. Am Wochenende kommen viele Residenten, und an bewölkten Tagen Urlauber, die nicht an den Strand gehen. Wenn du Ruhe willst, meide den Samstagnachmittag. Ein Spa ist auch ein gutes Programm, wenn es regnet oder windig ist; mehr Ideen findest du in [was man auf Teneriffa bei Regen unternehmen kann](/de/teneriffa-bei-regen) und im Guide zu [Teneriffa im Winter](/de/blog/teneriffa-im-winter).
+Unter der Woche und vormittags ist meist weniger los. Am Wochenende kommen viele Residenten, und an bewölkten Tagen Urlauber, die nicht an den Strand gehen. Wenn du Ruhe willst, meide den Samstagnachmittag. Ein Spa ist auch ein gutes Programm, wenn es regnet oder windig ist; mehr Ideen findest du in [was man auf Teneriffa bei Regen unternehmen kann](/de/regentag-angebote-teneriffa) und im Guide zu [Teneriffa im Winter](/de/blog/teneriffa-im-winter).
 
 Die Preise schwanken stark je nach Hotel, Saison und Wochentag. Als ungefähre Orientierung:
 
@@ -143,6 +143,6 @@ Das hängt vom Spa ab. Viele lassen im Nassbereich nur Erwachsene oder Jugendlic
 
 Badesachen, Badeschlappen und, falls verlangt, eine Badekappe. Handtuch und Bademantel sind meist inklusive, aber es lohnt sich, das bei der Buchung zu klären.
 
-Lust abzuschalten? Schau dir die [Spa-Angebote auf Teneriffa](/de/spa-teneriffa) und die Kategorie [Wellness](/de/kategorie/bienestar) an: Wasserlandschaften, Massagen und Pakete für zwei von lokalen Betrieben mit Gutschein.
+Lust abzuschalten? Schau dir die [Spa-Angebote auf Teneriffa](/de/spa-angebote-teneriffa) und die Kategorie [Wellness](/de/kategorie/bienestar) an: Wasserlandschaften, Massagen und Pakete für zwei von lokalen Betrieben mit Gutschein.
 
 *Titelbild: [Dreol](https://commons.wikimedia.org/wiki/File:Playa_Del_Duque_-_panoramio.jpg) · CC BY-SA 3.0*

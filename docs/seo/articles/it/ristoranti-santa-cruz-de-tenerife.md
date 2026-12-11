@@ -102,7 +102,7 @@ Tenerife conta diversi ristoranti stellati Michelin, distribuiti tra il sud, il 
 
 Altre idee in [cena romantica a Tenerife](/it/cena-romantica-tenerife) o, se è un regalo, in [regali a Tenerife](/it/regali-tenerife).
 
-Il brunch è ormai un appuntamento fisso del fine settimana nella capitale. Ci sono caffetterie specialty e locali da brunch in centro, nella zona della Rambla e vicino al Parque García Sanabria, con uova, toast, pancake, spremute e buon caffè. Il sabato e la domenica a metà mattina si riempiono: prenota se il locale lo permette. Altro in [brunch a Tenerife](/it/brunch-tenerife).
+Il brunch è ormai un appuntamento fisso del fine settimana nella capitale. Ci sono caffetterie specialty e locali da brunch in centro, nella zona della Rambla e vicino al Parque García Sanabria, con uova, toast, pancake, spremute e buon caffè. Il sabato e la domenica a metà mattina si riempiono: prenota se il locale lo permette. Altro in [brunch a Tenerife](/it/offerte-brunch-tenerife).
 
 ## Colazione e merenda come nella capitale
 

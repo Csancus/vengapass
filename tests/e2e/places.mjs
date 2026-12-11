@@ -18,7 +18,7 @@ const SEG = { es: "tenerife", en: "tenerife", fr: "tenerife", de: "teneriffa", i
 const TODO = { es: "que-hacer", en: "things-to-do", fr: "que-faire", de: "unternehmungen", it: "cosa-fare", ru: "chem-zanyatsya" };
 const PHOTO = { es: "Foto", en: "Photo", fr: "Photo", de: "Bild", it: "Foto", ru: "Фото" };
 // The landing that owns "what to do in Tenerife" (the island has no things-to-do page of its own).
-const LANDING_TODO = { es: "/que-hacer-en-tenerife", en: "/en/things-to-do-in-tenerife", fr: "/fr/que-faire-a-tenerife", de: "/de/unternehmungen-teneriffa", it: "/it/cosa-fare-a-tenerife", ru: "/ru/chto-delat-na-tenerife" };
+const LANDING_TODO = { es: "/que-hacer-en-tenerife", en: "/en/tenerife-activity-deals", fr: "/fr/offres-activites-tenerife", de: "/de/unternehmungen-teneriffa", it: "/it/offerte-attivita-tenerife", ru: "/ru/chto-delat-na-tenerife" };
 const pre = (l) => (l === "es" ? "" : `/${l}`);
 const U = {
   island: (l) => `${pre(l)}/${SEG[l]}`,
@@ -241,8 +241,8 @@ await step("content links", async () => {
 const CAT_SEG = { es: "categoria-producto", en: "category", fr: "categorie", de: "kategorie", it: "categoria", ru: "kategoriya" };
 const CATS = ["restaurantes", "bebidas", "dulces", "experiencias", "bienestar", "fiesta"];
 const LANDING = {
-  spa: { es: "/spa-tenerife", en: "/en/spa-deals-tenerife", fr: "/fr/offres-spa-tenerife", de: "/de/spa-teneriffa", it: "/it/offerte-spa-tenerife", ru: "/ru/spa-na-tenerife" },
-  night: { es: "/que-hacer-en-tenerife-de-noche", en: "/en/tenerife-nightlife", fr: "/fr/tenerife-la-nuit", de: "/de/teneriffa-nachtleben", it: "/it/tenerife-di-notte", ru: "/ru/nochnaya-zhizn-tenerife" },
+  spa: { es: "/spa-tenerife", en: "/en/spa-deals-tenerife", fr: "/fr/offres-spa-tenerife", de: "/de/spa-angebote-teneriffa", it: "/it/offerte-spa-tenerife", ru: "/ru/spa-na-tenerife" },
+  night: { es: "/que-hacer-en-tenerife-de-noche", en: "/en/nightlife-deals-tenerife", fr: "/fr/tenerife-la-nuit", de: "/de/nachtleben-angebote-teneriffa", it: "/it/tenerife-di-notte", ru: "/ru/skidki-na-nochnye-razvlecheniya-tenerife" },
 };
 const CAT_LANDING = { bienestar: LANDING.spa, fiesta: LANDING.night, bebidas: LANDING.night };
 const catH1s = new Map();

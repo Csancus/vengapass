@@ -144,6 +144,6 @@ Gli asciugamani si noleggiano all'interno, ma puoi portare il tuo. Ci sono molti
 
 Sì, il parco è aperto tutto l'anno e d'inverno di solito c'è meno gente. Scegli una giornata di sole, porta una felpa per le ore all'ombra e tieni presente che chiude prima che d'estate.
 
-Se vuoi completare la giornata con altre attività in famiglia, trovi idee e sconti in [attività con bambini a Tenerife](/it/tenerife-con-bambini).
+Se vuoi completare la giornata con altre attività in famiglia, trovi idee e sconti in [attività con bambini a Tenerife](/it/offerte-famiglie-tenerife).
 
 *Foto di copertina: [Wouter Hagens](https://commons.wikimedia.org/wiki/File:A0455_Tenerife,_Siam_Park_aerial_view.jpg) · CC BY-SA 4.0*

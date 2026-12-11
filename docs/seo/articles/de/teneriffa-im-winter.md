@@ -105,7 +105,7 @@ Heb dir die Tage mit der klarsten Vorhersage für den Teide und lange Touren auf
 
 Wenn es im Norden regnet, scheint im Süden oft weiter die Sonne, und umgekehrt. Schau in die Vorhersage nach Gegenden und fahr los: In einer Stunde Autofahrt wechselst du das Wetter.
 
-Ist es auf der ganzen Insel grau, gibt es gute Programme unter Dach: das Museo de la Ciencia y el Cosmos in La Laguna, das Museo de la Naturaleza y Arqueología in Santa Cruz, das Auditorio de Tenerife, das Pinguinhaus im Loro Parque oder den Mercado de Nuestra Señora de África für einen Imbiss. Mehr Ideen findest du in [was man auf Teneriffa bei Regen unternehmen kann](/de/teneriffa-bei-regen).
+Ist es auf der ganzen Insel grau, gibt es gute Programme unter Dach: das Museo de la Ciencia y el Cosmos in La Laguna, das Museo de la Naturaleza y Arqueología in Santa Cruz, das Auditorio de Tenerife, das Pinguinhaus im Loro Parque oder den Mercado de Nuestra Señora de África für einen Imbiss. Mehr Ideen findest du in [was man auf Teneriffa bei Regen unternehmen kann](/de/regentag-angebote-teneriffa).
 
 <figure><img src="/top10/lluvia/museo-ciencia-sala.webp" alt="Interaktiver Ausstellungssaal im Museo de la Ciencia y el Cosmos, La Laguna" width="1200" height="800"><figcaption>Das Museo de la Ciencia y el Cosmos in La Laguna, ein sicheres Programm für einen Regentag. Foto: <a href="https://commons.wikimedia.org/wiki/File:Museo_de_la_Ciencia_y_El_Cosmos_exposition.jpg">ArticCynda</a> · CC BY-SA 4.0</figcaption></figure>
 

@@ -105,7 +105,7 @@ Tieni i giorni con le previsioni più limpide per il Teide e i percorsi lunghi, 
 
 Quando piove al nord, spesso al sud c'è ancora il sole, e viceversa. Guarda le previsioni per zona e spostati: in un'ora di auto cambi meteo.
 
-Se la giornata è grigia su tutta l'isola, ci sono buone idee al coperto: il Museo de la Ciencia y el Cosmos di La Laguna, il Museo de la Naturaleza y Arqueología a Santa Cruz, l'Auditorio de Tenerife, il pinguinario del Loro Parque o il Mercado de Nuestra Señora de África per mangiare qualcosa. Trovi altre idee in [cosa fare a Tenerife quando piove](/it/tenerife-quando-piove).
+Se la giornata è grigia su tutta l'isola, ci sono buone idee al coperto: il Museo de la Ciencia y el Cosmos di La Laguna, il Museo de la Naturaleza y Arqueología a Santa Cruz, l'Auditorio de Tenerife, il pinguinario del Loro Parque o il Mercado de Nuestra Señora de África per mangiare qualcosa. Trovi altre idee in [cosa fare a Tenerife quando piove](/it/offerte-giorno-di-pioggia-tenerife).
 
 <figure><img src="/top10/lluvia/museo-ciencia-sala.webp" alt="Sala interattiva del Museo della Scienza e del Cosmo, La Laguna" width="1200" height="800"><figcaption>Il Museo de la Ciencia y el Cosmos di La Laguna, una scelta sicura per una giornata di pioggia. Foto: <a href="https://commons.wikimedia.org/wiki/File:Museo_de_la_Ciencia_y_El_Cosmos_exposition.jpg">ArticCynda</a> · CC BY-SA 4.0</figcaption></figure>
 
@@ -139,7 +139,7 @@ Non tutti, ma è normale che nevichi qualche volta tra dicembre e marzo. Quando 
 
 Febbraio ha il carnevale di Santa Cruz, i mandorli in fiore a ovest e un tempo ottimo per camminare. È un buon mese per abbinare il mare al sud, il trekking e qualche notte di festa.
 
-Con le giornate limpide dell'inverno, percorrere Anaga e i suoi belvedere è una delle cose più belle da fare sull'isola, e il nostro tour guidato in moto lo rende facile. Per il resto del viaggio trovi altre idee in [cosa fare a Tenerife](/it/cosa-fare-a-tenerife).
+Con le giornate limpide dell'inverno, percorrere Anaga e i suoi belvedere è una delle cose più belle da fare sull'isola, e il nostro tour guidato in moto lo rende facile. Per il resto del viaggio trovi altre idee in [cosa fare a Tenerife](/it/offerte-attivita-tenerife).
 
 <div data-block="offer-card" data-slug="tour-guiado-en-moto-por-anaga-bosques-miradores-y-carreteras-unicas"></div>
 

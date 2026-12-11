@@ -145,6 +145,6 @@ Yes, especially for the penguins, the parrots and the shows. Bring a pushchair, 
 
 Yes, with the Twin Ticket, which includes one visit to each park on different days. They're at opposite ends of the island, so don't do them on the same day.
 
-If you're travelling as a family and want more ideas for the rest of the week, you'll find activities and discounts in [things to do with kids in Tenerife](/en/tenerife-with-kids).
+If you're travelling as a family and want more ideas for the rest of the week, you'll find activities and discounts in [things to do with kids in Tenerife](/en/family-deals-tenerife).
 
 *Cover photo: [RaSlaMa](https://commons.wikimedia.org/wiki/File:Eingang_zum_Park.JPG) · CC BY 3.0*

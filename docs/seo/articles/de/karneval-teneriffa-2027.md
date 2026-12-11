@@ -130,6 +130,6 @@ Pflicht ist es nicht, aber fast alle verkleiden sich, auch die Besucher, und es 
 
 Ja, mit Ticket im Recinto Ferial, wobei die gefragtesten schnell ausverkauft sind. Viele werden im kanarischen Fernsehen übertragen, und das Straßenfest ist kostenlos.
 
-Ob Karneval oder nicht: Bei VengaPass findest du [Angebote auf Teneriffa](/de/angebote-teneriffa) zum Essen, Ausgehen und Entdecken der Insel zwischen zwei Festen, und mehr Ideen für den Abend unter [was man auf Teneriffa abends unternehmen kann](/de/teneriffa-nachtleben).
+Ob Karneval oder nicht: Bei VengaPass findest du [Angebote auf Teneriffa](/de/angebote-teneriffa) zum Essen, Ausgehen und Entdecken der Insel zwischen zwei Festen, und mehr Ideen für den Abend unter [was man auf Teneriffa abends unternehmen kann](/de/nachtleben-angebote-teneriffa).
 
 *Titelbild: [Carlos Teixidor Cadenas](https://commons.wikimedia.org/wiki/File:Desfile_del_S%C3%A1bado_de_Carnaval,_en_Santa_Cruz_de_Tenerife.JPG) · CC BY-SA 4.0*

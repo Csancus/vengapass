@@ -141,6 +141,6 @@ To the National Park and the short trails, yes, no problem. The cable car reache
 
 Any time. Spring and autumn are pleasantly warm without being too hot; in summer the south is very hot, and in winter the sea is cooler, though you can go to the beach almost every day.
 
-To make your holiday a success, book a special day out in advance: you'll find ideas and discounts in [days out with kids in Tenerife](/en/tenerife-with-kids).
+To make your holiday a success, book a special day out in advance: you'll find ideas and discounts in [days out with kids in Tenerife](/en/family-deals-tenerife).
 
 *Cover photo: [Carlos Teixidor Cadenas](https://commons.wikimedia.org/wiki/File:La_playa_de_Las_Teresitas,_en_la_isla_de_Tenerife._España._Spain.jpg) · CC BY 4.0*

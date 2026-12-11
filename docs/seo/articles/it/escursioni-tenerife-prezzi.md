@@ -118,7 +118,7 @@ I bambini di solito pagano meno e in alta stagione i prezzi salgono. Confronta s
 - Controlla la politica di cancellazione e se è previsto il rimborso per maltempo.
 - Alterna: un giorno di montagna, uno di mare e uno libero di solito è l'equilibrio perfetto.
 
-Per altre idee, guarda la nostra pagina su [cosa fare a Tenerife](/it/cosa-fare-a-tenerife).
+Per altre idee, guarda la nostra pagina su [cosa fare a Tenerife](/it/offerte-attivita-tenerife).
 
 ## Domande frequenti
 

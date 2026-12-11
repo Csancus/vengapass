@@ -58,7 +58,7 @@ Tapas, die dir oft begegnen:
 - **Oktopus** und **Calamares**.
 - **Pimientos de Padrón** mit grobem Salz.
 
-Eine Tapa kostet meist 3 bis 7 €, eine Portion zum Teilen 8 bis 15 €. Abends verlagert sich das Leben in den Cuadrilátero und einige Straßen der Altstadt. Unter der Woche ist die Stadt ruhig; am Wochenende und während des Semesters ist sie voll. Für den Drink danach schau unter [Teneriffa bei Nacht](/de/teneriffa-nachtleben).
+Eine Tapa kostet meist 3 bis 7 €, eine Portion zum Teilen 8 bis 15 €. Abends verlagert sich das Leben in den Cuadrilátero und einige Straßen der Altstadt. Unter der Woche ist die Stadt ruhig; am Wochenende und während des Semesters ist sie voll. Für den Drink danach schau unter [Teneriffa bei Nacht](/de/nachtleben-angebote-teneriffa).
 
 <figure><img src="/blog/g-es-donde/calle-san-agustin.webp" alt="Die Fußgängerstraße Calle San Agustín mit bunten Kolonialhäusern in der Altstadt von La Laguna" width="1200" height="798"><figcaption>Die Calle San Agustín, eine der Hauptachsen zum Tapas-Essen in der Altstadt. Foto: <a href="https://commons.wikimedia.org/wiki/File:Calle_San_Agustin_(2011).jpg">bea&txm</a> · CC BY 2.0</figcaption></figure>
 

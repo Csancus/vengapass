@@ -144,6 +144,6 @@ Handtücher kannst du im Park leihen, dein eigenes darfst du aber mitbringen. Es
 
 Ja, der Park ist das ganze Jahr geöffnet, und im Winter ist meist weniger los. Such dir einen sonnigen Tag aus, nimm einen Pulli für die Schattenstunden mit und denk daran, dass er früher schließt als im Sommer.
 
-Wenn du den Tag mit weiteren Familienausflügen ergänzen willst, findest du Ideen und Rabatte unter [Unternehmungen mit Kindern auf Teneriffa](/de/teneriffa-mit-kindern).
+Wenn du den Tag mit weiteren Familienausflügen ergänzen willst, findest du Ideen und Rabatte unter [Unternehmungen mit Kindern auf Teneriffa](/de/familien-angebote-teneriffa).
 
 *Titelbild: [Wouter Hagens](https://commons.wikimedia.org/wiki/File:A0455_Tenerife,_Siam_Park_aerial_view.jpg) · CC BY-SA 4.0*

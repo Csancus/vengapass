@@ -102,7 +102,7 @@ Teneriffa hat mehrere Michelin-Sterne-Restaurants, verteilt auf den Süden, den 
 
 Mehr Ideen unter [romantisches Abendessen auf Teneriffa](/de/romantisches-abendessen-teneriffa) oder, wenn es ein Geschenk sein soll, unter [Geschenke auf Teneriffa](/de/geschenke-teneriffa).
 
-Brunch ist in der Hauptstadt längst fester Wochenendplan. Es gibt Specialty-Coffee-Cafés und Brunch-Lokale im Zentrum, an der Rambla und in der Nähe des Parque García Sanabria, mit Eiergerichten, belegten Toasts, Pancakes, frischen Säften und gutem Kaffee. Samstags und sonntags am Vormittag sind sie voll: Reservier, wenn das Lokal es anbietet. Mehr unter [Brunch auf Teneriffa](/de/brunch-teneriffa).
+Brunch ist in der Hauptstadt längst fester Wochenendplan. Es gibt Specialty-Coffee-Cafés und Brunch-Lokale im Zentrum, an der Rambla und in der Nähe des Parque García Sanabria, mit Eiergerichten, belegten Toasts, Pancakes, frischen Säften und gutem Kaffee. Samstags und sonntags am Vormittag sind sie voll: Reservier, wenn das Lokal es anbietet. Mehr unter [Brunch auf Teneriffa](/de/brunch-angebote-teneriffa).
 
 ## Frühstücken und Kaffeepause wie in der Hauptstadt
 

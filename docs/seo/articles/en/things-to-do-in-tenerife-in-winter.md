@@ -140,7 +140,7 @@ Not every year, but it usually snows at some point between December and March. W
 
 February brings the Santa Cruz carnival, almond blossom in the west and excellent walking weather. It's a good month for combining the beach in the south, hiking and the odd night out.
 
-On clear winter days, exploring Anaga and its viewpoints is one of the best things you can do on the island, and our guided motorbike tour makes it easy. For the rest of your trip, there are more ideas in [things to do in Tenerife](/en/things-to-do-in-tenerife).
+On clear winter days, exploring Anaga and its viewpoints is one of the best things you can do on the island, and our guided motorbike tour makes it easy. For the rest of your trip, there are more ideas in [things to do in Tenerife](/en/tenerife-activity-deals).
 
 <div data-block="offer-card" data-slug="tour-guiado-en-moto-por-anaga-bosques-miradores-y-carreteras-unicas"></div>
 

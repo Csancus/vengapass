@@ -103,7 +103,7 @@ Two local things worth trying:
 - **Barraquito:** layered coffee with condensed milk, milk, cinnamon and lemon zest, with or without a liqueur.
 - **Roast pork roll** (bocadillo de pata asada) or cheese with mojo, mid-morning, in a simple old-school bar.
 
-At weekends brunch places fill up between 10 and 12, so get there early or book if you can. More ideas in [brunch in Tenerife](/en/brunch-tenerife).
+At weekends brunch places fill up between 10 and 12, so get there early or book if you can. More ideas in [brunch in Tenerife](/en/brunch-deals-tenerife).
 
 ## Rough prices in Costa Adeje
 

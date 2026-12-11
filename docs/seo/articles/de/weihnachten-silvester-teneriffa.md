@@ -43,7 +43,7 @@ Wo du **Silvester auf Teneriffa** feiern kannst:
 
 <figure><img src="/blog/g-capodanno/plaza-espana-night.webp" alt="Die Plaza de España in Santa Cruz bei Nacht, die Lichter spiegeln sich im Wasserbecken" width="1200" height="571"><figcaption>Die Plaza de España in Santa Cruz, üblicher Schauplatz der Silvesterfeier in der Hauptstadt. Foto: <a href="https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a,_Santa_Cruz_de_Tenerife,_Espa%C3%B1a,_2012-12-15,_DD_05.jpg">Diego Delso</a> · CC BY-SA 3.0</figcaption></figure>
 
-Ein praktischer Tipp: An Silvester ist es in jeder Feiergegend fast unmöglich, ein Taxi oder einen Parkplatz zu finden. Wähl einen Ort, den du von der Unterkunft aus zu Fuß erreichst. Mehr Ideen zum Ausgehen findest du unter [was man auf Teneriffa abends unternehmen kann](/de/teneriffa-nachtleben).
+Ein praktischer Tipp: An Silvester ist es in jeder Feiergegend fast unmöglich, ein Taxi oder einen Parkplatz zu finden. Wähl einen Ort, den du von der Unterkunft aus zu Fuß erreichst. Mehr Ideen zum Ausgehen findest du unter [was man auf Teneriffa abends unternehmen kann](/de/nachtleben-angebote-teneriffa).
 
 ## Festessen an Heiligabend und Silvester
 

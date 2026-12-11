@@ -130,6 +130,6 @@ secondaryKeywords: ["карнавал санта крус де тенерифе"
 
 Да, по билетам в Recinto Ferial, хотя на самые популярные они быстро заканчиваются. Многие события транслирует канарское телевидение, а уличный праздник бесплатный.
 
-Карнавал или нет, в VengaPass есть [предложения на Тенерифе](/ru/skidki-tenerife), чтобы поесть, повеселиться и открыть для себя остров между праздниками, а больше планов на вечер — в разделе [чем заняться на Тенерифе вечером](/ru/nochnaya-zhizn-tenerife).
+Карнавал или нет, в VengaPass есть [предложения на Тенерифе](/ru/skidki-tenerife), чтобы поесть, повеселиться и открыть для себя остров между праздниками, а больше планов на вечер — в разделе [чем заняться на Тенерифе вечером](/ru/skidki-na-nochnye-razvlecheniya-tenerife).
 
 *Фото на обложке: [Carlos Teixidor Cadenas](https://commons.wikimedia.org/wiki/File:Desfile_del_S%C3%A1bado_de_Carnaval,_en_Santa_Cruz_de_Tenerife.JPG) · CC BY-SA 4.0*

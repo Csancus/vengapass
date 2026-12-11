@@ -73,7 +73,7 @@ San Eugenio is the most residential area, up the hill, with apartments and small
 
 A few minutes' drive away is Siam Park, the south's big Thai-themed water park. It has a huge wave pool, a lazy river and slides for every level, from children's areas to the Tower of Power, with a near-vertical 28-metre drop. Buy your ticket in advance and arrive at opening time: it gets packed in high season.
 
-With children, Costa Adeje is one of the easiest places on the island. The Fañabé and Duque beaches have calm water almost all the time, the promenade is flat for pushchairs and there are playgrounds along several stretches. A good typical day: beach in the morning, an early lunch and the water park in the afternoon, when the sun is at its strongest. If the weather turns, which rarely happens in the south, you'll find ideas in [things to do with kids in Tenerife](/en/tenerife-with-kids).
+With children, Costa Adeje is one of the easiest places on the island. The Fañabé and Duque beaches have calm water almost all the time, the promenade is flat for pushchairs and there are playgrounds along several stretches. A good typical day: beach in the morning, an early lunch and the water park in the afternoon, when the sun is at its strongest. If the weather turns, which rarely happens in the south, you'll find ideas in [things to do with kids in Tenerife](/en/family-deals-tenerife).
 
 ## Adeje old town and the Barranco del Infierno
 

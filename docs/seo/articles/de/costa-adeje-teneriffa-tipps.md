@@ -72,7 +72,7 @@ San Eugenio ist das Wohnviertel weiter oben, mit Apartments und kleinen Einkaufs
 
 Wenige Autominuten entfernt liegt der Siam Park, der große Wasserpark des Südens im thailändischen Stil. Er hat ein riesiges Wellenbecken, einen langsamen Fluss und Rutschen für jedes Niveau, von Kinderbereichen bis zum Tower of Power mit einem fast senkrechten Fall von 28 Metern. Kauf das Ticket vorher und sei zur Öffnung da: In der Hochsaison wird es voll.
 
-Mit Kindern gehört Costa Adeje zum Bequemsten auf der Insel. Die Strände von Fañabé und Playa del Duque haben fast immer ruhiges Wasser, die Promenade ist flach für den Kinderwagen, und an mehreren Abschnitten gibt es Spielplätze. Ein guter Tagesplan: vormittags Strand, früh zu Mittag essen und nachmittags in den Wasserpark, wenn die Sonne am stärksten ist. Falls das Wetter umschlägt, was im Süden selten passiert, findest du Ideen unter [Teneriffa mit Kindern](/de/teneriffa-mit-kindern).
+Mit Kindern gehört Costa Adeje zum Bequemsten auf der Insel. Die Strände von Fañabé und Playa del Duque haben fast immer ruhiges Wasser, die Promenade ist flach für den Kinderwagen, und an mehreren Abschnitten gibt es Spielplätze. Ein guter Tagesplan: vormittags Strand, früh zu Mittag essen und nachmittags in den Wasserpark, wenn die Sonne am stärksten ist. Falls das Wetter umschlägt, was im Süden selten passiert, findest du Ideen unter [Teneriffa mit Kindern](/de/familien-angebote-teneriffa).
 
 ## Ortskern von Adeje und der Barranco del Infierno
 

@@ -145,6 +145,6 @@ Ja, vor allem wegen der Pinguine, der Papageien und der Shows. Nimm einen Buggy 
 
 Ja, mit dem Twin Ticket, das je einen Besuch in beiden Parks an verschiedenen Tagen umfasst. Die Parks liegen an entgegengesetzten Enden der Insel, mach sie also nicht am selben Tag.
 
-Wenn du mit Familie reist und mehr Ideen für den Rest der Woche suchst, findest du Ausflüge und Rabatte unter [Unternehmungen mit Kindern auf Teneriffa](/de/teneriffa-mit-kindern).
+Wenn du mit Familie reist und mehr Ideen für den Rest der Woche suchst, findest du Ausflüge und Rabatte unter [Unternehmungen mit Kindern auf Teneriffa](/de/familien-angebote-teneriffa).
 
 *Titelbild: [RaSlaMa](https://commons.wikimedia.org/wiki/File:Eingang_zum_Park.JPG) · CC BY 3.0*

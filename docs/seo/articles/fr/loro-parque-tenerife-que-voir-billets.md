@@ -145,6 +145,6 @@ Oui, surtout pour les manchots, les perroquets et les spectacles. Prenez une pou
 
 Oui, avec le Twin Ticket, qui comprend une visite dans chaque parc à des jours différents. Ils sont aux deux bouts de l’île : ne les faites pas le même jour.
 
-Si vous voyagez en famille et cherchez d’autres idées pour le reste de la semaine, vous trouverez des sorties et des réductions dans [nos activités avec enfants à Tenerife](/fr/tenerife-en-famille).
+Si vous voyagez en famille et cherchez d’autres idées pour le reste de la semaine, vous trouverez des sorties et des réductions dans [nos activités avec enfants à Tenerife](/fr/offres-famille-tenerife).
 
 *Photo de couverture : [RaSlaMa](https://commons.wikimedia.org/wiki/File:Eingang_zum_Park.JPG) · CC BY 3.0*

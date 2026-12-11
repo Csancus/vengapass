@@ -144,6 +144,6 @@ On peut louer des serviettes sur place, mais vous pouvez apporter la vôtre. Les
 
 Oui, le parc est ouvert toute l’année et il y a souvent moins de monde en hiver. Choisissez un jour ensoleillé, prenez un sweat pour les moments à l’ombre et sachez qu’il ferme plus tôt qu’en été.
 
-Pour compléter la journée avec d’autres sorties en famille, vous trouverez des idées et des réductions dans [nos activités avec enfants à Tenerife](/fr/tenerife-en-famille).
+Pour compléter la journée avec d’autres sorties en famille, vous trouverez des idées et des réductions dans [nos activités avec enfants à Tenerife](/fr/offres-famille-tenerife).
 
 *Photo de couverture : [Wouter Hagens](https://commons.wikimedia.org/wiki/File:A0455_Tenerife,_Siam_Park_aerial_view.jpg) · CC BY-SA 4.0*
