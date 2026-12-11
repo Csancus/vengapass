@@ -154,36 +154,70 @@ export const zoneGuides: Record<string, { es: ZoneGuide; en: ZoneGuide }> = {
   "los-cristianos": {
     es: {
       metaTitle: "Qué hacer en Los Cristianos: playas, barcos y restaurantes",
-      metaDesc: "Qué hacer en Los Cristianos: Playa de Las Vistas, ferry a La Gomera, barcos, buceo y restaurantes de pescado. Cómo llegar y planes con niños o de noche.",
-      lead: "Los Cristianos era un pueblo de pescadores y aún se nota en el puerto. Hoy tiene dos playas de arena, un paseo animado y el ferry a La Gomera.",
+      metaDesc: "Qué hacer en Los Cristianos: Playa de Las Vistas, ferry a La Gomera, barcos, buceo, Montaña de Guaza y restaurantes de pescado. Cómo llegar y consejos.",
+      lead: "Los Cristianos era un pueblo de pescadores de Arona y aún se nota en el puerto. Hoy tiene dos playas de arena, un paseo animado de punta a punta y el ferry a La Gomera.",
       sections: [
         {
-          h: "Qué hacer en Los Cristianos",
+          h: "Playas de Los Cristianos",
           p: [
-            "Playa de Las Vistas es amplia y de aguas tranquilas, buena para ir con niños. La playa del pueblo, junto al puerto, es más pequeña y local.",
-            "Del puerto salen barcos para ver cetáceos y el ferry a La Gomera, que se puede visitar en el día. Hay centros de buceo para bautismos e inmersiones.",
-            "Para caminar, el paseo marítimo sigue hasta Playa de las Américas. La Montaña de Guaza tiene sendero con vistas a toda la costa.",
+            "Playa de Las Vistas es amplia, de arena clara y con aguas tranquilas gracias a los espigones. Tiene socorristas y accesos adaptados, así que es buena para ir con niños o con movilidad reducida.",
+            "La playa de Los Cristianos, junto al puerto, es más pequeña y más local. Desde la arena ves entrar y salir los barcos y el ferry.",
+            "Al este del puerto la costa se vuelve de roca y empieza el camino hacia la Montaña de Guaza.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Mejores playas de Tenerife" },
+            { href: "/planes-con-ninos-tenerife", label: "Planes con niños en Tenerife" },
+          ],
+        },
+        {
+          h: "Barcos, buceo y La Gomera",
+          p: [
+            "Del puerto salen barcos para ver calderones y delfines, que viven todo el año en el canal entre Tenerife y La Gomera. El mar suele estar más tranquilo por la mañana.",
+            "Hay centros de buceo para bautismos e inmersiones. El agua es clara y en la costa sur no es raro ver tortugas.",
+            "El ferry a San Sebastián de La Gomera también sale de aquí. La travesía es corta y la isla se visita bien en el día. En temporada alta compra el billete con antelación y consulta los horarios.",
           ],
           links: [
             { href: "/tenerife/los-cristianos/experiencias", label: "Actividades en Los Cristianos" },
-            { href: "/planes-con-ninos-tenerife", label: "Planes con niños en Tenerife" },
+            { href: "/categoria-producto/experiencias", label: "Experiencias en Tenerife" },
+          ],
+        },
+        {
+          h: "Montaña de Guaza y paseos",
+          p: [
+            "La Montaña de Guaza es un monumento natural que se alza sobre el pueblo. Un sendero sube desde el extremo este de Los Cristianos hasta la meseta, con vistas a toda la costa sur y a La Gomera. Es empinado y sin sombra: sube temprano y lleva agua.",
+            "Si prefieres llano, el paseo marítimo sigue hacia el oeste hasta Playa de las Américas y Costa Adeje. Son varios kilómetros junto al mar, con terrazas por el camino.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-rutas-de-senderismo-en-tenerife", label: "Rutas de senderismo en Tenerife" },
+            { href: "/tenerife/top-10/que-hacer-gratis-en-tenerife", label: "Qué hacer gratis en Tenerife" },
           ],
         },
         {
           h: "Restaurantes en Los Cristianos",
           p: [
             "Lo típico aquí es el pescado y el marisco cerca del puerto. En las calles de detrás del paseo hay tascas, pizzerías y cocina internacional a precios más contenidos.",
-            "Después de comer, una heladería en el paseo es casi obligatoria.",
+            "Por la tarde, el paseo junto al puerto es el sitio para un café viendo llegar el ferry. Y después de comer, una heladería en el paseo es casi obligatoria.",
           ],
           links: [
             { href: "/tenerife/los-cristianos/restaurantes", label: "Restaurantes en Los Cristianos" },
             { href: "/tenerife/los-cristianos/dulces", label: "Helados y dulces en Los Cristianos" },
+            { href: "/donde-comer-en-tenerife", label: "Dónde comer en Tenerife" },
           ],
         },
         {
-          h: "Cómo llegar",
+          h: "Los Cristianos con niños",
+          p: [
+            "Playa de Las Vistas es de las más cómodas del sur para ir con niños: arena, agua tranquila y todo a mano. Una salida corta en barco para ver delfines suele gustar a cualquier edad.",
+            "Siam Park está a unos 10 minutos en coche. Y el paseo, llano y sin coches, sirve para ir en carrito o en bici de niño.",
+          ],
+          links: [{ href: "/tenerife/top-10/que-hacer-en-tenerife-con-ninos", label: "Qué hacer en Tenerife con niños" }],
+        },
+        {
+          h: "Cómo llegar y moverse",
           p: [
             "Desde el aeropuerto Tenerife Sur hay unos 15 minutos por la TF-1. La estación de guaguas de TITSA tiene líneas a Santa Cruz, Costa Adeje y Los Gigantes.",
+            "El centro se recorre a pie. Aparcar cerca del puerto es complicado, sobre todo a las horas del ferry: mejor dejar el coche algo más arriba y bajar andando.",
+            "Mucha gente vive aquí todo el año, así que el pueblo no se apaga fuera de temporada.",
           ],
           links: [
             { href: "/tenerife/playa-de-las-americas", label: "Playa de las Américas" },
@@ -195,40 +229,75 @@ export const zoneGuides: Record<string, { es: ZoneGuide; en: ZoneGuide }> = {
         { q: "¿Qué hacer en Los Cristianos con niños?", a: "Playa de Las Vistas, una excursión en barco para ver delfines y un helado en el paseo. Siam Park está a 10 minutos en coche." },
         { q: "¿Se puede ir a La Gomera en el día desde Los Cristianos?", a: "Sí. El ferry sale del puerto de Los Cristianos y llega a San Sebastián de La Gomera. Consulta horarios antes de ir." },
         { q: "¿Qué hacer en Los Cristianos de noche?", a: "Cenar en el paseo y tomar algo en las terrazas. Para fiesta, Las Verónicas en Playa de las Américas queda a un paseo." },
+        { q: "¿Cómo subir a la Montaña de Guaza?", a: "El sendero sale del extremo este de Los Cristianos. Es empinado y sin sombra: ve temprano, con buen calzado y agua. Desde arriba se ve toda la costa sur." },
       ],
     },
     en: {
       metaTitle: "Things to do in Los Cristianos: beaches, boats, restaurants",
-      metaDesc: "Things to do in Los Cristianos: Las Vistas beach, the ferry to La Gomera, boat trips, diving and seafood restaurants. Getting there, kids and nights out.",
-      lead: "Los Cristianos started as a fishing village and the harbour still shows it. Today it has two sandy beaches, a lively promenade and the ferry to La Gomera.",
+      metaDesc: "Things to do in Los Cristianos: Las Vistas beach, the La Gomera ferry, boat trips, diving, Montaña de Guaza and seafood restaurants. Getting there and tips.",
+      lead: "Los Cristianos started as a fishing village in Arona and the harbour still shows it. Today it has two sandy beaches, a lively promenade from end to end and the ferry to La Gomera.",
       sections: [
         {
-          h: "Things to do in Los Cristianos",
+          h: "Los Cristianos beaches",
           p: [
-            "Playa de Las Vistas is wide with calm water, good for children. The town beach next to the harbour is smaller and more local.",
-            "Whale-watching boats and the La Gomera ferry leave from the port, and La Gomera works as a day trip. Dive centres run try-dives and boat dives.",
-            "The promenade carries on to Playa de las Américas. Montaña de Guaza has a path with views along the whole coast.",
+            "Playa de Las Vistas is wide, with light sand and calm water thanks to the breakwaters. It has lifeguards and adapted access, so it works well with kids or reduced mobility.",
+            "The town beach next to the harbour is smaller and more local. From the sand you watch the boats and the ferry come and go.",
+            "East of the harbour the coast turns rocky and the path towards Montaña de Guaza begins.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Best beaches in Tenerife" },
+            { href: "/planes-con-ninos-tenerife", label: "Tenerife with kids" },
+          ],
+        },
+        {
+          h: "Boats, diving and La Gomera",
+          p: [
+            "Boats leave the port to see pilot whales and dolphins, which live all year in the channel between Tenerife and La Gomera. The sea is usually calmer in the morning.",
+            "Dive centres run try-dives and boat dives. The water is clear, and turtles are not a rare sight on the south coast.",
+            "The ferry to San Sebastián de La Gomera leaves from here too. The crossing is short and the island works well as a day trip. In high season, buy tickets ahead and check the timetable.",
           ],
           links: [
             { href: "/tenerife/los-cristianos/experiencias", label: "Activities in Los Cristianos" },
-            { href: "/planes-con-ninos-tenerife", label: "Tenerife with kids" },
+            { href: "/categoria-producto/experiencias", label: "Experiences in Tenerife" },
+          ],
+        },
+        {
+          h: "Montaña de Guaza and walks",
+          p: [
+            "Montaña de Guaza is a protected natural monument rising above the town. A path climbs from the eastern end of Los Cristianos to the plateau, with views over the whole south coast and La Gomera. It's steep with no shade: start early and bring water.",
+            "If you'd rather stay flat, the promenade runs west to Playa de las Américas and Costa Adeje. That's several kilometres by the sea, with terraces along the way.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-rutas-de-senderismo-en-tenerife", label: "Hiking trails in Tenerife" },
+            { href: "/tenerife/top-10/que-hacer-gratis-en-tenerife", label: "Free things to do in Tenerife" },
           ],
         },
         {
           h: "Los Cristianos restaurants",
           p: [
             "Fish and seafood near the harbour is the local thing. The streets behind the seafront have tapas bars, pizzerias and international food at lower prices.",
-            "An ice cream on the promenade after lunch is more or less compulsory.",
+            "In the afternoon, the harbour promenade is the place for a coffee while the ferry comes in. And an ice cream on the seafront after lunch is more or less compulsory.",
           ],
           links: [
             { href: "/tenerife/los-cristianos/restaurantes", label: "Los Cristianos restaurant deals" },
             { href: "/tenerife/los-cristianos/dulces", label: "Ice cream and sweets in Los Cristianos" },
+            { href: "/donde-comer-en-tenerife", label: "Where to eat in Tenerife" },
           ],
         },
         {
-          h: "Getting there",
+          h: "Los Cristianos with kids",
+          p: [
+            "Playa de Las Vistas is one of the easiest beaches in the south with children: sand, calm water and everything close by. A short dolphin-watching trip goes down well at any age.",
+            "Siam Park is about 10 minutes by car. The flat, car-free promenade is good for buggies and kids' bikes.",
+          ],
+          links: [{ href: "/tenerife/top-10/que-hacer-en-tenerife-con-ninos", label: "Things to do in Tenerife with kids" }],
+        },
+        {
+          h: "Getting there and around",
           p: [
             "Tenerife South airport is about 15 minutes away on the TF-1. The TITSA bus station has routes to Santa Cruz, Costa Adeje and Los Gigantes.",
+            "The centre is easy on foot. Parking near the harbour is tricky, especially around ferry times: leave the car higher up and walk down.",
+            "Plenty of people live here all year, so the town doesn't shut down out of season.",
           ],
           links: [
             { href: "/tenerife/playa-de-las-americas", label: "Playa de las Américas" },
@@ -240,6 +309,7 @@ export const zoneGuides: Record<string, { es: ZoneGuide; en: ZoneGuide }> = {
         { q: "What can you do in Los Cristianos with kids?", a: "Las Vistas beach, a dolphin-watching boat and an ice cream on the promenade. Siam Park is about 10 minutes by car." },
         { q: "Can you visit La Gomera as a day trip from Los Cristianos?", a: "Yes. Ferries run from Los Cristianos port to San Sebastián de La Gomera. Check the timetable before you go." },
         { q: "What is Los Cristianos like at night?", a: "Dinner on the seafront and drinks on the terraces. For clubs, Las Verónicas in Playa de las Américas is a short walk away." },
+        { q: "How do you climb Montaña de Guaza?", a: "The path starts at the eastern end of Los Cristianos. It's steep with no shade: go early, with good shoes and water. From the top you see the whole south coast." },
       ],
     },
   },
@@ -247,24 +317,50 @@ export const zoneGuides: Record<string, { es: ZoneGuide; en: ZoneGuide }> = {
   "playa-de-las-americas": {
     es: {
       metaTitle: "Qué hacer en Playa de las Américas: fiesta y restaurantes",
-      metaDesc: "Qué hacer en Playa de las Américas: playas de surf, Las Verónicas, ocio nocturno, restaurantes y planes de día. Cómo llegar y consejos para salir de noche.",
-      lead: "Playa de las Américas es la zona con más ambiente del sur. De día hay playa y surf. De noche, terrazas, coctelerías y discotecas a pocos pasos del mar.",
+      metaDesc: "Qué hacer en Playa de las Américas: Playa de Troya, El Camisón, surf, Las Verónicas, ocio nocturno y restaurantes. Cómo llegar y consejos para salir de noche.",
+      lead: "Playa de las Américas es la zona con más ambiente del sur y se reparte entre Arona y Adeje. De día hay playa y surf. De noche, terrazas, coctelerías y discotecas a pocos pasos del mar.",
       sections: [
         {
-          h: "Qué hacer de día",
+          h: "Playas de Las Américas",
           p: [
-            "Playa de Troya y Playa del Camisón son las más cómodas para bañarse. En la zona del Conquistador y La Izquierda hay olas y escuelas de surf.",
-            "Siam Park está al lado, entre Las Américas y Costa Adeje. Del puerto de Los Cristianos y de Puerto Colón salen barcos para ver cetáceos.",
+            "Playa de Troya, en el lado de Adeje, tiene arena, hamacas y aguas protegidas. Es la más cómoda para bañarse y también la que más se llena.",
+            "Playa del Camisón, en el lado de Arona, es más tranquila y enlaza por el paseo con Los Cristianos. Entre una y otra hay tramos de roca y pequeñas playas de arena oscura.",
+            "El paseo marítimo recorre toda la costa. Puedes ir andando desde Los Cristianos hasta Costa Adeje sin pisar la carretera, con terrazas y sitios para bañarte por el camino.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Mejores playas de Tenerife" },
+            { href: "/tenerife/los-cristianos", label: "Los Cristianos" },
+          ],
+        },
+        {
+          h: "Surf en Playa de las Américas",
+          p: [
+            "Es una de las zonas de surf más conocidas de la isla. La Izquierda y El Conquistador son olas sobre fondo de roca, mejor para gente con nivel.",
+            "Para empezar hay escuelas que te llevan al pico más suave según el día y te dejan tabla y neopreno. Las olas dependen del mar de fondo y cambian mucho de un día a otro.",
+            "Si entras por roca, usa escarpines. Y respeta el orden en el pico: los locales lo agradecen.",
           ],
           links: [
             { href: "/tenerife/playa-de-las-americas/experiencias", label: "Actividades en Las Américas" },
+            { href: "/categoria-producto/experiencias", label: "Experiencias en Tenerife" },
+          ],
+        },
+        {
+          h: "Qué hacer de día",
+          p: [
+            "Siam Park está al lado, en el límite con Costa Adeje. Del puerto de Los Cristianos y de Puerto Colón salen barcos para ver cetáceos, a pocos minutos en coche o andando por el paseo.",
+            "El Teide está a alrededor de una hora por carretera. Si el día sale gris o con viento, un spa o una comida larga son buen plan B.",
+          ],
+          links: [
+            { href: "/tenerife/teide", label: "Parque Nacional del Teide" },
+            { href: "/que-hacer-en-tenerife-cuando-llueve", label: "Qué hacer en Tenerife cuando llueve" },
           ],
         },
         {
           h: "Ocio nocturno",
           p: [
-            "Las Verónicas concentra discotecas y bares de copas frente a la playa. La zona de la Golden Mile tiene terrazas y música en directo.",
-            "La noche empieza tarde. Muchos locales no se llenan antes de la una.",
+            "Las Verónicas concentra discotecas y bares de copas frente a la playa. La Golden Mile, la zona comercial paralela al paseo, tiene tiendas de día y terrazas con música en directo de noche.",
+            "La noche empieza tarde. Muchos locales no se llenan antes de la una. Lo habitual es cenar en el paseo, tomar algo en una coctelería o una azotea y seguir después.",
+            "Para volver, mejor taxi o andando por el paseo. Hay paradas de taxi junto a las zonas de ocio.",
           ],
           links: [
             { href: "/tenerife/playa-de-las-americas/fiesta", label: "Fiesta en Playa de las Américas" },
@@ -275,16 +371,19 @@ export const zoneGuides: Record<string, { es: ZoneGuide; en: ZoneGuide }> = {
         {
           h: "Restaurantes en Playa de las Américas",
           p: [
-            "Hay mucha cocina internacional pensada para el turista. Para comer algo más canario, aléjate un par de calles del paseo o acércate a Los Cristianos.",
+            "Hay mucha cocina internacional pensada para el turista: asadores, italianos, cocina asiática y desayunos a cualquier hora en los centros comerciales del paseo.",
+            "Para comer algo más canario, aléjate un par de calles del paseo o acércate a Los Cristianos, donde hay más pescado junto al puerto.",
           ],
           links: [
             { href: "/tenerife/playa-de-las-americas/restaurantes", label: "Restaurantes en Las Américas" },
+            { href: "/donde-comer-en-tenerife", label: "Dónde comer en Tenerife" },
           ],
         },
         {
-          h: "Cómo llegar",
+          h: "Cómo llegar y moverse",
           p: [
             "Desde Tenerife Sur hay unos 20 minutos por la TF-1. Las guaguas de TITSA paran en la avenida principal y conectan con Santa Cruz y el resto del sur.",
+            "Dentro de la zona casi todo se hace a pie. El coche complica más que ayuda: aparcar cerca del paseo es difícil, sobre todo por la noche.",
           ],
           links: [
             { href: "/tenerife/los-cristianos", label: "Los Cristianos" },
@@ -293,31 +392,59 @@ export const zoneGuides: Record<string, { es: ZoneGuide; en: ZoneGuide }> = {
         },
       ],
       faq: [
-        { q: "¿Qué hacer en Playa de las Américas de noche?", a: "Las Verónicas es el centro de la fiesta, con discotecas y bares de copas. Antes, cena en una terraza del paseo." },
+        { q: "¿Qué hacer en Playa de las Américas de noche?", a: "Las Verónicas es el centro de la fiesta, con discotecas y bares de copas. Antes, cena en una terraza del paseo y toma algo en una coctelería." },
         { q: "¿Qué hacer en Playa de las Américas si llueve?", a: "Llueve poco en el sur, pero si pasa, un spa o un plan gastronómico funcionan bien. Consulta nuestras ideas para días de lluvia." },
-        { q: "¿Hay surf en Playa de las Américas?", a: "Sí. Es una de las zonas de surf más conocidas de la isla, con escuelas para principiantes." },
+        { q: "¿Hay surf en Playa de las Américas?", a: "Sí. Es una de las zonas de surf más conocidas de la isla, con olas de roca para gente con nivel y escuelas para principiantes." },
+        { q: "¿Playa de las Américas es buena para familias?", a: "De día, sí: Playa de Troya y el paseo son cómodos con niños y Siam Park está al lado. Para dormir tranquilo, busca alojamiento lejos de Las Verónicas." },
+        { q: "¿Se puede ir andando de Las Américas a Los Cristianos?", a: "Sí. El paseo marítimo une las dos zonas por la costa, pasando por Playa del Camisón. Es un paseo llano y agradable." },
       ],
     },
     en: {
       metaTitle: "Things to do in Playa de las Américas: nightlife, food",
-      metaDesc: "Things to do in Playa de las Américas: surf beaches, Las Verónicas, nightlife, restaurants and daytime plans. How to get there and tips for a night out.",
-      lead: "Playa de las Américas is the busiest part of the south. Beach and surf by day, and terraces, cocktail bars and clubs a few steps from the sea at night.",
+      metaDesc: "Things to do in Playa de las Américas: Playa de Troya, El Camisón, surfing, Las Verónicas, nightlife and restaurants. Getting there and night-out tips.",
+      lead: "Playa de las Américas is the busiest part of the south, split between Arona and Adeje. Beach and surf by day; terraces, cocktail bars and clubs a few steps from the sea at night.",
       sections: [
         {
-          h: "Daytime",
+          h: "Las Américas beaches",
           p: [
-            "Playa de Troya and Playa del Camisón are the easiest for swimming. Around El Conquistador and La Izquierda there are waves and surf schools.",
-            "Siam Park is right next door, between Las Américas and Costa Adeje. Whale-watching boats leave from Los Cristianos and Puerto Colón.",
+            "Playa de Troya, on the Adeje side, has sand, sunbeds and sheltered water. It's the easiest beach for a swim and also the busiest.",
+            "Playa del Camisón, on the Arona side, is quieter and links up with Los Cristianos along the promenade. In between there are rocky stretches and small dark-sand beaches.",
+            "The seafront path runs the whole length of the coast. You can walk from Los Cristianos to Costa Adeje without touching a road, with terraces and swimming spots along the way.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Best beaches in Tenerife" },
+            { href: "/tenerife/los-cristianos", label: "Los Cristianos" },
+          ],
+        },
+        {
+          h: "Surfing in Playa de las Américas",
+          p: [
+            "It's one of the best-known surf areas on the island. La Izquierda and El Conquistador are reef breaks over rock, better for experienced surfers.",
+            "Beginners can join a school, which picks the gentlest break of the day and provides board and wetsuit. Waves depend on the swell and change a lot from day to day.",
+            "Wear reef booties if you go in over rocks. And respect the line-up: the locals notice.",
           ],
           links: [
             { href: "/tenerife/playa-de-las-americas/experiencias", label: "Activities in Las Américas" },
+            { href: "/categoria-producto/experiencias", label: "Experiences in Tenerife" },
+          ],
+        },
+        {
+          h: "Daytime",
+          p: [
+            "Siam Park is right next door, on the border with Costa Adeje. Whale-watching boats leave from Los Cristianos and Puerto Colón, a few minutes away by car or on foot along the promenade.",
+            "Teide is around an hour's drive. If the day turns grey or windy, a spa or a long lunch makes a good plan B.",
+          ],
+          links: [
+            { href: "/tenerife/teide", label: "Teide National Park" },
+            { href: "/que-hacer-en-tenerife-cuando-llueve", label: "Things to do in Tenerife when it rains" },
           ],
         },
         {
           h: "Nightlife",
           p: [
-            "Las Verónicas is the strip of clubs and bars facing the beach. The Golden Mile has terraces and live music.",
-            "Nights start late. Many places don't fill up before 1am.",
+            "Las Verónicas is the strip of clubs and bars facing the beach. The Golden Mile, the shopping area parallel to the promenade, has shops by day and terraces with live music at night.",
+            "Nights start late. Many places don't fill up before 1am. The usual plan is dinner on the seafront, a drink at a cocktail bar or rooftop, then on from there.",
+            "To get back, take a taxi or walk along the promenade. There are taxi ranks next to the nightlife areas.",
           ],
           links: [
             { href: "/tenerife/playa-de-las-americas/fiesta", label: "Playa de las Américas nightlife" },
@@ -328,16 +455,19 @@ export const zoneGuides: Record<string, { es: ZoneGuide; en: ZoneGuide }> = {
         {
           h: "Playa de las Américas restaurants",
           p: [
-            "Most menus are international and aimed at visitors. For Canarian food, walk a couple of streets back from the seafront or head to Los Cristianos.",
+            "Most menus are international and aimed at visitors: steakhouses, Italian, Asian food and all-day breakfasts in the shopping centres along the promenade.",
+            "For Canarian food, walk a couple of streets back from the seafront or head to Los Cristianos, where there's more fish by the harbour.",
           ],
           links: [
             { href: "/tenerife/playa-de-las-americas/restaurantes", label: "Restaurant deals in Las Américas" },
+            { href: "/donde-comer-en-tenerife", label: "Where to eat in Tenerife" },
           ],
         },
         {
-          h: "Getting there",
+          h: "Getting there and around",
           p: [
             "Tenerife South airport is about 20 minutes away on the TF-1. TITSA buses stop on the main avenue and connect with Santa Cruz and the rest of the south.",
+            "Inside the resort you can walk almost everywhere. A car is more trouble than help: parking near the seafront is hard, especially at night.",
           ],
           links: [
             { href: "/tenerife/los-cristianos", label: "Los Cristianos" },
@@ -346,9 +476,11 @@ export const zoneGuides: Record<string, { es: ZoneGuide; en: ZoneGuide }> = {
         },
       ],
       faq: [
-        { q: "Where do people go out in Playa de las Américas?", a: "Las Verónicas is the heart of it, with clubs and bars. Have dinner on a seafront terrace first." },
+        { q: "Where do people go out in Playa de las Américas?", a: "Las Verónicas is the heart of it, with clubs and bars. Have dinner on a seafront terrace and a cocktail first." },
         { q: "What can you do in Playa de las Américas when it rains?", a: "It rarely rains in the south, but if it does, a spa or a food plan works well. See our rainy-day ideas." },
-        { q: "Can you surf in Playa de las Américas?", a: "Yes. It's one of the best-known surf areas on the island, with schools for beginners." },
+        { q: "Can you surf in Playa de las Américas?", a: "Yes. It's one of the best-known surf areas on the island, with reef breaks for experienced surfers and schools for beginners." },
+        { q: "Is Playa de las Américas good for families?", a: "By day, yes: Playa de Troya and the promenade are easy with kids and Siam Park is next door. For quiet nights, stay away from Las Verónicas." },
+        { q: "Can you walk from Las Américas to Los Cristianos?", a: "Yes. The promenade links the two along the coast, past Playa del Camisón. It's a flat, pleasant walk." },
       ],
     },
   },
@@ -356,35 +488,73 @@ export const zoneGuides: Record<string, { es: ZoneGuide; en: ZoneGuide }> = {
   "los-gigantes": {
     es: {
       metaTitle: "Qué hacer en Los Gigantes: acantilados y avistamiento",
-      metaDesc: "Qué hacer en Los Gigantes: barcos bajo los acantilados, avistamiento de delfines y calderones, Playa de la Arena y Masca. Cómo llegar desde el sur.",
-      lead: "Los Gigantes es un pueblo pequeño bajo unos acantilados que caen en vertical al mar. Es uno de los mejores puntos de Europa para ver cetáceos.",
+      metaDesc: "Qué hacer en Los Gigantes: barcos bajo los acantilados, delfines y calderones, Playa de la Arena, atardeceres y Masca. Consejos y cómo llegar desde el sur.",
+      lead: "Los Gigantes es un pueblo pequeño de Santiago del Teide, bajo unos acantilados que caen en vertical al mar. Es uno de los mejores puntos de Europa para ver cetáceos y de los mejores sitios del sur para ver el atardecer.",
       sections: [
         {
-          h: "Qué hacer en Los Gigantes",
+          h: "Barcos y avistamiento de cetáceos",
           p: [
-            "Lo más popular es salir en barco desde el puerto deportivo. Ves los acantilados desde abajo y, casi siempre, calderones tropicales y delfines que viven todo el año entre Tenerife y La Gomera.",
-            "La Playa de la Arena, en Puerto Santiago, es de arena negra y suele tener bandera azul. El mirador de Archipenque da la vista clásica de los acantilados.",
+            "Lo más popular es salir en barco desde el puerto deportivo. Ves los acantilados desde abajo y, casi siempre, calderones tropicales y delfines mulares, que viven todo el año en el canal entre Tenerife y La Gomera.",
+            "Hay salidas cortas de un par de horas y otras más largas que paran a bañarse en una cala bajo los acantilados. Algunas llegan hasta la desembocadura del barranco de Masca. El mar suele estar más tranquilo por la mañana.",
+            "Elige empresas con el distintivo de avistamiento responsable: guardan la distancia con los animales y no los persiguen.",
           ],
           links: [
             { href: "/tenerife/los-gigantes/experiencias", label: "Barcos y actividades en Los Gigantes" },
+            { href: "/categoria-producto/experiencias", label: "Experiencias en Tenerife" },
+          ],
+        },
+        {
+          h: "Playas y piscinas",
+          p: [
+            "La Playa de la Arena, en Puerto Santiago, es de arena negra volcánica y suele tener bandera azul. Tiene servicios y un paseo con terrazas.",
+            "Junto al puerto de Los Gigantes está la pequeña playa de Los Guíos, de arena negra, a los pies del acantilado. A veces se cierra por riesgo de desprendimientos: respeta las señales.",
+            "Junto al puerto también hay piscinas de agua salada, útiles cuando hay oleaje. Con mar movido, mejor no bañarse en la costa de roca.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Mejores playas de Tenerife" },
+            { href: "/tenerife/top-10/piscinas-naturales-de-tenerife", label: "Piscinas naturales de Tenerife" },
+          ],
+        },
+        {
+          h: "Miradores y atardecer",
+          p: [
+            "El mirador de Archipenque, por encima del pueblo, da la vista clásica de los acantilados y el puerto. Ve con luz de tarde, cuando el sol ilumina la pared.",
+            "La costa mira al oeste, así que aquí el sol se pone sobre el mar, con La Gomera enfrente. Las terrazas del puerto y el paseo de Playa de la Arena son buenos sitios para verlo.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-atardeceres-de-tenerife", label: "Mejores atardeceres de Tenerife" },
+            { href: "/tenerife/top-10/miradores-de-tenerife", label: "Miradores de Tenerife" },
+          ],
+        },
+        {
+          h: "Masca y alrededores",
+          p: [
+            "Masca, el caserío del barranco, queda a una media hora por una carretera de montaña estrecha y con muchas curvas. Merece la pena, pero conduce con calma y sin prisa por adelantar.",
+            "El sendero del barranco de Masca baja hasta el mar y tiene acceso regulado, con reserva y normas que cambian. Antes de ir, consulta en la web oficial del Cabildo si está abierto y cómo se reserva.",
+            "Garachico y el norte quedan a unos 40 minutos por Santiago del Teide.",
+          ],
+          links: [
+            { href: "/tenerife/garachico", label: "Garachico" },
+            { href: "/tenerife/top-10/mejores-rutas-de-senderismo-en-tenerife", label: "Rutas de senderismo en Tenerife" },
           ],
         },
         {
           h: "Comer en Los Gigantes",
           p: [
-            "Alrededor del puerto hay restaurantes de pescado y terrazas para ver el atardecer. Es una zona más tranquila que el resto del sur.",
+            "Alrededor del puerto hay restaurantes de pescado y terrazas para ver el atardecer. Es una zona más tranquila que el resto del sur, con muchos visitantes que repiten y pasan aquí temporadas largas.",
+            "En Puerto Santiago y junto a Playa de la Arena hay más opciones, de cocina canaria a internacional.",
           ],
           links: [{ href: "/tenerife/los-gigantes/restaurantes", label: "Restaurantes en Los Gigantes" }],
         },
         {
-          h: "Cómo llegar y alrededores",
+          h: "Cómo llegar",
           p: [
             "Está a unos 30 minutos en coche de Costa Adeje y a unos 40 del aeropuerto Tenerife Sur. TITSA tiene guaguas desde Los Cristianos y Playa de las Américas.",
-            "Masca, el caserío del barranco, queda a media hora por carretera de montaña. Garachico y el norte están a unos 40 minutos.",
+            "El aparcamiento junto al puerto se llena a las horas de salida de los barcos. Llega con margen o aparca en la parte alta y baja andando.",
           ],
           links: [
-            { href: "/tenerife/garachico", label: "Garachico" },
             { href: "/tenerife/costa-adeje", label: "Costa Adeje" },
+            { href: "/tenerife/top-10/que-ver-en-el-sur-de-tenerife", label: "Qué ver en el sur de Tenerife" },
           ],
         },
       ],
@@ -392,39 +562,79 @@ export const zoneGuides: Record<string, { es: ZoneGuide; en: ZoneGuide }> = {
         { q: "¿Cuándo se ven delfines en Los Gigantes?", a: "Todo el año. Los calderones y delfines mulares viven en esta zona. El mar suele estar más tranquilo por la mañana." },
         { q: "¿Qué barco elegir para ver cetáceos?", a: "Busca empresas con el distintivo de avistamiento responsable, que respetan distancias y tiempos con los animales." },
         { q: "¿Qué hacer en Los Gigantes con niños?", a: "Una salida en barco corta, la Playa de la Arena y las piscinas junto al puerto." },
+        { q: "¿Se puede ir a Masca desde Los Gigantes?", a: "Sí, en coche por carretera de montaña, en una media hora. Para bajar el barranco a pie, consulta antes las normas de acceso y la reserva, que publica el Cabildo." },
+        { q: "¿Dónde ver el atardecer en Los Gigantes?", a: "En las terrazas del puerto, en el paseo de Playa de la Arena o en el mirador de Archipenque. El sol se pone sobre el mar, con La Gomera enfrente." },
       ],
     },
     en: {
       metaTitle: "Things to do in Los Gigantes: cliffs and whale watching",
-      metaDesc: "Things to do in Los Gigantes: boat trips under the cliffs, whale and dolphin watching, Playa de la Arena and Masca. How to get there from the south.",
-      lead: "Los Gigantes is a small town under cliffs that drop straight into the sea. It's one of the best places in Europe to see whales and dolphins.",
+      metaDesc: "Things to do in Los Gigantes: boat trips under the cliffs, dolphins and pilot whales, Playa de la Arena, sunsets and Masca. Tips and how to get there.",
+      lead: "Los Gigantes is a small town in Santiago del Teide, under cliffs that drop straight into the sea. It's one of the best places in Europe to see whales and dolphins, and one of the best sunset spots in the south.",
       sections: [
         {
-          h: "Things to do in Los Gigantes",
+          h: "Boat trips and whale watching",
           p: [
-            "The main thing is a boat trip from the marina. You see the cliffs from below and, most days, pilot whales and dolphins that live between Tenerife and La Gomera all year.",
-            "Playa de la Arena in Puerto Santiago is a black-sand beach that usually flies the blue flag. The Archipenque viewpoint gives the classic view of the cliffs.",
+            "The main thing is a boat trip from the marina. You see the cliffs from below and, most days, pilot whales and bottlenose dolphins, which live all year in the channel between Tenerife and La Gomera.",
+            "There are short trips of a couple of hours and longer ones that stop for a swim in a cove under the cliffs. Some go as far as the mouth of the Masca ravine. The sea is usually calmer in the morning.",
+            "Pick operators with the responsible whale-watching badge. They keep their distance and don't chase the animals.",
           ],
           links: [
             { href: "/tenerife/los-gigantes/experiencias", label: "Boat trips and activities in Los Gigantes" },
+            { href: "/categoria-producto/experiencias", label: "Experiences in Tenerife" },
+          ],
+        },
+        {
+          h: "Beaches and pools",
+          p: [
+            "Playa de la Arena in Puerto Santiago is a black volcanic sand beach that usually flies the blue flag. It has facilities and a promenade with terraces.",
+            "Next to Los Gigantes harbour is little Los Guíos beach, black sand at the foot of the cliff. It's sometimes closed because of rockfall risk, so follow the signs.",
+            "There are also seawater pools by the harbour, handy when the sea is rough. With big waves, stay out of the water on the rocky coast.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Best beaches in Tenerife" },
+            { href: "/tenerife/top-10/piscinas-naturales-de-tenerife", label: "Natural pools in Tenerife" },
+          ],
+        },
+        {
+          h: "Viewpoints and sunset",
+          p: [
+            "The Archipenque viewpoint, above the town, gives the classic view of the cliffs and the harbour. Go in the afternoon, when the sun lights up the cliff face.",
+            "The coast faces west, so the sun sets over the sea with La Gomera opposite. The harbour terraces and the Playa de la Arena promenade are good places to watch it.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-atardeceres-de-tenerife", label: "Best sunsets in Tenerife" },
+            { href: "/tenerife/top-10/miradores-de-tenerife", label: "Viewpoints in Tenerife" },
+          ],
+        },
+        {
+          h: "Masca and around",
+          p: [
+            "Masca, the hamlet in the ravine, is about half an hour away on a narrow, winding mountain road. It's worth it, but drive slowly and don't rush to overtake.",
+            "The Masca ravine trail goes down to the sea and access is regulated, with booking and rules that change. Before you go, check the Cabildo's official website to see whether it's open and how to book.",
+            "Garachico and the north are about 40 minutes away via Santiago del Teide.",
+          ],
+          links: [
+            { href: "/tenerife/garachico", label: "Garachico" },
+            { href: "/tenerife/top-10/mejores-rutas-de-senderismo-en-tenerife", label: "Hiking trails in Tenerife" },
           ],
         },
         {
           h: "Eating out",
           p: [
-            "Around the harbour you'll find fish restaurants and terraces for sunset. It's much quieter than the rest of the south.",
+            "Around the harbour you'll find fish restaurants and terraces for sunset. It's much quieter than the rest of the south, with lots of repeat visitors who stay for weeks at a time.",
+            "Puerto Santiago and the area by Playa de la Arena have more choice, from Canarian to international food.",
           ],
           links: [{ href: "/tenerife/los-gigantes/restaurantes", label: "Los Gigantes restaurants" }],
         },
         {
-          h: "Getting there and nearby",
+          h: "Getting there",
           p: [
             "It's about 30 minutes by car from Costa Adeje and around 40 from Tenerife South airport. TITSA buses run from Los Cristianos and Playa de las Américas.",
-            "Masca, the hamlet in the ravine, is half an hour away on a mountain road. Garachico and the north are about 40 minutes.",
+            "The car park by the harbour fills up around boat departure times. Leave some margin, or park higher up and walk down.",
           ],
           links: [
-            { href: "/tenerife/garachico", label: "Garachico" },
             { href: "/tenerife/costa-adeje", label: "Costa Adeje" },
+            { href: "/tenerife/top-10/que-ver-en-el-sur-de-tenerife", label: "What to see in the south of Tenerife" },
           ],
         },
       ],
@@ -432,6 +642,8 @@ export const zoneGuides: Record<string, { es: ZoneGuide; en: ZoneGuide }> = {
         { q: "When can you see dolphins in Los Gigantes?", a: "All year round. Pilot whales and bottlenose dolphins live here. The sea is usually calmer in the morning." },
         { q: "How do I choose a whale-watching boat?", a: "Look for operators with the responsible whale-watching badge. They keep proper distances and time limits." },
         { q: "What is there for kids in Los Gigantes?", a: "A short boat trip, Playa de la Arena and the seawater pools by the harbour." },
+        { q: "Can you visit Masca from Los Gigantes?", a: "Yes, by car on a mountain road in about half an hour. To hike down the ravine, check the access rules and booking on the Cabildo's website first." },
+        { q: "Where can you watch the sunset in Los Gigantes?", a: "From the harbour terraces, the Playa de la Arena promenade or the Archipenque viewpoint. The sun sets over the sea, with La Gomera opposite." },
       ],
     },
   },
@@ -439,21 +651,47 @@ export const zoneGuides: Record<string, { es: ZoneGuide; en: ZoneGuide }> = {
   "el-medano": {
     es: {
       metaTitle: "Qué hacer en El Médano: kitesurf, playas y Montaña Roja",
-      metaDesc: "Qué hacer en El Médano: kitesurf y windsurf, Montaña Roja, Playa de La Tejita y terrazas con ambiente joven. A 10 minutos del aeropuerto Tenerife Sur.",
-      lead: "El Médano es un pueblo de playa con viento casi constante. Tiene ambiente joven, mucho deporte en el agua y menos hoteles grandes que el resto del sur.",
+      metaDesc: "Qué hacer en El Médano: kitesurf y windsurf, Montaña Roja, Playa de La Tejita, Montaña Pelada y terrazas con ambiente joven. A 10 minutos de Tenerife Sur.",
+      lead: "El Médano es un pueblo de playa de Granadilla de Abona con viento casi todo el año. Ambiente joven, mucho deporte en el agua, dos montañas volcánicas para caminar y menos hoteles grandes que en el resto del sur.",
       sections: [
         {
-          h: "Qué hacer en El Médano",
+          h: "Kitesurf y windsurf en El Médano",
           p: [
-            "Es uno de los mejores sitios de Europa para kitesurf y windsurf. Hay escuelas para empezar y alquiler de material.",
-            "La Montaña Roja es una reserva natural con un sendero corto hasta la cima. Al otro lado está la Playa de La Tejita, larga y menos urbanizada.",
+            "Es uno de los mejores sitios de Europa para kitesurf y windsurf. El alisio sopla del nordeste la mayor parte del año y suele ganar fuerza a mediodía y por la tarde.",
+            "Hay escuelas para empezar desde cero y alquiler de material. Los windsurfistas suelen salir desde la zona de El Cabezo, al oeste del pueblo. El kite se concentra en la playa larga que va hacia Montaña Roja.",
+            "Si es tu primera vez, entra siempre con escuela. El viento puede ser racheado y empujar mar adentro, y los monitores saben qué zona usar cada día.",
           ],
-          links: [{ href: "/tenerife/el-medano/experiencias", label: "Actividades en El Médano" }],
+          links: [
+            { href: "/tenerife/el-medano/experiencias", label: "Actividades en El Médano" },
+            { href: "/categoria-producto/experiencias", label: "Experiencias en Tenerife" },
+          ],
+        },
+        {
+          h: "Playas de El Médano",
+          p: [
+            "La playa principal, de arena dorada, recorre todo el frente del pueblo. Detrás corre el paseo de madera de Leocadio Machado, que te lleva andando hasta los pies de Montaña Roja.",
+            "Al otro lado de la montaña está La Tejita: larga, abierta y sin edificios en primera línea. Con viento suave es de las playas más bonitas del sur. Con viento fuerte, la arena vuela.",
+            "Al oeste del pueblo hay costa de roca y la zona de El Cabezo, más para ver a los deportistas que para bañarse.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Mejores playas de Tenerife" },
+            { href: "/tenerife/top-10/que-hacer-gratis-en-tenerife", label: "Qué hacer gratis en Tenerife" },
+          ],
+        },
+        {
+          h: "Rutas: Montaña Roja y Montaña Pelada",
+          p: [
+            "Montaña Roja es una reserva natural. Un sendero corto y marcado sube a la cima, con vistas a La Tejita, al pueblo y, en días claros, al Teide. No hay sombra: lleva agua y gorra y evita las horas centrales.",
+            "Hacia el este, Montaña Pelada es un cono volcánico junto al mar con un sendero que llega a su cráter. Es un paseo menos conocido y más tranquilo. En las dos rutas, no salgas del camino: son espacios protegidos.",
+          ],
+          links: [{ href: "/tenerife/top-10/mejores-rutas-de-senderismo-en-tenerife", label: "Rutas de senderismo en Tenerife" }],
         },
         {
           h: "Comer y tomar algo",
           p: [
-            "La plaza y el paseo tienen terrazas, cafeterías y sitios de comida sencilla. Ambiente informal, mucha gente local y surfista.",
+            "La plaza junto a la playa es el centro del pueblo: terrazas, cafeterías y comida sencilla. El ambiente es informal, con mucha gente local, surfistas y extranjeros que pasan aquí parte del año.",
+            "Para comer pescado, mucha gente va a Los Abrigos, un pequeño pueblo pesquero a pocos minutos en coche hacia el oeste, con restaurantes junto al muelle.",
+            "Al caer la tarde el paseo se anima. Un café o una cerveza mirando el mar es el plan más típico del pueblo.",
           ],
           links: [
             { href: "/tenerife/el-medano/restaurantes", label: "Restaurantes en El Médano" },
@@ -463,35 +701,67 @@ export const zoneGuides: Record<string, { es: ZoneGuide; en: ZoneGuide }> = {
         {
           h: "Cómo llegar y consejos",
           p: [
-            "Está a unos 10 minutos del aeropuerto Tenerife Sur y a 25 de Los Cristianos. TITSA conecta con Santa Cruz y el sur.",
-            "El viento sopla sobre todo por la tarde. Si buscas playa tranquila, ve por la mañana o elige La Tejita en días suaves.",
+            "Está a unos 10 minutos del aeropuerto Tenerife Sur y a unos 25 de Los Cristianos por la TF-1. Los aviones pasan cerca y forman parte del paisaje. TITSA conecta el pueblo con Santa Cruz y el sur.",
+            "Aparcar en el centro cuesta en fin de semana, cuando llega gente de toda la isla. Ve pronto o deja el coche en las afueras y camina.",
+            "El viento sopla sobre todo por la tarde: para un día de playa tranquilo, ve por la mañana. Lleva algo de abrigo, porque con viento se nota el fresco. Y ponte crema: el viento disimula lo fuerte que pega el sol.",
           ],
-          links: [{ href: "/tenerife/los-cristianos", label: "Los Cristianos" }],
+          links: [
+            { href: "/tenerife/los-cristianos", label: "Los Cristianos" },
+            { href: "/tenerife/top-10/que-ver-en-el-sur-de-tenerife", label: "Qué ver en el sur de Tenerife" },
+          ],
         },
       ],
       faq: [
-        { q: "¿Qué hacer en El Médano si no haces kitesurf?", a: "Subir a la Montaña Roja, bañarte en La Tejita y pasar la tarde en las terrazas de la plaza." },
+        { q: "¿Qué hacer en El Médano si no haces kitesurf?", a: "Subir a Montaña Roja o a Montaña Pelada, bañarte en La Tejita, pasear por Leocadio Machado y pasar la tarde en las terrazas de la plaza." },
         { q: "¿Hace mucho viento en El Médano?", a: "Sí, casi todo el año, sobre todo por la tarde. Por eso es famoso entre kitesurfistas y windsurfistas." },
-        { q: "¿Cómo llegar a El Médano?", a: "En coche, unos 10 minutos desde el aeropuerto Tenerife Sur por la TF-1. También hay guaguas de TITSA." },
+        { q: "¿Se puede aprender kitesurf en El Médano sin experiencia?", a: "Sí. Las escuelas dan cursos desde cero con el material incluido. Se empieza en tierra manejando la cometa y se pasa al agua poco a poco, siempre con monitor." },
+        { q: "¿El Médano es bueno para ir con niños?", a: "Sí, sobre todo en días de poco viento y por la mañana. La playa principal es de arena y el paseo es llano. Con viento fuerte, la arena molesta." },
+        { q: "¿Cómo llegar a El Médano?", a: "En coche, unos 10 minutos desde el aeropuerto Tenerife Sur por la TF-1. También hay guaguas de TITSA desde Santa Cruz y el sur." },
       ],
     },
     en: {
       metaTitle: "Things to do in El Médano: kitesurfing and Montaña Roja",
-      metaDesc: "Things to do in El Médano: kitesurfing and windsurfing, Montaña Roja, La Tejita beach and laid-back terraces. Just 10 minutes from Tenerife South airport.",
-      lead: "El Médano is a beach town with wind most days. It has a young crowd, lots of water sports and fewer big hotels than the rest of the south.",
+      metaDesc: "Things to do in El Médano: kitesurfing and windsurfing, Montaña Roja, La Tejita beach, Montaña Pelada and laid-back terraces. 10 minutes from Tenerife South.",
+      lead: "El Médano is a beach town in Granadilla de Abona with wind most days of the year. A young crowd, lots of water sports, two volcanic hills to walk up and fewer big hotels than the rest of the south.",
       sections: [
         {
-          h: "Things to do in El Médano",
+          h: "Kitesurfing and windsurfing",
           p: [
-            "It's one of Europe's top spots for kitesurfing and windsurfing. Schools run beginner lessons and rent out kit.",
-            "Montaña Roja is a nature reserve with a short path to the top. On the far side is La Tejita, a long beach with little building.",
+            "It's one of Europe's top spots for kitesurfing and windsurfing. The trade wind blows from the north-east most of the year and usually picks up around midday and in the afternoon.",
+            "Schools teach complete beginners and rent out kit. Windsurfers tend to launch from El Cabezo, west of the town. Kiters gather on the long beach that runs towards Montaña Roja.",
+            "If it's your first time, go with a school. The wind can be gusty and push you out to sea, and instructors know which spot to use on the day.",
           ],
-          links: [{ href: "/tenerife/el-medano/experiencias", label: "Activities in El Médano" }],
+          links: [
+            { href: "/tenerife/el-medano/experiencias", label: "Activities in El Médano" },
+            { href: "/categoria-producto/experiencias", label: "Experiences in Tenerife" },
+          ],
+        },
+        {
+          h: "El Médano beaches",
+          p: [
+            "The main beach, with golden sand, runs along the whole town front. Behind it is the wooden Leocadio Machado boardwalk, which takes you on foot to the base of Montaña Roja.",
+            "On the far side of the hill is La Tejita: long, open and with no buildings on the seafront. On a light-wind day it's one of the prettiest beaches in the south. In strong wind, the sand flies.",
+            "West of the town the coast turns rocky around El Cabezo, better for watching the sailors than for swimming.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Best beaches in Tenerife" },
+            { href: "/tenerife/top-10/que-hacer-gratis-en-tenerife", label: "Free things to do in Tenerife" },
+          ],
+        },
+        {
+          h: "Walks: Montaña Roja and Montaña Pelada",
+          p: [
+            "Montaña Roja is a nature reserve. A short, marked path climbs to the top, with views over La Tejita, the town and, on clear days, Teide. There's no shade: bring water and a hat, and skip the middle of the day.",
+            "To the east, Montaña Pelada is a volcanic cone by the sea with a path into its crater. It's less known and quieter. On both walks, stay on the path: these are protected areas.",
+          ],
+          links: [{ href: "/tenerife/top-10/mejores-rutas-de-senderismo-en-tenerife", label: "Hiking trails in Tenerife" }],
         },
         {
           h: "Food and drink",
           p: [
-            "The square and seafront have terraces, cafés and simple food. It's informal, with plenty of locals and surfers.",
+            "The square by the beach is the heart of the town: terraces, cafés and simple food. It's informal, with plenty of locals, surfers and foreigners who spend part of the year here.",
+            "For fish, many people drive a few minutes west to Los Abrigos, a small fishing village with restaurants by the quay.",
+            "In the late afternoon the seafront fills up. A coffee or a beer facing the sea is the most El Médano plan there is.",
           ],
           links: [
             { href: "/tenerife/el-medano/restaurantes", label: "El Médano restaurants" },
@@ -501,16 +771,22 @@ export const zoneGuides: Record<string, { es: ZoneGuide; en: ZoneGuide }> = {
         {
           h: "Getting there and tips",
           p: [
-            "It's about 10 minutes from Tenerife South airport and 25 from Los Cristianos. TITSA buses link it with Santa Cruz and the south.",
-            "The wind picks up in the afternoon. For a calm beach day, go in the morning or try La Tejita on a still day.",
+            "It's about 10 minutes from Tenerife South airport and 25 from Los Cristianos on the TF-1. Planes fly close by and are part of the scenery. TITSA buses link the town with Santa Cruz and the south.",
+            "Parking in the centre is hard at weekends, when people come from all over the island. Arrive early or leave the car on the edge of town and walk in.",
+            "The wind is strongest in the afternoon, so go in the morning for a calm beach day. Bring a layer, as the wind feels cool. And wear sunscreen: the breeze hides how strong the sun is.",
           ],
-          links: [{ href: "/tenerife/los-cristianos", label: "Los Cristianos" }],
+          links: [
+            { href: "/tenerife/los-cristianos", label: "Los Cristianos" },
+            { href: "/tenerife/top-10/que-ver-en-el-sur-de-tenerife", label: "What to see in the south of Tenerife" },
+          ],
         },
       ],
       faq: [
-        { q: "What is there to do in El Médano if you don't kitesurf?", a: "Walk up Montaña Roja, swim at La Tejita and spend the afternoon on the terraces around the square." },
+        { q: "What is there to do in El Médano if you don't kitesurf?", a: "Walk up Montaña Roja or Montaña Pelada, swim at La Tejita, stroll the Leocadio Machado boardwalk and spend the afternoon on the terraces around the square." },
         { q: "Is El Médano very windy?", a: "Yes, most of the year and especially in the afternoon. That's why kitesurfers and windsurfers love it." },
-        { q: "How do I get to El Médano?", a: "About 10 minutes by car from Tenerife South airport on the TF-1. TITSA buses also run there." },
+        { q: "Can you learn to kitesurf in El Médano with no experience?", a: "Yes. Schools run beginner courses with all the kit included. You start on the sand flying the kite and move into the water step by step, always with an instructor." },
+        { q: "Is El Médano good for kids?", a: "Yes, especially on calmer days and in the morning. The main beach is sandy and the boardwalk is flat. In strong wind, blowing sand is a nuisance." },
+        { q: "How do I get to El Médano?", a: "About 10 minutes by car from Tenerife South airport on the TF-1. TITSA buses also run there from Santa Cruz and the south." },
       ],
     },
   },
@@ -1137,37 +1413,66 @@ export const districts: District[] = [
         h1: "Qué hacer en La Caleta (Costa Adeje)",
         metaTitle: "Qué hacer en La Caleta, Costa Adeje: playas y pescado",
         metaDesc: "Qué hacer en La Caleta de Adeje: antiguo pueblo pescador con restaurantes de pescado, calas, paseo hasta Playa del Duque y atardeceres frente a La Gomera.",
-        lead: "La Caleta es el antiguo pueblo de pescadores del extremo norte de Costa Adeje. Pequeño, junto al mar, y conocido por comer pescado mirando a La Gomera.",
+        lead: "La Caleta es el antiguo pueblo de pescadores del extremo norte de Costa Adeje. Pequeño, junto al mar, y conocido por comer pescado mirando a La Gomera. Es el rincón más tranquilo de la costa, sin grandes avenidas entre las casas y el agua.",
         sections: [
           {
             h: "Qué hacer en La Caleta",
             p: [
-              "Hay una cala pequeña junto al pueblo y, siguiendo la costa, el camino hacia la playa de Diego Hernández, a la que solo se llega andando.",
-              "Hacia el sur, el paseo marítimo lleva a Playa del Duque en unos 15 minutos a pie.",
+              "Junto al pueblo hay una cala pequeña de piedra y arena oscura, con algunas barcas varadas. El agua suele estar tranquila y entre las rocas se ven peces con unas simples gafas de buceo.",
+              "Hacia el sur, el paseo marítimo lleva a Playa del Duque en unos 15 minutos a pie. Es el tramo más agradable para caminar al final de la tarde, con el sol bajando detrás de La Gomera.",
             ],
-            links: [{ href: "/tenerife/costa-adeje/playa-del-duque", label: "Playa del Duque" }],
+            links: [
+              { href: "/tenerife/costa-adeje/playa-del-duque", label: "Playa del Duque" },
+              { href: "/tenerife/costa-adeje/experiencias", label: "Actividades en Costa Adeje" },
+            ],
+          },
+          {
+            h: "El camino a Diego Hernández",
+            p: [
+              "Al norte del pueblo empieza un sendero de tierra que sigue la costa hasta la playa de Diego Hernández. No hay carretera: solo se llega andando.",
+              "Es una playa de arena clara y agua limpia, sin chiringuitos, hamacas ni sombra. Lleva agua, gorra y calzado cerrado, porque el camino tiene piedra suelta y algún desnivel. Evita las horas centrales del día en verano.",
+            ],
+            links: [
+              { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Las mejores playas de Tenerife" },
+              { href: "/tenerife/top-10/que-hacer-gratis-en-tenerife", label: "Qué hacer gratis en Tenerife" },
+            ],
           },
           {
             h: "Comer en La Caleta",
             p: [
-              "Es la zona de Costa Adeje con más restaurantes de pescado y marisco junto al agua. Por la tarde las terrazas se llenan para ver el atardecer, así que reserva.",
+              "Es la zona de Costa Adeje con más restaurantes de pescado y marisco junto al agua. Lo habitual es pedir el pescado del día, papas arrugadas con mojo y algo de marisco para compartir.",
+              "Por la tarde las terrazas se llenan para ver el atardecer, así que reserva y pide mesa en primera línea. A mediodía hay más sitio y el ambiente es más relajado.",
             ],
             links: [
               { href: "/tenerife/costa-adeje/restaurantes", label: "Restaurantes en Costa Adeje" },
+              { href: "/cena-romantica-tenerife", label: "Cena romántica en Tenerife" },
               { href: "/planes-en-pareja-tenerife", label: "Planes en pareja" },
+            ],
+          },
+          {
+            h: "Atardeceres y fiestas",
+            p: [
+              "La Caleta mira al oeste, con La Gomera enfrente. Es uno de los mejores puntos del sur para ver la puesta de sol sin salir del paseo.",
+              "En enero el pueblo celebra a San Sebastián, su patrón, junto a la ermita del mismo nombre. Es una fiesta popular con romería en la que los animales se acercan al mar.",
+            ],
+            links: [
+              { href: "/tenerife/top-10/mejores-atardeceres-de-tenerife", label: "Mejores atardeceres de Tenerife" },
+              { href: "/tenerife/top-10/fiestas-de-tenerife", label: "Fiestas de Tenerife" },
             ],
           },
           {
             h: "Cómo llegar",
             p: [
               "Está a unos 25 minutos del aeropuerto Tenerife Sur por la TF-1. Las guaguas de TITSA paran en la parte alta. Desde el resto de Costa Adeje se llega bien a pie por el paseo.",
+              "En coche, el aparcamiento en el pueblo es escaso y se llena a la hora de comer y al atardecer. Si puedes, ven andando o en taxi.",
             ],
             links: [{ href: "/tenerife/costa-adeje", label: "Todo Costa Adeje" }],
           },
         ],
         faq: [
-          { q: "¿Qué hacer en La Caleta de Adeje?", a: "Bañarte en la cala, caminar por la costa y cenar pescado frente al mar al atardecer." },
+          { q: "¿Qué hacer en La Caleta de Adeje?", a: "Bañarte en la cala, caminar hasta la playa de Diego Hernández y cenar pescado frente al mar al atardecer." },
           { q: "¿Se puede ir andando de La Caleta a Playa del Duque?", a: "Sí, por el paseo marítimo, en unos 15 minutos." },
+          { q: "¿Cómo se llega a la playa de Diego Hernández?", a: "Solo a pie, por un sendero de costa que sale del norte de La Caleta. No tiene servicios: lleva agua y protección para el sol." },
           { q: "¿La Caleta es buena para ir en pareja?", a: "Sí. Es tranquila y sus terrazas junto al mar son un plan clásico para cenar en pareja." },
         ],
       },
@@ -1175,37 +1480,66 @@ export const districts: District[] = [
         h1: "Things to do in La Caleta, Costa Adeje",
         metaTitle: "Things to do in La Caleta, Costa Adeje: coves and seafood",
         metaDesc: "Things to do in La Caleta, Costa Adeje: an old fishing village with seafood restaurants, coves, a coastal walk to Playa del Duque and sunsets over La Gomera.",
-        lead: "La Caleta is the old fishing village at the northern end of Costa Adeje. Small, right on the water, and known for fish dinners facing La Gomera.",
+        lead: "La Caleta is the old fishing village at the northern end of Costa Adeje. Small, right on the water, and known for fish dinners facing La Gomera. It's the quietest corner of the coast, with no big roads between the houses and the sea.",
         sections: [
           {
             h: "Things to do in La Caleta",
             p: [
-              "There's a small cove by the village, and a coastal path north to Diego Hernández beach, which you can only reach on foot.",
-              "Heading south, the promenade takes you to Playa del Duque in about 15 minutes' walk.",
+              "There's a small cove of pebbles and dark sand by the village, with a few fishing boats pulled up on shore. The water is usually calm, and a simple mask is enough to see fish around the rocks.",
+              "Heading south, the promenade takes you to Playa del Duque in about 15 minutes' walk. It's the nicest stretch for a late-afternoon stroll, with the sun dropping behind La Gomera.",
             ],
-            links: [{ href: "/tenerife/costa-adeje/playa-del-duque", label: "Playa del Duque" }],
+            links: [
+              { href: "/tenerife/costa-adeje/playa-del-duque", label: "Playa del Duque" },
+              { href: "/tenerife/costa-adeje/experiencias", label: "Activities in Costa Adeje" },
+            ],
+          },
+          {
+            h: "The path to Diego Hernández",
+            p: [
+              "North of the village, a dirt path follows the coast to Diego Hernández beach. There's no road: you can only get there on foot.",
+              "The beach has light sand and clear water, but no kiosk, sunbeds or shade. Bring water, a hat and proper shoes, as the path has loose stones and some ups and downs. Avoid the middle of the day in summer.",
+            ],
+            links: [
+              { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Best beaches in Tenerife" },
+              { href: "/tenerife/top-10/que-hacer-gratis-en-tenerife", label: "Free things to do in Tenerife" },
+            ],
           },
           {
             h: "Eating in La Caleta",
             p: [
-              "It's the part of Costa Adeje with the most fish and seafood restaurants by the water. Terraces fill up at sunset, so book.",
+              "It's the part of Costa Adeje with the most fish and seafood restaurants by the water. The usual order is the catch of the day, wrinkled potatoes with mojo and some seafood to share.",
+              "Terraces fill up at sunset, so book and ask for a front-row table. At lunchtime it's easier to get a seat and the mood is more relaxed.",
             ],
             links: [
               { href: "/tenerife/costa-adeje/restaurantes", label: "Costa Adeje restaurant deals" },
+              { href: "/cena-romantica-tenerife", label: "Romantic dinner in Tenerife" },
               { href: "/planes-en-pareja-tenerife", label: "Couples' ideas" },
+            ],
+          },
+          {
+            h: "Sunsets and fiestas",
+            p: [
+              "La Caleta faces west, with La Gomera straight ahead. It's one of the best places in the south to watch the sunset without leaving the promenade.",
+              "In January the village celebrates its patron, San Sebastián, at the small chapel of the same name. It's a local fiesta with a pilgrimage in which animals are led down to the sea.",
+            ],
+            links: [
+              { href: "/tenerife/top-10/mejores-atardeceres-de-tenerife", label: "Best sunsets in Tenerife" },
+              { href: "/tenerife/top-10/fiestas-de-tenerife", label: "Tenerife fiestas" },
             ],
           },
           {
             h: "Getting there",
             p: [
               "It's about 25 minutes from Tenerife South airport on the TF-1. TITSA buses stop at the top of the village. From the rest of Costa Adeje, the promenade is an easy walk.",
+              "Parking in the village is scarce and fills up at lunch and around sunset. If you can, walk in or take a taxi.",
             ],
             links: [{ href: "/tenerife/costa-adeje", label: "All of Costa Adeje" }],
           },
         ],
         faq: [
-          { q: "What is there to do in La Caleta?", a: "Swim in the cove, walk the coast and have a fish dinner by the sea at sunset." },
+          { q: "What is there to do in La Caleta?", a: "Swim in the cove, walk to Diego Hernández beach and have a fish dinner by the sea at sunset." },
           { q: "Can you walk from La Caleta to Playa del Duque?", a: "Yes, along the promenade in about 15 minutes." },
+          { q: "How do you get to Diego Hernández beach?", a: "Only on foot, along a coastal path from the north end of La Caleta. There are no facilities, so bring water and sun protection." },
           { q: "Is La Caleta good for couples?", a: "Yes. It's quiet, and a seafront dinner there is a classic date night." },
         ],
       },
@@ -1222,13 +1556,34 @@ export const districts: District[] = [
         h1: "Qué hacer en Playa del Duque (Costa Adeje)",
         metaTitle: "Qué hacer en Playa del Duque: playa, spa y restaurantes",
         metaDesc: "Qué hacer en Playa del Duque, Costa Adeje: playa de arena dorada, paseo marítimo, spa de hotel, compras y restaurantes con vistas. Cómo llegar y consejos.",
-        lead: "Playa del Duque es la zona más cuidada de Costa Adeje. Arena dorada, hoteles grandes, paseo marítimo y el centro comercial Plaza del Duque.",
+        lead: "Playa del Duque es la zona más cuidada de Costa Adeje. Arena dorada, hoteles grandes, paseo marítimo y el centro comercial Plaza del Duque. Es el sitio para un día de playa cómodo y una cena con vistas.",
         sections: [
           {
-            h: "Qué hacer en Playa del Duque",
+            h: "La playa",
             p: [
-              "La playa tiene arena clara, hamacas y aguas tranquilas casi todo el año. El paseo une La Caleta al norte con Fañabé al sur.",
-              "Muchos hoteles de la zona tienen spa abierto también a clientes externos. Es un buen plan para una tarde nublada.",
+              "La playa tiene arena clara, hamacas y sombrillas de alquiler, duchas y aguas tranquilas casi todo el año. En temporada hay socorristas.",
+              "Es una playa de tamaño medio, así que en agosto y en Semana Santa se llena pronto. Si quieres primera fila, llega a primera hora de la mañana.",
+            ],
+            links: [
+              { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Las mejores playas de Tenerife" },
+            ],
+          },
+          {
+            h: "Paseo marítimo",
+            p: [
+              "El paseo une La Caleta al norte con Fañabé y Torviscas al sur. Es llano, está bien cuidado y se puede recorrer con carrito o en silla de ruedas en casi todo su trazado.",
+              "Andar hasta La Caleta lleva unos 15 minutos. Hacia el sur, en media hora larga llegas a la zona de Puerto Colón, de donde salen los barcos.",
+            ],
+            links: [
+              { href: "/tenerife/costa-adeje/la-caleta", label: "La Caleta" },
+              { href: "/tenerife/costa-adeje/experiencias", label: "Actividades en Costa Adeje" },
+            ],
+          },
+          {
+            h: "Spa y descanso",
+            p: [
+              "Muchos hoteles de la zona tienen spa abierto también a clientes externos, con circuito de aguas, sauna y masajes. Es un buen plan para una tarde nublada o para el último día del viaje.",
+              "Reserva con antelación, sobre todo en fin de semana, y pregunta si el circuito incluye toalla y albornoz.",
             ],
             links: [
               { href: "/tenerife/costa-adeje/bienestar", label: "Spa en Costa Adeje" },
@@ -1238,38 +1593,66 @@ export const districts: District[] = [
           {
             h: "Comer y comprar",
             p: [
-              "En el paseo y en Plaza del Duque hay restaurantes con terraza y tiendas. Es la zona más cara del sur. Para comer más barato, camina hacia Fañabé o Torviscas.",
+              "En el paseo y en Plaza del Duque hay restaurantes con terraza, cafeterías y tiendas de moda. Es la zona más cara del sur.",
+              "Para comer más barato, camina hacia Fañabé o Torviscas. Para pescado junto al agua, La Caleta está a un paseo. Al atardecer, las terrazas orientadas a La Gomera son las más buscadas.",
             ],
-            links: [{ href: "/tenerife/costa-adeje/restaurantes", label: "Restaurantes en Costa Adeje" }],
+            links: [
+              { href: "/tenerife/costa-adeje/restaurantes", label: "Restaurantes en Costa Adeje" },
+              { href: "/cena-romantica-tenerife", label: "Cena romántica en Tenerife" },
+            ],
           },
           {
             h: "Cómo llegar",
             p: [
-              "Está a unos 20 minutos del aeropuerto Tenerife Sur. Hay guaguas de TITSA en la avenida principal y aparcamiento público cerca de la playa, que se llena pronto.",
+              "Está a unos 20 minutos del aeropuerto Tenerife Sur por la TF-1. Hay guaguas de TITSA en la avenida principal y aparcamiento público cerca de la playa, que se llena pronto.",
+              "Si te alojas en Fañabé o Torviscas, lo más cómodo es venir andando por el paseo.",
             ],
             links: [
-              { href: "/tenerife/costa-adeje/la-caleta", label: "La Caleta" },
               { href: "/tenerife/costa-adeje/fanabe", label: "Fañabé" },
+              { href: "/tenerife/costa-adeje", label: "Todo Costa Adeje" },
             ],
           },
         ],
         faq: [
           { q: "¿Playa del Duque es buena para niños?", a: "Sí. Suele tener aguas tranquilas y servicios en la playa. Fañabé, al lado, es aún más familiar." },
-          { q: "¿Dónde aparcar en Playa del Duque?", a: "Hay aparcamiento público junto a la playa y en la zona comercial. En temporada alta llega pronto." },
+          { q: "¿Dónde aparcar en Playa del Duque?", a: "Hay aparcamiento público junto a la playa y en la zona comercial. En temporada alta se llena pronto." },
           { q: "¿Qué hacer en Playa del Duque si está nublado?", a: "Un circuito de spa, un paseo hasta La Caleta o compras en Plaza del Duque." },
+          { q: "¿Playa del Duque es cara?", a: "Es la zona más cara del sur para comer y alojarse. La playa y el paseo son gratis, y a pocos minutos andando, en Fañabé y Torviscas, hay opciones más baratas." },
+          { q: "¿Qué playas hay cerca de Playa del Duque?", a: "Al norte, la cala de La Caleta y, más allá a pie, la playa de Diego Hernández. Al sur, Fañabé y Torviscas, todas unidas por el paseo marítimo." },
         ],
       },
       en: {
         h1: "Things to do in Playa del Duque, Costa Adeje",
         metaTitle: "Things to do in Playa del Duque: beach, spa, restaurants",
         metaDesc: "Things to do in Playa del Duque, Costa Adeje: a golden-sand beach, the promenade, hotel spas, shopping and restaurants with a view. Getting there and tips.",
-        lead: "Playa del Duque is the most polished part of Costa Adeje. Golden sand, big hotels, the seafront promenade and the Plaza del Duque shopping centre.",
+        lead: "Playa del Duque is the most polished part of Costa Adeje. Golden sand, big hotels, the seafront promenade and the Plaza del Duque shopping centre. It's the place for an easy beach day and dinner with a view.",
         sections: [
           {
-            h: "Things to do in Playa del Duque",
+            h: "The beach",
             p: [
-              "The beach has light sand, sunbeds and calm water most of the year. The promenade runs north to La Caleta and south to Fañabé.",
-              "Many hotels here open their spas to non-residents. It's a good plan for a cloudy afternoon.",
+              "The beach has light sand, sunbeds and parasols for hire, showers and calm water most of the year. There are lifeguards in season.",
+              "It's a medium-sized beach, so in August and at Easter it fills up early. For a front-row spot, arrive first thing in the morning.",
+            ],
+            links: [
+              { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Best beaches in Tenerife" },
+            ],
+          },
+          {
+            h: "The promenade",
+            p: [
+              "The promenade runs north to La Caleta and south to Fañabé and Torviscas. It's flat and well kept, and most of it works with a pushchair or wheelchair.",
+              "Walking to La Caleta takes about 15 minutes. Heading south, a good half hour gets you to the Puerto Colón area, where the boats leave from.",
+            ],
+            links: [
+              { href: "/tenerife/costa-adeje/la-caleta", label: "La Caleta" },
+              { href: "/tenerife/costa-adeje/experiencias", label: "Activities in Costa Adeje" },
+            ],
+          },
+          {
+            h: "Spas and downtime",
+            p: [
+              "Many hotels here open their spas to non-residents, with hydrotherapy circuits, saunas and massages. It's a good plan for a cloudy afternoon or the last day of a trip.",
+              "Book ahead, especially at weekends, and check whether towels and robes are included.",
             ],
             links: [
               { href: "/tenerife/costa-adeje/bienestar", label: "Spas in Costa Adeje" },
@@ -1279,18 +1662,23 @@ export const districts: District[] = [
           {
             h: "Eating and shopping",
             p: [
-              "The promenade and Plaza del Duque have terrace restaurants and shops. It's the priciest area in the south. For cheaper food, walk towards Fañabé or Torviscas.",
+              "The promenade and Plaza del Duque have terrace restaurants, cafés and fashion shops. It's the priciest area in the south.",
+              "For cheaper food, walk towards Fañabé or Torviscas. For fish by the water, La Caleta is a short stroll away. At sunset, terraces facing La Gomera are the most sought after.",
             ],
-            links: [{ href: "/tenerife/costa-adeje/restaurantes", label: "Costa Adeje restaurants" }],
+            links: [
+              { href: "/tenerife/costa-adeje/restaurantes", label: "Costa Adeje restaurants" },
+              { href: "/cena-romantica-tenerife", label: "Romantic dinner in Tenerife" },
+            ],
           },
           {
             h: "Getting there",
             p: [
-              "It's about 20 minutes from Tenerife South airport. TITSA buses stop on the main road, and there's public parking near the beach that fills up early.",
+              "It's about 20 minutes from Tenerife South airport on the TF-1. TITSA buses stop on the main road, and there's public parking near the beach that fills up early.",
+              "If you're staying in Fañabé or Torviscas, the easiest way in is on foot along the promenade.",
             ],
             links: [
-              { href: "/tenerife/costa-adeje/la-caleta", label: "La Caleta" },
               { href: "/tenerife/costa-adeje/fanabe", label: "Fañabé" },
+              { href: "/tenerife/costa-adeje", label: "All of Costa Adeje" },
             ],
           },
         ],
@@ -1298,6 +1686,8 @@ export const districts: District[] = [
           { q: "Is Playa del Duque good for children?", a: "Yes. The water is usually calm and there are facilities on the beach. Fañabé next door is even more family-oriented." },
           { q: "Where can I park at Playa del Duque?", a: "There's public parking by the beach and around the shopping area. In high season it fills up early." },
           { q: "What can you do at Playa del Duque on a cloudy day?", a: "A spa circuit, a walk to La Caleta or shopping at Plaza del Duque." },
+          { q: "Is Playa del Duque expensive?", a: "It's the priciest area in the south to eat and stay. The beach and promenade are free, and Fañabé and Torviscas, a few minutes' walk away, have cheaper options." },
+          { q: "Which beaches are near Playa del Duque?", a: "To the north, the cove at La Caleta and, further on foot, Diego Hernández beach. To the south, Fañabé and Torviscas, all linked by the promenade." },
         ],
       },
     },
@@ -1313,23 +1703,45 @@ export const districts: District[] = [
         h1: "Qué hacer en Fañabé (Costa Adeje)",
         metaTitle: "Qué hacer en Fañabé, Costa Adeje: playa y planes en familia",
         metaDesc: "Qué hacer en Playa de Fañabé, Costa Adeje: playa larga de arena, paseo marítimo, deportes acuáticos, Siam Park cerca y restaurantes para todos los bolsillos.",
-        lead: "Fañabé es la playa larga del centro de Costa Adeje. Arena, paseo, hoteles familiares y terrazas para todos los presupuestos.",
+        lead: "Fañabé es la playa larga del centro de Costa Adeje. Arena, paseo, hoteles familiares y terrazas para todos los presupuestos. Queda entre Playa del Duque y Torviscas, y casi todo está a un paseo.",
         sections: [
           {
-            h: "Qué hacer en Fañabé",
+            h: "La playa de Fañabé",
             p: [
-              "La playa es amplia, con hamacas, socorristas en temporada y aguas protegidas por espigones. Es de las más cómodas del sur para ir con niños.",
-              "En la playa suele haber alquiler de kayak, paddle surf y otras actividades. Siam Park queda a unos minutos en coche.",
+              "La playa es amplia, con hamacas, duchas, socorristas en temporada y aguas protegidas por espigones. Es de las más cómodas del sur para ir con niños.",
+              "Los espigones dividen la playa en tramos con el agua más calmada. Aun así, mira la bandera antes de bañarte: con mar de fondo también aquí entran olas.",
+            ],
+            links: [
+              { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Las mejores playas de Tenerife" },
+              { href: "/planes-con-ninos-tenerife", label: "Planes con niños" },
+            ],
+          },
+          {
+            h: "Deportes acuáticos",
+            p: [
+              "En la playa suele haber alquiler de kayak, paddle surf y otras actividades. Es un buen sitio para probar el paddle por primera vez, con el agua tranquila de la mañana.",
+              "Desde Puerto Colón, al sur, salen barcos para ver cetáceos, catamaranes y motos de agua. Se llega andando por el paseo.",
             ],
             links: [
               { href: "/tenerife/costa-adeje/experiencias", label: "Actividades en Costa Adeje" },
-              { href: "/planes-con-ninos-tenerife", label: "Planes con niños" },
+              { href: "/tenerife/costa-adeje/san-eugenio", label: "San Eugenio y Puerto Colón" },
+            ],
+          },
+          {
+            h: "Con niños",
+            p: [
+              "Siam Park queda a unos minutos en coche, y Aqualand, en San Eugenio Alto, también está cerca. Con el agua tranquila de Fañabé y el paseo llano, es fácil moverse con carrito.",
+              "En verano el sol pega fuerte desde media mañana. Alquila sombrilla o busca las horas de primera hora y última de la tarde.",
+            ],
+            links: [
+              { href: "/tenerife/top-10/que-hacer-en-tenerife-con-ninos", label: "Qué hacer en Tenerife con niños" },
             ],
           },
           {
             h: "Comer en Fañabé",
             p: [
               "En el paseo y en los centros comerciales de detrás hay de todo: cocina canaria, italianos, asadores y comida rápida. Algo más barato que Playa del Duque.",
+              "Para un helado después de la playa o un café con vistas, el propio paseo tiene terrazas en casi cada tramo.",
             ],
             links: [
               { href: "/tenerife/costa-adeje/restaurantes", label: "Restaurantes en Costa Adeje" },
@@ -1340,40 +1752,65 @@ export const districts: District[] = [
             h: "Cómo llegar",
             p: [
               "Está a unos 20 minutos del aeropuerto Tenerife Sur. TITSA para en la avenida principal. Por el paseo llegas andando a Playa del Duque o a Torviscas y Puerto Colón.",
+              "Aparcar junto a la playa es difícil en temporada alta. Si te alojas en Costa Adeje, ven a pie.",
             ],
             links: [
               { href: "/tenerife/costa-adeje/playa-del-duque", label: "Playa del Duque" },
-              { href: "/tenerife/costa-adeje/san-eugenio", label: "San Eugenio" },
+              { href: "/tenerife/costa-adeje", label: "Todo Costa Adeje" },
             ],
           },
         ],
         faq: [
-          { q: "¿Fañabé es buena playa para niños?", a: "Sí. Tiene arena, aguas protegidas y socorristas en temporada." },
+          { q: "¿Fañabé es buena playa para niños?", a: "Sí. Tiene arena, aguas protegidas por espigones y socorristas en temporada." },
           { q: "¿Qué hay cerca de Fañabé?", a: "Playa del Duque al norte, Torviscas y Puerto Colón al sur, y Siam Park a pocos minutos en coche." },
           { q: "¿Se pueden hacer deportes acuáticos en Fañabé?", a: "Sí, suele haber alquiler de kayak y paddle surf en la playa. Desde Puerto Colón salen barcos y motos de agua." },
+          { q: "¿Fañabé o Playa del Duque?", a: "Fañabé es más larga, más familiar y algo más barata para comer. Playa del Duque es más pequeña y exclusiva. Están unidas por el paseo, así que puedes ir de una a otra a pie." },
+          { q: "¿Hay sombra en la playa de Fañabé?", a: "La sombra natural es escasa. Se alquilan sombrillas y hamacas en la playa, y el paseo tiene terrazas donde refugiarse en las horas de más sol." },
         ],
       },
       en: {
         h1: "Things to do in Fañabé, Costa Adeje",
         metaTitle: "Things to do in Fañabé, Costa Adeje: beach and family fun",
         metaDesc: "Things to do in Fañabé, Costa Adeje: a long sandy beach, the seafront promenade, water sports, Siam Park nearby and restaurants for every budget.",
-        lead: "Fañabé is the long beach in the middle of Costa Adeje. Sand, a promenade, family hotels and terraces for every budget.",
+        lead: "Fañabé is the long beach in the middle of Costa Adeje. Sand, a promenade, family hotels and terraces for every budget. It sits between Playa del Duque and Torviscas, and almost everything is within walking distance.",
         sections: [
           {
-            h: "Things to do in Fañabé",
+            h: "Fañabé beach",
             p: [
-              "The beach is wide, with sunbeds, lifeguards in season and water sheltered by breakwaters. It's one of the easiest beaches in the south with kids.",
-              "Kayaks, paddleboards and other activities are usually for hire on the beach. Siam Park is a few minutes' drive away.",
+              "The beach is wide, with sunbeds, showers, lifeguards in season and water sheltered by breakwaters. It's one of the easiest beaches in the south with kids.",
+              "The breakwaters split the beach into calmer sections. Still, check the flag before swimming: when there's a swell, waves reach this beach too.",
+            ],
+            links: [
+              { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Best beaches in Tenerife" },
+              { href: "/planes-con-ninos-tenerife", label: "Tenerife with kids" },
+            ],
+          },
+          {
+            h: "Water sports",
+            p: [
+              "Kayaks, paddleboards and other activities are usually for hire on the beach. It's a good place to try paddleboarding for the first time, in the calm morning water.",
+              "Whale-watching boats, catamarans and jet skis leave from Puerto Colón, just south. You can walk there along the promenade.",
             ],
             links: [
               { href: "/tenerife/costa-adeje/experiencias", label: "Activities in Costa Adeje" },
-              { href: "/planes-con-ninos-tenerife", label: "Tenerife with kids" },
+              { href: "/tenerife/costa-adeje/san-eugenio", label: "San Eugenio and Puerto Colón" },
+            ],
+          },
+          {
+            h: "With kids",
+            p: [
+              "Siam Park is a few minutes' drive away, and Aqualand in San Eugenio Alto is close too. With Fañabé's calm water and the flat promenade, getting around with a pushchair is easy.",
+              "In summer the sun is strong from mid-morning. Hire a parasol or stick to early morning and late afternoon.",
+            ],
+            links: [
+              { href: "/tenerife/top-10/que-hacer-en-tenerife-con-ninos", label: "Things to do in Tenerife with kids" },
             ],
           },
           {
             h: "Eating in Fañabé",
             p: [
               "The promenade and the shopping centres behind it have everything: Canarian, Italian, steakhouses and fast food. A little cheaper than Playa del Duque.",
+              "For an ice cream after the beach or a coffee with a view, there are terraces along almost every stretch of the promenade.",
             ],
             links: [
               { href: "/tenerife/costa-adeje/restaurantes", label: "Costa Adeje restaurants" },
@@ -1384,17 +1821,20 @@ export const districts: District[] = [
             h: "Getting there",
             p: [
               "It's about 20 minutes from Tenerife South airport. TITSA buses stop on the main road. The promenade takes you on foot to Playa del Duque or to Torviscas and Puerto Colón.",
+              "Parking by the beach is hard in high season. If you're staying in Costa Adeje, walk.",
             ],
             links: [
               { href: "/tenerife/costa-adeje/playa-del-duque", label: "Playa del Duque" },
-              { href: "/tenerife/costa-adeje/san-eugenio", label: "San Eugenio" },
+              { href: "/tenerife/costa-adeje", label: "All of Costa Adeje" },
             ],
           },
         ],
         faq: [
-          { q: "Is Fañabé a good beach for kids?", a: "Yes. It's sandy, sheltered and has lifeguards in season." },
+          { q: "Is Fañabé a good beach for kids?", a: "Yes. It's sandy, sheltered by breakwaters and has lifeguards in season." },
           { q: "What is near Fañabé?", a: "Playa del Duque to the north, Torviscas and Puerto Colón to the south, and Siam Park a few minutes' drive away." },
           { q: "Can you do water sports at Fañabé?", a: "Yes, kayaks and paddleboards are usually for hire on the beach. Boats and jet skis go from Puerto Colón." },
+          { q: "Fañabé or Playa del Duque?", a: "Fañabé is longer, more family-oriented and a little cheaper to eat. Playa del Duque is smaller and more upmarket. The promenade links them, so you can walk from one to the other." },
+          { q: "Is there shade on Fañabé beach?", a: "There's little natural shade. Parasols and sunbeds are for hire on the beach, and the promenade has terraces to escape the midday sun." },
         ],
       },
     },
@@ -1410,33 +1850,58 @@ export const districts: District[] = [
         h1: "Qué hacer en San Eugenio (Costa Adeje)",
         metaTitle: "Qué hacer en San Eugenio, Costa Adeje: Aqualand y barcos",
         metaDesc: "Qué hacer en San Eugenio, Costa Adeje: Aqualand, barcos desde Puerto Colón, rutas en moto desde San Eugenio Alto, playas cercanas y dónde comer.",
-        lead: "San Eugenio está entre Torviscas y Playa de las Américas. San Eugenio Bajo queda junto al mar y Puerto Colón; San Eugenio Alto sube hacia el interior, donde está Aqualand.",
+        lead: "San Eugenio está entre Torviscas y Playa de las Américas. San Eugenio Bajo queda junto al mar y Puerto Colón; San Eugenio Alto sube hacia el interior, donde está Aqualand. Es una zona práctica: barcos, parque acuático y playa a poca distancia.",
         sections: [
           {
-            h: "Qué hacer en San Eugenio",
+            h: "Puerto Colón y los barcos",
             p: [
-              "Aqualand Costa Adeje, el parque acuático, está en San Eugenio Alto. Puerto Colón, a pocos minutos a pie, es el punto de salida de barcos para ver cetáceos, catamaranes y motos de agua.",
+              "Puerto Colón, a pocos minutos a pie de San Eugenio Bajo, es el principal punto de salida de barcos de Costa Adeje. Salen excursiones para ver ballenas y delfines, catamaranes, salidas de pesca y motos de agua.",
+              "Las salidas de mañana suelen tener el mar más tranquilo. Lleva protección solar, una capa de abrigo y, si te mareas, toma algo antes de embarcar.",
+            ],
+            links: [
+              { href: "/tenerife/costa-adeje/experiencias", label: "Actividades en Costa Adeje" },
+              { href: "/categoria-producto/experiencias", label: "Experiencias en Tenerife" },
+            ],
+          },
+          {
+            h: "Aqualand",
+            p: [
+              "Aqualand Costa Adeje, el parque acuático, está en San Eugenio Alto. Tiene toboganes, piscinas y zonas para niños pequeños, y es una alternativa más compacta a Siam Park.",
+              "Compra la entrada con antelación en temporada alta y llega a la apertura para hacer los toboganes con menos cola.",
+            ],
+            links: [
+              { href: "/planes-con-ninos-tenerife", label: "Planes con niños" },
+              { href: "/tenerife/top-10/que-hacer-en-tenerife-con-ninos", label: "Qué hacer en Tenerife con niños" },
+            ],
+          },
+          {
+            h: "Rutas en moto",
+            p: [
               "Desde San Eugenio Alto salen también rutas en moto hacia el Teide y la costa. Teide Moto Experience, socio de Vengapass, tiene su base aquí.",
+              "La subida al Teide desde el sur pasa por pinares y cambia mucho de temperatura. Lleva ropa de abrigo aunque abajo haga calor.",
             ],
             links: [
               { href: "/vendors/teide-moto-experience", label: "Teide Moto Experience" },
-              { href: "/tenerife/costa-adeje/experiencias", label: "Actividades en Costa Adeje" },
+              { href: "/tenerife/teide", label: "Parque Nacional del Teide" },
             ],
           },
           {
             h: "Playas y comida",
             p: [
-              "Las playas más cercanas son Torviscas y Playa de El Bobo. Alrededor de Puerto Colón hay restaurantes, bares y terrazas con ambiente hasta tarde.",
+              "Las playas más cercanas son Torviscas, Playa de El Bobo y la de Puerto Colón. Son de arena, con servicios y aguas protegidas.",
+              "Alrededor de Puerto Colón hay restaurantes, bares y terrazas con ambiente hasta tarde. Para salir de copas de verdad, Las Verónicas, en Playa de las Américas, queda a unos minutos.",
             ],
             links: [
               { href: "/tenerife/costa-adeje/restaurantes", label: "Restaurantes en Costa Adeje" },
               { href: "/tenerife/costa-adeje/bebidas", label: "Bares en Costa Adeje" },
+              { href: "/que-hacer-en-tenerife-de-noche", label: "Qué hacer en Tenerife de noche" },
             ],
           },
           {
             h: "Cómo llegar",
             p: [
-              "Está a unos 20 minutos del aeropuerto Tenerife Sur por la TF-1. San Eugenio Alto tiene cuestas fuertes: si vas a pie desde la playa, cuenta con subida.",
+              "Está a unos 20 minutos del aeropuerto Tenerife Sur por la TF-1. Las guaguas de TITSA paran en la avenida que cruza la zona.",
+              "San Eugenio Alto tiene cuestas fuertes: si vas a pie desde la playa, cuenta con subida. Con niños o calor, mejor en taxi o en coche.",
             ],
             links: [
               { href: "/tenerife/costa-adeje/fanabe", label: "Fañabé" },
@@ -1447,40 +1912,67 @@ export const districts: District[] = [
         faq: [
           { q: "¿Dónde está Aqualand en Costa Adeje?", a: "En San Eugenio Alto, a unos minutos en coche de las playas de Costa Adeje." },
           { q: "¿De dónde salen los barcos en Costa Adeje?", a: "De Puerto Colón, junto a San Eugenio Bajo." },
+          { q: "¿Se puede ir andando de San Eugenio a la playa?", a: "Desde San Eugenio Bajo, sí: Torviscas y El Bobo están a pocos minutos. Desde San Eugenio Alto la vuelta es cuesta arriba." },
           { q: "¿Qué hacer en San Eugenio de noche?", a: "Cenar y tomar algo alrededor de Puerto Colón. Las Verónicas, en Playa de las Américas, está a unos minutos." },
+          { q: "¿San Eugenio es buena base para alojarse?", a: "Sí, si quieres tenerlo todo cerca: barcos en Puerto Colón, Aqualand, playas tranquilas y el ambiente de Las Américas a pocos minutos. Elige San Eugenio Bajo si no quieres cuestas." },
         ],
       },
       en: {
         h1: "Things to do in San Eugenio, Costa Adeje",
         metaTitle: "Things to do in San Eugenio, Costa Adeje: Aqualand, boats",
         metaDesc: "Things to do in San Eugenio, Costa Adeje: Aqualand, boat trips from Puerto Colón, motorbike tours from San Eugenio Alto, nearby beaches and where to eat.",
-        lead: "San Eugenio sits between Torviscas and Playa de las Américas. San Eugenio Bajo is by the sea and Puerto Colón; San Eugenio Alto climbs inland to Aqualand.",
+        lead: "San Eugenio sits between Torviscas and Playa de las Américas. San Eugenio Bajo is by the sea and Puerto Colón; San Eugenio Alto climbs inland to Aqualand. It's a practical base: boats, a water park and the beach all close by.",
         sections: [
           {
-            h: "Things to do in San Eugenio",
+            h: "Puerto Colón and boat trips",
             p: [
-              "Aqualand Costa Adeje, the water park, is in San Eugenio Alto. Puerto Colón, a few minutes' walk away, is where whale-watching boats, catamarans and jet skis leave from.",
+              "Puerto Colón, a few minutes' walk from San Eugenio Bajo, is the main departure point for boats in Costa Adeje. Trips include whale and dolphin watching, catamarans, fishing and jet skis.",
+              "Morning trips usually have calmer seas. Bring sun cream, an extra layer and, if you get seasick, take something before boarding.",
+            ],
+            links: [
+              { href: "/tenerife/costa-adeje/experiencias", label: "Activities in Costa Adeje" },
+              { href: "/categoria-producto/experiencias", label: "Experiences in Tenerife" },
+            ],
+          },
+          {
+            h: "Aqualand",
+            p: [
+              "Aqualand Costa Adeje, the water park, is in San Eugenio Alto. It has slides, pools and areas for small children, and is a more compact alternative to Siam Park.",
+              "Buy tickets ahead in high season and arrive at opening time to do the slides with shorter queues.",
+            ],
+            links: [
+              { href: "/planes-con-ninos-tenerife", label: "Tenerife with kids" },
+              { href: "/tenerife/top-10/que-hacer-en-tenerife-con-ninos", label: "Things to do in Tenerife with kids" },
+            ],
+          },
+          {
+            h: "Motorbike tours",
+            p: [
               "Motorbike tours to Teide and the coast also start in San Eugenio Alto. Teide Moto Experience, a Vengapass partner, is based here.",
+              "The ride up to Teide from the south goes through pine forest and the temperature drops a lot. Bring warm clothes even if it's hot on the coast.",
             ],
             links: [
               { href: "/vendors/teide-moto-experience", label: "Teide Moto Experience" },
-              { href: "/tenerife/costa-adeje/experiencias", label: "Activities in Costa Adeje" },
+              { href: "/tenerife/teide", label: "Teide National Park" },
             ],
           },
           {
             h: "Beaches and food",
             p: [
-              "The nearest beaches are Torviscas and Playa de El Bobo. Around Puerto Colón there are restaurants, bars and terraces that stay busy late.",
+              "The nearest beaches are Torviscas, Playa de El Bobo and Puerto Colón beach. They're sandy, with facilities and sheltered water.",
+              "Around Puerto Colón there are restaurants, bars and terraces that stay busy late. For a proper night out, Las Verónicas in Playa de las Américas is a few minutes away.",
             ],
             links: [
               { href: "/tenerife/costa-adeje/restaurantes", label: "Costa Adeje restaurants" },
               { href: "/tenerife/costa-adeje/bebidas", label: "Bars in Costa Adeje" },
+              { href: "/que-hacer-en-tenerife-de-noche", label: "Tenerife at night" },
             ],
           },
           {
             h: "Getting there",
             p: [
-              "It's about 20 minutes from Tenerife South airport on the TF-1. San Eugenio Alto is steep: walking up from the beach is a real climb.",
+              "It's about 20 minutes from Tenerife South airport on the TF-1. TITSA buses stop on the main road through the area.",
+              "San Eugenio Alto is steep: walking up from the beach is a real climb. With kids or in the heat, take a taxi or drive.",
             ],
             links: [
               { href: "/tenerife/costa-adeje/fanabe", label: "Fañabé" },
@@ -1491,7 +1983,9 @@ export const districts: District[] = [
         faq: [
           { q: "Where is Aqualand in Costa Adeje?", a: "In San Eugenio Alto, a few minutes' drive from the Costa Adeje beaches." },
           { q: "Where do boat trips leave from in Costa Adeje?", a: "Puerto Colón, next to San Eugenio Bajo." },
+          { q: "Can you walk from San Eugenio to the beach?", a: "From San Eugenio Bajo, yes: Torviscas and El Bobo are a few minutes away. From San Eugenio Alto, the way back is uphill." },
           { q: "What is San Eugenio like at night?", a: "Dinner and drinks around Puerto Colón. Las Verónicas in Playa de las Américas is a few minutes away." },
+          { q: "Is San Eugenio a good base for a stay?", a: "Yes, if you want everything close: boats at Puerto Colón, Aqualand, calm beaches and the buzz of Las Américas a few minutes away. Pick San Eugenio Bajo to avoid the hills." },
         ],
       },
     },

@@ -5,6 +5,7 @@ import { ChipLinks, ListingBody, ListingHero } from "@/components/listing";
 import { categories, zones } from "@/lib/data/catalog";
 import type { Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
+import { zoneCatGuide } from "@/lib/data/zone-category-guides";
 import { districtGuide, districtGuideLangs, districts, getDistrict, districtsOf, type District } from "@/lib/data/zone-guides";
 import { GuideSections } from "@/components/zone-guide";
 import { OfferMap } from "@/components/map";
@@ -93,6 +94,31 @@ const T = {
   },
 };
 
+/**
+ * Russian zone names: the catalogue keeps the Latin spelling, but RU titles and headings need Cyrillic.
+ * `in` is the prepositional form used after «в».
+ */
+const RU_ZONE: Record<string, { name: string; in: string }> = {
+  "costa-adeje": { name: "Коста-Адехе", in: "Коста-Адехе" },
+  "los-cristianos": { name: "Лос-Кристианос", in: "Лос-Кристианосе" },
+  "playa-de-las-americas": { name: "Плайя-де-лас-Америкас", in: "Плайя-де-лас-Америкас" },
+  "los-gigantes": { name: "Лос-Гигантес", in: "Лос-Гигантесе" },
+  "el-medano": { name: "Эль-Медано", in: "Эль-Медано" },
+  teide: { name: "Национальный парк Тейде", in: "национальном парке Тейде" },
+  "puerto-de-la-cruz": { name: "Пуэрто-де-ла-Крус", in: "Пуэрто-де-ла-Крусе" },
+  "la-orotava": { name: "Ла-Оротава", in: "Ла-Оротаве" },
+  garachico: { name: "Гарачико", in: "Гарачико" },
+  "santa-cruz-de-tenerife": { name: "Санта-Крус-де-Тенерифе", in: "Санта-Крус-де-Тенерифе" },
+  "la-laguna": { name: "Ла-Лагуна", in: "Ла-Лагуне" },
+  anaga: { name: "Анага", in: "Анаге" },
+};
+
+/** Zone name for labels (`name`) and inside the T/DT templates (`in`: prepositional case in Russian). */
+function zoneNames(z: Zone, lang: Lang) {
+  const ru = lang === "ru" ? RU_ZONE[z.slug] : undefined;
+  return { name: ru?.name ?? z.name, in: ru?.in ?? z.name };
+}
+
 export const dynamicParams = false;
 // The second segment is either a category (zone × category listing) or a district of the zone (editorial page).
 export const generateStaticParams = () => [
@@ -112,11 +138,13 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/tenerife/[
   const c = getCategory(categoria, lang);
   if (!z || !c) return {};
   const n = filterOffers({ zona, categoria }, lang).length;
+  const g = zoneCatGuide(z.slug, c.slug, lang);
+  const zn = zoneNames(z, lang).in;
   return pageMeta({
     lang,
     esPath: `/tenerife/${z.slug}/${c.slug}`,
-    title: T[lang].title(c.name, z.name),
-    description: clip(T[lang].desc(c.name, z.name)),
+    title: g?.metaTitle ?? T[lang].title(c.name, zn),
+    description: clip(g?.metaDesc ?? T[lang].desc(c.name, zn), 158),
     // Thin pages stay out of the index until they have enough offers.
     ...(n < MIN_OFFERS_INDEX ? { robots: { index: false, follow: true } } : {}),
   });
@@ -132,13 +160,15 @@ export default async function ZoneCategoryPage({ params }: PageProps<"/[lang]/te
   const c = getCategory(categoria, lang);
   if (!z || !c) notFound();
   const list = filterOffers({ zona, categoria }, lang);
+  const g = zoneCatGuide(z.slug, c.slug, lang);
+  const zn = zoneNames(z, lang);
   return (
     <>
       <ListingHero
         lang={lang}
-        crumbs={[{ href: lp(lang, "/"), label: t.home }, { href: lp(lang, `/tenerife/${z.slug}`), label: z.name }, { label: c.name }]}
-        title={t.h1(c.name, z.name)}
-        intro={t.intro(c.intro, z.name)}
+        crumbs={[{ href: lp(lang, "/"), label: t.home }, { href: lp(lang, `/tenerife/${z.slug}`), label: zn.name }, { label: c.name }]}
+        title={t.h1(c.name, zn.in)}
+        intro={g?.lead ?? t.intro(c.intro, zn.in)}
         image={list[0]?.images[0] ?? c.image}
         count={list.length}
       >
@@ -146,14 +176,17 @@ export default async function ZoneCategoryPage({ params }: PageProps<"/[lang]/te
       </ListingHero>
       <ListingBody
         lang={lang}
-        heading={t.listH2(c.name, z.name)}
+        heading={t.listH2(c.name, zn.in)}
         offers={list}
-        emptyText={t.empty(c.name, z.name)}
+        emptyText={t.empty(c.name, zn.in)}
+        faq={g?.faq}
         related={[
           { title: t.otherZones(c.name), links: categoryZoneLinks(lang, c, 5, z.slug) },
           { title: t.more, links: [...zoneLinks(lang, [z.slug], 1), ...categoryLinks(lang, [c.slug], 1), ...zoneCategoryLinks(lang, z, 2, c.slug)] },
         ]}
-      />
+      >
+        {g && <GuideSections sections={g.sections} lang={lang} />}
+      </ListingBody>
     </>
   );
 }
@@ -172,12 +205,13 @@ function DistrictPage({ lang, zone: z, district: d }: { lang: Lang; zone: Zone; 
   const t = DT[lang];
   const g = districtGuide(d, lang).guide;
   const list = filterOffers({ zona: z.slug }, lang);
+  const zn = zoneNames(z, lang);
   const siblings = districtsOf(z.slug).filter((x) => x.slug !== d.slug && districtGuideLangs(x).includes(lang));
   return (
     <>
       <ListingHero
         lang={lang}
-        crumbs={[{ href: lp(lang, "/"), label: t.home }, { href: lp(lang, "/ofertas-tenerife"), label: "Tenerife" }, { href: lp(lang, `/tenerife/${z.slug}`), label: z.name }, { label: d.name }]}
+        crumbs={[{ href: lp(lang, "/"), label: t.home }, { href: lp(lang, "/ofertas-tenerife"), label: "Tenerife" }, { href: lp(lang, `/tenerife/${z.slug}`), label: zn.name }, { label: d.name }]}
         title={g.h1}
         intro={g.lead}
         image={d.image}
@@ -192,15 +226,15 @@ function DistrictPage({ lang, zone: z, district: d }: { lang: Lang; zone: Zone; 
         </section>
       )}
       <div className="container-x pt-10">
-        <h2 className="text-2xl font-extrabold">{t.nearby(z.name)}</h2>
+        <h2 className="text-2xl font-extrabold">{t.nearby(zn.in)}</h2>
       </div>
       <ListingBody
         lang={lang}
         offers={list}
-        emptyText={t.empty(z.name)}
+        emptyText={t.empty(zn.in)}
         faq={g.faq}
         related={[
-          { title: t.others(z.name), links: siblings.map((x) => ({ href: lp(lang, `/tenerife/${z.slug}/${x.slug}`), label: x.name })) },
+          { title: t.others(zn.name), links: siblings.map((x) => ({ href: lp(lang, `/tenerife/${z.slug}/${x.slug}`), label: x.name })) },
           { title: t.more, links: [...zoneLinks(lang, [z.slug, ...allZones(lang).filter((x) => x.area === z.area && x.slug !== z.slug).map((x) => x.slug)], 3), ...zoneCategoryLinks(lang, z, 3)] },
         ]}
       />

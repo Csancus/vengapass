@@ -37,6 +37,10 @@ export const SHOP_MATCH: Record<string, Match> = {
   "g-teide": { categories: ["experiencias"], zones: ["teide"] },
   "g-spa-sur": { categories: ["bienestar"], zones: SOUTH },
   "g-invierno": { categories: ["experiencias", "bienestar"] },
+  "g-siam-park": { categories: ["experiencias", "dulces"], zones: ["costa-adeje", "playa-de-las-americas", "los-cristianos"] },
+  "g-loro-parque": { categories: ["experiencias", "restaurantes", "dulces"], zones: ["puerto-de-la-cruz"] },
+  "g-masca": { categories: ["experiencias"] },
+  "g-papas-mojo": { categories: ["restaurantes", "bebidas"] },
 };
 
 /** Live offers matching a topic, newest catalogue order, minus the ones the article already shows. */

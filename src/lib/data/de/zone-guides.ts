@@ -60,36 +60,70 @@ export const guides: ZoneGuidesT = {
     },
     "los-cristianos": {
       metaTitle: "Los Cristianos: Strände, Bootstouren und Restaurants",
-      metaDesc: "Was tun in Los Cristianos: Strand Las Vistas, Fähre nach La Gomera, Bootstouren, Tauchen und Fischlokale. Anreise und Tipps mit Kindern und für abends.",
-      lead: "Los Cristianos war einst ein Fischerdorf, und am Hafen merkt man das bis heute. Heute gibt es zwei Sandstrände, eine lebhafte Promenade und die Fähre nach La Gomera.",
+      metaDesc: "Los Cristianos erleben: Playa de Las Vistas, Fähre nach La Gomera, Bootstouren, Tauchen, Montaña de Guaza und Fischlokale. Anreise und praktische Tipps.",
+      lead: "Los Cristianos war ein Fischerdorf in der Gemeinde Arona, und am Hafen merkt man das bis heute. Heute gibt es zwei Sandstrände, eine lebhafte Promenade von einem Ende zum anderen und die Fähre nach La Gomera.",
       sections: [
         {
-          h: "Unternehmungen in Los Cristianos",
+          h: "Strände in Los Cristianos",
           p: [
-            "Die Playa de Las Vistas ist breit und hat ruhiges Wasser, ideal für Kinder. Der Ortsstrand neben dem Hafen ist kleiner und eher bei Einheimischen beliebt.",
-            "Vom Hafen fahren Boote zur Walbeobachtung und die Fähre nach La Gomera, die sich gut als Tagesausflug eignet. Tauchschulen bieten Schnuppertauchgänge und Bootstauchgänge an.",
-            "Die Promenade führt weiter bis Playa de las Américas. Auf die Montaña de Guaza führt ein Weg mit Blick über die ganze Küste.",
+            "Die Playa de Las Vistas ist breit, hat hellen Sand und dank der Wellenbrecher ruhiges Wasser. Es gibt Rettungsschwimmer und barrierefreie Zugänge – gut mit Kindern oder eingeschränkter Mobilität.",
+            "Der Ortsstrand direkt am Hafen ist kleiner und eher von Einheimischen besucht. Vom Sand aus sieht man Boote und Fähre ein- und auslaufen.",
+            "Östlich des Hafens wird die Küste felsig, und hier beginnt der Weg zur Montaña de Guaza.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Die schönsten Strände Teneriffas" },
+            { href: "/planes-con-ninos-tenerife", label: "Teneriffa mit Kindern" },
+          ],
+        },
+        {
+          h: "Boote, Tauchen und La Gomera",
+          p: [
+            "Vom Hafen fahren Boote zu Grindwalen und Delfinen, die das ganze Jahr im Kanal zwischen Teneriffa und La Gomera leben. Vormittags ist das Meer meist ruhiger.",
+            "Tauchschulen bieten Schnuppertauchgänge und Bootstauchgänge an. Das Wasser ist klar, und Schildkröten sieht man an der Südküste nicht selten.",
+            "Auch die Fähre nach San Sebastián de La Gomera legt hier ab. Die Überfahrt ist kurz, und die Insel lässt sich gut als Tagesausflug besuchen. In der Hochsaison Tickets vorab kaufen und Fahrplan prüfen.",
           ],
           links: [
             { href: "/tenerife/los-cristianos/experiencias", label: "Aktivitäten in Los Cristianos" },
-            { href: "/planes-con-ninos-tenerife", label: "Teneriffa mit Kindern" },
+            { href: "/categoria-producto/experiencias", label: "Erlebnisse auf Teneriffa" },
+          ],
+        },
+        {
+          h: "Montaña de Guaza und Spaziergänge",
+          p: [
+            "Die Montaña de Guaza ist ein geschütztes Naturdenkmal direkt über dem Ort. Ein Pfad führt vom östlichen Ende von Los Cristianos hinauf aufs Plateau, mit Blick über die ganze Südküste bis La Gomera. Er ist steil und schattenlos: früh starten und Wasser mitnehmen.",
+            "Wer es flach mag, folgt der Promenade nach Westen bis Playa de las Américas und Costa Adeje. Mehrere Kilometer am Meer entlang, mit Terrassen unterwegs.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-rutas-de-senderismo-en-tenerife", label: "Wanderwege auf Teneriffa" },
+            { href: "/tenerife/top-10/que-hacer-gratis-en-tenerife", label: "Kostenlose Ausflüge auf Teneriffa" },
           ],
         },
         {
           h: "Restaurants in Los Cristianos",
           p: [
-            "Typisch sind Fisch und Meeresfrüchte in Hafennähe. In den Straßen hinter der Promenade findest du Tapas-Bars, Pizzerien und internationale Küche zu niedrigeren Preisen.",
-            "Ein Eis auf der Promenade nach dem Essen ist so gut wie Pflicht.",
+            "Typisch sind Fisch und Meeresfrüchte rund um den Hafen. In den Straßen hinter der Promenade gibt es Tapas-Bars, Pizzerien und internationale Küche zu günstigeren Preisen.",
+            "Nachmittags trinkt man an der Hafenpromenade einen Kaffee und schaut der Fähre beim Anlegen zu. Und nach dem Essen gehört ein Eis an der Promenade fast schon dazu.",
           ],
           links: [
             { href: "/tenerife/los-cristianos/restaurantes", label: "Restaurant-Angebote in Los Cristianos" },
             { href: "/tenerife/los-cristianos/dulces", label: "Eis und Süßes in Los Cristianos" },
+            { href: "/donde-comer-en-tenerife", label: "Essen gehen auf Teneriffa" },
           ],
         },
         {
-          h: "Anreise",
+          h: "Los Cristianos mit Kindern",
           p: [
-            "Der Flughafen Teneriffa Süd ist über die TF-1 etwa 15 Minuten entfernt. Vom TITSA-Busbahnhof fahren Linien nach Santa Cruz, Costa Adeje und Los Gigantes.",
+            "Die Playa de Las Vistas gehört zu den bequemsten Stränden im Süden für Familien: Sand, ruhiges Wasser und alles in der Nähe. Eine kurze Bootstour zu den Delfinen kommt in jedem Alter gut an.",
+            "Der Siam Park liegt etwa 10 Autominuten entfernt. Die flache, autofreie Promenade eignet sich für Kinderwagen und Kinderräder.",
+          ],
+          links: [{ href: "/tenerife/top-10/que-hacer-en-tenerife-con-ninos", label: "Teneriffa mit Kindern: die besten Ideen" }],
+        },
+        {
+          h: "Anreise und unterwegs",
+          p: [
+            "Vom Flughafen Teneriffa Süd sind es etwa 15 Minuten über die TF-1. Vom TITSA-Busbahnhof fahren Linien nach Santa Cruz, Costa Adeje und Los Gigantes.",
+            "Das Zentrum erkundet man zu Fuß. In Hafennähe zu parken ist schwierig, besonders zu den Fährzeiten: Auto lieber weiter oben abstellen und hinunterlaufen.",
+            "Viele Menschen leben hier das ganze Jahr, deshalb ist der Ort auch außerhalb der Saison lebendig.",
           ],
           links: [
             { href: "/tenerife/playa-de-las-americas", label: "Playa de las Américas" },
@@ -98,31 +132,58 @@ export const guides: ZoneGuidesT = {
         },
       ],
       faq: [
-        { q: "Was kann man in Los Cristianos mit Kindern unternehmen?", a: "Der Strand Las Vistas, eine Delfintour mit dem Boot und ein Eis auf der Promenade. Der Siam Park ist mit dem Auto etwa 10 Minuten entfernt." },
-        { q: "Kann man von Los Cristianos aus einen Tagesausflug nach La Gomera machen?", a: "Ja. Fähren fahren vom Hafen Los Cristianos nach San Sebastián de La Gomera. Schau vorher auf den Fahrplan." },
-        { q: "Wie ist Los Cristianos am Abend?", a: "Abendessen an der Promenade und Drinks auf den Terrassen. Für Clubs ist Las Verónicas in Playa de las Américas nur einen kurzen Spaziergang entfernt." },
+        { q: "Was kann man in Los Cristianos mit Kindern unternehmen?", a: "Die Playa de Las Vistas, eine Bootstour zu den Delfinen und ein Eis an der Promenade. Der Siam Park ist etwa 10 Autominuten entfernt." },
+        { q: "Kann man von Los Cristianos aus einen Tagesausflug nach La Gomera machen?", a: "Ja. Die Fähren fahren vom Hafen Los Cristianos nach San Sebastián de La Gomera. Vorher den Fahrplan prüfen." },
+        { q: "Was kann man in Los Cristianos abends machen?", a: "An der Promenade essen und auf den Terrassen etwas trinken. Zum Feiern ist Las Verónicas in Playa de las Américas zu Fuß erreichbar." },
+        { q: "Wie kommt man auf die Montaña de Guaza?", a: "Der Pfad beginnt am östlichen Ende von Los Cristianos. Er ist steil und ohne Schatten: früh losgehen, mit festen Schuhen und Wasser. Oben sieht man die ganze Südküste." },
       ],
     },
     "playa-de-las-americas": {
       metaTitle: "Playa de las Américas: Nachtleben, Strände und Essen",
-      metaDesc: "Was tun in Playa de las Américas: Surfstrände, Las Verónicas, Restaurants und Programm für den Tag. Anreise und Tipps fürs Ausgehviertel.",
-      lead: "Playa de las Américas ist der lebhafteste Ort im Süden. Tagsüber Strand und Surfen, abends Terrassen, Cocktailbars und Clubs wenige Schritte vom Meer.",
+      metaDesc: "Playa de las Américas erleben: Playa de Troya, El Camisón, Surfen, Las Verónicas, Nachtleben und Restaurants. Anreise und Tipps für den Abend.",
+      lead: "Playa de las Américas ist der lebhafteste Ort im Süden und liegt teils in Arona, teils in Adeje. Tagsüber Strand und Surfen, abends Terrassen, Cocktailbars und Clubs wenige Schritte vom Meer.",
       sections: [
         {
-          h: "Tagsüber",
+          h: "Strände in Las Américas",
           p: [
-            "Playa de Troya und Playa del Camisón sind zum Baden am angenehmsten. Rund um El Conquistador und La Izquierda gibt es Wellen und Surfschulen.",
-            "Der Siam Park liegt direkt nebenan, zwischen Las Américas und Costa Adeje. Boote zur Walbeobachtung starten in Los Cristianos und Puerto Colón.",
+            "Die Playa de Troya auf der Adeje-Seite hat Sand, Liegen und geschütztes Wasser. Sie ist der bequemste Badestrand – und auch der vollste.",
+            "Die Playa del Camisón auf der Arona-Seite ist ruhiger und über die Promenade mit Los Cristianos verbunden. Dazwischen liegen Felsabschnitte und kleine Strände mit dunklem Sand.",
+            "Die Strandpromenade zieht sich die ganze Küste entlang. Von Los Cristianos bis Costa Adeje kommt man zu Fuß, ohne eine Straße zu betreten – mit Terrassen und Badestellen unterwegs.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Die schönsten Strände Teneriffas" },
+            { href: "/tenerife/los-cristianos", label: "Los Cristianos" },
+          ],
+        },
+        {
+          h: "Surfen in Playa de las Américas",
+          p: [
+            "Das Gebiet gehört zu den bekanntesten Surfspots der Insel. La Izquierda und El Conquistador brechen über Felsgrund und sind eher etwas für Erfahrene.",
+            "Für Einsteiger gibt es Surfschulen, die je nach Tag den sanftesten Spot wählen und Brett und Neopren stellen. Die Wellen hängen vom Swell ab und ändern sich von Tag zu Tag stark.",
+            "Wer über Felsen ins Wasser geht, trägt Neoprenschuhe. Und an der Welle gilt die Vorfahrt – die Locals achten darauf.",
           ],
           links: [
             { href: "/tenerife/playa-de-las-americas/experiencias", label: "Aktivitäten in Las Américas" },
+            { href: "/categoria-producto/experiencias", label: "Erlebnisse auf Teneriffa" },
+          ],
+        },
+        {
+          h: "Tagsüber",
+          p: [
+            "Der Siam Park liegt direkt nebenan, an der Grenze zu Costa Adeje. Walbeobachtungsboote starten in Los Cristianos und Puerto Colón, ein paar Minuten mit dem Auto oder zu Fuß über die Promenade.",
+            "Zum Teide fährt man etwa eine Stunde. Wird der Tag grau oder windig, sind ein Spa oder ein langes Mittagessen ein guter Plan B.",
+          ],
+          links: [
+            { href: "/tenerife/teide", label: "Teide-Nationalpark" },
+            { href: "/que-hacer-en-tenerife-cuando-llueve", label: "Teneriffa bei Regen" },
           ],
         },
         {
           h: "Nachtleben",
           p: [
-            "Las Verónicas ist die Meile mit Clubs und Bars direkt am Strand. Die Golden Mile bietet Terrassen und Livemusik.",
-            "Die Nacht beginnt spät. Viele Lokale füllen sich erst nach 1 Uhr.",
+            "In Las Verónicas reihen sich Clubs und Bars gegenüber dem Strand. Die Golden Mile, die Einkaufszone parallel zur Promenade, hat tagsüber Geschäfte und abends Terrassen mit Livemusik.",
+            "Die Nacht beginnt spät: Viele Lokale füllen sich nicht vor ein Uhr. Üblich ist Abendessen an der Promenade, dann ein Drink in einer Cocktailbar oder auf einer Dachterrasse, danach geht es weiter.",
+            "Zurück geht es am besten mit dem Taxi oder zu Fuß über die Promenade. Taxistände gibt es direkt bei den Ausgehvierteln.",
           ],
           links: [
             { href: "/tenerife/playa-de-las-americas/fiesta", label: "Nachtleben in Playa de las Américas" },
@@ -133,16 +194,19 @@ export const guides: ZoneGuidesT = {
         {
           h: "Restaurants in Playa de las Américas",
           p: [
-            "Die meisten Speisekarten sind international und auf Urlauber ausgerichtet. Für kanarische Küche gehst du ein paar Straßen von der Promenade weg oder fährst nach Los Cristianos.",
+            "Die Küche ist überwiegend international und auf Urlauber ausgerichtet: Steakhäuser, Italiener, asiatische Küche und Frühstück zu jeder Tageszeit in den Einkaufszentren an der Promenade.",
+            "Für kanarische Küche geht man ein, zwei Straßen von der Promenade weg oder fährt nach Los Cristianos, wo es am Hafen mehr Fisch gibt.",
           ],
           links: [
             { href: "/tenerife/playa-de-las-americas/restaurantes", label: "Restaurant-Angebote in Las Américas" },
+            { href: "/donde-comer-en-tenerife", label: "Essen gehen auf Teneriffa" },
           ],
         },
         {
-          h: "Anreise",
+          h: "Anreise und unterwegs",
           p: [
-            "Der Flughafen Teneriffa Süd ist über die TF-1 etwa 20 Minuten entfernt. TITSA-Busse halten an der Hauptstraße und verbinden mit Santa Cruz und dem übrigen Süden.",
+            "Vom Flughafen Teneriffa Süd sind es etwa 20 Minuten über die TF-1. TITSA-Busse halten an der Hauptstraße und verbinden mit Santa Cruz und dem übrigen Süden.",
+            "Im Ort ist fast alles zu Fuß erreichbar. Ein Auto macht es eher schwieriger: Parken nahe der Promenade ist mühsam, vor allem abends.",
           ],
           links: [
             { href: "/tenerife/los-cristianos", label: "Los Cristianos" },
@@ -151,68 +215,136 @@ export const guides: ZoneGuidesT = {
         },
       ],
       faq: [
-        { q: "Wo geht man in Playa de las Américas aus?", a: "Las Verónicas ist das Herz des Nachtlebens, mit Clubs und Bars. Vorher lohnt sich ein Abendessen auf einer Terrasse an der Promenade." },
-        { q: "Was kann man in Playa de las Américas bei Regen machen?", a: "Im Süden regnet es selten, aber wenn doch, sind ein Spa oder ein kulinarisches Erlebnis eine gute Wahl. Schau dir unsere Ideen für Regentage an." },
-        { q: "Kann man in Playa de las Américas surfen?", a: "Ja. Es ist eines der bekanntesten Surfgebiete der Insel, mit Schulen für Anfänger." },
+        { q: "Wo geht man in Playa de las Américas aus?", a: "Das Zentrum ist Las Verónicas mit Clubs und Bars. Vorher auf einer Terrasse an der Promenade essen und einen Cocktail trinken." },
+        { q: "Was tun in Playa de las Américas, wenn es regnet?", a: "Im Süden regnet es selten. Wenn doch, sind ein Spa oder ein kulinarischer Ausflug eine gute Wahl. Mehr in unseren Ideen für Regentage." },
+        { q: "Kann man in Playa de las Américas surfen?", a: "Ja. Es ist einer der bekanntesten Surfspots der Insel, mit Riffwellen für Erfahrene und Schulen für Anfänger." },
+        { q: "Ist Playa de las Américas gut für Familien?", a: "Tagsüber ja: Die Playa de Troya und die Promenade sind mit Kindern bequem, und der Siam Park liegt nebenan. Für ruhige Nächte eine Unterkunft fern von Las Verónicas wählen." },
+        { q: "Kann man von Las Américas nach Los Cristianos laufen?", a: "Ja. Die Promenade verbindet beide Orte entlang der Küste, vorbei an der Playa del Camisón. Ein flacher, angenehmer Spaziergang." },
       ],
     },
     "los-gigantes": {
       metaTitle: "Los Gigantes: Steilklippen und Walbeobachtung",
-      metaDesc: "Was tun in Los Gigantes: Bootstouren unter den Klippen, Wal- und Delfinbeobachtung, Playa de la Arena und Masca. Plus: So kommst du aus dem Süden hin.",
-      lead: "Los Gigantes ist ein kleiner Ort unter Klippen, die senkrecht ins Meer abfallen. Er zählt zu den besten Orten Europas, um Wale und Delfine zu sehen.",
+      metaDesc: "Los Gigantes erleben: Bootstouren unter den Klippen, Delfine und Grindwale, Playa de la Arena, Sonnenuntergänge und Masca. Tipps und Anreise.",
+      lead: "Los Gigantes ist ein kleiner Ort in der Gemeinde Santiago del Teide, unter Klippen, die senkrecht ins Meer fallen. Einer der besten Orte Europas für Wal- und Delfinbeobachtung und einer der schönsten Sonnenuntergangsplätze im Süden.",
       sections: [
         {
-          h: "Unternehmungen in Los Gigantes",
+          h: "Bootstouren und Walbeobachtung",
           p: [
-            "Der Höhepunkt ist eine Bootstour ab dem Jachthafen. Du siehst die Klippen von unten und an den meisten Tagen Grindwale und Delfine, die das ganze Jahr zwischen Teneriffa und La Gomera leben.",
-            "Die Playa de la Arena in Puerto Santiago ist ein schwarzer Sandstrand, der meist die Blaue Flagge trägt. Der Aussichtspunkt Archipenque bietet den klassischen Blick auf die Klippen.",
+            "Der Klassiker ist eine Bootstour ab dem Jachthafen. Man sieht die Klippen von unten und fast immer Grindwale und Große Tümmler, die das ganze Jahr im Kanal zwischen Teneriffa und La Gomera leben.",
+            "Es gibt kurze Fahrten von etwa zwei Stunden und längere mit Badestopp in einer Bucht unter den Klippen. Manche fahren bis zur Mündung der Masca-Schlucht. Vormittags ist das Meer meist ruhiger.",
+            "Wählen Sie Anbieter mit dem Siegel für verantwortungsvolle Walbeobachtung: Sie halten Abstand und verfolgen die Tiere nicht.",
           ],
           links: [
             { href: "/tenerife/los-gigantes/experiencias", label: "Bootstouren und Aktivitäten in Los Gigantes" },
+            { href: "/categoria-producto/experiencias", label: "Erlebnisse auf Teneriffa" },
+          ],
+        },
+        {
+          h: "Strände und Pools",
+          p: [
+            "Die Playa de la Arena in Puerto Santiago ist ein Strand mit schwarzem Vulkansand und trägt meist die Blaue Flagge. Es gibt Service und eine Promenade mit Terrassen.",
+            "Neben dem Hafen von Los Gigantes liegt der kleine Strand Los Guíos, schwarzer Sand direkt unter der Klippe. Wegen Steinschlaggefahr ist er manchmal gesperrt – Schilder beachten.",
+            "Am Hafen gibt es außerdem Meerwasserpools, praktisch bei Wellengang. Bei rauer See an der Felsküste nicht ins Wasser gehen.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Die schönsten Strände Teneriffas" },
+            { href: "/tenerife/top-10/piscinas-naturales-de-tenerife", label: "Naturschwimmbecken auf Teneriffa" },
+          ],
+        },
+        {
+          h: "Aussichtspunkte und Sonnenuntergang",
+          p: [
+            "Der Mirador de Archipenque oberhalb des Ortes bietet den klassischen Blick auf Klippen und Hafen. Am besten nachmittags, wenn die Sonne auf die Felswand scheint.",
+            "Die Küste schaut nach Westen: Die Sonne geht über dem Meer unter, La Gomera gegenüber. Die Hafenterrassen und die Promenade an der Playa de la Arena sind gute Plätze dafür.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-atardeceres-de-tenerife", label: "Die schönsten Sonnenuntergänge Teneriffas" },
+            { href: "/tenerife/top-10/miradores-de-tenerife", label: "Aussichtspunkte auf Teneriffa" },
+          ],
+        },
+        {
+          h: "Masca und Umgebung",
+          p: [
+            "Masca, das Dorf in der Schlucht, liegt etwa eine halbe Stunde entfernt an einer schmalen, kurvigen Bergstraße. Die Fahrt lohnt sich, aber fahren Sie langsam und ohne Überholdruck.",
+            "Der Wanderweg durch die Masca-Schlucht führt bis zum Meer. Der Zugang ist geregelt, mit Reservierung und wechselnden Regeln. Prüfen Sie vorher auf der offiziellen Website des Cabildo, ob er offen ist und wie man bucht.",
+            "Garachico und der Norden sind über Santiago del Teide etwa 40 Minuten entfernt.",
+          ],
+          links: [
+            { href: "/tenerife/garachico", label: "Garachico" },
+            { href: "/tenerife/top-10/mejores-rutas-de-senderismo-en-tenerife", label: "Wanderwege auf Teneriffa" },
           ],
         },
         {
           h: "Essen gehen",
           p: [
-            "Rund um den Hafen findest du Fischrestaurants und Terrassen für den Sonnenuntergang. Es ist deutlich ruhiger als im übrigen Süden.",
+            "Rund um den Hafen gibt es Fischrestaurants und Terrassen für den Sonnenuntergang. Hier ist es viel ruhiger als im übrigen Süden, mit vielen Stammgästen, die wochenlang bleiben.",
+            "In Puerto Santiago und an der Playa de la Arena ist die Auswahl größer, von kanarischer bis internationaler Küche.",
           ],
           links: [{ href: "/tenerife/los-gigantes/restaurantes", label: "Restaurants in Los Gigantes" }],
         },
         {
-          h: "Anreise und Umgebung",
+          h: "Anreise",
           p: [
             "Mit dem Auto sind es etwa 30 Minuten von Costa Adeje und rund 40 vom Flughafen Teneriffa Süd. TITSA-Busse fahren ab Los Cristianos und Playa de las Américas.",
-            "Masca, der Weiler in der Schlucht, liegt eine halbe Stunde entfernt an einer Bergstraße. Garachico und der Norden sind etwa 40 Minuten entfernt.",
+            "Der Parkplatz am Hafen ist zu den Abfahrtszeiten der Boote voll. Planen Sie Puffer ein oder parken Sie weiter oben und gehen Sie zu Fuß hinunter.",
           ],
           links: [
-            { href: "/tenerife/garachico", label: "Garachico" },
             { href: "/tenerife/costa-adeje", label: "Costa Adeje" },
+            { href: "/tenerife/top-10/que-ver-en-el-sur-de-tenerife", label: "Sehenswertes im Süden Teneriffas" },
           ],
         },
       ],
       faq: [
-        { q: "Wann sieht man in Los Gigantes Delfine?", a: "Das ganze Jahr über. Grindwale und Große Tümmler leben hier. Morgens ist das Meer meist ruhiger." },
-        { q: "Wie wähle ich ein Boot zur Walbeobachtung aus?", a: "Achte auf Anbieter mit dem Siegel für verantwortungsvolle Walbeobachtung. Sie halten die vorgeschriebenen Abstände und Zeitlimits ein." },
-        { q: "Was gibt es in Los Gigantes für Kinder?", a: "Eine kurze Bootstour, die Playa de la Arena und die Meerwasserbecken am Hafen." },
+        { q: "Wann sieht man in Los Gigantes Delfine?", a: "Das ganze Jahr. Grindwale und Große Tümmler leben hier. Vormittags ist das Meer meist ruhiger." },
+        { q: "Wie wähle ich ein Boot zur Walbeobachtung?", a: "Achten Sie auf Anbieter mit dem Siegel für verantwortungsvolle Walbeobachtung. Sie halten Abstände und Zeitlimits ein." },
+        { q: "Was kann man in Los Gigantes mit Kindern machen?", a: "Eine kurze Bootstour, die Playa de la Arena und die Meerwasserpools am Hafen." },
+        { q: "Kommt man von Los Gigantes nach Masca?", a: "Ja, mit dem Auto über eine Bergstraße in etwa einer halben Stunde. Wer durch die Schlucht wandern will, prüft vorher Zugangsregeln und Reservierung auf der Website des Cabildo." },
+        { q: "Wo sieht man in Los Gigantes den Sonnenuntergang?", a: "Von den Hafenterrassen, der Promenade an der Playa de la Arena oder vom Mirador de Archipenque. Die Sonne geht über dem Meer unter, La Gomera gegenüber." },
       ],
     },
     "el-medano": {
       metaTitle: "El Médano: Kitesurfen, Strände und Montaña Roja",
-      metaDesc: "Was tun in El Médano: Kite- und Windsurfen, Montaña Roja, Strand La Tejita und entspannte Terrassen. Nur 10 Minuten vom Flughafen Teneriffa Süd entfernt.",
-      lead: "El Médano ist ein Strandort, in dem fast täglich Wind weht. Junges Publikum, viel Wassersport und weniger große Hotels als im übrigen Süden.",
+      metaDesc: "El Médano erleben: Kitesurfen und Windsurfen, Montaña Roja, Strand La Tejita, Montaña Pelada und entspannte Terrassen. 10 Minuten vom Flughafen Süd.",
+      lead: "El Médano ist ein Strandort in der Gemeinde Granadilla de Abona, in dem fast das ganze Jahr Wind weht. Junges Publikum, viel Wassersport, zwei Vulkanhügel zum Hinaufwandern und weniger Großhotels als im übrigen Süden.",
       sections: [
         {
-          h: "Unternehmungen in El Médano",
+          h: "Kitesurfen und Windsurfen",
           p: [
-            "Es ist einer der besten Spots Europas zum Kite- und Windsurfen. Schulen bieten Anfängerkurse an und verleihen Ausrüstung.",
-            "Die Montaña Roja ist ein Naturschutzgebiet mit einem kurzen Weg zum Gipfel. Auf der anderen Seite liegt La Tejita, ein langer, kaum bebauter Strand.",
+            "El Médano gehört zu den besten Kite- und Windsurfrevieren Europas. Der Passat weht den größten Teil des Jahres aus Nordost und frischt meist gegen Mittag und am Nachmittag auf.",
+            "Schulen unterrichten absolute Anfänger und verleihen Material. Windsurfer starten meist bei El Cabezo westlich des Ortes. Die Kiter sind am langen Strand Richtung Montaña Roja.",
+            "Beim ersten Mal unbedingt mit Schule. Der Wind kann böig sein und aufs Meer hinaus drücken, und die Lehrer wissen, welcher Spot an welchem Tag passt.",
           ],
-          links: [{ href: "/tenerife/el-medano/experiencias", label: "Aktivitäten in El Médano" }],
+          links: [
+            { href: "/tenerife/el-medano/experiencias", label: "Aktivitäten in El Médano" },
+            { href: "/categoria-producto/experiencias", label: "Erlebnisse auf Teneriffa" },
+          ],
+        },
+        {
+          h: "Strände in El Médano",
+          p: [
+            "Der Hauptstrand mit goldenem Sand zieht sich vor dem ganzen Ort entlang. Dahinter verläuft der Holzsteg Leocadio Machado, auf dem man zu Fuß bis an den Fuß der Montaña Roja kommt.",
+            "Auf der anderen Seite des Bergs liegt La Tejita: lang, offen und ohne Bebauung am Wasser. Bei leichtem Wind einer der schönsten Strände im Süden. Bei starkem Wind fliegt der Sand.",
+            "Westlich des Ortes wird die Küste bei El Cabezo felsig – eher zum Zuschauen als zum Baden.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Die schönsten Strände Teneriffas" },
+            { href: "/tenerife/top-10/que-hacer-gratis-en-tenerife", label: "Kostenlose Ausflüge auf Teneriffa" },
+          ],
+        },
+        {
+          h: "Wanderungen: Montaña Roja und Montaña Pelada",
+          p: [
+            "Die Montaña Roja ist ein Naturschutzgebiet. Ein kurzer, markierter Pfad führt auf den Gipfel, mit Blick auf La Tejita, den Ort und bei klarer Sicht den Teide. Schatten gibt es nicht: Wasser und Kopfbedeckung mitnehmen, die Mittagszeit meiden.",
+            "Im Osten liegt die Montaña Pelada, ein Vulkankegel am Meer mit einem Pfad bis in den Krater. Weniger bekannt und ruhiger. Auf beiden Wegen bleiben: Es sind Schutzgebiete.",
+          ],
+          links: [{ href: "/tenerife/top-10/mejores-rutas-de-senderismo-en-tenerife", label: "Wanderwege auf Teneriffa" }],
         },
         {
           h: "Essen und Trinken",
           p: [
-            "Am Platz und an der Promenade gibt es Terrassen, Cafés und einfache Küche. Die Atmosphäre ist locker, mit vielen Einheimischen und Surfern.",
+            "Der Platz am Strand ist das Herz des Ortes: Terrassen, Cafés und einfache Küche. Die Stimmung ist locker, mit vielen Einheimischen, Surfern und Ausländern, die einen Teil des Jahres hier verbringen.",
+            "Für Fisch fahren viele ein paar Minuten nach Westen nach Los Abrigos, einem kleinen Fischerort mit Restaurants am Kai.",
+            "Am späten Nachmittag füllt sich die Promenade. Ein Kaffee oder ein Bier mit Blick aufs Meer ist der typischste Plan in El Médano.",
           ],
           links: [
             { href: "/tenerife/el-medano/restaurantes", label: "Restaurants in El Médano" },
@@ -222,16 +354,22 @@ export const guides: ZoneGuidesT = {
         {
           h: "Anreise und Tipps",
           p: [
-            "Der Ort liegt etwa 10 Minuten vom Flughafen Teneriffa Süd und 25 von Los Cristianos entfernt. TITSA-Busse verbinden ihn mit Santa Cruz und dem Süden.",
-            "Der Wind frischt am Nachmittag auf. Für einen ruhigen Strandtag geh morgens hin oder probier an windstillen Tagen La Tejita.",
+            "Der Ort liegt etwa 10 Minuten vom Flughafen Teneriffa Süd und 25 von Los Cristianos entfernt, über die TF-1. Flugzeuge fliegen nah vorbei und gehören zum Bild. TITSA-Busse verbinden mit Santa Cruz und dem Süden.",
+            "Im Zentrum zu parken ist am Wochenende schwer, wenn Leute von der ganzen Insel kommen. Früh kommen oder das Auto am Ortsrand lassen.",
+            "Der Wind weht vor allem nachmittags: Für einen ruhigen Strandtag morgens kommen. Eine Jacke einpacken, denn mit Wind wird es kühl. Und Sonnencreme nicht vergessen – der Wind täuscht über die Kraft der Sonne hinweg.",
           ],
-          links: [{ href: "/tenerife/los-cristianos", label: "Los Cristianos" }],
+          links: [
+            { href: "/tenerife/los-cristianos", label: "Los Cristianos" },
+            { href: "/tenerife/top-10/que-ver-en-el-sur-de-tenerife", label: "Sehenswertes im Süden Teneriffas" },
+          ],
         },
       ],
       faq: [
-        { q: "Was kann man in El Médano machen, wenn man nicht kitesurft?", a: "Auf die Montaña Roja wandern, in La Tejita baden und den Nachmittag auf den Terrassen rund um den Platz verbringen." },
-        { q: "Ist es in El Médano sehr windig?", a: "Ja, fast das ganze Jahr und besonders am Nachmittag. Deshalb lieben Kite- und Windsurfer den Ort." },
-        { q: "Wie komme ich nach El Médano?", a: "Mit dem Auto etwa 10 Minuten vom Flughafen Teneriffa Süd über die TF-1. Auch TITSA-Busse fahren dorthin." },
+        { q: "Was kann man in El Médano ohne Kitesurfen machen?", a: "Auf die Montaña Roja oder die Montaña Pelada steigen, in La Tejita baden, über den Steg Leocadio Machado bummeln und den Nachmittag auf den Terrassen am Platz verbringen." },
+        { q: "Ist es in El Médano sehr windig?", a: "Ja, fast das ganze Jahr und vor allem nachmittags. Deshalb lieben Kite- und Windsurfer den Ort." },
+        { q: "Kann man in El Médano ohne Vorkenntnisse Kitesurfen lernen?", a: "Ja. Die Schulen bieten Anfängerkurse mit Material an. Man beginnt an Land mit dem Schirm und geht Schritt für Schritt ins Wasser, immer mit Lehrer." },
+        { q: "Ist El Médano gut für Kinder?", a: "Ja, vor allem an windärmeren Tagen und morgens. Der Hauptstrand hat Sand, der Steg ist flach. Bei starkem Wind nervt der fliegende Sand." },
+        { q: "Wie kommt man nach El Médano?", a: "Mit dem Auto etwa 10 Minuten vom Flughafen Teneriffa Süd über die TF-1. TITSA-Busse fahren auch ab Santa Cruz und aus dem Süden." },
       ],
     },
     teide: {
@@ -534,102 +672,181 @@ export const guides: ZoneGuidesT = {
       h1: "Unternehmungen in La Caleta, Costa Adeje",
       metaTitle: "La Caleta, Costa Adeje: Buchten und Fischrestaurants",
       metaDesc: "Was tun in La Caleta, Costa Adeje: altes Fischerdorf mit Fischlokalen, kleinen Buchten, Küstenweg zur Playa del Duque und Sonnenuntergang vor La Gomera.",
-      lead: "La Caleta ist das alte Fischerdorf am nördlichen Ende von Costa Adeje. Klein, direkt am Wasser und bekannt für Fischessen mit Blick auf La Gomera.",
+      lead: "La Caleta ist das alte Fischerdorf am Nordende von Costa Adeje. Klein, direkt am Wasser und bekannt für Fischessen mit Blick auf La Gomera. Es ist die ruhigste Ecke der Küste, ohne breite Straße zwischen Häusern und Meer.",
       sections: [
         {
-          h: "Unternehmungen in La Caleta",
+          h: "Was tun in La Caleta",
           p: [
-            "Am Dorf liegt eine kleine Bucht, und ein Küstenweg führt nach Norden zum Strand Diego Hernández, den man nur zu Fuß erreicht.",
-            "Richtung Süden bringt dich die Promenade in etwa 15 Gehminuten zur Playa del Duque.",
+            "Am Dorf liegt eine kleine Bucht aus Kieseln und dunklem Sand, an der ein paar Fischerboote an Land gezogen sind. Das Wasser ist meist ruhig, und schon mit einer einfachen Taucherbrille sieht man Fische zwischen den Felsen.",
+            "Nach Süden führt die Promenade in etwa 15 Minuten zu Fuß zur Playa del Duque. Am späten Nachmittag ist das der schönste Abschnitt zum Spazieren, wenn die Sonne hinter La Gomera sinkt.",
           ],
-          links: [{ href: "/tenerife/costa-adeje/playa-del-duque", label: "Playa del Duque" }],
+          links: [
+            { href: "/tenerife/costa-adeje/playa-del-duque", label: "Playa del Duque" },
+            { href: "/tenerife/costa-adeje/experiencias", label: "Aktivitäten in Costa Adeje" },
+          ],
+        },
+        {
+          h: "Der Weg nach Diego Hernández",
+          p: [
+            "Nördlich des Dorfes beginnt ein Erdweg, der an der Küste entlang zum Strand Diego Hernández führt. Eine Straße gibt es nicht: Man kommt nur zu Fuß hin.",
+            "Der Strand hat hellen Sand und klares Wasser, aber keinen Kiosk, keine Liegen und keinen Schatten. Nehmen Sie Wasser, einen Hut und feste Schuhe mit, denn der Weg hat losen Schotter und einige Steigungen. Im Sommer die Mittagsstunden meiden.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Die schönsten Strände Teneriffas" },
+            { href: "/tenerife/top-10/que-hacer-gratis-en-tenerife", label: "Kostenlose Ausflüge auf Teneriffa" },
+          ],
         },
         {
           h: "Essen in La Caleta",
           p: [
-            "In keinem Teil von Costa Adeje gibt es mehr Fisch- und Meeresfrüchterestaurants direkt am Wasser. Zum Sonnenuntergang sind die Terrassen voll, also besser reservieren.",
+            "In keinem Teil von Costa Adeje gibt es mehr Fisch- und Meeresfrüchtelokale direkt am Wasser. Üblich sind der Fisch des Tages, Runzelkartoffeln mit Mojo und ein paar Meeresfrüchte zum Teilen.",
+            "Zum Sonnenuntergang füllen sich die Terrassen, also reservieren und nach einem Tisch in der ersten Reihe fragen. Mittags ist mehr Platz und die Stimmung entspannter.",
           ],
           links: [
-            { href: "/tenerife/costa-adeje/restaurantes", label: "Restaurant-Angebote in Costa Adeje" },
+            { href: "/tenerife/costa-adeje/restaurantes", label: "Restaurants in Costa Adeje" },
+            { href: "/cena-romantica-tenerife", label: "Romantisches Abendessen auf Teneriffa" },
             { href: "/planes-en-pareja-tenerife", label: "Ideen für Paare" },
+          ],
+        },
+        {
+          h: "Sonnenuntergänge und Feste",
+          p: [
+            "La Caleta blickt nach Westen, La Gomera liegt genau gegenüber. Es ist einer der besten Orte im Süden, um den Sonnenuntergang zu sehen, ohne die Promenade zu verlassen.",
+            "Im Januar feiert das Dorf seinen Schutzpatron San Sebastián an der gleichnamigen kleinen Kapelle. Es ist ein Volksfest mit Wallfahrt, bei der Tiere ans Meer geführt werden.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-atardeceres-de-tenerife", label: "Die schönsten Sonnenuntergänge Teneriffas" },
+            { href: "/tenerife/top-10/fiestas-de-tenerife", label: "Feste auf Teneriffa" },
           ],
         },
         {
           h: "Anreise",
           p: [
-            "Der Flughafen Teneriffa Süd ist über die TF-1 etwa 25 Minuten entfernt. TITSA-Busse halten oberhalb des Dorfes. Vom übrigen Costa Adeje erreichst du La Caleta bequem zu Fuß über die Promenade.",
+            "Vom Flughafen Teneriffa Süd sind es über die TF-1 etwa 25 Minuten. TITSA-Busse halten im oberen Teil des Dorfes. Vom übrigen Costa Adeje kommt man bequem zu Fuß über die Promenade.",
+            "Parkplätze im Dorf sind knapp und mittags sowie zum Sonnenuntergang schnell belegt. Wenn möglich, zu Fuß oder mit dem Taxi kommen.",
           ],
           links: [{ href: "/tenerife/costa-adeje", label: "Ganz Costa Adeje" }],
         },
       ],
       faq: [
-        { q: "Was kann man in La Caleta unternehmen?", a: "In der Bucht baden, an der Küste spazieren und bei Sonnenuntergang am Meer Fisch essen." },
+        { q: "Was kann man in La Caleta unternehmen?", a: "In der Bucht baden, zum Strand Diego Hernández wandern und bei Sonnenuntergang am Meer Fisch essen." },
         { q: "Kann man von La Caleta zur Playa del Duque laufen?", a: "Ja, über die Promenade in etwa 15 Minuten." },
-        { q: "Ist La Caleta gut für Paare?", a: "Ja. Es ist ruhig, und ein Abendessen am Meer ist hier ein Klassiker für ein romantisches Date." },
+        { q: "Wie kommt man zum Strand Diego Hernández?", a: "Nur zu Fuß, über einen Küstenweg ab dem Nordende von La Caleta. Es gibt keinerlei Service: Wasser und Sonnenschutz mitnehmen." },
+        { q: "Ist La Caleta gut für Paare?", a: "Ja. Es ist ruhig, und ein Abendessen am Meer ist dort ein Klassiker für zu zweit." },
       ],
     },
     "costa-adeje/playa-del-duque": {
       h1: "Unternehmungen an der Playa del Duque, Costa Adeje",
       metaTitle: "Playa del Duque: Strand, Spa und Restaurants",
       metaDesc: "Was tun an der Playa del Duque, Costa Adeje: goldener Sandstrand, Promenade, Hotel-Spas, Shopping und Restaurants mit Aussicht. Anreise und Tipps.",
-      lead: "Die Playa del Duque ist der gepflegteste Teil von Costa Adeje. Goldener Sand, große Hotels, die Strandpromenade und das Einkaufszentrum Plaza del Duque.",
+      lead: "Die Playa del Duque ist der gepflegteste Teil von Costa Adeje. Goldener Sand, große Hotels, die Strandpromenade und das Einkaufszentrum Plaza del Duque. Der richtige Ort für einen bequemen Strandtag und ein Abendessen mit Aussicht.",
       sections: [
         {
-          h: "Unternehmungen an der Playa del Duque",
+          h: "Der Strand",
           p: [
-            "Der Strand hat hellen Sand, Liegen und fast das ganze Jahr ruhiges Wasser. Die Promenade führt nach Norden bis La Caleta und nach Süden bis Fañabé.",
-            "Viele Hotels hier öffnen ihre Spas auch für externe Gäste. Ideal für einen bewölkten Nachmittag.",
+            "Der Strand hat hellen Sand, Liegen und Sonnenschirme zum Mieten, Duschen und fast das ganze Jahr ruhiges Wasser. In der Saison gibt es Rettungsschwimmer.",
+            "Er ist mittelgroß und füllt sich im August und zu Ostern früh. Wer in der ersten Reihe liegen will, kommt gleich morgens.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Die schönsten Strände Teneriffas" },
+          ],
+        },
+        {
+          h: "Die Promenade",
+          p: [
+            "Die Promenade verbindet La Caleta im Norden mit Fañabé und Torviscas im Süden. Sie ist eben, gepflegt und fast überall mit Kinderwagen oder Rollstuhl befahrbar.",
+            "Bis La Caleta sind es etwa 15 Minuten zu Fuß. Nach Süden erreichen Sie in einer guten halben Stunde die Gegend um Puerto Colón, wo die Boote ablegen.",
+          ],
+          links: [
+            { href: "/tenerife/costa-adeje/la-caleta", label: "La Caleta" },
+            { href: "/tenerife/costa-adeje/experiencias", label: "Aktivitäten in Costa Adeje" },
+          ],
+        },
+        {
+          h: "Spa und Erholung",
+          p: [
+            "Viele Hotels der Gegend öffnen ihr Spa auch für externe Gäste, mit Wasserlandschaft, Sauna und Massagen. Eine gute Idee für einen bewölkten Nachmittag oder den letzten Urlaubstag.",
+            "Rechtzeitig buchen, vor allem am Wochenende, und nachfragen, ob Handtuch und Bademantel inklusive sind.",
           ],
           links: [
             { href: "/tenerife/costa-adeje/bienestar", label: "Spas in Costa Adeje" },
-            { href: "/spa-tenerife", label: "Spa-Angebote auf Teneriffa" },
+            { href: "/spa-tenerife", label: "Spa auf Teneriffa" },
           ],
         },
         {
           h: "Essen und Einkaufen",
           p: [
-            "An der Promenade und in der Plaza del Duque gibt es Restaurants mit Terrasse und Geschäfte. Es ist die teuerste Gegend im Süden. Günstiger isst du Richtung Fañabé oder Torviscas.",
+            "An der Promenade und in der Plaza del Duque gibt es Restaurants mit Terrasse, Cafés und Modegeschäfte. Es ist die teuerste Gegend im Süden.",
+            "Günstiger isst man Richtung Fañabé oder Torviscas. Für Fisch am Wasser ist La Caleta nur einen Spaziergang entfernt. Zum Sonnenuntergang sind die Terrassen mit Blick auf La Gomera am gefragtesten.",
           ],
-          links: [{ href: "/tenerife/costa-adeje/restaurantes", label: "Restaurants in Costa Adeje" }],
+          links: [
+            { href: "/tenerife/costa-adeje/restaurantes", label: "Restaurants in Costa Adeje" },
+            { href: "/cena-romantica-tenerife", label: "Romantisches Abendessen auf Teneriffa" },
+          ],
         },
         {
           h: "Anreise",
           p: [
-            "Der Flughafen Teneriffa Süd ist etwa 20 Minuten entfernt. TITSA-Busse halten an der Hauptstraße, und nahe dem Strand gibt es einen öffentlichen Parkplatz, der sich früh füllt.",
+            "Vom Flughafen Teneriffa Süd sind es über die TF-1 etwa 20 Minuten. TITSA-Busse halten an der Hauptstraße, und nahe dem Strand gibt es einen öffentlichen Parkplatz, der früh voll ist.",
+            "Wer in Fañabé oder Torviscas wohnt, kommt am einfachsten zu Fuß über die Promenade.",
           ],
           links: [
-            { href: "/tenerife/costa-adeje/la-caleta", label: "La Caleta" },
             { href: "/tenerife/costa-adeje/fanabe", label: "Fañabé" },
+            { href: "/tenerife/costa-adeje", label: "Ganz Costa Adeje" },
           ],
         },
       ],
       faq: [
-        { q: "Ist die Playa del Duque gut für Kinder?", a: "Ja. Das Wasser ist meist ruhig, und am Strand gibt es Einrichtungen. Das benachbarte Fañabé ist noch familienfreundlicher." },
-        { q: "Wo kann ich an der Playa del Duque parken?", a: "Es gibt öffentliche Parkplätze am Strand und rund um das Einkaufsviertel. In der Hochsaison sind sie früh voll." },
-        { q: "Was kann man an der Playa del Duque an einem bewölkten Tag machen?", a: "Einen Spa-Rundgang, einen Spaziergang nach La Caleta oder Shopping in der Plaza del Duque." },
+        { q: "Ist die Playa del Duque gut für Kinder?", a: "Ja. Das Wasser ist meist ruhig und der Strand gut ausgestattet. Das benachbarte Fañabé ist noch familienfreundlicher." },
+        { q: "Wo parkt man an der Playa del Duque?", a: "Es gibt einen öffentlichen Parkplatz am Strand und rund um das Einkaufsgebiet. In der Hochsaison ist er früh belegt." },
+        { q: "Was tun an der Playa del Duque, wenn es bewölkt ist?", a: "Ein Spa-Besuch, ein Spaziergang nach La Caleta oder Shopping in der Plaza del Duque." },
+        { q: "Welche Strände liegen in der Nähe der Playa del Duque?", a: "Im Norden die Bucht von La Caleta und, weiter zu Fuß, der Strand Diego Hernández. Im Süden Fañabé und Torviscas, alle über die Promenade verbunden." },
+        { q: "Ist die Playa del Duque teuer?", a: "Zum Essen und Übernachten ist es die teuerste Gegend im Süden. Strand und Promenade kosten nichts, und in Fañabé und Torviscas, wenige Gehminuten entfernt, gibt es günstigere Optionen." },
       ],
     },
     "costa-adeje/fanabe": {
       h1: "Unternehmungen in Fañabé, Costa Adeje",
       metaTitle: "Fañabé, Costa Adeje: Strand und Spaß für Familien",
       metaDesc: "Was tun in Fañabé, Costa Adeje: langer Sandstrand, Strandpromenade, Wassersport, Siam Park in der Nähe und Restaurants für jedes Budget.",
-      lead: "Fañabé ist der lange Strand in der Mitte von Costa Adeje. Sand, eine Promenade, Familienhotels und Terrassen für jedes Budget.",
+      lead: "Fañabé ist der lange Strand in der Mitte von Costa Adeje. Sand, Promenade, Familienhotels und Terrassen für jedes Budget. Er liegt zwischen der Playa del Duque und Torviscas, und fast alles ist zu Fuß erreichbar.",
       sections: [
         {
-          h: "Unternehmungen in Fañabé",
+          h: "Der Strand von Fañabé",
           p: [
-            "Der Strand ist breit, mit Liegen, Rettungsschwimmern in der Saison und Wasser, das von Wellenbrechern geschützt wird. Einer der bequemsten Strände im Süden für Familien mit Kindern.",
-            "Kajaks, SUP-Boards und andere Aktivitäten kann man meist direkt am Strand mieten. Der Siam Park ist wenige Autominuten entfernt.",
+            "Der Strand ist breit, mit Liegen, Duschen, Rettungsschwimmern in der Saison und Wasser, das durch Wellenbrecher geschützt ist. Mit Kindern ist er einer der bequemsten Strände im Süden.",
+            "Die Wellenbrecher teilen den Strand in ruhigere Abschnitte. Trotzdem vor dem Baden auf die Flagge achten: Bei Dünung kommen auch hier Wellen an.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/mejores-playas-de-tenerife", label: "Die schönsten Strände Teneriffas" },
+            { href: "/planes-con-ninos-tenerife", label: "Teneriffa mit Kindern" },
+          ],
+        },
+        {
+          h: "Wassersport",
+          p: [
+            "Am Strand kann man meist Kajaks, Stand-up-Paddle-Boards und mehr mieten. Ein guter Ort, um SUP zum ersten Mal auszuprobieren, im ruhigen Wasser am Morgen.",
+            "Boote zur Wal- und Delfinbeobachtung, Katamarane und Jetskis starten in Puerto Colón, gleich südlich. Über die Promenade ist es ein Spaziergang.",
           ],
           links: [
             { href: "/tenerife/costa-adeje/experiencias", label: "Aktivitäten in Costa Adeje" },
-            { href: "/planes-con-ninos-tenerife", label: "Teneriffa mit Kindern" },
+            { href: "/tenerife/costa-adeje/san-eugenio", label: "San Eugenio und Puerto Colón" },
+          ],
+        },
+        {
+          h: "Mit Kindern",
+          p: [
+            "Der Siam Park ist wenige Autominuten entfernt, und auch das Aqualand in San Eugenio Alto liegt nah. Mit dem ruhigen Wasser von Fañabé und der ebenen Promenade kommt man mit dem Kinderwagen gut voran.",
+            "Im Sommer brennt die Sonne schon ab dem Vormittag. Einen Schirm mieten oder lieber früh morgens und am späten Nachmittag an den Strand.",
+          ],
+          links: [
+            { href: "/tenerife/top-10/que-hacer-en-tenerife-con-ninos", label: "Teneriffa mit Kindern: Top 10" },
           ],
         },
         {
           h: "Essen in Fañabé",
           p: [
-            "An der Promenade und in den Einkaufszentren dahinter gibt es alles: kanarische Küche, Italiener, Steakhäuser und Schnellimbiss. Etwas günstiger als an der Playa del Duque.",
+            "An der Promenade und in den Einkaufszentren dahinter gibt es alles: kanarische Küche, Italiener, Steakhäuser und Fast Food. Etwas günstiger als an der Playa del Duque.",
+            "Für ein Eis nach dem Strand oder einen Kaffee mit Meerblick gibt es an fast jedem Abschnitt der Promenade Terrassen.",
           ],
           links: [
             { href: "/tenerife/costa-adeje/restaurantes", label: "Restaurants in Costa Adeje" },
@@ -639,51 +856,79 @@ export const guides: ZoneGuidesT = {
         {
           h: "Anreise",
           p: [
-            "Der Flughafen Teneriffa Süd ist etwa 20 Minuten entfernt. TITSA-Busse halten an der Hauptstraße. Über die Promenade läufst du zur Playa del Duque oder nach Torviscas und Puerto Colón.",
+            "Vom Flughafen Teneriffa Süd sind es etwa 20 Minuten. TITSA-Busse halten an der Hauptstraße. Über die Promenade erreichen Sie zu Fuß die Playa del Duque oder Torviscas und Puerto Colón.",
+            "In der Hochsaison ist Parken am Strand schwierig. Wer in Costa Adeje wohnt, kommt besser zu Fuß.",
           ],
           links: [
             { href: "/tenerife/costa-adeje/playa-del-duque", label: "Playa del Duque" },
-            { href: "/tenerife/costa-adeje/san-eugenio", label: "San Eugenio" },
+            { href: "/tenerife/costa-adeje", label: "Ganz Costa Adeje" },
           ],
         },
       ],
       faq: [
-        { q: "Ist Fañabé ein guter Strand für Kinder?", a: "Ja. Er hat Sand, geschütztes Wasser und in der Saison Rettungsschwimmer." },
+        { q: "Ist Fañabé ein guter Strand für Kinder?", a: "Ja. Er hat Sand, wird von Wellenbrechern geschützt und ist in der Saison bewacht." },
         { q: "Was liegt in der Nähe von Fañabé?", a: "Die Playa del Duque im Norden, Torviscas und Puerto Colón im Süden und der Siam Park wenige Autominuten entfernt." },
-        { q: "Kann man in Fañabé Wassersport machen?", a: "Ja, Kajaks und SUP-Boards kann man meist am Strand mieten. Boote und Jetskis starten in Puerto Colón." },
+        { q: "Kann man in Fañabé Wassersport machen?", a: "Ja, am Strand kann man meist Kajaks und SUP-Boards mieten. Boote und Jetskis starten in Puerto Colón." },
+        { q: "Gibt es Schatten am Strand von Fañabé?", a: "Natürlichen Schatten gibt es kaum. Sonnenschirme und Liegen kann man am Strand mieten, und an der Promenade gibt es Terrassen für die heißesten Stunden." },
+        { q: "Fañabé oder Playa del Duque?", a: "Fañabé ist länger, familiärer und beim Essen etwas günstiger. Die Playa del Duque ist kleiner und exklusiver. Die Promenade verbindet beide, man läuft bequem hin und her." },
       ],
     },
     "costa-adeje/san-eugenio": {
       h1: "Unternehmungen in San Eugenio, Costa Adeje",
       metaTitle: "San Eugenio, Costa Adeje: Aqualand und Bootstouren",
       metaDesc: "Was tun in San Eugenio, Costa Adeje: Aqualand, Bootstouren ab Puerto Colón, Motorradtouren ab San Eugenio Alto, Strände in der Nähe und Restaurants.",
-      lead: "San Eugenio liegt zwischen Torviscas und Playa de las Américas. San Eugenio Bajo liegt am Meer und an Puerto Colón, San Eugenio Alto steigt landeinwärts bis zum Aqualand an.",
+      lead: "San Eugenio liegt zwischen Torviscas und Playa de las Américas. San Eugenio Bajo liegt am Meer bei Puerto Colón, San Eugenio Alto zieht sich landeinwärts den Hang hinauf bis zum Aqualand. Ein praktischer Standort: Boote, Wasserpark und Strand liegen nah beieinander.",
       sections: [
         {
-          h: "Unternehmungen in San Eugenio",
+          h: "Puerto Colón und Bootstouren",
           p: [
-            "Der Wasserpark Aqualand Costa Adeje liegt in San Eugenio Alto. Von Puerto Colón, wenige Gehminuten entfernt, starten Boote zur Walbeobachtung, Katamarane und Jetskis.",
-            "Auch Motorradtouren zum Teide und an die Küste beginnen in San Eugenio Alto. Teide Moto Experience, ein Partnerbetrieb von Vengapass, hat hier seinen Sitz.",
+            "Puerto Colón, wenige Gehminuten von San Eugenio Bajo, ist der wichtigste Bootshafen von Costa Adeje. Von hier starten Wal- und Delfinbeobachtungen, Katamaranfahrten, Angeltouren und Jetskis.",
+            "Morgens ist das Meer meist ruhiger. Sonnencreme und eine Jacke einpacken und bei Neigung zur Seekrankheit vor dem Ablegen etwas dagegen nehmen.",
+          ],
+          links: [
+            { href: "/tenerife/costa-adeje/experiencias", label: "Aktivitäten in Costa Adeje" },
+            { href: "/categoria-producto/experiencias", label: "Erlebnisse auf Teneriffa" },
+          ],
+        },
+        {
+          h: "Aqualand",
+          p: [
+            "Das Aqualand Costa Adeje, der Wasserpark, liegt in San Eugenio Alto. Es hat Rutschen, Becken und Bereiche für kleine Kinder und ist eine kompaktere Alternative zum Siam Park.",
+            "In der Hochsaison Tickets vorab kaufen und zur Öffnung da sein, dann sind die Schlangen an den Rutschen kürzer.",
+          ],
+          links: [
+            { href: "/planes-con-ninos-tenerife", label: "Teneriffa mit Kindern" },
+            { href: "/tenerife/top-10/que-hacer-en-tenerife-con-ninos", label: "Teneriffa mit Kindern: Top 10" },
+          ],
+        },
+        {
+          h: "Motorradtouren",
+          p: [
+            "Auch Motorradtouren zum Teide und an der Küste entlang starten in San Eugenio Alto. Teide Moto Experience, Partner von Vengapass, hat hier seinen Sitz.",
+            "Die Fahrt vom Süden hinauf zum Teide führt durch Kiefernwald, und die Temperatur fällt deutlich. Warme Kleidung mitnehmen, auch wenn es an der Küste heiß ist.",
           ],
           links: [
             { href: "/vendors/teide-moto-experience", label: "Teide Moto Experience" },
-            { href: "/tenerife/costa-adeje/experiencias", label: "Aktivitäten in Costa Adeje" },
+            { href: "/tenerife/teide", label: "Teide-Nationalpark" },
           ],
         },
         {
           h: "Strände und Essen",
           p: [
-            "Die nächsten Strände sind Torviscas und die Playa de El Bobo. Rund um Puerto Colón gibt es Restaurants, Bars und Terrassen, auf denen bis spät Betrieb herrscht.",
+            "Die nächsten Strände sind Torviscas, die Playa de El Bobo und der Strand von Puerto Colón. Alle mit Sand, Service und geschütztem Wasser.",
+            "Rund um Puerto Colón gibt es Restaurants, Bars und Terrassen, die bis spät belebt sind. Für eine richtige Partynacht ist Las Verónicas in Playa de las Américas wenige Minuten entfernt.",
           ],
           links: [
             { href: "/tenerife/costa-adeje/restaurantes", label: "Restaurants in Costa Adeje" },
             { href: "/tenerife/costa-adeje/bebidas", label: "Bars in Costa Adeje" },
+            { href: "/que-hacer-en-tenerife-de-noche", label: "Teneriffa bei Nacht" },
           ],
         },
         {
           h: "Anreise",
           p: [
-            "Der Flughafen Teneriffa Süd ist über die TF-1 etwa 20 Minuten entfernt. San Eugenio Alto ist steil: Zu Fuß vom Strand hinauf ist es ein echter Anstieg.",
+            "Vom Flughafen Teneriffa Süd sind es über die TF-1 etwa 20 Minuten. TITSA-Busse halten an der Hauptstraße durch das Viertel.",
+            "San Eugenio Alto ist steil: Der Weg vom Strand hinauf ist ein echter Anstieg. Mit Kindern oder bei Hitze lieber Taxi oder Auto nehmen.",
           ],
           links: [
             { href: "/tenerife/costa-adeje/fanabe", label: "Fañabé" },
@@ -692,8 +937,10 @@ export const guides: ZoneGuidesT = {
         },
       ],
       faq: [
-        { q: "Wo liegt das Aqualand in Costa Adeje?", a: "In San Eugenio Alto, wenige Autominuten von den Stränden von Costa Adeje entfernt." },
-        { q: "Wo starten die Bootstouren in Costa Adeje?", a: "In Puerto Colón, neben San Eugenio Bajo." },
+        { q: "Wo liegt das Aqualand in Costa Adeje?", a: "In San Eugenio Alto, wenige Autominuten von den Stränden von Costa Adeje." },
+        { q: "Wo starten die Bootstouren in Costa Adeje?", a: "In Puerto Colón, direkt neben San Eugenio Bajo." },
+        { q: "Kommt man von San Eugenio zu Fuß zum Strand?", a: "Von San Eugenio Bajo ja: Torviscas und El Bobo sind wenige Minuten entfernt. Von San Eugenio Alto geht es auf dem Rückweg bergauf." },
+        { q: "Ist San Eugenio ein guter Standort für den Urlaub?", a: "Ja, wenn Sie alles in der Nähe haben wollen: Boote in Puerto Colón, Aqualand, ruhige Strände und das Nachtleben von Las Américas wenige Minuten entfernt. Wer Steigungen meiden will, wählt San Eugenio Bajo." },
         { q: "Wie ist San Eugenio am Abend?", a: "Abendessen und Drinks rund um Puerto Colón. Las Verónicas in Playa de las Américas ist wenige Minuten entfernt." },
       ],
     },
