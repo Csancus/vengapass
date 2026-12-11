@@ -53,6 +53,9 @@ const nextConfig: NextConfig = {
       { source: "/zona/metropolitana", destination: "/tenerife/santa-cruz-de-tenerife", permanent: true },
       { source: "/zona/norte", destination: "/tenerife/la-orotava", permanent: true },
       { source: "/zona/sur", destination: "/tenerife/costa-adeje", permanent: true },
+      // The short guachinche explainer was merged into the guachinches guide (blog v2, 2026-12-11).
+      { source: "/blog/guachinches-tenerife-que-son", destination: "/blog/mejores-guachinches-tenerife-por-zonas", permanent: true },
+      { source: "/en/blog/guachinches-tenerife-what-are-they", destination: "/en/blog/guachinches-tenerife-best-areas", permanent: true },
       // Spanish is served without prefix; /es/* is only the internal path.
       { source: "/es", destination: "/", permanent: true },
       // …except the generated share image, which only exists at /es/opengraph-image.
