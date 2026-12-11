@@ -2,135 +2,154 @@
 group: g-h-south
 lang: en
 slug: los-cristianos-restaurants-bars-things-to-do
-title: "Los Cristianos restaurants and bars: a local's guide"
-metaTitle: "Los Cristianos restaurants and bars: a local's guide"
-metaDescription: "A local's guide to Los Cristianos restaurants and bars: fresh fish by the harbour, Italian and Canarian kitchens, seafront terraces and evening drinks."
-excerpt: "Los Cristianos is a working harbour town turned holiday favourite. Where to eat and where to drink, from seafront fish to Italian kitchens and late bars."
-coverKey: beach
+title: "Things to do in Los Cristianos and Playa de las Américas, plus food"
+metaTitle: "Things to do in Los Cristianos and Las Américas"
+metaDescription: "Things to do in Los Cristianos and Playa de las Américas: beaches, harbour, La Gomera ferry, Montaña de Guaza, surf, nightlife and restaurants, with rough prices."
+excerpt: "A former fishing village with a harbour and a holiday town right next door. What to do in each, where to swim and where to eat without overpaying."
 cover: /blog/g-h-south/las-vistas-los-cristianos.webp
 coverAlt: "Blue sunbeds and parasols on the wide sands of Playa de Las Vistas, with Los Cristianos behind"
 category: "Areas"
-tags: ["Los Cristianos", "restaurants", "bars", "south Tenerife"]
-publishedAt: 2026-12-09
-relatedOffers: []
-primaryKeyword: "los cristianos restaurants"
-secondaryKeywords: ["best restaurants in los cristianos", "los cristianos bars", "things to do in los cristianos", "los cristianos italian restaurants", "things to do in playa de las americas", "restaurants in playa de las americas"]
+tags: ["Los Cristianos", "Playa de las Américas", "south Tenerife", "Arona", "beaches"]
+publishedAt: "2026-12-11"
+relatedOffers: ["tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas"]
+primaryKeyword: "things to do in los cristianos"
+secondaryKeywords: ["los cristianos restaurants", "best restaurants in los cristianos", "los cristianos bars", "things to do in playa de las americas", "restaurants in playa de las americas", "things to do in south tenerife"]
 ---
 
-Los Cristianos started out as a small fishing village and grew into one of the south's main resorts, but it has never lost its harbour-town feel. Ferries sail for La Gomera, fishing boats still tie up in the port and the promenade buzzes from breakfast until late. Los Cristianos restaurants reflect that mix: fresh fish on the seafront, a sizeable Italian community, British and Irish bars, and no-frills Canarian places a street or two back.
+Los Cristianos started out as a fishing village and is now one of the south's main resorts, but it hasn't lost its harbour-town feel. Ferries leave for La Gomera, fishing boats are still moored at the quay and the promenade is busy from breakfast until late. If you're looking for things to do in Los Cristianos, here are its beaches, walks and excursions, plus what Playa de las Américas has to offer, starting right where the town ends.
 
-Here's a practical guide to eating and drinking in Los Cristianos, with a few ideas for between meals and what to expect next door in Playa de las Américas.
+At the end you'll find where to eat in each area, what to order and what it costs, along with some tips for getting around without a car.
 
-## Los Cristianos at a glance: harbour, beaches and restaurants
+## Los Cristianos and Las Américas: how the area fits together
 
-Los Cristianos belongs to the municipality of Arona and sits on the south coast between Playa de las Américas and the bulk of Montaña de Guaza, a large volcanic mountain that shelters the bay from the wind. The town is compact and flat near the sea, which makes it a favourite with families, older visitors and long-stay winter guests.
+Los Cristianos belongs to the municipality of Arona. It fills a bay sheltered from the wind by Montaña de Guaza, an old flat-topped volcano. Near the sea it's flat and compact, which is why it's so popular with families, older visitors and people who spend the whole winter here.
 
-The main landmarks are easy to get your bearings from:
+Playa de las Américas stretches away to the west. It was built as a hotel zone in the 1960s and 1970s and is split between Arona and Adeje, with the Barranco del Rey as the border. Beyond it lies Costa Adeje, which has [its own guide](/en/blog/things-to-do-in-costa-adeje-guide).
 
-- **The harbour**, with ferries to La Gomera and boat trips.
-- **Playa de Los Cristianos**, the town beach right beside the port.
-- **Playa de Las Vistas**, a long, sheltered stretch of golden sand towards Las Américas.
-- **The promenade (paseo marítimo)**, which links everything and carries on to Playa de las Américas.
+To get your bearings, four fixed points:
 
-There's more on our [Los Cristianos area page](/en/tenerife/los-cristianos).
+- **Los Cristianos harbour**, with ferries and excursion boats.
+- **Los Cristianos beach**, next to the harbour.
+- **Playa de Las Vistas**, between Los Cristianos and Las Américas.
+- **The seafront promenade**, which links everything and carries on to Las Américas and Costa Adeje.
 
-<figure><img src="/blog/g-h-south/los-cristianos-beach-port.webp" alt="Sunbeds on the beach at Los Cristianos with a large inter-island ferry moored in the port behind" width="1200" height="490"><figcaption>Beach and ferry port side by side in Los Cristianos. Photo: <a href="https://commons.wikimedia.org/wiki/File:At_Tenerife_2023_487_-_Volcan_de_Teno_and_Ragnarok_at_the_Port_of_Los_Cristianos_behind_Playa_Honda.jpg">Mike Peel (www.mikepeel.net)</a> · CC BY-SA 4.0</figcaption></figure>
+Tenerife South airport is about 20 minutes away on the TF-1. More details in our guide to [Los Cristianos](/en/tenerife/los-cristianos).
 
-## Eating on the seafront and by the harbour
+## What to see in Los Cristianos: harbour and beaches
 
-For a classic holiday lunch, the best restaurants in Los Cristianos line the promenade and the harbour. The menu here is all about the sea: grilled fish of the day, calamari, octopus, seafood paella and limpets with green mojo, served with papas arrugadas and something cold to drink.
+**The harbour.** It's the heart of the town. In the morning you'll see fishing boats, ferries coming and going from La Gomera and excursion boats. It's a good place to start your walk.
 
-A few tips for eating on the seafront:
+**Los Cristianos beach.** Pale sand, calm water thanks to the harbour and breakwaters, and everything close at hand: showers, sunbeds and terraces. Ideal if you have children.
 
-- **Ask the price per kilo** for whole fish before ordering, as it's often sold by weight.
-- **Ask what's fresh**: the waiter should be able to tell you what came in that day.
-- **Try a street back**: one block inland usually means lower prices and more locals.
-- **Lunch is the main event** for many Spaniards, usually from around 1.30pm, and dinner starts later than in the UK.
+**Playa de Las Vistas.** About 850 metres of golden sand protected by groynes, with calm water almost all the time. It has accessible entry, with amphibious chairs and an assisted bathing service. It's one of the most comfortable beaches in the south.
 
-A main course on the seafront typically costs around €14–25, with whole fish and seafood platters costing more. Prices vary with location and season.
+**The promenade.** Long and flat, perfect for a sunset stroll. It takes about half an hour at a gentle pace to reach Playa de las Américas.
 
-### Breakfast, cafés and ice cream
+<figure><img src="/blog/g-h-south/los-cristianos-beach-port.webp" alt="Sunbeds on the beach at Los Cristianos with a large inter-island ferry moored in the port behind" width="1200" height="490"><figcaption>Beach and harbour side by side in Los Cristianos. Photo: <a href="https://commons.wikimedia.org/wiki/File:At_Tenerife_2023_487_-_Volcan_de_Teno_and_Ragnarok_at_the_Port_of_Los_Cristianos_behind_Playa_Honda.jpg">Mike Peel (www.mikepeel.net)</a> · CC BY-SA 4.0</figcaption></figure>
 
-Los Cristianos is an early riser. Cafés on the promenade and in the side streets serve everything from a quick café con leche and toast with tomato to a full English, and plenty of long-stay winter visitors have their own regular table. In the afternoon the seafront ice cream parlours do a roaring trade; look out for flavours made with local ingredients such as banana, gofio or almond. For a sweet break, browse offers from [cafés and ice cream parlours in Los Cristianos](/en/tenerife/los-cristianos/dulces).
+## Excursions from Los Cristianos
 
-## Canarian, Italian and international
+**Ferry to La Gomera.** The fast ferries reach San Sebastián de La Gomera in about 50 minutes to an hour. It's enough for a full day: the Garajonay laurel forest, the viewpoints of Valle Gran Rey and some almogrote, the island's cheese spread. If you have a hire car, check first whether the company lets you take it on the boat.
 
-**Canarian food.** Look for places serving goat stew, rabbit in salmorejo sauce, grilled local cheese with mojo, potaje (a hearty vegetable stew) and gofio desserts. You'll usually find them in the older streets around the church square rather than on the promenade. Our [Tenerife food guide](/en/blog/tenerife-food-guide-what-to-eat) explains the dishes.
+**Pilot whale and dolphin watching.** Short-finned pilot whales live in the channel between Tenerife and La Gomera all year, and bottlenose dolphins are common. Boats leave from the harbour. Choose a licensed one that keeps its distance. We cover it in our guide to [whale and dolphin watching](/en/blog/whale-and-dolphin-watching-tenerife).
 
-**Italian.** The south of Tenerife has a large Italian community, and you can taste it. Los Cristianos Italian restaurants range from wood-fired pizzerias to trattorias making fresh pasta, many of them run by Italian families. They're a reliable, good-value choice, especially with children.
+**Diving and snorkelling.** The coast between Los Cristianos and Las Galletas is very popular for diving. You can easily see turtles, rays and shoals of fish. There are try-dives for beginners. Don't touch or feed the animals.
 
-**International.** There's also Indian, Chinese, Asian fusion, steakhouses and British-style cafés doing fry-ups and Sunday roasts. You won't be short of choice.
+## Montaña de Guaza, Rasca and Arona
 
-## Bars and evening drinks
+**Montaña de Guaza.** A protected Natural Monument rising beside the town, with a plateau at around 400 metres. The path starts at the far end of Los Cristianos and climbs steeply at first. There's no shade: go early, with water and good shoes. At the top the whole south coast lies at your feet.
 
-Los Cristianos bars are a lot more relaxed than the clubs of Playa de las Américas. An evening here means:
+**Faro de Rasca.** From Palm-Mar, a flat track crosses the Malpaís de Rasca, a nature reserve of lava, cardón cactus and tabaiba shrubs, to the lighthouse at the island's southern tip. No shade here either.
 
-- **Seafront terraces** for a sundowner.
-- **Pubs and Irish bars** showing the football and running quiz nights.
-- **Live-music bars** with acoustic sets, tribute acts and karaoke.
-- **Cocktail bars** around the harbour and along the promenade.
+**Las Galletas.** A former fishing village with a marina, a beach and a much calmer feel. A good afternoon out.
 
-Most bars stay open until midnight or a little later. If you want to dance until dawn, take a taxi or walk over to Veronicas in Playa de las Américas; read our [nightlife guide](/en/blog/veronicas-tenerife-nightlife-guide).
+**Arona old town.** At around 630 metres, with quiet streets and the church of San Antonio Abad on its square. You drive up from Los Cristianos on the TF-28 and then the TF-51.
 
-## Things to do in Los Cristianos
+There are more ideas for the municipality in [things to do in Arona](/en/tenerife/arona/things-to-do).
 
-There's more to Los Cristianos than eating and drinking.
+<figure><img src="/places/arona/montana-de-guaza.webp" alt="The flat-topped Montaña de Guaza above the south coast" width="1200" height="546"><figcaption>Montaña de Guaza shelters the bay of Los Cristianos from the wind. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monta%C3%B1a_de_Guaza,_Tenerife,_Espa%C3%B1a,_2022-01-07,_DD_01.jpg">Diego Delso</a> · CC BY-SA 4.0</figcaption></figure>
 
-**Beaches.** Playa de Los Cristianos is handy and sheltered, while Playa de Las Vistas has plenty of space, sunbeds, accessible facilities and calm water for swimming.
+## Things to do in Playa de las Américas
 
-**Boat trips.** Whale and dolphin watching, sailing trips and glass-bottom boats all leave from the harbour, and pilot whales and dolphins are often spotted off the south-west coast. Read our [whale and dolphin watching guide](/en/blog/whale-and-dolphin-watching-tenerife).
+Las Américas is bigger, livelier and more geared to mass tourism, but it has its moments:
 
-**La Gomera ferry.** The ferry to San Sebastián de La Gomera leaves from Los Cristianos and takes under an hour on the fast boats. It's an easy and rewarding day trip.
+- **Surfing.** There are reef breaks all along the promenade and schools for beginners. Early in the morning you'll see the local surfers out.
+- **Playa de Troya and El Camisón.** Sand, sunbeds and beach bars, with calmer water than the surf spots.
+- **Siam Park.** The south's big water park is a few minutes' drive away, just inside Costa Adeje.
+- **Promenade and shopping.** The seafront carries on towards Costa Adeje and is lined with shopping centres.
 
-**Diving and snorkelling.** Los Cristianos is a popular diving base. Try-dives for beginners and guided dives for certified divers run from around the harbour, and turtles are sometimes seen along this stretch of coast.
+The whole area is on our [Playa de las Américas](/en/tenerife/playa-de-las-americas) page.
 
-**Montaña de Guaza walk.** A path climbs the mountain behind the town for sweeping views over the coast. It's exposed and hot, so set off early with water and decent shoes.
+<figure><img src="/blog/g-h-south/playa-de-las-americas.webp" alt="Beach, breakwaters and seafront promenade of Playa de las Américas, lined with hotels, under evening clouds" width="1200" height="790"><figcaption>The Playa de las Américas seafront, half an hour's walk from Los Cristianos. Photo: <a href="https://commons.wikimedia.org/wiki/File:Playa_de_las_Am%C3%A9ricas.jpg">kallerna</a> · Public domain</figcaption></figure>
 
-**Promenade walk.** Wander along the seafront to Playa de las Américas, about half an hour at a gentle pace, with an ice cream stop on the way.
+## Nightlife in the south
 
-## Next door: Playa de las Américas
+Los Cristianos is relaxed at night: terraces on the promenade, pubs with football on the telly, bars with live music and the odd cocktail bar by the harbour. Most close around midnight or a little after.
 
-Los Cristianos runs straight into Playa de las Américas, so many visitors split their time between the two. Things to do in Playa de las Américas include:
+If you want to dance until late, the Las Verónicas area in Las Américas is packed with clubs and bars, busiest at weekends and in high season. More ideas in [things to do in Tenerife at night](/en/tenerife-nightlife) and in our [nightlife guide](/en/blog/veronicas-tenerife-nightlife-guide).
 
-- **Surfing** on the reef breaks along the promenade, with surf schools for beginners.
-- **Playa de Troya and Playa del Camisón**, with sunbeds and beach bars.
-- **Siam Park**, the well-known water park, a short drive away in Costa Adeje.
-- **Nightlife** on the Veronicas strip and around the Starco centre.
+## Los Cristianos restaurants and where to eat in Las Américas
 
-Restaurants in Playa de las Américas are more geared to mass tourism, with lots of international menus and special offers, but you'll find good fish and grills if you steer clear of the busiest strips. For beach clubs and sunset bars, see our [beach clubs guide](/en/blog/best-beach-clubs-tenerife) and the [Playa de las Américas area page](/en/tenerife/playa-de-las-americas).
+**On the promenade and by the harbour.** The classic choice: grilled catch of the day, squid, octopus, limpets with green mojo and paella, with papas arrugadas and something cold to drink.
 
-<figure><img src="/blog/g-h-south/playa-de-las-americas.webp" alt="Beach, breakwaters and seafront promenade of Playa de las Américas, lined with hotels, under evening clouds" width="1200" height="790"><figcaption>The seafront at Playa de las Américas, a half-hour stroll from Los Cristianos.</figcaption></figure>
+**One street back.** In the old streets of Los Cristianos, around the church square, there are cheaper Canarian bars with more locals: goat stew, rabbit in salmorejo, grilled cheese with mojo and potaje (vegetable stew).
 
-## Deals in Los Cristianos
+**Italian and international food.** A large Italian community lives in the south, and it shows in the pizzerias and trattorias. There's also Indian and Asian food, grill houses and British-style cafés.
 
-VengaPass sells vouchers for experiences and offers from local businesses in Tenerife. We're signing up restaurants, cafés and activities in Los Cristianos and across the south; browse the [restaurant deals in Los Cristianos](/en/tenerife/los-cristianos/restaurantes) to see what's live now.
+**Las Américas.** Lots of international menus and tourist set menus. Move away from the busiest streets and you'll find good fish and grills.
 
-## FAQ
+**Breakfasts, coffee and ice cream.** Los Cristianos is an early riser. Cafés on the promenade and side streets serve everything from a milky coffee with tomato toast to a full English, and many winter residents have their own regular table. Try a barraquito, Tenerife's layered coffee with condensed milk. In the afternoon the ice-cream parlours on the promenade fill up: look for flavours made with local produce, such as banana, gofio or almond.
 
-### Where are the best restaurants in Los Cristianos?
+Timing matters too. Locals have lunch from half past one and dinner from half past eight, although in the resort areas many kitchens serve non-stop from midday until night.
 
-For seafood with a view, head for the promenade and the harbour. For Canarian food and better value, try the streets a block or two inland around the old town.
+Tips for choosing well:
 
-### Is Los Cristianos good for nightlife?
+- Ask the price per kilo of whole fish before ordering.
+- Ask which fish came in that day.
+- Check whether bread and water are charged separately.
 
-It's more about laid-back bars, pubs and live music than clubs. For clubbing, Veronicas in Playa de las Américas is a short taxi ride or walk away.
+| What | Rough price |
+|---|---|
+| Weekday set lunch (menú del día) | €10–16 |
+| Main course on the promenade | €14–25 |
+| Whole fish or seafood grill | €25–50 per person |
+| Casual dinner with a drink | €20–35 per person |
 
-### How do I get to La Gomera from Los Cristianos?
+## Practical tips
 
-Ferries run from Los Cristianos harbour to San Sebastián de La Gomera. The crossing takes under an hour on the fast ferries; book ahead at busy times.
+- **Without a car:** TITSA buses link Los Cristianos, Las Américas, Costa Adeje and the airport. You can walk almost everywhere along the promenade.
+- **Best time to go:** any month. In winter it's 20–24 °C by day and it's high season.
+- **Sun:** the south is dry and sunny. High-factor protection, a cap and water, even in winter.
+- **Ferries and boats:** book ahead at Easter, in summer and at Christmas.
+- **Parking:** there's little street parking in central Los Cristianos and several pay car parks. If you're staying nearby, keep the car for excursions.
+- **Market:** on Tuesday and Sunday mornings there's a street market on Avenida Juan Carlos I, near the sea, with crafts, clothes and souvenirs.
 
-### Is Los Cristianos good for families?
+More ideas for the area in [what to see in south Tenerife](/en/tenerife/top-10/what-to-see-in-south-tenerife), and if you're travelling with children, in [things to do with kids in Tenerife](/en/tenerife-with-kids).
 
-Very. It has calm beaches, a flat promenade, plenty of restaurants with children's menus and easy access to boat trips and water parks.
+## Frequently asked questions
+
+### What can you see in Los Cristianos in a day?
+
+The harbour in the morning, Playa de Las Vistas at midday and the promenade to Las Américas at sunset. If you're up early, climb Montaña de Guaza first to see the coast from above.
 
 ### Can you walk from Los Cristianos to Playa de las Américas?
 
-Yes. The seafront promenade links the two, and the walk takes around half an hour at a relaxed pace.
+Yes. The seafront promenade links the two and the walk takes about half an hour at a relaxed pace. It's flat, with terraces along the way.
 
----
+### How long is the ferry from Los Cristianos to La Gomera?
 
-Make your stay in the south even better: [browse VengaPass offers](/en/shop) from local businesses.
+The fast boats take between 50 minutes and an hour to San Sebastián de La Gomera. There are daily departures and it's worth booking in high season.
 
-*Own a restaurant, bar or café in Los Cristianos? [See how to join VengaPass](/en/for-businesses).*
+### Where can you eat cheaply in Los Cristianos?
+
+One or two streets back from the promenade, near the church square. There you'll find set lunches and Canarian food at better prices than on the seafront.
+
+### Los Cristianos or Playa de las Américas: where should you stay?
+
+Los Cristianos is quieter, flatter and more family-friendly. Las Américas has more nightlife and more to do. They're so close that you can enjoy both.
+
+Want to see the south coast from the road? The guided motorbike tour of the south coast climbs to the Los Gigantes cliffs on scenic roads. And if you'd rather stick to the beach and the table, check out the [deals in Tenerife](/en/tenerife-deals) from businesses in the south.
+
+<div data-block="offer-card" data-slug="tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas"></div>
 
 *Cover photo: [Tuxyso](https://commons.wikimedia.org/wiki/File:Playa-Las-Vistas-Tenerife-03.jpg) · CC BY-SA 4.0*

@@ -26,7 +26,7 @@ const DRY = process.argv.includes("--dry-run");
 const DRAFT = process.argv.includes("--draft");
 const ONLY = arg("--lang");
 const ENV = arg("--env", ".env.test");
-const ROOT = "docs/seo/articles";
+const ROOT = arg("--root", "docs/seo/articles");
 const AUTHOR = { es: "Equipo Vengapass", en: "Vengapass team", fr: "Équipe Vengapass", de: "Vengapass-Team", it: "Team Vengapass", ru: "Команда Vengapass" };
 
 // IMG keys from the catalogue (u("<unsplash id>")).
@@ -105,13 +105,13 @@ function parse(file, lang) {
   const bad = [...(f.relatedOffers ?? []), ...blocks].filter((s) => !OFFER_SLUGS.has(s));
   if (bad.length) throw new Error(`${file}: unknown offer slugs ${bad.join(", ")}`);
   // `cover: /blog/<group>/<name>.webp` (a file in public/) wins over the catalogue coverKey.
-  if (f.cover && !(/^\/blog\/[a-z0-9/_-]+\.webp$/.test(f.cover) && existsSync(join("public", f.cover)))) throw new Error(`${file}: cover ${f.cover} not found in public/`);
+  if (f.cover && !(/^\/[a-z0-9/_-]+\.webp$/.test(f.cover) && existsSync(join("public", f.cover)))) throw new Error(`${file}: cover ${f.cover} not found in public/`);
   if (!f.cover && !IMG[f.coverKey]) throw new Error(`${file}: unknown coverKey ${f.coverKey}`);
   for (const m of html.matchAll(/<img [^>]*src="(\/[^"]+)"/g)) if (!existsSync(join("public", m[1]))) throw new Error(`${file}: image ${m[1]} not found in public/`);
   if (f.lang !== lang) throw new Error(`${file}: lang ${f.lang} in folder ${lang}`);
   const now = new Date().toISOString();
   return {
-    id: `post-${lang}-${f.slug}`,
+    id: f.id || `post-${lang}-${f.slug}`, // `id:` keeps an older post (e.g. a seed article) under its slug
     group: f.group,
     lang,
     slug: f.slug,

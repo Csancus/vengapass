@@ -1,0 +1,1170 @@
+{
+"/": {
+"es": "/",
+"en": "/en",
+"fr": "/fr",
+"de": "/de",
+"it": "/it",
+"ru": "/ru"
+},
+"/tienda": {
+"es": "/tienda",
+"en": "/en/shop",
+"fr": "/fr/boutique",
+"de": "/de/shop",
+"it": "/it/negozio",
+"ru": "/ru/magazin"
+},
+"/mapa": {
+"es": "/mapa",
+"en": "/en/map",
+"fr": "/fr/carte",
+"de": "/de/karte",
+"it": "/it/mappa",
+"ru": "/ru/karta"
+},
+"/como-funciona": {
+"es": "/como-funciona",
+"en": "/en/how-it-works",
+"fr": "/fr/comment-ca-marche",
+"de": "/de/so-funktionierts",
+"it": "/it/come-funziona",
+"ru": "/ru/kak-eto-rabotaet"
+},
+"/para-negocios": {
+"es": "/para-negocios",
+"en": "/en/for-businesses",
+"fr": "/fr/professionnels",
+"de": "/de/fuer-unternehmen",
+"it": "/it/per-le-aziende",
+"ru": "/ru/dlya-biznesa"
+},
+"/registro-de-vendedor": {
+"es": "/registro-de-vendedor",
+"en": "/en/become-a-partner",
+"fr": "/fr/devenir-partenaire",
+"de": "/de/partner-werden",
+"it": "/it/diventa-partner",
+"ru": "/ru/stat-partnerom"
+},
+"/negocios": {
+"es": "/negocios",
+"en": "/en/businesses",
+"fr": "/fr/commerces",
+"de": "/de/unternehmen",
+"it": "/it/locali",
+"ru": "/ru/kompanii"
+},
+"/contacto": {
+"es": "/contacto",
+"en": "/en/contact",
+"fr": "/fr/contact",
+"de": "/de/kontakt",
+"it": "/it/contatti",
+"ru": "/ru/kontakty"
+},
+"/categoria-producto/restaurantes": {
+"es": "/categoria-producto/restaurantes",
+"en": "/en/category/restaurantes",
+"fr": "/fr/categorie/restaurantes",
+"de": "/de/kategorie/restaurantes",
+"it": "/it/categoria/restaurantes",
+"ru": "/ru/kategoriya/restaurantes"
+},
+"/categoria-producto/bebidas": {
+"es": "/categoria-producto/bebidas",
+"en": "/en/category/bebidas",
+"fr": "/fr/categorie/bebidas",
+"de": "/de/kategorie/bebidas",
+"it": "/it/categoria/bebidas",
+"ru": "/ru/kategoriya/bebidas"
+},
+"/categoria-producto/dulces": {
+"es": "/categoria-producto/dulces",
+"en": "/en/category/dulces",
+"fr": "/fr/categorie/dulces",
+"de": "/de/kategorie/dulces",
+"it": "/it/categoria/dulces",
+"ru": "/ru/kategoriya/dulces"
+},
+"/categoria-producto/experiencias": {
+"es": "/categoria-producto/experiencias",
+"en": "/en/category/experiencias",
+"fr": "/fr/categorie/experiencias",
+"de": "/de/kategorie/experiencias",
+"it": "/it/categoria/experiencias",
+"ru": "/ru/kategoriya/experiencias"
+},
+"/categoria-producto/bienestar": {
+"es": "/categoria-producto/bienestar",
+"en": "/en/category/bienestar",
+"fr": "/fr/categorie/bienestar",
+"de": "/de/kategorie/bienestar",
+"it": "/it/categoria/bienestar",
+"ru": "/ru/kategoriya/bienestar"
+},
+"/categoria-producto/fiesta": {
+"es": "/categoria-producto/fiesta",
+"en": "/en/category/fiesta",
+"fr": "/fr/categorie/fiesta",
+"de": "/de/kategorie/fiesta",
+"it": "/it/categoria/fiesta",
+"ru": "/ru/kategoriya/fiesta"
+},
+"/tenerife/costa-adeje": {
+"es": "/tenerife/costa-adeje",
+"en": "/en/tenerife/costa-adeje",
+"fr": "/fr/tenerife/costa-adeje",
+"de": "/de/teneriffa/costa-adeje",
+"it": "/it/tenerife/costa-adeje",
+"ru": "/ru/tenerife/costa-adeje"
+},
+"/tenerife/los-cristianos": {
+"es": "/tenerife/los-cristianos",
+"en": "/en/tenerife/los-cristianos",
+"fr": "/fr/tenerife/los-cristianos",
+"de": "/de/teneriffa/los-cristianos",
+"it": "/it/tenerife/los-cristianos",
+"ru": "/ru/tenerife/los-cristianos"
+},
+"/tenerife/playa-de-las-americas": {
+"es": "/tenerife/playa-de-las-americas",
+"en": "/en/tenerife/playa-de-las-americas",
+"fr": "/fr/tenerife/playa-de-las-americas",
+"de": "/de/teneriffa/playa-de-las-americas",
+"it": "/it/tenerife/playa-de-las-americas",
+"ru": "/ru/tenerife/playa-de-las-americas"
+},
+"/tenerife/los-gigantes": {
+"es": "/tenerife/los-gigantes",
+"en": "/en/tenerife/los-gigantes",
+"fr": "/fr/tenerife/los-gigantes",
+"de": "/de/teneriffa/los-gigantes",
+"it": "/it/tenerife/los-gigantes",
+"ru": "/ru/tenerife/los-gigantes"
+},
+"/tenerife/el-medano": {
+"es": "/tenerife/el-medano",
+"en": "/en/tenerife/el-medano",
+"fr": "/fr/tenerife/el-medano",
+"de": "/de/teneriffa/el-medano",
+"it": "/it/tenerife/el-medano",
+"ru": "/ru/tenerife/el-medano"
+},
+"/tenerife/teide": {
+"es": "/tenerife/teide",
+"en": "/en/tenerife/teide",
+"fr": "/fr/tenerife/teide",
+"de": "/de/teneriffa/teide",
+"it": "/it/tenerife/teide",
+"ru": "/ru/tenerife/teide"
+},
+"/tenerife/puerto-de-la-cruz": {
+"es": "/tenerife/puerto-de-la-cruz",
+"en": "/en/tenerife/puerto-de-la-cruz",
+"fr": "/fr/tenerife/puerto-de-la-cruz",
+"de": "/de/teneriffa/puerto-de-la-cruz",
+"it": "/it/tenerife/puerto-de-la-cruz",
+"ru": "/ru/tenerife/puerto-de-la-cruz"
+},
+"/tenerife/la-orotava": {
+"es": "/tenerife/la-orotava",
+"en": "/en/tenerife/la-orotava",
+"fr": "/fr/tenerife/la-orotava",
+"de": "/de/teneriffa/la-orotava",
+"it": "/it/tenerife/la-orotava",
+"ru": "/ru/tenerife/la-orotava"
+},
+"/tenerife/garachico": {
+"es": "/tenerife/garachico",
+"en": "/en/tenerife/garachico",
+"fr": "/fr/tenerife/garachico",
+"de": "/de/teneriffa/garachico",
+"it": "/it/tenerife/garachico",
+"ru": "/ru/tenerife/garachico"
+},
+"/tenerife/santa-cruz-de-tenerife": {
+"es": "/tenerife/santa-cruz-de-tenerife",
+"en": "/en/tenerife/santa-cruz-de-tenerife",
+"fr": "/fr/tenerife/santa-cruz-de-tenerife",
+"de": "/de/teneriffa/santa-cruz-de-tenerife",
+"it": "/it/tenerife/santa-cruz-de-tenerife",
+"ru": "/ru/tenerife/santa-cruz-de-tenerife"
+},
+"/tenerife/la-laguna": {
+"es": "/tenerife/la-laguna",
+"en": "/en/tenerife/la-laguna",
+"fr": "/fr/tenerife/la-laguna",
+"de": "/de/teneriffa/la-laguna",
+"it": "/it/tenerife/la-laguna",
+"ru": "/ru/tenerife/la-laguna"
+},
+"/tenerife/anaga": {
+"es": "/tenerife/anaga",
+"en": "/en/tenerife/anaga",
+"fr": "/fr/tenerife/anaga",
+"de": "/de/teneriffa/anaga",
+"it": "/it/tenerife/anaga",
+"ru": "/ru/tenerife/anaga"
+},
+"/tenerife/costa-adeje/la-caleta": {
+"es": "/tenerife/costa-adeje/la-caleta",
+"en": "/en/tenerife/costa-adeje/la-caleta",
+"fr": "/fr/tenerife/costa-adeje/la-caleta",
+"de": "/de/teneriffa/costa-adeje/la-caleta",
+"it": "/it/tenerife/costa-adeje/la-caleta",
+"ru": "/ru/tenerife/costa-adeje/la-caleta"
+},
+"/tenerife/costa-adeje/playa-del-duque": {
+"es": "/tenerife/costa-adeje/playa-del-duque",
+"en": "/en/tenerife/costa-adeje/playa-del-duque",
+"fr": "/fr/tenerife/costa-adeje/playa-del-duque",
+"de": "/de/teneriffa/costa-adeje/playa-del-duque",
+"it": "/it/tenerife/costa-adeje/playa-del-duque",
+"ru": "/ru/tenerife/costa-adeje/playa-del-duque"
+},
+"/tenerife/costa-adeje/fanabe": {
+"es": "/tenerife/costa-adeje/fanabe",
+"en": "/en/tenerife/costa-adeje/fanabe",
+"fr": "/fr/tenerife/costa-adeje/fanabe",
+"de": "/de/teneriffa/costa-adeje/fanabe",
+"it": "/it/tenerife/costa-adeje/fanabe",
+"ru": "/ru/tenerife/costa-adeje/fanabe"
+},
+"/tenerife/costa-adeje/san-eugenio": {
+"es": "/tenerife/costa-adeje/san-eugenio",
+"en": "/en/tenerife/costa-adeje/san-eugenio",
+"fr": "/fr/tenerife/costa-adeje/san-eugenio",
+"de": "/de/teneriffa/costa-adeje/san-eugenio",
+"it": "/it/tenerife/costa-adeje/san-eugenio",
+"ru": "/ru/tenerife/costa-adeje/san-eugenio"
+},
+"/tenerife/costa-adeje/experiencias": {
+"es": "/tenerife/costa-adeje/experiencias",
+"en": "/en/tenerife/costa-adeje/experiencias",
+"fr": "/fr/tenerife/costa-adeje/experiencias",
+"de": "/de/teneriffa/costa-adeje/experiencias",
+"it": "/it/tenerife/costa-adeje/experiencias",
+"ru": "/ru/tenerife/costa-adeje/experiencias"
+},
+"/tenerife": {
+"es": "/tenerife",
+"en": "/en/tenerife",
+"fr": "/fr/tenerife",
+"de": "/de/teneriffa",
+"it": "/it/tenerife",
+"ru": "/ru/tenerife"
+},
+"/tenerife/adeje": {
+"es": "/tenerife/adeje",
+"en": "/en/tenerife/adeje",
+"fr": "/fr/tenerife/adeje",
+"de": "/de/teneriffa/adeje",
+"it": "/it/tenerife/adeje",
+"ru": "/ru/tenerife/adeje"
+},
+"/tenerife/arafo": {
+"es": "/tenerife/arafo",
+"en": "/en/tenerife/arafo",
+"fr": "/fr/tenerife/arafo",
+"de": "/de/teneriffa/arafo",
+"it": "/it/tenerife/arafo",
+"ru": "/ru/tenerife/arafo"
+},
+"/tenerife/area-metropolitana": {
+"es": "/tenerife/area-metropolitana",
+"en": "/en/tenerife/area-metropolitana",
+"fr": "/fr/tenerife/area-metropolitana",
+"de": "/de/teneriffa/area-metropolitana",
+"it": "/it/tenerife/area-metropolitana",
+"ru": "/ru/tenerife/area-metropolitana"
+},
+"/tenerife/arico": {
+"es": "/tenerife/arico",
+"en": "/en/tenerife/arico",
+"fr": "/fr/tenerife/arico",
+"de": "/de/teneriffa/arico",
+"it": "/it/tenerife/arico",
+"ru": "/ru/tenerife/arico"
+},
+"/tenerife/arona": {
+"es": "/tenerife/arona",
+"en": "/en/tenerife/arona",
+"fr": "/fr/tenerife/arona",
+"de": "/de/teneriffa/arona",
+"it": "/it/tenerife/arona",
+"ru": "/ru/tenerife/arona"
+},
+"/tenerife/buenavista-del-norte": {
+"es": "/tenerife/buenavista-del-norte",
+"en": "/en/tenerife/buenavista-del-norte",
+"fr": "/fr/tenerife/buenavista-del-norte",
+"de": "/de/teneriffa/buenavista-del-norte",
+"it": "/it/tenerife/buenavista-del-norte",
+"ru": "/ru/tenerife/buenavista-del-norte"
+},
+"/tenerife/candelaria": {
+"es": "/tenerife/candelaria",
+"en": "/en/tenerife/candelaria",
+"fr": "/fr/tenerife/candelaria",
+"de": "/de/teneriffa/candelaria",
+"it": "/it/tenerife/candelaria",
+"ru": "/ru/tenerife/candelaria"
+},
+"/tenerife/el-rosario": {
+"es": "/tenerife/el-rosario",
+"en": "/en/tenerife/el-rosario",
+"fr": "/fr/tenerife/el-rosario",
+"de": "/de/teneriffa/el-rosario",
+"it": "/it/tenerife/el-rosario",
+"ru": "/ru/tenerife/el-rosario"
+},
+"/tenerife/el-sauzal": {
+"es": "/tenerife/el-sauzal",
+"en": "/en/tenerife/el-sauzal",
+"fr": "/fr/tenerife/el-sauzal",
+"de": "/de/teneriffa/el-sauzal",
+"it": "/it/tenerife/el-sauzal",
+"ru": "/ru/tenerife/el-sauzal"
+},
+"/tenerife/el-tanque": {
+"es": "/tenerife/el-tanque",
+"en": "/en/tenerife/el-tanque",
+"fr": "/fr/tenerife/el-tanque",
+"de": "/de/teneriffa/el-tanque",
+"it": "/it/tenerife/el-tanque",
+"ru": "/ru/tenerife/el-tanque"
+},
+"/tenerife/fasnia": {
+"es": "/tenerife/fasnia",
+"en": "/en/tenerife/fasnia",
+"fr": "/fr/tenerife/fasnia",
+"de": "/de/teneriffa/fasnia",
+"it": "/it/tenerife/fasnia",
+"ru": "/ru/tenerife/fasnia"
+},
+"/tenerife/granadilla-de-abona": {
+"es": "/tenerife/granadilla-de-abona",
+"en": "/en/tenerife/granadilla-de-abona",
+"fr": "/fr/tenerife/granadilla-de-abona",
+"de": "/de/teneriffa/granadilla-de-abona",
+"it": "/it/tenerife/granadilla-de-abona",
+"ru": "/ru/tenerife/granadilla-de-abona"
+},
+"/tenerife/guia-de-isora": {
+"es": "/tenerife/guia-de-isora",
+"en": "/en/tenerife/guia-de-isora",
+"fr": "/fr/tenerife/guia-de-isora",
+"de": "/de/teneriffa/guia-de-isora",
+"it": "/it/tenerife/guia-de-isora",
+"ru": "/ru/tenerife/guia-de-isora"
+},
+"/tenerife/guimar": {
+"es": "/tenerife/guimar",
+"en": "/en/tenerife/guimar",
+"fr": "/fr/tenerife/guimar",
+"de": "/de/teneriffa/guimar",
+"it": "/it/tenerife/guimar",
+"ru": "/ru/tenerife/guimar"
+},
+"/tenerife/icod-de-los-vinos": {
+"es": "/tenerife/icod-de-los-vinos",
+"en": "/en/tenerife/icod-de-los-vinos",
+"fr": "/fr/tenerife/icod-de-los-vinos",
+"de": "/de/teneriffa/icod-de-los-vinos",
+"it": "/it/tenerife/icod-de-los-vinos",
+"ru": "/ru/tenerife/icod-de-los-vinos"
+},
+"/tenerife/la-guancha": {
+"es": "/tenerife/la-guancha",
+"en": "/en/tenerife/la-guancha",
+"fr": "/fr/tenerife/la-guancha",
+"de": "/de/teneriffa/la-guancha",
+"it": "/it/tenerife/la-guancha",
+"ru": "/ru/tenerife/la-guancha"
+},
+"/tenerife/la-matanza-de-acentejo": {
+"es": "/tenerife/la-matanza-de-acentejo",
+"en": "/en/tenerife/la-matanza-de-acentejo",
+"fr": "/fr/tenerife/la-matanza-de-acentejo",
+"de": "/de/teneriffa/la-matanza-de-acentejo",
+"it": "/it/tenerife/la-matanza-de-acentejo",
+"ru": "/ru/tenerife/la-matanza-de-acentejo"
+},
+"/tenerife/la-victoria-de-acentejo": {
+"es": "/tenerife/la-victoria-de-acentejo",
+"en": "/en/tenerife/la-victoria-de-acentejo",
+"fr": "/fr/tenerife/la-victoria-de-acentejo",
+"de": "/de/teneriffa/la-victoria-de-acentejo",
+"it": "/it/tenerife/la-victoria-de-acentejo",
+"ru": "/ru/tenerife/la-victoria-de-acentejo"
+},
+"/tenerife/los-realejos": {
+"es": "/tenerife/los-realejos",
+"en": "/en/tenerife/los-realejos",
+"fr": "/fr/tenerife/los-realejos",
+"de": "/de/teneriffa/los-realejos",
+"it": "/it/tenerife/los-realejos",
+"ru": "/ru/tenerife/los-realejos"
+},
+"/tenerife/los-silos": {
+"es": "/tenerife/los-silos",
+"en": "/en/tenerife/los-silos",
+"fr": "/fr/tenerife/los-silos",
+"de": "/de/teneriffa/los-silos",
+"it": "/it/tenerife/los-silos",
+"ru": "/ru/tenerife/los-silos"
+},
+"/tenerife/norte": {
+"es": "/tenerife/norte",
+"en": "/en/tenerife/norte",
+"fr": "/fr/tenerife/norte",
+"de": "/de/teneriffa/norte",
+"it": "/it/tenerife/norte",
+"ru": "/ru/tenerife/norte"
+},
+"/tenerife/oeste": {
+"es": "/tenerife/oeste",
+"en": "/en/tenerife/oeste",
+"fr": "/fr/tenerife/oeste",
+"de": "/de/teneriffa/oeste",
+"it": "/it/tenerife/oeste",
+"ru": "/ru/tenerife/oeste"
+},
+"/tenerife/san-juan-de-la-rambla": {
+"es": "/tenerife/san-juan-de-la-rambla",
+"en": "/en/tenerife/san-juan-de-la-rambla",
+"fr": "/fr/tenerife/san-juan-de-la-rambla",
+"de": "/de/teneriffa/san-juan-de-la-rambla",
+"it": "/it/tenerife/san-juan-de-la-rambla",
+"ru": "/ru/tenerife/san-juan-de-la-rambla"
+},
+"/tenerife/san-miguel-de-abona": {
+"es": "/tenerife/san-miguel-de-abona",
+"en": "/en/tenerife/san-miguel-de-abona",
+"fr": "/fr/tenerife/san-miguel-de-abona",
+"de": "/de/teneriffa/san-miguel-de-abona",
+"it": "/it/tenerife/san-miguel-de-abona",
+"ru": "/ru/tenerife/san-miguel-de-abona"
+},
+"/tenerife/santa-ursula": {
+"es": "/tenerife/santa-ursula",
+"en": "/en/tenerife/santa-ursula",
+"fr": "/fr/tenerife/santa-ursula",
+"de": "/de/teneriffa/santa-ursula",
+"it": "/it/tenerife/santa-ursula",
+"ru": "/ru/tenerife/santa-ursula"
+},
+"/tenerife/santiago-del-teide": {
+"es": "/tenerife/santiago-del-teide",
+"en": "/en/tenerife/santiago-del-teide",
+"fr": "/fr/tenerife/santiago-del-teide",
+"de": "/de/teneriffa/santiago-del-teide",
+"it": "/it/tenerife/santiago-del-teide",
+"ru": "/ru/tenerife/santiago-del-teide"
+},
+"/tenerife/sur": {
+"es": "/tenerife/sur",
+"en": "/en/tenerife/sur",
+"fr": "/fr/tenerife/sur",
+"de": "/de/teneriffa/sur",
+"it": "/it/tenerife/sur",
+"ru": "/ru/tenerife/sur"
+},
+"/tenerife/tacoronte": {
+"es": "/tenerife/tacoronte",
+"en": "/en/tenerife/tacoronte",
+"fr": "/fr/tenerife/tacoronte",
+"de": "/de/teneriffa/tacoronte",
+"it": "/it/tenerife/tacoronte",
+"ru": "/ru/tenerife/tacoronte"
+},
+"/tenerife/tegueste": {
+"es": "/tenerife/tegueste",
+"en": "/en/tenerife/tegueste",
+"fr": "/fr/tenerife/tegueste",
+"de": "/de/teneriffa/tegueste",
+"it": "/it/tenerife/tegueste",
+"ru": "/ru/tenerife/tegueste"
+},
+"/tenerife/vilaflor-de-chasna": {
+"es": "/tenerife/vilaflor-de-chasna",
+"en": "/en/tenerife/vilaflor-de-chasna",
+"fr": "/fr/tenerife/vilaflor-de-chasna",
+"de": "/de/teneriffa/vilaflor-de-chasna",
+"it": "/it/tenerife/vilaflor-de-chasna",
+"ru": "/ru/tenerife/vilaflor-de-chasna"
+},
+"/tenerife/adeje/que-hacer": {
+"es": "/tenerife/adeje/que-hacer",
+"en": "/en/tenerife/adeje/things-to-do",
+"fr": "/fr/tenerife/adeje/que-faire",
+"de": "/de/teneriffa/adeje/unternehmungen",
+"it": "/it/tenerife/adeje/cosa-fare",
+"ru": "/ru/tenerife/adeje/chem-zanyatsya"
+},
+"/tenerife/anaga/que-hacer": {
+"es": "/tenerife/anaga/que-hacer",
+"en": "/en/tenerife/anaga/things-to-do",
+"fr": "/fr/tenerife/anaga/que-faire",
+"de": "/de/teneriffa/anaga/unternehmungen",
+"it": "/it/tenerife/anaga/cosa-fare",
+"ru": "/ru/tenerife/anaga/chem-zanyatsya"
+},
+"/tenerife/arafo/que-hacer": {
+"es": "/tenerife/arafo/que-hacer",
+"en": "/en/tenerife/arafo/things-to-do",
+"fr": "/fr/tenerife/arafo/que-faire",
+"de": "/de/teneriffa/arafo/unternehmungen",
+"it": "/it/tenerife/arafo/cosa-fare",
+"ru": "/ru/tenerife/arafo/chem-zanyatsya"
+},
+"/tenerife/area-metropolitana/que-hacer": {
+"es": "/tenerife/area-metropolitana/que-hacer",
+"en": "/en/tenerife/area-metropolitana/things-to-do",
+"fr": "/fr/tenerife/area-metropolitana/que-faire",
+"de": "/de/teneriffa/area-metropolitana/unternehmungen",
+"it": "/it/tenerife/area-metropolitana/cosa-fare",
+"ru": "/ru/tenerife/area-metropolitana/chem-zanyatsya"
+},
+"/tenerife/arico/que-hacer": {
+"es": "/tenerife/arico/que-hacer",
+"en": "/en/tenerife/arico/things-to-do",
+"fr": "/fr/tenerife/arico/que-faire",
+"de": "/de/teneriffa/arico/unternehmungen",
+"it": "/it/tenerife/arico/cosa-fare",
+"ru": "/ru/tenerife/arico/chem-zanyatsya"
+},
+"/tenerife/arona/que-hacer": {
+"es": "/tenerife/arona/que-hacer",
+"en": "/en/tenerife/arona/things-to-do",
+"fr": "/fr/tenerife/arona/que-faire",
+"de": "/de/teneriffa/arona/unternehmungen",
+"it": "/it/tenerife/arona/cosa-fare",
+"ru": "/ru/tenerife/arona/chem-zanyatsya"
+},
+"/tenerife/buenavista-del-norte/que-hacer": {
+"es": "/tenerife/buenavista-del-norte/que-hacer",
+"en": "/en/tenerife/buenavista-del-norte/things-to-do",
+"fr": "/fr/tenerife/buenavista-del-norte/que-faire",
+"de": "/de/teneriffa/buenavista-del-norte/unternehmungen",
+"it": "/it/tenerife/buenavista-del-norte/cosa-fare",
+"ru": "/ru/tenerife/buenavista-del-norte/chem-zanyatsya"
+},
+"/tenerife/candelaria/que-hacer": {
+"es": "/tenerife/candelaria/que-hacer",
+"en": "/en/tenerife/candelaria/things-to-do",
+"fr": "/fr/tenerife/candelaria/que-faire",
+"de": "/de/teneriffa/candelaria/unternehmungen",
+"it": "/it/tenerife/candelaria/cosa-fare",
+"ru": "/ru/tenerife/candelaria/chem-zanyatsya"
+},
+"/tenerife/el-rosario/que-hacer": {
+"es": "/tenerife/el-rosario/que-hacer",
+"en": "/en/tenerife/el-rosario/things-to-do",
+"fr": "/fr/tenerife/el-rosario/que-faire",
+"de": "/de/teneriffa/el-rosario/unternehmungen",
+"it": "/it/tenerife/el-rosario/cosa-fare",
+"ru": "/ru/tenerife/el-rosario/chem-zanyatsya"
+},
+"/tenerife/el-sauzal/que-hacer": {
+"es": "/tenerife/el-sauzal/que-hacer",
+"en": "/en/tenerife/el-sauzal/things-to-do",
+"fr": "/fr/tenerife/el-sauzal/que-faire",
+"de": "/de/teneriffa/el-sauzal/unternehmungen",
+"it": "/it/tenerife/el-sauzal/cosa-fare",
+"ru": "/ru/tenerife/el-sauzal/chem-zanyatsya"
+},
+"/tenerife/el-tanque/que-hacer": {
+"es": "/tenerife/el-tanque/que-hacer",
+"en": "/en/tenerife/el-tanque/things-to-do",
+"fr": "/fr/tenerife/el-tanque/que-faire",
+"de": "/de/teneriffa/el-tanque/unternehmungen",
+"it": "/it/tenerife/el-tanque/cosa-fare",
+"ru": "/ru/tenerife/el-tanque/chem-zanyatsya"
+},
+"/tenerife/fasnia/que-hacer": {
+"es": "/tenerife/fasnia/que-hacer",
+"en": "/en/tenerife/fasnia/things-to-do",
+"fr": "/fr/tenerife/fasnia/que-faire",
+"de": "/de/teneriffa/fasnia/unternehmungen",
+"it": "/it/tenerife/fasnia/cosa-fare",
+"ru": "/ru/tenerife/fasnia/chem-zanyatsya"
+},
+"/tenerife/garachico/que-hacer": {
+"es": "/tenerife/garachico/que-hacer",
+"en": "/en/tenerife/garachico/things-to-do",
+"fr": "/fr/tenerife/garachico/que-faire",
+"de": "/de/teneriffa/garachico/unternehmungen",
+"it": "/it/tenerife/garachico/cosa-fare",
+"ru": "/ru/tenerife/garachico/chem-zanyatsya"
+},
+"/tenerife/granadilla-de-abona/que-hacer": {
+"es": "/tenerife/granadilla-de-abona/que-hacer",
+"en": "/en/tenerife/granadilla-de-abona/things-to-do",
+"fr": "/fr/tenerife/granadilla-de-abona/que-faire",
+"de": "/de/teneriffa/granadilla-de-abona/unternehmungen",
+"it": "/it/tenerife/granadilla-de-abona/cosa-fare",
+"ru": "/ru/tenerife/granadilla-de-abona/chem-zanyatsya"
+},
+"/tenerife/guia-de-isora/que-hacer": {
+"es": "/tenerife/guia-de-isora/que-hacer",
+"en": "/en/tenerife/guia-de-isora/things-to-do",
+"fr": "/fr/tenerife/guia-de-isora/que-faire",
+"de": "/de/teneriffa/guia-de-isora/unternehmungen",
+"it": "/it/tenerife/guia-de-isora/cosa-fare",
+"ru": "/ru/tenerife/guia-de-isora/chem-zanyatsya"
+},
+"/tenerife/guimar/que-hacer": {
+"es": "/tenerife/guimar/que-hacer",
+"en": "/en/tenerife/guimar/things-to-do",
+"fr": "/fr/tenerife/guimar/que-faire",
+"de": "/de/teneriffa/guimar/unternehmungen",
+"it": "/it/tenerife/guimar/cosa-fare",
+"ru": "/ru/tenerife/guimar/chem-zanyatsya"
+},
+"/tenerife/icod-de-los-vinos/que-hacer": {
+"es": "/tenerife/icod-de-los-vinos/que-hacer",
+"en": "/en/tenerife/icod-de-los-vinos/things-to-do",
+"fr": "/fr/tenerife/icod-de-los-vinos/que-faire",
+"de": "/de/teneriffa/icod-de-los-vinos/unternehmungen",
+"it": "/it/tenerife/icod-de-los-vinos/cosa-fare",
+"ru": "/ru/tenerife/icod-de-los-vinos/chem-zanyatsya"
+},
+"/tenerife/la-guancha/que-hacer": {
+"es": "/tenerife/la-guancha/que-hacer",
+"en": "/en/tenerife/la-guancha/things-to-do",
+"fr": "/fr/tenerife/la-guancha/que-faire",
+"de": "/de/teneriffa/la-guancha/unternehmungen",
+"it": "/it/tenerife/la-guancha/cosa-fare",
+"ru": "/ru/tenerife/la-guancha/chem-zanyatsya"
+},
+"/tenerife/la-laguna/que-hacer": {
+"es": "/tenerife/la-laguna/que-hacer",
+"en": "/en/tenerife/la-laguna/things-to-do",
+"fr": "/fr/tenerife/la-laguna/que-faire",
+"de": "/de/teneriffa/la-laguna/unternehmungen",
+"it": "/it/tenerife/la-laguna/cosa-fare",
+"ru": "/ru/tenerife/la-laguna/chem-zanyatsya"
+},
+"/tenerife/la-matanza-de-acentejo/que-hacer": {
+"es": "/tenerife/la-matanza-de-acentejo/que-hacer",
+"en": "/en/tenerife/la-matanza-de-acentejo/things-to-do",
+"fr": "/fr/tenerife/la-matanza-de-acentejo/que-faire",
+"de": "/de/teneriffa/la-matanza-de-acentejo/unternehmungen",
+"it": "/it/tenerife/la-matanza-de-acentejo/cosa-fare",
+"ru": "/ru/tenerife/la-matanza-de-acentejo/chem-zanyatsya"
+},
+"/tenerife/la-orotava/que-hacer": {
+"es": "/tenerife/la-orotava/que-hacer",
+"en": "/en/tenerife/la-orotava/things-to-do",
+"fr": "/fr/tenerife/la-orotava/que-faire",
+"de": "/de/teneriffa/la-orotava/unternehmungen",
+"it": "/it/tenerife/la-orotava/cosa-fare",
+"ru": "/ru/tenerife/la-orotava/chem-zanyatsya"
+},
+"/tenerife/la-victoria-de-acentejo/que-hacer": {
+"es": "/tenerife/la-victoria-de-acentejo/que-hacer",
+"en": "/en/tenerife/la-victoria-de-acentejo/things-to-do",
+"fr": "/fr/tenerife/la-victoria-de-acentejo/que-faire",
+"de": "/de/teneriffa/la-victoria-de-acentejo/unternehmungen",
+"it": "/it/tenerife/la-victoria-de-acentejo/cosa-fare",
+"ru": "/ru/tenerife/la-victoria-de-acentejo/chem-zanyatsya"
+},
+"/tenerife/los-realejos/que-hacer": {
+"es": "/tenerife/los-realejos/que-hacer",
+"en": "/en/tenerife/los-realejos/things-to-do",
+"fr": "/fr/tenerife/los-realejos/que-faire",
+"de": "/de/teneriffa/los-realejos/unternehmungen",
+"it": "/it/tenerife/los-realejos/cosa-fare",
+"ru": "/ru/tenerife/los-realejos/chem-zanyatsya"
+},
+"/tenerife/los-silos/que-hacer": {
+"es": "/tenerife/los-silos/que-hacer",
+"en": "/en/tenerife/los-silos/things-to-do",
+"fr": "/fr/tenerife/los-silos/que-faire",
+"de": "/de/teneriffa/los-silos/unternehmungen",
+"it": "/it/tenerife/los-silos/cosa-fare",
+"ru": "/ru/tenerife/los-silos/chem-zanyatsya"
+},
+"/tenerife/norte/que-hacer": {
+"es": "/tenerife/norte/que-hacer",
+"en": "/en/tenerife/norte/things-to-do",
+"fr": "/fr/tenerife/norte/que-faire",
+"de": "/de/teneriffa/norte/unternehmungen",
+"it": "/it/tenerife/norte/cosa-fare",
+"ru": "/ru/tenerife/norte/chem-zanyatsya"
+},
+"/tenerife/oeste/que-hacer": {
+"es": "/tenerife/oeste/que-hacer",
+"en": "/en/tenerife/oeste/things-to-do",
+"fr": "/fr/tenerife/oeste/que-faire",
+"de": "/de/teneriffa/oeste/unternehmungen",
+"it": "/it/tenerife/oeste/cosa-fare",
+"ru": "/ru/tenerife/oeste/chem-zanyatsya"
+},
+"/tenerife/puerto-de-la-cruz/que-hacer": {
+"es": "/tenerife/puerto-de-la-cruz/que-hacer",
+"en": "/en/tenerife/puerto-de-la-cruz/things-to-do",
+"fr": "/fr/tenerife/puerto-de-la-cruz/que-faire",
+"de": "/de/teneriffa/puerto-de-la-cruz/unternehmungen",
+"it": "/it/tenerife/puerto-de-la-cruz/cosa-fare",
+"ru": "/ru/tenerife/puerto-de-la-cruz/chem-zanyatsya"
+},
+"/tenerife/san-juan-de-la-rambla/que-hacer": {
+"es": "/tenerife/san-juan-de-la-rambla/que-hacer",
+"en": "/en/tenerife/san-juan-de-la-rambla/things-to-do",
+"fr": "/fr/tenerife/san-juan-de-la-rambla/que-faire",
+"de": "/de/teneriffa/san-juan-de-la-rambla/unternehmungen",
+"it": "/it/tenerife/san-juan-de-la-rambla/cosa-fare",
+"ru": "/ru/tenerife/san-juan-de-la-rambla/chem-zanyatsya"
+},
+"/tenerife/san-miguel-de-abona/que-hacer": {
+"es": "/tenerife/san-miguel-de-abona/que-hacer",
+"en": "/en/tenerife/san-miguel-de-abona/things-to-do",
+"fr": "/fr/tenerife/san-miguel-de-abona/que-faire",
+"de": "/de/teneriffa/san-miguel-de-abona/unternehmungen",
+"it": "/it/tenerife/san-miguel-de-abona/cosa-fare",
+"ru": "/ru/tenerife/san-miguel-de-abona/chem-zanyatsya"
+},
+"/tenerife/santa-cruz-de-tenerife/que-hacer": {
+"es": "/tenerife/santa-cruz-de-tenerife/que-hacer",
+"en": "/en/tenerife/santa-cruz-de-tenerife/things-to-do",
+"fr": "/fr/tenerife/santa-cruz-de-tenerife/que-faire",
+"de": "/de/teneriffa/santa-cruz-de-tenerife/unternehmungen",
+"it": "/it/tenerife/santa-cruz-de-tenerife/cosa-fare",
+"ru": "/ru/tenerife/santa-cruz-de-tenerife/chem-zanyatsya"
+},
+"/tenerife/santa-ursula/que-hacer": {
+"es": "/tenerife/santa-ursula/que-hacer",
+"en": "/en/tenerife/santa-ursula/things-to-do",
+"fr": "/fr/tenerife/santa-ursula/que-faire",
+"de": "/de/teneriffa/santa-ursula/unternehmungen",
+"it": "/it/tenerife/santa-ursula/cosa-fare",
+"ru": "/ru/tenerife/santa-ursula/chem-zanyatsya"
+},
+"/tenerife/santiago-del-teide/que-hacer": {
+"es": "/tenerife/santiago-del-teide/que-hacer",
+"en": "/en/tenerife/santiago-del-teide/things-to-do",
+"fr": "/fr/tenerife/santiago-del-teide/que-faire",
+"de": "/de/teneriffa/santiago-del-teide/unternehmungen",
+"it": "/it/tenerife/santiago-del-teide/cosa-fare",
+"ru": "/ru/tenerife/santiago-del-teide/chem-zanyatsya"
+},
+"/tenerife/sur/que-hacer": {
+"es": "/tenerife/sur/que-hacer",
+"en": "/en/tenerife/sur/things-to-do",
+"fr": "/fr/tenerife/sur/que-faire",
+"de": "/de/teneriffa/sur/unternehmungen",
+"it": "/it/tenerife/sur/cosa-fare",
+"ru": "/ru/tenerife/sur/chem-zanyatsya"
+},
+"/tenerife/tacoronte/que-hacer": {
+"es": "/tenerife/tacoronte/que-hacer",
+"en": "/en/tenerife/tacoronte/things-to-do",
+"fr": "/fr/tenerife/tacoronte/que-faire",
+"de": "/de/teneriffa/tacoronte/unternehmungen",
+"it": "/it/tenerife/tacoronte/cosa-fare",
+"ru": "/ru/tenerife/tacoronte/chem-zanyatsya"
+},
+"/tenerife/tegueste/que-hacer": {
+"es": "/tenerife/tegueste/que-hacer",
+"en": "/en/tenerife/tegueste/things-to-do",
+"fr": "/fr/tenerife/tegueste/que-faire",
+"de": "/de/teneriffa/tegueste/unternehmungen",
+"it": "/it/tenerife/tegueste/cosa-fare",
+"ru": "/ru/tenerife/tegueste/chem-zanyatsya"
+},
+"/tenerife/teide/que-hacer": {
+"es": "/tenerife/teide/que-hacer",
+"en": "/en/tenerife/teide/things-to-do",
+"fr": "/fr/tenerife/teide/que-faire",
+"de": "/de/teneriffa/teide/unternehmungen",
+"it": "/it/tenerife/teide/cosa-fare",
+"ru": "/ru/tenerife/teide/chem-zanyatsya"
+},
+"/tenerife/vilaflor-de-chasna/que-hacer": {
+"es": "/tenerife/vilaflor-de-chasna/que-hacer",
+"en": "/en/tenerife/vilaflor-de-chasna/things-to-do",
+"fr": "/fr/tenerife/vilaflor-de-chasna/que-faire",
+"de": "/de/teneriffa/vilaflor-de-chasna/unternehmungen",
+"it": "/it/tenerife/vilaflor-de-chasna/cosa-fare",
+"ru": "/ru/tenerife/vilaflor-de-chasna/chem-zanyatsya"
+},
+"/tenerife/top-10": {
+"es": "/tenerife/top-10",
+"en": "/en/tenerife/top-10",
+"fr": "/fr/tenerife/top-10",
+"de": "/de/teneriffa/top-10",
+"it": "/it/tenerife/top-10",
+"ru": "/ru/tenerife/top-10"
+},
+"/tenerife/top-10/que-ver-en-tenerife": {
+"es": "/tenerife/top-10/que-ver-en-tenerife",
+"en": "/en/tenerife/top-10/best-places-to-visit-in-tenerife",
+"fr": "/fr/tenerife/top-10/que-voir-a-tenerife",
+"de": "/de/teneriffa/top-10/teneriffa-sehenswuerdigkeiten",
+"it": "/it/tenerife/top-10/cosa-vedere-a-tenerife",
+"ru": "/ru/tenerife/top-10/chto-posmotret-na-tenerife"
+},
+"/tenerife/top-10/mejores-playas-de-tenerife": {
+"es": "/tenerife/top-10/mejores-playas-de-tenerife",
+"en": "/en/tenerife/top-10/best-beaches-in-tenerife",
+"fr": "/fr/tenerife/top-10/plus-belles-plages-de-tenerife",
+"de": "/de/teneriffa/top-10/schoenste-straende-teneriffa",
+"it": "/it/tenerife/top-10/spiagge-piu-belle-di-tenerife",
+"ru": "/ru/tenerife/top-10/luchshie-plyazhi-tenerife"
+},
+"/tenerife/top-10/piscinas-naturales-de-tenerife": {
+"es": "/tenerife/top-10/piscinas-naturales-de-tenerife",
+"en": "/en/tenerife/top-10/natural-pools-in-tenerife",
+"fr": "/fr/tenerife/top-10/piscines-naturelles-tenerife",
+"de": "/de/teneriffa/top-10/naturschwimmbecken-teneriffa",
+"it": "/it/tenerife/top-10/piscine-naturali-tenerife",
+"ru": "/ru/tenerife/top-10/prirodnye-basseyny-tenerife"
+},
+"/tenerife/top-10/miradores-de-tenerife": {
+"es": "/tenerife/top-10/miradores-de-tenerife",
+"en": "/en/tenerife/top-10/best-viewpoints-in-tenerife",
+"fr": "/fr/tenerife/top-10/plus-beaux-points-de-vue-tenerife",
+"de": "/de/teneriffa/top-10/schoenste-aussichtspunkte-teneriffa",
+"it": "/it/tenerife/top-10/migliori-belvedere-di-tenerife",
+"ru": "/ru/tenerife/top-10/luchshie-smotrovye-ploshchadki-tenerife"
+},
+"/tenerife/top-10/mejores-rutas-de-senderismo-en-tenerife": {
+"es": "/tenerife/top-10/mejores-rutas-de-senderismo-en-tenerife",
+"en": "/en/tenerife/top-10/best-hikes-in-tenerife",
+"fr": "/fr/tenerife/top-10/plus-belles-randonnees-a-tenerife",
+"de": "/de/teneriffa/top-10/schoenste-wanderungen-teneriffa",
+"it": "/it/tenerife/top-10/migliori-trekking-a-tenerife",
+"ru": "/ru/tenerife/top-10/luchshie-pokhodnye-marshruty-tenerife"
+},
+"/tenerife/top-10/pueblos-con-encanto-de-tenerife": {
+"es": "/tenerife/top-10/pueblos-con-encanto-de-tenerife",
+"en": "/en/tenerife/top-10/prettiest-towns-and-villages-in-tenerife",
+"fr": "/fr/tenerife/top-10/plus-beaux-villages-de-tenerife",
+"de": "/de/teneriffa/top-10/schoenste-orte-auf-teneriffa",
+"it": "/it/tenerife/top-10/borghi-piu-belli-di-tenerife",
+"ru": "/ru/tenerife/top-10/samye-krasivye-gorodki-tenerife"
+},
+"/tenerife/top-10/que-ver-en-el-norte-de-tenerife": {
+"es": "/tenerife/top-10/que-ver-en-el-norte-de-tenerife",
+"en": "/en/tenerife/top-10/what-to-see-in-north-tenerife",
+"fr": "/fr/tenerife/top-10/que-voir-dans-le-nord-de-tenerife",
+"de": "/de/teneriffa/top-10/sehenswuerdigkeiten-im-norden-teneriffas",
+"it": "/it/tenerife/top-10/cosa-vedere-nel-nord-di-tenerife",
+"ru": "/ru/tenerife/top-10/chto-posmotret-na-severe-tenerife"
+},
+"/tenerife/top-10/que-ver-en-el-sur-de-tenerife": {
+"es": "/tenerife/top-10/que-ver-en-el-sur-de-tenerife",
+"en": "/en/tenerife/top-10/what-to-see-in-south-tenerife",
+"fr": "/fr/tenerife/top-10/que-voir-dans-le-sud-de-tenerife",
+"de": "/de/teneriffa/top-10/sehenswuerdigkeiten-im-sueden-teneriffas",
+"it": "/it/tenerife/top-10/cosa-vedere-nel-sud-di-tenerife",
+"ru": "/ru/tenerife/top-10/chto-posmotret-na-yuge-tenerife"
+},
+"/tenerife/top-10/que-hacer-en-tenerife-con-ninos": {
+"es": "/tenerife/top-10/que-hacer-en-tenerife-con-ninos",
+"en": "/en/tenerife/top-10/things-to-do-in-tenerife-with-kids",
+"fr": "/fr/tenerife/top-10/que-faire-a-tenerife-avec-des-enfants",
+"de": "/de/teneriffa/top-10/teneriffa-mit-kindern",
+"it": "/it/tenerife/top-10/cosa-fare-a-tenerife-con-bambini",
+"ru": "/ru/tenerife/top-10/chem-zanyatsya-na-tenerife-s-detmi"
+},
+"/tenerife/top-10/que-hacer-en-tenerife-si-llueve": {
+"es": "/tenerife/top-10/que-hacer-en-tenerife-si-llueve",
+"en": "/en/tenerife/top-10/things-to-do-in-tenerife-when-it-rains",
+"fr": "/fr/tenerife/top-10/que-faire-a-tenerife-quand-il-pleut",
+"de": "/de/teneriffa/top-10/teneriffa-bei-regen",
+"it": "/it/tenerife/top-10/cosa-fare-a-tenerife-quando-piove",
+"ru": "/ru/tenerife/top-10/chem-zanyatsya-na-tenerife-v-dozhd"
+},
+"/tenerife/top-10/mejores-atardeceres-de-tenerife": {
+"es": "/tenerife/top-10/mejores-atardeceres-de-tenerife",
+"en": "/en/tenerife/top-10/best-sunset-spots-in-tenerife",
+"fr": "/fr/tenerife/top-10/plus-beaux-couchers-de-soleil-a-tenerife",
+"de": "/de/teneriffa/top-10/schoenste-sonnenuntergaenge-teneriffa",
+"it": "/it/tenerife/top-10/tramonti-piu-belli-di-tenerife",
+"ru": "/ru/tenerife/top-10/luchshie-mesta-dlya-zakata-na-tenerife"
+},
+"/tenerife/top-10/fiestas-de-tenerife": {
+"es": "/tenerife/top-10/fiestas-de-tenerife",
+"en": "/en/tenerife/top-10/tenerife-festivals-and-fiestas",
+"fr": "/fr/tenerife/top-10/fetes-et-festivals-de-tenerife",
+"de": "/de/teneriffa/top-10/feste-und-fiestas-auf-teneriffa",
+"it": "/it/tenerife/top-10/feste-e-festival-di-tenerife",
+"ru": "/ru/tenerife/top-10/prazdniki-i-festivali-tenerife"
+},
+"/tenerife/top-10/que-hacer-gratis-en-tenerife": {
+"es": "/tenerife/top-10/que-hacer-gratis-en-tenerife",
+"en": "/en/tenerife/top-10/free-things-to-do-in-tenerife",
+"fr": "/fr/tenerife/top-10/que-faire-gratuitement-a-tenerife",
+"de": "/de/teneriffa/top-10/kostenlose-aktivitaeten-auf-teneriffa",
+"it": "/it/tenerife/top-10/cosa-fare-gratis-a-tenerife",
+"ru": "/ru/tenerife/top-10/besplatnye-razvlecheniya-na-tenerife"
+},
+"/ofertas-tenerife": {
+"es": "/ofertas-tenerife",
+"en": "/en/tenerife-deals",
+"fr": "/fr/offres-tenerife",
+"de": "/de/angebote-teneriffa",
+"it": "/it/offerte-tenerife",
+"ru": "/ru/skidki-tenerife"
+},
+"/que-hacer-en-tenerife": {
+"es": "/que-hacer-en-tenerife",
+"en": "/en/things-to-do-in-tenerife",
+"fr": "/fr/que-faire-a-tenerife",
+"de": "/de/unternehmungen-teneriffa",
+"it": "/it/cosa-fare-a-tenerife",
+"ru": "/ru/chto-delat-na-tenerife"
+},
+"/planes-en-pareja-tenerife": {
+"es": "/planes-en-pareja-tenerife",
+"en": "/en/couples-activities-tenerife",
+"fr": "/fr/tenerife-en-couple",
+"de": "/de/teneriffa-fuer-paare",
+"it": "/it/tenerife-in-coppia",
+"ru": "/ru/tenerife-dlya-par"
+},
+"/planes-con-ninos-tenerife": {
+"es": "/planes-con-ninos-tenerife",
+"en": "/en/tenerife-with-kids",
+"fr": "/fr/tenerife-en-famille",
+"de": "/de/teneriffa-mit-kindern",
+"it": "/it/tenerife-con-bambini",
+"ru": "/ru/tenerife-s-detmi"
+},
+"/que-hacer-en-tenerife-cuando-llueve": {
+"es": "/que-hacer-en-tenerife-cuando-llueve",
+"en": "/en/rainy-day-tenerife",
+"fr": "/fr/tenerife-quand-il-pleut",
+"de": "/de/teneriffa-bei-regen",
+"it": "/it/tenerife-quando-piove",
+"ru": "/ru/tenerife-v-dozhd"
+},
+"/que-hacer-en-tenerife-de-noche": {
+"es": "/que-hacer-en-tenerife-de-noche",
+"en": "/en/tenerife-nightlife",
+"fr": "/fr/tenerife-la-nuit",
+"de": "/de/teneriffa-nachtleben",
+"it": "/it/tenerife-di-notte",
+"ru": "/ru/nochnaya-zhizn-tenerife"
+},
+"/donde-comer-en-tenerife": {
+"es": "/donde-comer-en-tenerife",
+"en": "/en/where-to-eat-in-tenerife",
+"fr": "/fr/ou-manger-a-tenerife",
+"de": "/de/essen-gehen-teneriffa",
+"it": "/it/dove-mangiare-a-tenerife",
+"ru": "/ru/gde-poest-na-tenerife"
+},
+"/brunch-tenerife": {
+"es": "/brunch-tenerife",
+"en": "/en/brunch-tenerife",
+"fr": "/fr/brunch-tenerife",
+"de": "/de/brunch-teneriffa",
+"it": "/it/brunch-tenerife",
+"ru": "/ru/branch-na-tenerife"
+},
+"/cena-romantica-tenerife": {
+"es": "/cena-romantica-tenerife",
+"en": "/en/romantic-dinner-tenerife",
+"fr": "/fr/diner-romantique-tenerife",
+"de": "/de/romantisches-abendessen-teneriffa",
+"it": "/it/cena-romantica-tenerife",
+"ru": "/ru/romanticheskiy-uzhin-tenerife"
+},
+"/spa-tenerife": {
+"es": "/spa-tenerife",
+"en": "/en/spa-deals-tenerife",
+"fr": "/fr/offres-spa-tenerife",
+"de": "/de/spa-teneriffa",
+"it": "/it/offerte-spa-tenerife",
+"ru": "/ru/spa-na-tenerife"
+},
+"/ofertas-residentes-canarias": {
+"es": "/ofertas-residentes-canarias",
+"en": "/en/canary-residents-deals",
+"fr": "/fr/offres-residents-canaries",
+"de": "/de/angebote-fuer-residenten-kanaren",
+"it": "/it/offerte-residenti-canarie",
+"ru": "/ru/skidki-dlya-zhiteley-kanar"
+},
+"/regalos-tenerife": {
+"es": "/regalos-tenerife",
+"en": "/en/gifts-tenerife",
+"fr": "/fr/cadeaux-tenerife",
+"de": "/de/geschenke-teneriffa",
+"it": "/it/regali-tenerife",
+"ru": "/ru/podarki-tenerife"
+},
+"/tarjeta-regalo-tenerife": {
+"es": "/tarjeta-regalo-tenerife",
+"en": "/en/gift-card-tenerife",
+"fr": "/fr/carte-cadeau-tenerife",
+"de": "/de/geschenkgutschein-teneriffa",
+"it": "/it/carta-regalo-tenerife",
+"ru": "/ru/podarochnyy-sertifikat-tenerife"
+},
+"/regalo-navidad-tenerife": {
+"es": "/regalo-navidad-tenerife",
+"en": "/en/christmas-gifts-tenerife",
+"fr": "/fr/cadeaux-noel-tenerife",
+"de": "/de/weihnachtsgeschenke-teneriffa",
+"it": "/it/regali-di-natale-tenerife",
+"ru": "/ru/novogodnie-podarki-tenerife"
+},
+"/celebrar-cumpleanos-tenerife": {
+"es": "/celebrar-cumpleanos-tenerife",
+"en": "/en/birthday-ideas-tenerife",
+"fr": "/fr/anniversaire-tenerife",
+"de": "/de/geburtstag-feiern-teneriffa",
+"it": "/it/festeggiare-compleanno-tenerife",
+"ru": "/ru/den-rozhdeniya-na-tenerife"
+},
+"/san-valentin-tenerife": {
+"es": "/san-valentin-tenerife",
+"en": "/en/valentines-day-tenerife",
+"fr": "/fr/saint-valentin-tenerife",
+"de": "/de/valentinstag-teneriffa",
+"it": "/it/san-valentino-tenerife",
+"ru": "/ru/den-svyatogo-valentina-tenerife"
+},
+"/captar-turistas-para-tu-negocio-tenerife": {
+"es": "/captar-turistas-para-tu-negocio-tenerife",
+"en": "/en/attract-tourists-to-your-business-tenerife",
+"fr": "/fr/attirer-touristes-commerce-tenerife",
+"de": "/de/touristen-gewinnen-teneriffa",
+"it": "/it/attirare-turisti-tenerife",
+"ru": "/ru/privlech-turistov-tenerife"
+},
+"/marketing-restaurantes-tenerife": {
+"es": "/marketing-restaurantes-tenerife",
+"en": "/en/restaurant-marketing-tenerife",
+"fr": "/fr/marketing-restaurant-tenerife",
+"de": "/de/restaurant-marketing-teneriffa",
+"it": "/it/marketing-ristoranti-tenerife",
+"ru": "/ru/marketing-restoranov-tenerife"
+},
+"/promocionar-actividades-turisticas-tenerife": {
+"es": "/promocionar-actividades-turisticas-tenerife",
+"en": "/en/promote-tourist-activities-tenerife",
+"fr": "/fr/promouvoir-activites-touristiques-tenerife",
+"de": "/de/touristische-aktivitaeten-bewerben-teneriffa",
+"it": "/it/promuovere-attivita-turistiche-tenerife",
+"ru": "/ru/prodvizhenie-ekskursiy-tenerife"
+},
+"/alternativa-groupon-tenerife": {
+"es": "/alternativa-groupon-tenerife",
+"en": "/en/groupon-alternative-tenerife",
+"fr": "/fr/alternative-groupon-tenerife",
+"de": "/de/groupon-alternative-teneriffa",
+"it": "/it/alternativa-a-groupon-tenerife",
+"ru": "/ru/groupon-alternativa-tenerife"
+},
+"/vendors/oceano-spa": {
+"es": "/vendors/oceano-spa",
+"en": "/en/vendors/oceano-spa",
+"fr": "/fr/etablissements/oceano-spa",
+"de": "/de/anbieter/oceano-spa",
+"it": "/it/attivita/oceano-spa",
+"ru": "/ru/zavedeniya/oceano-spa"
+},
+"/vendors/dulce-laguna": {
+"es": "/vendors/dulce-laguna",
+"en": "/en/vendors/dulce-laguna",
+"fr": "/fr/etablissements/dulce-laguna",
+"de": "/de/anbieter/dulce-laguna",
+"it": "/it/attivita/dulce-laguna",
+"ru": "/ru/zavedeniya/dulce-laguna"
+},
+"/vendors/gigantes-sea-tours": {
+"es": "/vendors/gigantes-sea-tours",
+"en": "/en/vendors/gigantes-sea-tours",
+"fr": "/fr/etablissements/gigantes-sea-tours",
+"de": "/de/anbieter/gigantes-sea-tours",
+"it": "/it/attivita/gigantes-sea-tours",
+"ru": "/ru/zavedeniya/gigantes-sea-tours"
+},
+"/vendors/sunset-rooftop-americas": {
+"es": "/vendors/sunset-rooftop-americas",
+"en": "/en/vendors/sunset-rooftop-americas",
+"fr": "/fr/etablissements/sunset-rooftop-americas",
+"de": "/de/anbieter/sunset-rooftop-americas",
+"it": "/it/attivita/sunset-rooftop-americas",
+"ru": "/ru/zavedeniya/sunset-rooftop-americas"
+},
+"/vendors/azul-buceo": {
+"es": "/vendors/azul-buceo",
+"en": "/en/vendors/azul-buceo",
+"fr": "/fr/etablissements/azul-buceo",
+"de": "/de/anbieter/azul-buceo",
+"it": "/it/attivita/azul-buceo",
+"ru": "/ru/zavedeniya/azul-buceo"
+},
+"/vendors/guachinche-el-lagar": {
+"es": "/vendors/guachinche-el-lagar",
+"en": "/en/vendors/guachinche-el-lagar",
+"fr": "/fr/etablissements/guachinche-el-lagar",
+"de": "/de/anbieter/guachinche-el-lagar",
+"it": "/it/attivita/guachinche-el-lagar",
+"ru": "/ru/zavedeniya/guachinche-el-lagar"
+},
+"/vendors/la-terraza-del-duque": {
+"es": "/vendors/la-terraza-del-duque",
+"en": "/en/vendors/la-terraza-del-duque",
+"fr": "/fr/etablissements/la-terraza-del-duque",
+"de": "/de/anbieter/la-terraza-del-duque",
+"it": "/it/attivita/la-terraza-del-duque",
+"ru": "/ru/zavedeniya/la-terraza-del-duque"
+},
+"/vendors/noche-americas": {
+"es": "/vendors/noche-americas",
+"en": "/en/vendors/noche-americas",
+"fr": "/fr/etablissements/noche-americas",
+"de": "/de/anbieter/noche-americas",
+"it": "/it/attivita/noche-americas",
+"ru": "/ru/zavedeniya/noche-americas"
+},
+"/vendors/helados-la-playa": {
+"es": "/vendors/helados-la-playa",
+"en": "/en/vendors/helados-la-playa",
+"fr": "/fr/etablissements/helados-la-playa",
+"de": "/de/anbieter/helados-la-playa",
+"it": "/it/attivita/helados-la-playa",
+"ru": "/ru/zavedeniya/helados-la-playa"
+},
+"/vendors/sabor-santa-cruz": {
+"es": "/vendors/sabor-santa-cruz",
+"en": "/en/vendors/sabor-santa-cruz",
+"fr": "/fr/etablissements/sabor-santa-cruz",
+"de": "/de/anbieter/sabor-santa-cruz",
+"it": "/it/attivita/sabor-santa-cruz",
+"ru": "/ru/zavedeniya/sabor-santa-cruz"
+},
+"/vendors/zen-puerto": {
+"es": "/vendors/zen-puerto",
+"en": "/en/vendors/zen-puerto",
+"fr": "/fr/etablissements/zen-puerto",
+"de": "/de/anbieter/zen-puerto",
+"it": "/it/attivita/zen-puerto",
+"ru": "/ru/zavedeniya/zen-puerto"
+},
+"/vendors/bodega-valle-norte": {
+"es": "/vendors/bodega-valle-norte",
+"en": "/en/vendors/bodega-valle-norte",
+"fr": "/fr/etablissements/bodega-valle-norte",
+"de": "/de/anbieter/bodega-valle-norte",
+"it": "/it/attivita/bodega-valle-norte",
+"ru": "/ru/zavedeniya/bodega-valle-norte"
+},
+"/vendors/teide-moto-experience": {
+"es": "/vendors/teide-moto-experience",
+"en": "/en/vendors/teide-moto-experience",
+"fr": "/fr/etablissements/teide-moto-experience",
+"de": "/de/anbieter/teide-moto-experience",
+"it": "/it/attivita/teide-moto-experience",
+"ru": "/ru/zavedeniya/teide-moto-experience"
+}
+}

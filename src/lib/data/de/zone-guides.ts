@@ -294,7 +294,7 @@ export const guides: ZoneGuidesT = {
           ],
           links: [
             { href: "/tenerife/puerto-de-la-cruz/restaurantes", label: "Restaurants in Puerto de la Cruz" },
-            { href: "/blog/guachinches-tenerife-que-son", label: "Was ist ein Guachinche?" },
+            { href: "/blog/mejores-guachinches-tenerife-por-zonas", label: "Was ist ein Guachinche?" },
           ],
         },
         {
@@ -345,7 +345,7 @@ export const guides: ZoneGuidesT = {
           links: [
             { href: "/tenerife/la-orotava/restaurantes", label: "Restaurants und Guachinches in La Orotava" },
             { href: "/tenerife/la-orotava/bebidas", label: "Weinproben in La Orotava" },
-            { href: "/blog/guachinches-tenerife-que-son", label: "Guachinches auf Teneriffa erklärt" },
+            { href: "/blog/mejores-guachinches-tenerife-por-zonas", label: "Guachinches auf Teneriffa erklärt" },
           ],
         },
         {

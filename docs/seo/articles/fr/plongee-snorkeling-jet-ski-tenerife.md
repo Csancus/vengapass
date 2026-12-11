@@ -2,124 +2,162 @@
 group: g-e-water
 lang: fr
 slug: plongee-snorkeling-jet-ski-tenerife
-title: "Plongée, snorkeling et jet ski à Tenerife : spots, tortues et prix"
-metaTitle: "Plongée à Tenerife : snorkeling, jet ski et surf"
-metaDescription: "Plongée à Tenerife : baptême, meilleurs spots de snorkeling, tortues, jet ski, surf à Las Américas et El Médano, avec les prix moyens."
-excerpt: "Baptême de plongée, snorkeling avec les tortues, jet ski et surf : où et comment profiter de l'océan à Tenerife, avec les prix moyens."
-coverKey: diving
+title: "Plongée à Tenerife, jet ski, kayak et snorkeling : où et quel prix"
+metaTitle: "Plongée à Tenerife : snorkeling, jet ski, kayak et surf"
+metaDescription: "Plongée à Tenerife : baptême, jet ski dans le sud, kayak à Los Gigantes, snorkeling avec les tortues et surf à El Médano. Où pratiquer, prix et conseils."
+excerpt: "Jet ski dans le sud, tortues à El Puertito, kayak sous Los Gigantes, surf et kite à El Médano : voici comment profiter de la mer à Tenerife."
 cover: /blog/g-e-water/kitesurf-el-medano.webp
-coverAlt: "Voiles de kitesurf au-dessus de la plage d'El Médano, avec la Montaña Roja en arrière-plan"
+coverAlt: "Voiles de kitesurf au-dessus de la plage d’El Médano, avec la Montaña Roja en arrière-plan"
 category: "Expériences"
-tags: ["plongée", "snorkeling", "jet ski", "surf", "tortues", "mer"]
-publishedAt: 2026-12-09
+tags: ["plongée", "jet ski", "kayak", "snorkeling", "surf", "tortues"]
+publishedAt: "2026-12-11"
 relatedOffers: []
 primaryKeyword: "plongée tenerife"
-secondaryKeywords: ["surf tenerife", "tenerife jet ski", "snorkeling tenerife", "jet ski tenerife sud", "nager avec les tortues", "baptême de plongée tenerife"]
+secondaryKeywords: ["tenerife jet ski", "snorkeling tenerife", "surf tenerife", "jet ski tenerife sud", "kayak tenerife los cristianos", "excursion bateau tenerife", "surf playa de las americas"]
 ---
 
-La plongée à Tenerife en surprend plus d'un. L'eau est claire, sa température reste agréable toute l'année (de 18-19 °C en hiver à 23-24 °C à la fin de l'été) et les fonds volcaniques cachent arches, grottes, tortues, raies et bancs de poissons. Inutile d'être un expert : un baptême suffit pour y goûter. Et si vous préférez rester en surface, snorkeling, jet ski et surf complètent le programme. Voici notre guide pratique, spot par spot, avec des prix indicatifs.
+À Tenerife, la mer ne se contemple pas seulement depuis sa serviette. L’eau est tempérée toute l’année, les fonds sont volcaniques et il y a du vent et des vagues pour tous les niveaux. Que vous cherchiez la **plongée à Tenerife** avec un premier baptême, une sortie en jet ski, une balade en kayak ou un coin tranquille pour faire du snorkeling, voici où se pratique chaque activité, combien elle coûte à peu près et laquelle vous correspond.
 
-## Baptême de plongée à Tenerife
+Ce guide est consacré aux sports et activités nautiques. Si vous voulez sortir en bateau pour voir globicéphales et dauphins, tous les détails sont dans notre guide de l’[observation des baleines et dauphins à Tenerife](/fr/blog/observation-baleines-dauphins-tenerife).
 
-Le baptême (ou « plongée découverte ») est la meilleure façon de commencer. Il se fait toujours avec un moniteur diplômé, en petit groupe ou en solo :
+## Quand faire des activités nautiques à Tenerife
 
-1. **Briefing** à terre : fonctionnement du matériel, signes de communication, équilibrage des oreilles.
-2. **Exercices** en eau peu profonde, depuis une plage ou une piscine.
-3. **Plongée** de 30 à 45 minutes, en général entre 6 et 12 mètres de profondeur au maximum.
+On peut presque tout faire douze mois sur douze. L’eau tourne autour de 18–19 °C entre février et avril et monte jusqu’à 22–24 °C à la fin de l’été et en automne. Pour la plongée ou le surf, on porte presque toujours une combinaison, généralement comprise dans le prix.
 
-Conditions habituelles : savoir nager, être en bonne santé (questionnaire médical à remplir) et avoir au moins 8 à 10 ans selon le centre. Ne prenez pas l'avion dans les 24 heures qui suivent une plongée.
+Plus que la saison, c’est la zone qui compte. Le sud et le sud-ouest (Costa Adeje, Los Cristianos, Las Galletas, Los Gigantes) sont plus abrités et la mer y est plus calme. Le nord reçoit la houle de l’Atlantique : c’est beau et sauvage, mais cela change vite, surtout en hiver. L’est (Abades, Radazul, Tabaiba) est une bonne alternative pour la plongée et le snorkeling près de Santa Cruz.
 
-**Prix** : comptez en général de 50 à 90 € pour un baptême, matériel compris. Les formations diplômantes (Open Water PADI ou SSI, par exemple) durent trois ou quatre jours et coûtent nettement plus cher. Les tarifs varient selon la saison et les prestations (photos, transfert).
+Une bonne habitude : consultez la météo marine la veille et réservez les sorties le matin, quand le vent est généralement plus faible.
 
-**Où plonger ?** Les centres se concentrent dans le sud et le sud-ouest, où la mer est la plus calme : Los Cristianos, Las Galletas, Costa del Silencio, Abades, Playa Paraíso, Los Gigantes. Sur la côte est, Radazul et Tabaiba, près de Santa Cruz, sont aussi très appréciés. Les plongeurs confirmés y trouvent épaves, tombants et grottes ; demandez aux clubs les conditions du jour. Si vous logez sur place, notre page [Los Cristianos](/fr/tenerife/los-cristianos) recense les offres du secteur.
+## Jet ski à Tenerife : le scooter des mers dans le sud
 
-<figure><img src="/blog/g-e-water/moray-eels-teno-rasca.webp" alt="Murènes noires et crevette nettoyeuse dans une faille rocheuse de la réserve marine Teno-Rasca" width="1200" height="1200"><figcaption>Murènes dans la réserve marine de Teno-Rasca, sur la côte sud-ouest. Photo : <a href="https://commons.wikimedia.org/wiki/File:Morenas_negras_(Muraena_augusti),_franja_marina_Teno-Rasca,_Tenerife,_Espa%C3%B1a,_2022-01-09,_DD_52.jpg">Diego Delso</a> · CC BY-SA 4.0</figcaption></figure>
+Le jet ski à Tenerife, c’est une affaire du sud, où la mer est généralement plus calme. Les départs habituels sont :
 
-## Meilleurs spots de snorkeling à Tenerife
+- **Puerto Colón**, le grand port de plaisance de [Costa Adeje](/fr/tenerife/costa-adeje).
+- **[Los Cristianos](/fr/tenerife/los-cristianos)** et ses environs.
+- **Las Galletas** et la côte d’Arona.
+- **Playa San Juan** et le secteur de Los Gigantes, sur la côte ouest.
 
-Un masque, un tuba et une mer calme, il n'en faut pas plus. Quelques spots réputés pour le snorkeling à Tenerife :
+<figure><img src="/places/adeje/puerto-colon.webp" alt="Bateaux amarrés à Puerto Colón, Costa Adeje, montagnes en arrière-plan" width="1200" height="734"><figcaption>Puerto Colón, à Costa Adeje : de nombreux jet skis et bateaux du sud partent d’ici. Photo : <a href="https://commons.wikimedia.org/wiki/File:Teneriffa_-_Costa_Adeje_-_Yachthafen_Puerto_Col%C3%B3n_-_panoramio_(1).jpg">giggel</a> · CC BY 3.0</figcaption></figure>
 
-- **El Puertito de Armeñime (Adeje)** : petite crique célèbre pour ses tortues vertes. Bondée en milieu de journée : venez tôt.
-- **Abades** : une plage de galets peu construite sur la côte est, à l'eau très transparente.
-- **Las Galletas et Costa del Silencio** : fonds rocheux très poissonneux, près de la réserve marine.
-- **La Caleta (Costa Adeje)** : petites criques et rochers, à deux pas des restaurants de poisson.
-- **Los Gigantes et Playa de la Arena** : au pied des falaises, une eau superbe par mer calme.
-- **Les piscines naturelles du nord** (El Caletón à Garachico, Bajamar) : pratiques avec des enfants, mais seulement quand la mer est vraiment calme.
+Il y a deux façons de le pratiquer :
 
-Côté sécurité, l'Atlantique n'est pas la Méditerranée. Regardez les drapeaux, ne partez jamais seul sur une côte rocheuse quand il y a de la houle et portez des chaussons pour marcher sur la roche volcanique. Le sud-ouest offre en général la mer la plus calme.
+- **Excursion ou safari guidé :** vous partez en groupe derrière un moniteur et longez la côte. C’est la formule la plus courante et, comme vous êtes accompagné, on ne vous demande généralement pas de permis bateau.
+- **Circuit ou location :** dans une zone balisée et sur un parcours plus court. Pour louer un jet ski sans moniteur en Espagne, il faut un permis nautique.
 
-<figure><img src="/blog/g-e-water/ornate-wrasse-teno-rasca.webp" alt="Girelle paon aux couleurs vives au-dessus d'un fond de sable et d'algues, sur la côte sud-ouest de Tenerife" width="1200" height="800"><figcaption>Une girelle paon (pez verde), poisson très courant près des côtes. Photo : <a href="https://commons.wikimedia.org/wiki/File:Pez_verde_(Thalassoma_pavo),_franja_marina_Teno-Rasca,_Tenerife,_Espa%C3%B1a,_2022-01-05,_DD_70.jpg">Diego Delso</a> · CC BY-SA 4.0</figcaption></figure>
+Avant de réserver, demandez si le prix est par jet ski ou par personne, si l’on peut prendre un passager, si le gilet et la prise en charge à l’hôtel sont inclus, et ce qui se passe en cas d’annulation pour mauvais temps. Si des dauphins ou des globicéphales apparaissent pendant le parcours, le moniteur doit garder ses distances : aux Canaries, les règles d’observation des cétacés sont strictes et s’appliquent aussi aux jet skis.
 
-## Nager avec les tortues à Tenerife
+## Plongée à Tenerife : baptême et meilleurs spots
 
-Nager avec les tortues, c'est souvent le moment que l'on attend le plus. Les tortues vertes fréquentent quelques criques du sud-ouest, El Puertito en tête. Quelques règles simples, pour elles comme pour vous :
+Pour beaucoup, la plongée à Tenerife figure parmi les meilleures d’Espagne. Fonds volcaniques, grottes, arches de lave et une vie marine abondante (raies, anges de mer, poissons-trompettes, murènes, tortues) attirent des plongeurs de la moitié de l’Europe.
 
-- **Ne les touchez pas** et ne leur coupez pas la route vers la surface : elles doivent respirer.
-- **Ne les nourrissez pas** : le pain et les restes perturbent leur alimentation et les rendent dépendantes.
-- **Gardez vos distances** et laissez-les venir.
-- **Utilisez une crème solaire respectueuse du milieu marin** ou, mieux, un lycra.
+### Baptême de plongée
 
-Beaucoup de sorties en bateau prévoient aussi un arrêt snorkeling près des falaises de Los Gigantes, en plus de l'observation des cétacés. Départs et offres sur notre page [Los Gigantes](/fr/tenerife/los-gigantes).
+Si vous n’avez jamais plongé, le baptême est le meilleur moyen d’essayer. On commence par une courte explication (équipement, équilibrage des oreilles, signes), on poursuit par des exercices à faible profondeur et on termine par une plongée de 30–45 minutes avec l’instructeur, sans descendre bien profond.
 
-## Jet ski à Tenerife
+Il faut savoir nager et ne pas avoir de contre-indication médicale ; on vous fait remplir un questionnaire de santé au préalable. L’âge minimum se situe généralement entre 8 et 10 ans, selon l’organisme de certification et le centre.
 
-Le jet ski se pratique presque exclusivement dans le sud : Puerto Colón et Costa Adeje, Los Cristianos, Las Américas, Las Galletas. Deux formules :
+### Où plonger
 
-- **Le circuit ou la balade guidée** de 20 à 30 minutes, pour prendre la machine en main.
-- **Le safari en jet ski**, d'une à deux heures, en file derrière un guide le long de la côte. Certains poussent jusqu'à la zone des cétacés, en restant à bonne distance.
+- **Las Galletas et Montaña Amarilla** (sud) : fonds variés et eau calme.
+- **Los Cristianos :** plongées faciles près du port.
+- **Abades** (est) : plage de galets et herbiers marins, idéal pour débuter.
+- **Radazul et Tabaiba** (est) : beaucoup de vie, à deux pas de Santa Cruz.
+- **Falaises de Los Gigantes** (ouest) : des parois qui se prolongent sous l’eau, pour plongeurs expérimentés.
+- **Garachico et Puerto de la Cruz** (nord) : spectaculaires par mer calme, mais plus exposés.
 
-**Prix indicatifs** : comptez en général de 60 à 90 € pour 30 minutes et de 100 à 180 € pour un safari d'une à deux heures, par machine (souvent à deux dessus). Pour le jet ski à Tenerife sud, aucun permis n'est en principe exigé quand on suit un moniteur, mais il y a un âge minimum et une caution : vérifiez les conditions de chaque opérateur. Privilégiez ceux qui font un vrai briefing, fournissent un gilet de sauvetage et sortent avec un bateau d'accompagnement.
+<figure><img src="/blog/g-e-water/moray-eels-teno-rasca.webp" alt="Murènes noires et crevette nettoyeuse dans une faille rocheuse de la réserve marine Teno-Rasca" width="1200" height="1200"><figcaption>Murènes dans la zone marine Teno-Rasca, sur la côte sud-ouest. Photo : <a href="https://commons.wikimedia.org/wiki/File:Morenas_negras_(Muraena_augusti),_franja_marina_Teno-Rasca,_Tenerife,_España,_2022-01-09,_DD_52.jpg">Diego Delso</a> · CC BY-SA 4.0</figcaption></figure>
 
-## Surf à Las Américas et El Médano
+Si vous êtes déjà certifié, il existe des sorties en bateau vers des arches, des grottes et des épaves. Emportez votre carte de niveau et votre carnet de plongée. Et un point important : ne montez pas au Teide juste après avoir plongé. Demandez au centre combien d’heures attendre avant de prendre de l’altitude.
 
-Le surf à Tenerife se pratique toute l'année, avec des houles plus régulières en hiver.
+## Kayak à Tenerife : Los Gigantes et la côte d’Adeje
 
-- **Playa de las Américas** : le cœur du surf dans le sud, avec plusieurs vagues de récif et des écoles qui donnent cours sur les spots les plus faciles. Beaucoup de vagues cassent sur la roche : apprenez avec une école.
-- **El Médano** : la capitale du vent, d'abord connue comme spot mythique de kitesurf et de windsurf, avec la Montaña Roja en toile de fond. Ambiance jeune et décontractée. Voir notre page [kitesurf et activités à El Médano](/fr/tenerife/el-medano).
-- **Le nord** : Playa Martiánez à Puerto de la Cruz, et les plages d'Anaga comme Almáciga ou Benijo, plus puissantes et réservées aux surfeurs expérimentés.
+Le kayak à Tenerife compte deux parcours classiques :
 
-**Prix** : un cours collectif de deux à trois heures coûte en général de 35 à 60 €, planche et combinaison comprises ; les forfaits de plusieurs jours font baisser le prix de la séance. La combinaison est conseillée toute l'année.
+- **Sous les falaises de [Los Gigantes](/fr/tenerife/los-gigantes) :** des parois d’environ 500–600 mètres qui tombent à pic dans la mer. Depuis l’eau, elles impressionnent bien plus que depuis le belvédère. Certaines sorties s’arrêtent dans une crique pour nager ou faire du snorkeling.
+- **Côte d’Adeje et El Puertito :** des sorties plus courtes avec un arrêt baignade près des tortues.
 
-Et aussi : le kayak (souvent associé au snorkeling, sur la côte sud-ouest), le paddle par mer calme et le parapente au-dessus d'Adeje. Pour toutes les activités, sur terre comme en mer, lisez notre article [activités et excursions à Tenerife](/fr/blog/activites-excursions-tenerife).
+Pas besoin d’expérience : les kayaks sont généralement doubles, stables et faciles à manier. Il vaut mieux savoir nager et avoir une forme minimale, car une sortie type dure 2–3 heures. Si vous voyagez avec des enfants, le kayak double avec un adulte est une bonne façon de leur faire découvrir la mer ; plus d’idées dans notre guide [Tenerife en famille](/fr/blog/tenerife-en-famille-avec-enfants).
 
-<figure><img src="/blog/g-e-water/paraglider-la-caleta.webp" alt="Parapente biplace se posant sur la plage de La Caleta, à Costa Adeje, au-dessus des parasols" width="1200" height="900"><figcaption>Atterrissage en parapente biplace à La Caleta. Photo : <a href="https://commons.wikimedia.org/wiki/File:Costa_Adeje_Paragldr_Tandem.JPG">TeWeBs</a> · CC BY-SA 4.0</figcaption></figure>
+## Snorkeling à Tenerife et tortues
 
-## Prix des activités nautiques à Tenerife
+Le snorkeling à Tenerife est facile et bon marché : masque, tuba, palmes et une journée de mer calme. Les spots qui marchent bien :
 
-| Activité | Durée | Prix indicatif |
-|---|---|---|
-| Baptême de plongée | 2–3 h | 50–90 € |
-| Plongée encadrée (plongeur diplômé) | 1 plongée | 40–70 € |
-| Sortie snorkeling en bateau ou en kayak | 2–3 h | 30–60 € |
-| Jet ski (balade) | 20–30 min | 60–90 € par machine |
-| Safari en jet ski | 1–2 h | 100–180 € par machine |
-| Cours de surf collectif | 2–3 h | 35–60 € |
+- **El Puertito de Adeje**, où les tortues s’approchent souvent du bord.
+- **La Caleta** (Costa Adeje), avec des rochers et beaucoup de poissons près du rivage.
+- **Abades**, avec des fonds peu profonds et une eau abritée.
+- **Playa de La Arena** et la baie de Los Gigantes, sur la côte ouest.
+- **Alcalá** et d’autres [piscines naturelles de Tenerife](/fr/tenerife/top-10/piscines-naturelles-tenerife), uniquement par mer calme.
 
-Fourchettes courantes, à titre indicatif : les prix varient selon la saison, l'opérateur et les prestations incluses.
+<figure><img src="/places/arona/tortuga-buceo.webp" alt="Une tortue verte nage à côté d’un plongeur dans les eaux des Canaries" width="1024" height="768"><figcaption>On aperçoit des tortues dans plusieurs criques du sud-ouest : regardez-les, sans les toucher. Photo : <a href="https://www.flickr.com/photos/37071060@N06/4042601125">Philippe Guillaume</a> · CC BY 2.0</figcaption></figure>
 
-## Que choisir selon votre niveau ?
+Si vous voulez nager près des tortues, trois règles : ne les touchez pas, ne les poursuivez pas et ne les nourrissez pas. Ce sont des animaux sauvages et protégés, et la nourriture que leur donnent les baigneurs leur fait du mal. Ne faites pas de snorkeling seul, évitez les entrées de port et sortez de l’eau si le vent se lève.
 
-- **Débutants, avec des enfants** : snorkeling à El Puertito ou dans une crique abritée, sortie en bateau avec arrêt baignade.
-- **Curieux sans expérience** : baptême de plongée ou cours de surf.
-- **Amateurs de sensations** : safari en jet ski, kitesurf à El Médano avec une école.
-- **Plongeurs diplômés** : plongées autour de Las Galletas, d'Abades, de Radazul ou de Los Gigantes.
+## Surf, kitesurf et planche à voile : Las Américas et El Médano
 
-Et pour garder un peu d'adrénaline sur la terre ferme, nos [tours guidés à moto](/fr/categorie/experiencias) parcourent la côte sud et Los Gigantes. Pour choisir votre base, voyez notre [guide des stations du sud de Tenerife](/fr/blog/que-faire-tenerife-sud).
+### Surf
 
-## FAQ
+Le surf à Tenerife se pratique toute l’année ; dans le sud, les plus grosses vagues arrivent généralement en hiver.
 
-### Faut-il savoir nager pour un baptême de plongée à Tenerife ?
-Oui, il faut être à l'aise dans l'eau. Le moniteur vous tient et vous guide en permanence, mais tous les centres demandent de savoir nager.
+- **Playa de las Américas :** le centre du surf dans le sud, avec des écoles et des vagues pour plusieurs niveaux. Certains spots cassent sur de la roche volcanique et sont réservés aux surfeurs confirmés.
+- **Playa Martiánez** (Puerto de la Cruz) et **El Socorro** (Los Realejos), dans le nord.
+- **Almáciga et Benijo** (Anaga), avec des vagues puissantes et un paysage sauvage.
 
-### Où nager avec les tortues à Tenerife ?
-El Puertito de Armeñime, près d'Adeje, est le spot le plus connu. Allez-y tôt, sans les toucher ni les nourrir.
+Pour débuter, réservez un cours dans une école : on vous fournit planche et combinaison, et l’on choisit la plage en fonction du jour.
 
-### Faut-il un permis pour faire du jet ski à Tenerife ?
-Pour une balade ou un safari encadré, aucun permis n'est en principe demandé, mais il y a un âge minimum. Les conditions varient selon l'opérateur.
+### Kitesurf et planche à voile
 
-### Quelle est la température de l'eau pour plonger ?
-Environ 18-19 °C en hiver et 23-24 °C à la fin de l'été. Une combinaison est fournie pour la plongée et recommandée pour le surf.
+**[El Médano](/fr/tenerife/el-medano)** est la capitale du vent à Tenerife. Sa plage, au pied de la Montaña Roja, est l’un des spots de kitesurf et de planche à voile les plus connus d’Europe. Des écoles vous apprennent de zéro et on peut louer du matériel si l’on sait déjà naviguer. Respectez les zones balisées pour les ailes et pour les baigneurs.
 
-Envie d'une journée active ? Parcourez les [offres VengaPass à Tenerife](/fr/offres-tenerife), proposées par des pros de l'île.
+Attention : à El Médano, le vent souffle presque toujours, et souvent fort. Si vous cherchez une plage tranquille pour vous allonger, mieux vaut choisir une autre zone.
 
-*Photo de couverture : [Mataparda](https://commons.wikimedia.org/wiki/File:Kitesurf_en_El_M%C3%A9dano.jpg) · CC BY-SA 2.0*
+## Excursions en bateau le long de la côte
+
+Si vous préférez quelque chose de plus tranquille, les excursions en bateau à Tenerife partent surtout de Puerto Colón, de Los Cristianos et de Los Gigantes. Il y a des catamarans, des voiliers et des bateaux à fond de verre. Beaucoup de sorties combinent balade le long de la côte, baignade dans une crique et repas à bord. Celles consacrées aux cétacés suivent leurs propres règles, que nous expliquons dans le guide de l’observation.
+
+Pour choisir, regardez la durée, le nombre de passagers, s’il y a de l’ombre à bord et si le matériel de snorkeling est inclus. D’autres idées de sorties sur l’île dans notre guide des [excursions à Tenerife avec les prix](/fr/blog/activites-excursions-tenerife).
+
+## Prix indicatifs et que choisir selon votre niveau
+
+| Activité | Prix approx. | Durée | Où |
+|---|---|---|---|
+| Jet ski, circuit | 50–90 € | 20–30 min | Puerto Colón, Los Cristianos |
+| Jet ski, safari guidé | 90–160 € | 1 h | Costa Adeje, Arona, Los Gigantes |
+| Baptême de plongée | 50–90 € | 2–3 h au total | Las Galletas, Los Cristianos, Abades |
+| Kayak guidé | 30–60 € | 2–3 h | Los Gigantes, côte d’Adeje |
+| Cours de surf en groupe | 30–50 € | 2 h | Playa de las Américas |
+| Excursion en bateau | 30–70 € | 2–4 h | Puerto Colón, Los Cristianos, Los Gigantes |
+
+Les prix varient selon l’entreprise, la saison et ce qui est inclus (prise en charge, photos, repas). En résumé :
+
+- **Vous n’avez jamais rien fait en mer :** snorkeling dans une crique calme, kayak guidé ou baptême de plongée.
+- **Vous cherchez des sensations :** safari en jet ski.
+- **Vous voulez apprendre un sport :** stage de surf à Las Américas ou de kitesurf à El Médano.
+- **Vous plongez déjà :** plongées en bateau dans le sud ou dans l’est.
+
+Pour toutes les activités : une crème solaire respectueuse du milieu marin, de l’eau à boire, et réservez à l’avance à Noël, à Pâques et en été.
+
+## Questions fréquentes
+
+### Faut-il un permis pour conduire un jet ski à Tenerife ?
+
+Pour les excursions guidées avec moniteur, généralement non. Pour louer un jet ski sans moniteur en Espagne, il faut un permis nautique. Vérifiez les conditions auprès de l’entreprise avant de réserver.
+
+### Combien coûte un baptême de plongée à Tenerife ?
+
+À titre indicatif, entre 50 et 90 € environ, selon le centre, la durée et l’inclusion de photos ou de la prise en charge. L’équipement et la combinaison sont généralement compris.
+
+### Où peut-on nager avec les tortues à Tenerife ?
+
+L’endroit le plus connu est El Puertito de Adeje, mais on en voit aussi dans d’autres criques du sud-ouest et lors de certaines sorties en kayak. Observez-les à bonne distance, sans les toucher ni les nourrir.
+
+### Quelle est la meilleure période pour surfer à Tenerife ?
+
+Dans le sud, les plus grosses vagues arrivent généralement en hiver. À Playa de las Américas, les écoles trouvent des vagues pour débutants presque toute l’année.
+
+### L’eau est-elle froide à Tenerife en hiver ?
+
+Elle tourne autour de 18–20 °C entre décembre et mars. Pour nager un moment, c’est tout à fait supportable ; pour plonger ou surfer, on porte une combinaison, généralement incluse dans l’activité.
+
+Envie de mer ? Jetez un œil aux [expériences à Tenerife](/fr/categorie/experiencias) sur VengaPass et organisez votre journée sur l’eau à l’avance.
+
+*Photo de couverture : [Mataparda](https://commons.wikimedia.org/wiki/File:Kitesurf_en_El_Médano.jpg) · CC BY-SA 2.0*

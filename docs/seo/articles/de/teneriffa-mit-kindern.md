@@ -2,128 +2,145 @@
 group: g-de-teneriffa
 lang: de
 slug: teneriffa-mit-kindern
-title: "Familienurlaub auf Teneriffa: welche Region, Strände, Spartipps"
-metaTitle: "Familienurlaub auf Teneriffa: Region, Strände, Spartipps"
-metaDescription: "Familienurlaub auf Teneriffa planen: welche Region zu euch passt, kinderfreundliche Strände, Restaurants, praktische Tipps und wie ihr Geld spart."
-excerpt: "Welche Region, welche Strände, welche Ausflüge? So wird euer Familienurlaub auf Teneriffa entspannt – vom Sandstrand bis zur Bootstour mit Delfinen."
-coverKey: beach
+title: "Teneriffa mit Kindern: Regionen, Strände, Parks und praktische Tipps"
+metaTitle: "Teneriffa mit Kindern: Unterkunft, Strände und Ausflüge"
+metaDescription: "Teneriffa mit Kindern: welche Region passt, ruhige Strände, Siam Park und Loro Parque, der Teide mit Familie, Whale Watching und Spartipps für euren Urlaub."
+excerpt: "Welche Region, welche Strände wirklich ruhig sind und was mit Kleinkindern und Teenagern funktioniert: der praktische Guide für den Familienurlaub auf Teneriffa."
 cover: /blog/g-de-teneriffa/las-teresitas-beach.webp
 coverAlt: "Las Teresitas von oben: langer goldener Sandstrand mit Wellenbrecher und ruhigem Wasser, dahinter San Andrés"
 category: "Unternehmungen"
-tags: ["Familie", "Kinder", "Strände", "Ausflüge", "Familienurlaub"]
-publishedAt: 2026-12-09
+tags: ["Kinder", "Familie", "Strände", "Siam Park", "Loro Parque", "Familienurlaub"]
+publishedAt: "2026-12-11"
 relatedOffers: []
-primaryKeyword: "familienurlaub teneriffa"
-secondaryKeywords: ["teneriffa familienurlaub", "familienurlaub teneriffa welche region", "teneriffa strände für kinder", "teneriffa familienurlaub sparen", "whale watching mit kindern", "loro parque", "siam park"]
+primaryKeyword: "teneriffa mit kindern"
+secondaryKeywords: ["urlaub mit kindern teneriffa", "familienurlaub teneriffa", "teneriffa ausflüge mit kindern", "siam park", "loro parque", "teide nationalpark", "teneriffa bei regen mit kindern"]
 ---
 
-Gut vier Stunden Flug, nur eine Stunde Zeitverschiebung und das ganze Jahr mildes Wetter: Für einen **Familienurlaub auf Teneriffa** spricht eine ganze Menge. Die Insel hat ruhige Sandstrände, Wale und Delfine vor der Küste, Tier- und Wasserparks und genug Natur, damit sich auch die Größeren nicht langweilen. Hier erfährst du, welche Region am besten zu euch passt, welche Strände wirklich kinderfreundlich sind und wie ihr dabei ein bisschen Geld spart. Die zehn besten Ausflugsziele für Kinder haben wir in unseren [Top 10 für Teneriffa mit Kindern](/de/teneriffa/top-10/teneriffa-mit-kindern) gesammelt.
+Mildes Klima das ganze Jahr, Sandstrände mit ruhigem Wasser, Grindwale vor der Küste und Freizeitparks der großen Sorte: Ein Urlaub auf **Teneriffa mit Kindern** ist einfach, wenn du die richtige Gegend wählst und nicht versuchst, alles zu sehen. Die Insel hat etwas für Babys, für Schulkinder und für Teenager, die sich sonst bei allem langweilen.
 
-## Familienurlaub auf Teneriffa: Welche Region passt zu euch?
+Hier erfährst du, welche Gegend zu deiner Familie passt, welche Strände wirklich ruhig sind, welche Parks und Ausflüge sich lohnen und ein paar praktische Tricks, um unterwegs zu sein und Geld zu sparen. Wenn du schnelle Ideen suchst, haben wir eine Liste mit den [besten Unternehmungen auf Teneriffa mit Kindern](/de/teneriffa/top-10/teneriffa-mit-kindern).
 
-Die Wahl der Region entscheidet über vieles. Für einen Urlaub auf Teneriffa mit Kindern gilt grob:
+## Wo ihr auf Teneriffa mit Kindern wohnen solltet
 
-**Süden (Costa Adeje, Los Cristianos, Playa de las Américas):** Hier wohnen die meisten Familien. Es gibt mehr Sonne, ruhigere Strände, viele Hotels mit Kinderbecken und Animation und kurze Wege zu Wasserparks und Bootstouren. Los Cristianos ist etwas gemütlicher und hat eine flache Promenade, ideal mit Kinderwagen. In Costa Adeje sind die Strände gepflegt, die Preise etwas höher. In Playa de las Américas wird es abends wegen des Nachtlebens lauter.
+Die Gegend entscheidet über einen großen Teil des Urlaubs. Grob gesagt:
 
-**Norden (Puerto de la Cruz):** grüner, kühler und mit mehr Kultur. Der Atlantik ist hier rauer, gebadet wird vor allem in Meerwasserbecken. Dafür liegt der Loro Parque direkt vor der Tür, und die Preise sind oft niedriger.
+**Süden (Costa Adeje, Los Cristianos, Playa de las Américas).** Hier wohnen die meisten Familien. Mehr Sonne, ruhigere Strände, viele Hotels mit Kinderbecken und Animation, und ihr seid nah am Siam Park und an den Häfen für Bootsausflüge. [Los Cristianos](/de/teneriffa/los-cristianos) ist etwas ruhiger und hat eine flache Promenade, perfekt für den Kinderwagen. In [Costa Adeje](/de/teneriffa/costa-adeje) sind die Strände sehr gepflegt und die Preise etwas höher. In Playa de las Américas ist nachts viel los, schau also genau, wo die Unterkunft liegt.
 
-**El Médano:** entspannter Ort mit langem Sandstrand. Hier weht oft ein kräftiger Wind – super für Teenager, die Surfen oder Kiten lernen wollen, weniger für Kleinkinder.
+**Norden (Puerto de la Cruz).** Grüner, kühler und mit mehr einheimischem Leben. Das Meer ist rauer, gebadet wird vor allem in Meerwasserbecken. Dafür liegt der Loro Parque gleich nebenan und die Preise sind meist niedriger. Mehr Infos unter [Puerto de la Cruz](/de/teneriffa/puerto-de-la-cruz).
 
-Mehr zu den Orten findest du auf unseren Seiten zu [Costa Adeje](/de/teneriffa/costa-adeje), [Los Cristianos](/de/teneriffa/los-cristianos) und [Puerto de la Cruz](/de/teneriffa/puerto-de-la-cruz).
+**El Médano.** Entspannter Ort mit langem Sandstrand, aber fast ständigem Wind. Ideal für Teenager, die Surfen oder Kiten ausprobieren wollen, weniger für kleine Kinder.
 
-## Strände für Kinder
+**Hotel oder Apartment?** Mit Babys und Kleinkindern gibt dir ein Apartment mit Küche Freiheit bei Essenszeiten, Brei und Snacks. Ein Hotel mit Kinderbecken und Kinderclub funktioniert besser, wenn du abschalten willst, ohne zu kochen. In beiden Fällen frag nach Babybett, Hochstuhl und ob der Pool im Winter beheizt ist.
 
-Nicht jeder Strand auf Teneriffa ist ideal für Kinder. Viele bestehen aus schwarzem Lavasand oder Kies, und an der Nordküste gibt es oft starke Strömungen. Diese Strände sind bei Familien beliebt:
+## Die besten Strände für Kinder
 
-- **Playa de Las Vistas (Los Cristianos):** heller Sand, ruhiges Wasser hinter Wellenbrechern, Duschen und Rettungsschwimmer.
-- **Playa de Los Cristianos:** direkt im Ort, klein und meist ruhig.
-- **Playa del Duque und Playa de Fañabé (Costa Adeje):** gepflegt, flach abfallend, mit Liegen und Lokalen in der Nähe.
-- **Playa de Las Teresitas (bei Santa Cruz):** heller Sand und ruhiges Wasser dank Wellenbrecher, am Wochenende beliebt bei Einheimischen.
-- **Lago Martiánez (Puerto de la Cruz):** Meerwasserbecken mit Eintritt, sicher auch bei hohen Wellen.
-- **Naturschwimmbecken** wie in Bajamar oder Garachico: nur bei ruhiger See.
+Nicht alle Strände auf Teneriffa sind gut für Kinder: Viele haben schwarzen Sand oder Kiesel, und im Norden gibt es starke Strömungen. Diese gehören zu den bequemsten für Familien:
 
-Achte immer auf die Flaggen und pack Badeschuhe ein, falls ihr an steinigere Strände geht. Die Sonne ist auf den Kanaren auch im Winter stark: Sonnencreme mit hohem Lichtschutzfaktor und eine Kopfbedeckung gehören in jede Strandtasche.
+- **Playa de Las Vistas** (Los Cristianos): heller Sand, durch Molen geschütztes Wasser, Duschen und Rettungsschwimmer.
+- **Playa de Los Cristianos:** mitten im Ort, klein und meist ruhig.
+- **Playa del Duque und Playa de Fañabé** (Costa Adeje): gepflegt, flacher Einstieg ins Wasser und Service in der Nähe.
+- **Playa de Las Teresitas** (Santa Cruz): goldener Sand und ruhiges Wasser dank des Wellenbrechers. Am Wochenende voller einheimischer Familien.
+- **Lago Martiánez** (Puerto de la Cruz): Meerwasserbecken mit Eintritt, sicher, auch wenn draußen Wellen sind.
 
-<figure><img src="/blog/g-de-teneriffa/playa-de-las-vistas.webp" alt="Breiter Sandstrand Playa de Las Vistas in Los Cristianos mit Liegen, Sonnenschirmen und ruhigem Wasser" width="1200" height="658"><figcaption>Geschützt hinter Wellenbrechern: die Playa de Las Vistas. Foto: <a href="https://commons.wikimedia.org/wiki/File:Playa_de_Las_Vistas.jpg">Mataparda</a> · CC BY 2.0</figcaption></figure>
+<figure><img src="/top10/ninos/playa-de-las-vistas.webp" alt="Ein Kind läuft über den breiten Sand der Playa de Las Vistas am ruhigen Wasser" width="1024" height="768"><figcaption>Playa de Las Vistas in Los Cristianos: breiter Sand und geschütztes Wasser. Foto: <a href="https://www.flickr.com/photos/27718315@N02/6520241543">alljengi</a> · CC BY-SA 2.0</figcaption></figure>
 
-## Tiere und Natur
+Achte immer auf die Flaggen, nimm Badeschuhe für felsige Stellen mit und unterschätz die Sonne nicht: Sie brennt hier auch im Winter. Hoher Lichtschutzfaktor, Kappe und T-Shirt für die Kleinsten. Mehr Möglichkeiten findest du in unserer Liste der [schönsten Strände auf Teneriffa](/de/teneriffa/top-10/schoenste-straende-teneriffa).
 
-**Wale und Delfine:** ein Highlight für jedes Alter. Zwischen Teneriffa und La Gomera leben das ganze Jahr über Grindwale, Delfine sieht man häufig. Fürs Whale Watching mit Kindern sind Touren von zwei bis drei Stunden ideal; längere Fahrten werden Kleinen schnell zu viel, und bei Seegang schaukelt es. Die Boote starten in Los Gigantes, Puerto Colón und Los Cristianos. Achte auf Anbieter mit dem Siegel „Barco Azul“.
+## Siam Park und Loro Parque
 
-<figure><img src="/blog/g-de-teneriffa/pilot-whales-boat-trip.webp" alt="Zwei Grindwale tauchen zwischen Teneriffa und La Gomera nah neben einem Katamaran auf" width="1200" height="764"><figcaption>Grindwale aus nächster Nähe – für Kinder ein unvergessliches Erlebnis. Foto: <a href="https://commons.wikimedia.org/wiki/File:Ballenas_Tenerife.jpg">ahisgett</a> · CC BY 2.0</figcaption></figure>
+Das sind die beiden großen Parks der Insel und die, nach denen Kinder am häufigsten fragen.
 
-**Loro Parque und Siam Park:** Der **Loro Parque** in Puerto de la Cruz ist ein großer Tier- und Pflanzenpark mit Papageien, Pinguinen und vielen weiteren Tieren. Der **Siam Park** bei Costa Adeje ist ein großer Wasserpark mit Rutschen für verschiedene Altersgruppen. Beide sind teuer und gut besucht: Tickets online kaufen und früh da sein.
+**Siam Park** (Costa Adeje) ist ein Wasserpark im Thai-Stil mit Rutschen für verschiedene Altersstufen, einem gemächlichen Fluss, einem Wellenbecken und Kinderbereichen mit Wasserspielen für die Kleinsten. Geh gleich morgens hin: An den bekanntesten Attraktionen bilden sich am späten Vormittag Schlangen.
 
-**Teide:** Die Vulkanlandschaft beeindruckt auch Kinder. Der kurze Rundweg an den Roques de García ist gut machbar. Denk aber an die Höhe: Für Kleinkinder, Schwangere und Menschen mit Herz- oder Atemproblemen ist die Seilbahnfahrt auf etwa 3.555 Meter nicht ideal. Informier dich vorher und frag im Zweifel einen Arzt.
+**Loro Parque** (Puerto de la Cruz) ist ein großer Tierpark mit Gärten, Papageien, Pinguinen, Gorillas und vielen anderen Arten. Plan einen ganzen Tag ein; mit kleinen Kindern nimm den Kinderwagen mit, denn die Wege sind lang.
 
-<figure><img src="/blog/g-de-teneriffa/teide-cable-car-cabin.webp" alt="Kabine der Teide-Seilbahn an der Bergstation, tief darunter die Vulkanlandschaft der Caldera" width="1200" height="800"><figcaption>Die Teide-Seilbahn fährt auf rund 3.555 Meter – bei Kleinkindern lieber gut überlegen. Foto: <a href="https://commons.wikimedia.org/wiki/File:Teide_Cable_Car_Carriage.jpg">Ingo Mehling</a> · CC BY-SA 4.0</figcaption></figure>
+<figure><img src="/top10/ninos/siam-park-zona-infantil.webp" alt="Bunter Wasserspielturm für Kinder mit thailändischem Dekor im Siam Park" width="1200" height="800"><figcaption>Der Kinderbereich im Siam Park mit Wasserspielen für die Kleinsten. Foto: <a href="https://commons.wikimedia.org/wiki/File:Siam_Park_(10).jpg">stephen jones</a> · CC BY 2.0</figcaption></figure>
 
-**Wandern mit Kindern:** Gute Familientouren sind der Sendero de los Sentidos in Anaga und die Montaña Roja bei El Médano. Mehr Routen findest du in unserem Artikel [Wandern auf Teneriffa](/de/blog/wandern-teneriffa-schoenste-routen).
+Beide sind teuer und in den Ferien voll. Kauf die Tickets vorab online, schau auf der Website nach Kombitickets und sei früh da.
 
-## Bootstour mit Glasboden
+## Grindwale und Delfine mit der Familie beobachten
 
-Für kleine Kinder ist ein Glasbodenboot oft spannender als jeder Delfin, denn sie sehen die Fische direkt unter sich. Einige Boote im Süden haben Glasfenster im Rumpf, manche legen einen Badestopp mit Schnorcheln ein. Frag beim Buchen, ob Schwimmwesten in Kindergrößen an Bord sind und ob es Schatten gibt.
+Grindwale in freier Natur zu sehen, gehört zu dem, woran sich Kinder am meisten erinnern. Sie leben das ganze Jahr zwischen Teneriffa und La Gomera, die Chance ist also hoch. Mit Kindern wählst du Ausfahrten von 2 bis 3 Stunden auf einem Katamaran oder großen Boot, das weniger schaukelt, am besten vormittags, wenn das Meer meist ruhiger ist. Achte auf die gelbe Flagge Barco Azul, an der man zugelassene Boote erkennt.
 
-Zu den schönsten Ausflügen mit Kindern auf Teneriffa gehört eine Fahrt zu den Klippen von Los Gigantes, die bis zu 600 Meter senkrecht aus dem Meer ragen. Mehr Bootsideen findest du in unserem Artikel über [Aktivitäten und Ausflüge](/de/blog/teneriffa-aktivitaeten-ausfluege). Wollt ihr mit Teenagern Schnorcheln oder Surfen ausprobieren, lies unseren Artikel [Schnorcheln, Tauchen und Surfen](/de/blog/teneriffa-schnorcheln-tauchen-surfen).
+Häfen, Preise und Tipps findest du in unserem Guide zum [Whale Watching auf Teneriffa](/de/blog/whale-watching-teneriffa-delfine).
 
-## Eis und Süßes
+Für die Kleinsten kann ein Glasbodenboot genauso aufregend sein wie ein Delfin: Sie sehen die Fische direkt unter sich. Und wenn deine Kinder schon größer sind, sind Schnorcheln in einer ruhigen Bucht, ein Doppelkajak oder eine Surfstunde gute erste Erlebnisse; wir erklären sie in [Wassersport auf Teneriffa](/de/blog/teneriffa-schnorcheln-tauchen-surfen).
 
-Ein Eis an der Promenade gehört zum Familienurlaub einfach dazu. Halt auf Teneriffa Ausschau nach Eisdielen mit kanarischen Sorten: Banane (*plátano de Canarias*), Gofio, Mango oder Mandel. Süß sind auch die kanarischen Desserts wie Quesillo, ein Pudding mit Kondensmilch, oder Bienmesabe mit Mandeln.
+## Der Teide mit Kindern
 
-Zum Frühstück oder am Nachmittag gibt es in vielen Cafés frisch gepressten Orangensaft und Kuchen. Gutscheine für Cafés, Eisdielen und Konditoreien sammeln wir in der Kategorie [Süßes und Cafés](/de/kategorie/dulces).
+Die Vulkanlandschaft im Teide-Nationalpark beeindruckt jedes Alter. Der kurze Rundweg an den Roques de García ist flach und gut machbar, und an der Straße gibt es Aussichtspunkte, an denen man halten kann, ohne zu laufen.
 
-## Unterwegs mit Kindern: praktische Tipps
+Denk an die Höhe. Die Seilbahn fährt bis auf etwa 3.555 Meter, und dort ist die Luft dünner und es ist selbst im Sommer kalt. Für Babys, Kleinkinder, Schwangere oder Menschen mit Herz- oder Atemproblemen ist das nicht unbedingt empfehlenswert: Lies die Bedingungen der Seilbahn und frag im Zweifel deinen Arzt. Nimm immer warme Kleidung mit, denn oben kann es im Winter mehrere Grad unter null haben.
 
-- **Mietwagen:** Kindersitze kannst du bei den meisten Autovermietungen dazubuchen. Reservier sie rechtzeitig, in den Ferien werden sie knapp.
-- **Kurven:** Die Bergstraßen zum Teide, nach Masca und durch Anaga sind sehr kurvig. Kinder, denen schnell übel wird, fahren besser früh am Morgen und mit Pausen.
-- **Kinderwagen:** Die Promenaden im Süden sind flach und gut befahrbar. In den Altstädten im Norden gibt es Kopfsteinpflaster und Treppen, dort ist eine Trage praktischer.
-- **Apotheke:** Apotheken (*farmacias*) erkennst du am grünen Kreuz, und eine Notdienst-Apotheke ist immer in der Nähe.
+Bevor ihr hinauffahrt, schau in unseren Guide zum [Besuch am Teide](/de/blog/teide-teneriffa-besuchen), mit Zufahrten, Seilbahn und Genehmigungen.
 
-## Familienfreundliche Restaurants
+## Ideen für bewölkte Tage
 
-Kinder sind auf Teneriffa in Restaurants überall willkommen. Spanische Familien essen spät und gern gemeinsam, auch mit den Kleinsten. Ein paar Tipps:
+Im Norden ist es manchmal morgens grau, und im Winter kann es regnen. Ein paar Ideen drinnen oder überdacht:
 
-- **Früh essen:** Viele Restaurants öffnen mittags ab etwa 13 Uhr und abends ab 19 Uhr. Wer früh kommt, hat Ruhe und schnellen Service.
-- **Teilen:** Bestellt Papas arrugadas, gegrillten Käse, Hühnchen oder Fisch für alle. Die salzigen Kartoffeln lieben fast alle Kinder – den Mojo am besten extra.
-- **Guachinches im Norden:** einfach, laut, günstig und oft mit Platz zum Herumlaufen. Hier stört sich niemand daran, wenn ein Kind mal lauter wird.
-- **Promenaden im Süden:** viele Lokale mit Kinderkarte, aber meist teurer.
+- **Museo de la Ciencia y el Cosmos** (La Laguna), mit interaktiven Ausstellungsräumen.
+- **Museo de la Naturaleza y Arqueología** (Santa Cruz).
+- **Pirámides de Güímar**, mit Gärten und Ausstellung.
+- **Pinguinhaus im Loro Parque**, überdacht.
 
-Was hinter Papas arrugadas, Mojo und Co. steckt, erklären wir in unserem Artikel über die kanarische Küche.
+Und ein Tipp der Einheimischen: Wenn es im Norden regnet, scheint im Süden oft weiter die Sonne. Mehr Ideen in [was man auf Teneriffa bei Regen unternehmen kann](/de/teneriffa-bei-regen).
 
-## Spartipps für den Familienurlaub
+<figure><img src="/places/puerto-de-la-cruz/loro-parque-pinguinos.webp" alt="Königspinguine im Schnee des Pinguinhauses im Loro Parque, Puerto de la Cruz" width="1200" height="800"><figcaption>Das Pinguinhaus im Loro Parque, auch an grauen Tagen ein gutes Programm. Foto: <a href="https://commons.wikimedia.org/wiki/File:King_penguins_at_Loro_Parque_2.jpg">AnatolyPm</a> · CC BY-SA 4.0</figcaption></figure>
 
-Ein Familienurlaub kann ins Geld gehen. So haltet ihr die Kosten im Rahmen:
+## Essen gehen mit der Familie
 
-- **Tickets online kaufen:** Freizeitparks und Seilbahn sind online oft günstiger, auf jeden Fall aber ohne Warteschlange.
-- **Picknick statt Restaurant:** Supermärkte und Märkte haben gutes Obst, Brot und Käse. Am Teide oder am Strand schmeckt ein Picknick sowieso besser.
-- **Natur gratis:** Strände, Wanderwege und Aussichtspunkte kosten nichts.
-- **Ausflüge selbst organisieren:** Mit dem Mietwagen erreicht ihr Teide, Masca und den Norden auch ohne Tour. Kindersitze gleich mitbuchen.
-- **Gutscheine nutzen:** Auf VengaPass findest du Gutscheine lokaler Anbieter, mit denen du weniger zahlst als vor Ort.
+Auf Teneriffa sind Kinder in fast jedem Restaurant willkommen, und kanarische Familien gehen ganz selbstverständlich mit den Kleinen essen. Ein paar Tipps:
 
-Weitere Gutscheine und Ideen haben wir auf der Seite [Familienurlaub auf Teneriffa](/de/teneriffa-mit-kindern) gesammelt, auch für Regentage.
+- **Früh essen:** Viele Lokale öffnen mittags und abends gegen 19 Uhr. Wenn du vor dem Ansturm kommst, geht der Service schneller.
+- **Gerichte teilen:** Papas arrugadas, gegrillter Käse, Hähnchen oder Fisch vom Grill. Die Kartoffeln mögen fast alle Kinder; bestell den Mojo extra.
+- **Guachinches im Norden:** einfach, laut und günstig, ideal für Familien, die nicht bei jedem Quietschen zusammenzucken wollen.
+- **Promenaden im Süden:** viele Lokale mit Kindermenü, wenn auch etwas teurer.
+
+Zum Nachtisch such dir eine Eisdiele mit kanarischen Sorten wie Banane, Gofio oder Mandel, und probier den Quesillo, einen typischen Flan aus Kondensmilch.
+
+## Praktische Tipps für unterwegs
+
+- **Mietwagen:** Fast alle Firmen vermieten Kindersitze. Reservier sie mit dem Auto, denn in den Ferien sind sie schnell weg.
+- **Kurven:** Die Straßen zum Teide, nach Masca und durch Anaga sind sehr kurvig. Wenn deinen Kindern schnell schlecht wird, fahr früh los und mach Pausen.
+- **Kinderwagen:** Die Promenaden im Süden sind flach und bequem. In den Altstädten im Norden gibt es Kopfsteinpflaster und Treppen; dort ist eine Babytrage besser.
+- **Apotheken:** Du erkennst sie am grünen Kreuz, und es gibt immer eine Notdienstapotheke in der Nähe.
+- **Tempo:** Pack den Plan nicht zu voll. Wechsle einen Ausflugstag mit einem Strand- oder Pooltag ab; die Kinder danken es dir, und du dir selbst auch.
+- **Wasser und Sonne:** Hab immer eine Flasche Wasser dabei und such in der Mittagszeit Schatten, vor allem im Süden und am Teide.
+
+## So spart ihr im Familienurlaub
+
+| Ausgabe | So spart ihr |
+|---|---|
+| Freizeitparks | Online- und Kombitickets, gleich morgens hingehen |
+| Essen | Picknick mit Obst, Brot und Käse vom Markt oder aus dem Supermarkt |
+| Ausflüge | Mietwagen und Touren auf eigene Faust zum Teide oder in den Norden |
+| Gratis-Freizeit | Strände, Naturschwimmbecken, Aussichtspunkte und kurze Wanderwege |
+| Aktivitäten | Gutscheine und Rabatte lokaler Betriebe |
+
+Die Natur kostet nichts: Ein Strandtag, ein Picknick am Teide oder ein Bummel durch ein Dorf im Norden werden oft die schönsten Erinnerungen.
 
 ## Häufige Fragen
 
-### Welcher Ort auf Teneriffa ist am besten für Familien?
+### Welche Gegend auf Teneriffa ist mit Kindern am besten?
 
-Los Cristianos und Costa Adeje im Süden: viel Sonne, ruhige Strände und kurze Wege. Wer eher Natur und Kultur sucht, ist in Puerto de la Cruz im Norden gut aufgehoben.
+Los Cristianos und Costa Adeje im Süden: mehr Sonne, ruhige Strände und alles in der Nähe. Wenn du Natur, einheimisches Flair und etwas niedrigere Preise bevorzugst, ist Puerto de la Cruz im Norden ein guter Standort.
 
-### Welche Strände sind für Kleinkinder geeignet?
+### Welche Strände auf Teneriffa eignen sich für kleine Kinder?
 
-Playa de Las Vistas und Playa de Los Cristianos, Playa del Duque und Fañabé in Costa Adeje sowie Las Teresitas bei Santa Cruz. Sie sind sandig und meist ruhig.
+Playa de Las Vistas und Playa de Los Cristianos, Playa del Duque und Fañabé in Costa Adeje sowie Las Teresitas in Santa Cruz. Sie haben Sand und fast immer geschütztes Wasser.
 
-### Können Kinder mit auf Whale-Watching-Touren?
+### Lohnen sich Siam Park und Loro Parque mit Kindern?
 
-Ja, die meisten Boote nehmen Kinder mit. Für Kleine sind kurze Touren von zwei bis drei Stunden am besten. Frag nach Schwimmwesten in Kindergrößen.
+Ja, das sind die beiden Programme, die den meisten Kindern am besten gefallen. Kauf die Tickets online, geh gleich morgens hin und plan für jeden Park einen ganzen Tag ein.
 
-### Ist der Teide für Kinder geeignet?
+### Können Kinder auf den Teide?
 
-Der Nationalpark und kurze Wege wie an den Roques de García auf jeden Fall. Die Seilbahn bringt dich aber auf über 3.500 Meter, und das ist für Kleinkinder nicht ideal. Informier dich vorher.
+In den Nationalpark und auf die kurzen Wanderwege ja, ohne Probleme. Die Seilbahn fährt auf etwa 3.555 Meter, und diese Höhe ist für Babys und sehr kleine Kinder nicht ideal: Informier dich vorher und nimm warme Kleidung mit.
 
 ### Wann ist die beste Reisezeit für Teneriffa mit Kindern?
 
-Das ganze Jahr. In den Herbst- und Osterferien ist es angenehm warm. Im Hochsommer wird es im Süden sehr heiß, im Winter ist das Meer frischer.
+Jede. Im Frühling und Herbst ist es angenehm warm, ohne drückend zu sein; im Sommer ist es im Süden sehr heiß, und im Winter ist das Meer frischer, aber man kann fast jeden Tag an den Strand.
 
-Macht euren Familienurlaub entspannt und plant ein paar besondere Momente vorab. [Hier geht’s zu den Angeboten auf VengaPass](/de/shop).
+Damit der Urlaub rund wird, buch das eine oder andere besondere Erlebnis rechtzeitig: Ideen und Rabatte findest du bei den [Unternehmungen mit Kindern auf Teneriffa](/de/teneriffa-mit-kindern).
 
-*Titelbild: [Carlos Teixidor Cadenas](https://commons.wikimedia.org/wiki/File:La_playa_de_Las_Teresitas,_en_la_isla_de_Tenerife._Espa%C3%B1a._Spain.jpg) · CC BY 4.0*
+*Titelbild: [Carlos Teixidor Cadenas](https://commons.wikimedia.org/wiki/File:La_playa_de_Las_Teresitas,_en_la_isla_de_Tenerife._España._Spain.jpg) · CC BY 4.0*

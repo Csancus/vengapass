@@ -2,134 +2,152 @@
 group: g-en-best-restaurants
 lang: en
 slug: best-restaurants-costa-adeje
-title: "The best restaurants in Costa Adeje: where to eat, area by area"
-metaTitle: "Best restaurants in Costa Adeje: where to eat, area by area"
-metaDescription: "Where to find the best restaurants in Costa Adeje: La Caleta, Playa del Duque, Fañabé and San Eugenio, plus sea views, Canarian food, cheap eats, prices."
-excerpt: "Costa Adeje has hundreds of places to eat. How the different areas compare, what each one does best and what you can expect to pay."
-coverKey: seaTerrace
+title: "Restaurants in Costa Adeje: where to eat by area and what to order"
+metaTitle: "Restaurants in Costa Adeje: where to eat, area by area"
+metaDescription: "Restaurants in Costa Adeje by area: fish in La Caleta, dinners in Playa del Duque, terraces in Fañabé and cheap set menus, with what to order and rough prices."
+excerpt: "Costa Adeje has hundreds of places to eat. How they're spread across the area, what each part does well and how much you'll spend."
 cover: /blog/g-en-best-restaurants/la-caleta.webp
 coverAlt: "White houses along the waterfront and the small dark-sand cove of La Caleta, Costa Adeje"
 category: "Food and drink"
-tags: ["Costa Adeje", "restaurants", "La Caleta", "south Tenerife"]
-publishedAt: 2026-12-09
+tags: ["Costa Adeje", "restaurants", "La Caleta", "south Tenerife", "seafood"]
+publishedAt: "2026-12-11"
 relatedOffers: []
 primaryKeyword: "restaurants in costa adeje"
-secondaryKeywords: ["best restaurants costa adeje", "good restaurants in costa adeje", "bars costa adeje", "beach club costa adeje", "restaurants with a view tenerife", "best restaurants la caleta", "costa adeje nightlife"]
+secondaryKeywords: ["best restaurants costa adeje", "good restaurants in costa adeje", "top restaurants in costa adeje", "best restaurants south tenerife", "canarian restaurants tenerife", "costa adeje nightlife"]
 ---
 
-Finding good restaurants in Costa Adeje is easy. Choosing one is the hard part. The resort stretches for several kilometres along Tenerife's south-west coast, from the edge of Playa de las Américas to the old fishing village of La Caleta, and nearly every metre of promenade comes with a terrace, a menu board and a waiter trying to tempt you in. Some of the best restaurants in Costa Adeje are right there on the seafront; others hide behind it, up a side street or inside a hotel.
+Finding somewhere to eat in Costa Adeje is easy. Choosing is the hard part. The coast runs for several kilometres, from the edge of Playa de las Américas to the old fishing village of La Caleta, and almost every metre of promenade has a terrace and a menu by the door. This guide to restaurants in Costa Adeje goes area by area: what kind of cooking each one does well, what to order and how much to budget.
 
-We don't rank individual businesses here, as they open, close and change chefs too often for that. Instead, this guide explains what each part of Costa Adeje is like for eating out, what kind of food it does well and roughly how much to budget. Pick your area first, then your table.
+We don't rank individual places, because they open, close and change chefs too quickly. Pick the area first, then the table.
 
-## Restaurants in Costa Adeje: the areas at a glance
+## Restaurants in Costa Adeje area by area
 
-Costa Adeje is really a string of neighbourhoods linked by a single seafront path. Walking the whole thing takes well over an hour, so most people eat near where they're staying and venture further for one or two special dinners.
+Costa Adeje is a string of neighbourhoods linked by the seafront promenade. Walking the whole thing takes over an hour, so most people eat near where they're staying and travel for one or two special dinners.
 
 ### La Caleta
 
-The northern end, and the most laid-back. La Caleta started life as a small fishing settlement and still has a little cove with boats pulled up on the shingle. Its reputation rests on fish and seafood: grilled catch of the day, octopus, limpets with green mojo and seafood rice. Lots of terraces look straight over the water, which is why locals name it first when you ask about the best restaurants in La Caleta, or in Costa Adeje full stop, for a long lunch by the sea.
+The northern end and the quietest. It was a fishing village and still has a cove with boats. It's famous for fish and seafood: grilled catch of the day, octopus, limpets with green mojo and rice dishes. Many terraces sit right on the water, which is why it's the first area locals mention for a long lunch by the sea.
 
-Prices are a little higher than on the busier strips, especially for whole fish sold by weight. Always ask the price per kilo before ordering. Our [La Caleta restaurants and deals page](/en/tenerife/costa-adeje/la-caleta) shows what's on offer there right now.
+Prices are a little higher than on the busier stretches, especially for whole fish, which is sold by weight. Always ask the price per kilo before ordering. More about the area on [La Caleta](/en/tenerife/costa-adeje/la-caleta).
 
 ### Playa del Duque
 
-The smartest stretch of coast. Golden sand, calm water and five-star hotels set the tone, and the Plaza del Duque shopping centre adds a cluster of terraces just above the beach. This is where you'll find polished service, long wine lists and some of the island's most ambitious kitchens, many of them inside hotels. Most of Tenerife's Michelin-starred restaurants are in the south-west, and Costa Adeje has more than its fair share. More on the area in our [Playa del Duque guide](/en/tenerife/costa-adeje/playa-del-duque).
+The smartest stretch. Golden sand, calm water and five-star hotels set the tone, and the shopping centre by the beach adds terraces overlooking the sand. Here you'll find polished service, long wine lists and some of the most ambitious kitchens on the island, many of them inside the hotels. More on [Playa del Duque](/en/tenerife/costa-adeje/playa-del-duque).
 
 ### Fañabé and Torviscas
 
-A long, busy beach with sunbeds and lifeguards, and a promenade lined with restaurants for every budget: pizza and pasta, steakhouses, curry houses, full English breakfasts and Canarian set menus. Fañabé is easy-going and family-friendly rather than gourmet, but it's good value for an everyday dinner a few steps from your apartment.
+A long beach and a promenade packed with restaurants for every budget: pizza and pasta, grill houses, Indian food, full English breakfasts and Canarian set menus. Fañabé is family-friendly and unpretentious, good for an everyday dinner a stone's throw from your apartment. More on [Fañabé](/en/tenerife/costa-adeje/fanabe).
 
-Torviscas runs into Puerto Colón, the marina where many boat trips start. The bars and restaurants around the harbour stay busy until late and make an obvious meeting point for groups. See our [Fañabé area guide](/en/tenerife/costa-adeje/fanabe) for more.
+<figure><img src="/blog/g-en-best-restaurants/fanabe-promenade.webp" alt="White pergola walkway on the Playa de Fañabé promenade in Costa Adeje, with the sea beyond" width="1200" height="782"><figcaption>The Fañabé promenade, lined with terraces the whole length of the beach. Photo: <a href="https://commons.wikimedia.org/wiki/File:Playa_de_Fa%C3%B1ab%C3%A9_R02.jpg">Marc Ryckaert (MJJR)</a> · CC BY 3.0</figcaption></figure>
 
-<figure><img src="/blog/g-en-best-restaurants/fanabe-promenade.webp" alt="White pergola walkway on the Playa de Fañabé promenade in Costa Adeje, with the sea beyond" width="1200" height="782"><figcaption>The seafront promenade at Fañabé. Photo: <a href="https://commons.wikimedia.org/wiki/File:Playa_de_Fa%C3%B1ab%C3%A9_R02.jpg">Marc Ryckaert (MJJR)</a> · CC BY 3.0</figcaption></figure>
+### Puerto Colón
 
-### San Eugenio
+Torviscas ends at Puerto Colón, the marina. The bars and restaurants around the pontoons stay lively until late and are a meeting point for groups: tapas, international food, cocktails and music.
 
-Further up the hill and more residential, with apartment complexes and small shopping centres. The restaurants here serve people who live or stay nearby, so expect neighbourhood bars, simple grills and some of the better-value set lunches in Costa Adeje. Worth a look if you're staying up the hill and can't face the walk down to the seafront every night.
+### San Eugenio and Adeje old town
 
-## Sea-view restaurants and sunset tables
+San Eugenio, up the hill, is more residential. Its restaurants rely on people staying nearby: neighbourhood bars, simple grills and some of the best-value lunch menus in the area. And a few minutes' drive away, the old town of [Adeje](/en/tenerife/adeje) has bars with local prices, especially on and around Calle Grande.
 
-The coast faces west, so the sun sets over the ocean, and on clear evenings La Gomera shows up on the horizon. If the view matters, think about timing as much as location:
+## Restaurants with a view and a sunset
 
-- **La Caleta** is the best bet for a sunset dinner right on the water.
-- **Playa del Duque** has raised terraces looking over the bay.
-- **Puerto Colón** gives you boats and harbour lights rather than open sea.
+The coast faces west, so the sun sets over the sea and, on clear days, La Gomera appears on the horizon. If the view matters, think about the time as much as the place:
 
-Restaurants with a view in Tenerife are in demand at sunset, so book the first sitting or ask for a terrace table when you reserve. A view tends to add a few euros to every dish; that's the deal.
+- **La Caleta** is the best bet for dinner by the water at sunset.
+- **Playa del Duque** has raised terraces above the bay.
+- **Puerto Colón** offers boats and harbour lights rather than open sea.
 
-<figure><img src="/blog/g-en-best-restaurants/costa-adeje-sunset.webp" alt="Sun setting over the Atlantic above the rooftops and hotels of Costa Adeje" width="1200" height="800"><figcaption>Sunset over Costa Adeje. Photo: <a href="https://commons.wikimedia.org/wiki/File:Sunset_over_Costa_Adeje_-_30961820593.jpg">TimOve</a> · CC BY 2.0</figcaption></figure>
+Tables with a view go fast at sunset: book the first sitting or ask for the terrace when you reserve. The view usually adds a few euros to each dish; that's the deal.
 
-## Canarian food and seafood
+<figure><img src="/blog/g-en-best-restaurants/costa-adeje-sunset.webp" alt="Sun setting over the Atlantic above the rooftops and hotels of Costa Adeje" width="1200" height="800"><figcaption>Sunset over Costa Adeje, the best time for dinner with a view. Photo: <a href="https://commons.wikimedia.org/wiki/File:Sunset_over_Costa_Adeje_-_30961820593.jpg">TimOve</a> · CC BY 2.0</figcaption></figure>
 
-You don't need to drive north for Canarian food. In Costa Adeje, look for menus with:
+## Canarian food and fish: what to order
 
-- **Papas arrugadas with mojo**: small potatoes boiled in salty water, served with red and green sauces.
-- **Grilled fresh fish**: vieja (parrotfish), cherne (wreckfish) or whatever came in that morning.
-- **Lapas**: grilled limpets with green mojo.
-- **Queso asado**: grilled local goat's cheese, often with palm honey or mojo.
-- **Carne de cabra or conejo en salmorejo**: goat stew, or rabbit in a garlic and paprika marinade.
+You don't need to head north for Canarian cooking. In Costa Adeje, look for menus with:
 
-Ask whether the fish is local and fresh or frozen; honest places will tell you straight. For a full rundown of what to order, read our [Tenerife food guide](/en/blog/tenerife-food-guide-what-to-eat).
+- **Papas arrugadas with mojo**, potatoes boiled in very salty water, served with red and green mojo.
+- **Fresh grilled fish**: vieja (parrotfish), cherne (wreckfish), sama or whatever came in that morning.
+- **Grilled limpets** with green mojo.
+- **Grilled goat's cheese**, with palm honey or mojo.
+- **Goat stew** or **rabbit in salmorejo**.
+- **Gofio escaldado** or desserts with gofio and bienmesabe.
 
-<figure><img src="/blog/g-en-best-restaurants/seafood-platter.webp" alt="Mixed grill of fish and seafood with prawns, mussels, squid and boiled potatoes, a typical Canarian sharing plate" width="1200" height="800"><figcaption>A mixed fish and seafood grill, Canarian style. Photo: <a href="https://commons.wikimedia.org/wiki/File:01_Food_in_Gran_Canaria_-_fish_and_seafood_mixed_grill_plate.jpg">Marek Ślusarczyk (Tupungato)</a> · CC BY 3.0</figcaption></figure>
+Ask whether the fish is local and fresh or frozen; reputable places will tell you straight. And order island wine: the Abona designation, with the south's highest vineyards, is half an hour away. All the dishes are explained in our [Tenerife food guide](/en/blog/tenerife-food-guide-what-to-eat).
 
-## Romantic dinners
+<figure><img src="/blog/g-en-best-restaurants/seafood-platter.webp" alt="Mixed grill of fish and seafood with prawns, mussels, squid and boiled potatoes, a typical Canarian sharing plate" width="1200" height="800"><figcaption>A fish and seafood grill for sharing, Canarian style. Photo: <a href="https://commons.wikimedia.org/wiki/File:01_Food_in_Gran_Canaria_-_fish_and_seafood_mixed_grill_plate.jpg">Marek Ślusarczyk (Tupungato)</a> · CC BY 3.0</figcaption></figure>
 
-For a special night out, Playa del Duque and La Caleta are the safest choices: quieter terraces, candlelit tables and a sea view. Hotel restaurants along this part of the coast often have tasting menus that are worth the splurge for an anniversary or honeymoon. A top-end tasting menu can easily top €100 a head before wine, while a well-reviewed seafood dinner for two in La Caleta usually comes to around €70–120 with a bottle of local wine. Prices vary a lot, so check the menu online first.
+## Romantic dinners and fine dining
 
-Finish the evening with a drink: bars in Costa Adeje range from hushed hotel lounges to cocktail terraces around Puerto Colón. If you fancy something livelier, Costa Adeje nightlife merges into the bars of Playa de las Américas, a short taxi ride away. Our [Veronicas and Tenerife nightlife guide](/en/blog/veronicas-tenerife-nightlife-guide) explains the options.
+For a special night, Playa del Duque and La Caleta are the safest choices: quiet terraces, candles and the sea in front of you. The hotel restaurants on this part of the coast often have tasting menus worth it for an anniversary or honeymoon, and some of Tenerife's Michelin-starred restaurants are in hotels along this coast. The list changes every year: check the current guide before you book.
 
-## Family-friendly and budget eats
+A top-level tasting menu can exceed €100 per person without wine. A good fish dinner for two in La Caleta usually comes to €70–120 with a bottle of island wine. More ideas in [romantic dinners in Tenerife](/en/romantic-dinner-tenerife).
 
-Eating out with children is easy in Costa Adeje. Fañabé and Torviscas are packed with places offering kids' menus, high chairs and generous portions, and many restaurants serve from midday until late without closing in the afternoon. A few ways to keep costs down:
+For a drink afterwards, there's everything from quiet hotel lounges to cocktail terraces in Puerto Colón. If you want more atmosphere, Las Américas is a short taxi ride away: we cover it in our [nightlife guide](/en/blog/veronicas-tenerife-nightlife-guide).
 
-- **Menú del día**: some restaurants, particularly away from the beachfront, do a weekday set lunch with starter, main, dessert and a drink, typically around €12–18.
-- **Head inland for lunch**: the town of Adeje, a few minutes up the hill, has local bars with prices closer to what residents pay.
-- **Share Canarian starters**: papas arrugadas, cheese and a salad make a cheap, filling lunch.
-- **Watch the extras**: bread, water and service may be charged separately on the tourist strips. That's legal if it's on the menu, so read it first.
+## Eating out with children and on a budget
 
-The best restaurants in Costa Adeje aren't necessarily the ones with photos on the menu board. A room full of Spanish speakers at 2pm on a weekday is a far more reliable sign.
+Eating out with children in Costa Adeje is easy. Fañabé and Torviscas are full of places with kids' menus, high chairs and generous portions, and many kitchens serve non-stop from midday to night. To spend less:
 
-## Christmas Day and special occasions
+- **Menú del día:** some restaurants, especially away from the seafront, offer a weekday lunch menu with starter, main, dessert and a drink.
+- **Head up to the old town to eat:** in Adeje, prices are closer to what locals pay.
+- **Share Canarian starters:** potatoes, cheese and a salad make a cheap, filling meal.
+- **Check the extras:** in tourist areas bread, water or service may be charged separately. It's legal if it's on the menu, so read it first.
 
-Plenty of British visitors spend Christmas in the south of Tenerife. In Spain the big family meal is traditionally on Christmas Eve (Nochebuena), but tourist restaurants and hotels in Costa Adeje usually serve Christmas Day lunch or dinner with a set menu. New Year's Eve dinners with grapes at midnight are popular too. For both:
+A dining room full of people speaking Spanish at two o'clock on a weekday is a better sign than photos by the door. More places to eat around the island in [restaurants in Tenerife](/en/category/restaurantes).
 
-- Book weeks ahead, especially for sea-view tables.
-- Expect a fixed menu and a higher price than usual.
-- Check what's included (drinks, cava at midnight, entertainment).
+## Breakfast, brunch and cafés
 
-Visiting in winter? Our guide to [things to do in Tenerife in winter](/en/blog/things-to-do-in-tenerife-in-winter) has more seasonal ideas.
+Costa Adeje wakes up early and eats breakfast out. Along the Fañabé and Torviscas promenade there are cafés that open early with a bit of everything: toast with tomato and olive oil, filled rolls, fresh juices and full English breakfasts. Around Playa del Duque and in the shopping centres up the hill, brunch spots and speciality coffee shops have opened in recent years, serving eggs Benedict, avocado toast, bowls and pancakes.
 
-## Restaurant deals in Costa Adeje
+Two local things worth trying:
 
-VengaPass is a Tenerife-only marketplace for vouchers and experiences from local businesses. We're adding restaurants in Costa Adeje and across the south; when a deal goes live, you buy the voucher online, book your table and pay less on the night. Browse the current [restaurant deals in Costa Adeje](/en/tenerife/costa-adeje/restaurantes), and to plan the rest of your stay, read [things to do in Costa Adeje](/en/blog/things-to-do-in-costa-adeje-guide).
+- **Barraquito:** layered coffee with condensed milk, milk, cinnamon and lemon zest, with or without a liqueur.
+- **Roast pork roll** (bocadillo de pata asada) or cheese with mojo, mid-morning, in a simple old-school bar.
 
-## FAQ
+At weekends brunch places fill up between 10 and 12, so get there early or book if you can. More ideas in [brunch in Tenerife](/en/brunch-tenerife).
+
+## Rough prices in Costa Adeje
+
+| What | Approximate price |
+|---|---|
+| Weekday set lunch | €12–18 |
+| Casual dinner with a drink | €20–35 per person |
+| Fish and seafood dinner | €35–60 per person |
+| Hotel tasting menu | from €100 per person, without wine |
+| Coffee and a pastry on the promenade | €4–8 |
+
+Prices vary by place and season. In winter, which is high season in the south, everywhere gets busier.
+
+## Practical tips
+
+- **Meal times:** locals have lunch from 13:30 and dinner from 20:30, but in Costa Adeje many kitchens are open all day.
+- **Booking:** for sunset tables, weekends and tasting menus, book days in advance.
+- **Tipping:** it isn't compulsory in Spain. Rounding up or leaving 5–10% for good service is appreciated.
+- **Christmas and New Year:** many hotels and restaurants offer set menus for Christmas Eve, Christmas Day and New Year's Eve, with the twelve grapes at midnight. Book weeks ahead and check what's included.
+
+If you also want to know what to do between meals, see our guide to [things to do in Costa Adeje](/en/blog/things-to-do-in-costa-adeje-guide).
+
+## Frequently asked questions
 
 ### Which area of Costa Adeje has the best restaurants?
 
-That depends on what you're after. La Caleta is best for fresh fish by the sea, Playa del Duque for upmarket and hotel dining, and Fañabé and Torviscas for easy, varied, family-friendly meals.
+It depends on what you're after. La Caleta is best for fresh fish by the sea, Playa del Duque for high-end cooking and hotel restaurants, and Fañabé and Torviscas for varied, family-friendly meals.
 
-### Do I need to book restaurants in Costa Adeje?
+### Do you need to book restaurants in Costa Adeje?
 
-For an everyday lunch, usually not. For sunset tables, weekends, tasting menus and anything around Christmas or New Year, yes: book anything from a few days to a few weeks ahead.
+For an ordinary lunch, usually not. For sunset tables, weekends, tasting menus and dates such as Christmas or New Year, yes, days or weeks ahead.
 
 ### How much does dinner cost in Costa Adeje?
 
-As a rough guide, a casual dinner with a drink costs around €20–35 per person, a good seafood dinner around €35–60, and fine dining well over €100. Prices vary by venue and season.
+As a guide, a casual dinner with a drink costs around €20–35 per person, a good fish dinner €35–60 and fine dining over €100. It varies a lot by place and season.
 
-### Is tipping expected in Costa Adeje?
+### Where can you eat Canarian food in Costa Adeje?
 
-Tipping isn't compulsory in Spain. Rounding up or leaving around 5–10% for good service is appreciated, especially in tourist areas.
+Look for menus with papas arrugadas, mojo, local fish, grilled cheese and goat. La Caleta and Adeje old town are good places to start.
 
-### Where can I eat Canarian food in Costa Adeje?
+### Do you tip in Costa Adeje?
 
-Look for menus with papas arrugadas, mojo, grilled local fish, goat's cheese and goat stew. La Caleta and the town of Adeje are good places to start.
+It isn't compulsory. Rounding up the bill or leaving 5–10% for good service is appreciated, especially in tourist areas.
 
----
-
-Fancy trying somewhere new? [Browse VengaPass offers](/en/shop) for vouchers from local businesses across Tenerife.
-
-*Run a restaurant or bar in Costa Adeje? [Find out how to list your business on VengaPass](/en/for-businesses).*
+On VengaPass we keep adding restaurants in Costa Adeje and across the south, with vouchers to eat for less. Take a look at [where to eat in Tenerife](/en/where-to-eat-in-tenerife) and the current deals.
 
 *Cover photo: [Marc Ryckaert](https://commons.wikimedia.org/wiki/File:La_Caleta_R04.jpg) · CC BY 3.0*

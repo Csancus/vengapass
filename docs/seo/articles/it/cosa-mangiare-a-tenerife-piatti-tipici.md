@@ -2,127 +2,140 @@
 group: g-a-food
 lang: it
 slug: cosa-mangiare-a-tenerife-piatti-tipici
-title: "Cosa mangiare a Tenerife: piatti tipici, papas arrugadas e ristoranti"
-metaTitle: "Cosa mangiare a Tenerife: piatti tipici e ristoranti"
-metaDescription: "Papas arrugadas, mojo, capra, pesce, formaggi, vini e guachinches: cosa mangiare a Tenerife e dove trovare i ristoranti migliori, al nord e al sud."
-excerpt: "Dalle papas arrugadas con mojo al vino dei guachinches: i piatti tipici di Tenerife spiegati da chi ci vive, con consigli su dove assaggiarli al nord e al sud."
-coverKey: food
+title: "Piatti tipici di Tenerife: 12 cose da assaggiare assolutamente"
+metaTitle: "Piatti tipici di Tenerife: cosa mangiare e dove"
+metaDescription: "Papas arrugadas con mojo, carne fiesta, coniglio in salmorejo, gofio, formaggi di capra e vino vulcanico: i piatti tipici di Tenerife uno per uno e dove mangiarli."
+excerpt: "Dalle papas arrugadas con mojo picón al coniglio in salmorejo, fino ai vini di cinque denominazioni d'origine: cosa mangiare a Tenerife e in che tipo di locale lo fanno bene."
 cover: /blog/g-a-food/papas-arrugadas-mojo.webp
-coverAlt: "Piatto di papas arrugadas con la crosticina di sale e una ciotola di mojo verde sul tavolo di un ristorante"
+coverAlt: "Piatto di papas arrugadas con la crosticina di sale e una ciotola di terracotta con mojo verde"
 category: Gastronomia
-tags: [cucina canaria, papas arrugadas, ristoranti, vino, guachinches]
-publishedAt: 2026-12-09
+tags: ["cucina canaria", "papas arrugadas", "mojo", "vino di Tenerife", "guachinches"]
+publishedAt: "2026-12-11"
 relatedOffers: []
-primaryKeyword: papas arrugadas
-secondaryKeywords: [ristoranti tenerife, salsa mojo, piatti tipici tenerife, ristoranti tenerife sud, cosa mangiare a tenerife, guachinches tenerife, guachinches tenerife sud, vino tenerife]
+primaryKeyword: "piatti tipici tenerife"
+secondaryKeywords: ["papas arrugadas", "salsa mojo", "cosa mangiare a tenerife", "cucina canaria", "vino tenerife", "degustazione vini tenerife", "dove mangiare a tenerife"]
 ---
 
-Il primo piatto che ti ritroverai davanti saranno quasi certamente le **papas arrugadas**: patate piccole bollite con la buccia in acqua molto salata e servite con due salse, il mojo rosso e il mojo verde. Sono il simbolo della cucina canaria e il punto di partenza ideale per capire **cosa mangiare a Tenerife**. La cucina dell'isola è semplice e tutta di prodotto, nata tra i campi e il mare: capra e coniglio, pesce del giorno, formaggi freschi e affumicati, vino di vulcano. In questa guida ti raccontiamo i piatti tipici, cosa ordinare e dove trovare i **ristoranti di Tenerife** più genuini, al nord come al sud.
+I **piatti tipici di Tenerife** sono semplici, fatti con ottimi prodotti e con tanta storia alle spalle. È una cucina di campagna e di mare, nata da quello che offrivano la terra vulcanica e l'Atlantico, con influenze della Spagna continentale, dell'Africa e dell'America. Tutti conoscono le protagoniste, le papas arrugadas con il mojo, ma dietro ci sono stufati, carni marinate, pesce di scoglio, formaggi di capra e un vino con cinque denominazioni d'origine solo su quest'isola.
 
-## Papas arrugadas e mojo, il piatto simbolo
+Qui trovi 12 piatti e prodotti da non perdere, cosa ordinare in ogni tipo di locale, quanto costano più o meno e in quali zone si mangia meglio ciascuna cosa.
 
-Le **papas arrugadas** («patate rugose») devono il nome alla buccia: cotte in acqua con tantissimo sale e poi asciugate sul fuoco, si raggrinziscono e si coprono di una sottile crosticina bianca. Si mangiano con tutta la buccia. Le più buone sono le varietà antiche delle Canarie, come la *papa negra*, piccole, con la polpa gialla e saporita.
+## Papas arrugadas e mojo: la prima cosa che assaggerai
 
-La **salsa mojo** è l'altra metà del piatto:
+**1. Papas arrugadas.** Patate piccole bollite con la buccia in acqua molto salata, finché l'acqua evapora e la buccia resta grinzosa, con una sottile crosta bianca. Per farle bene servono patate piccole dell'isola. Le più apprezzate sono le papas antiguas de Canarias, come la papa negra, che hanno la denominazione d'origine protetta. Si mangiano con la buccia.
 
-- **Mojo rojo** (o *mojo picón*): peperoncino rosso secco, aglio, cumino, paprika, olio, aceto e sale. Può essere più o meno piccante.
-- **Mojo verde**: coriandolo o prezzemolo, aglio, peperone verde, olio e aceto. Più fresco, ottimo con il pesce.
+**2. Mojo.** La salsa che accompagna quasi tutto. Ci sono due grandi famiglie:
 
-Il mojo accompagna quasi tutto: patate, carne, pesce, formaggio arrosto. Al ristorante arriva spesso in ciotoline insieme al pane, e i barattoli sono tra i souvenir più gettonati.
+- **Mojo rosso o mojo picón:** peperoncino o paprika, aglio, cumino, olio, aceto e sale. Ce ne sono di delicati e di piccanti; se c'è scritto «picón», preparati.
+- **Mojo verde:** coriandolo o prezzemolo, aglio, olio, aceto e cumino. Sta benissimo con il pesce e il formaggio.
 
-<figure><img src="/blog/g-a-food/mojo-rojo-verde.webp" alt="Due ciotoline bianche affiancate con mojo rosso e mojo verde, le salse tipiche delle Canarie" width="1200" height="900"><figcaption>Mojo rojo e mojo verde, le due salse di base della cucina canaria. Foto: <a href="https://commons.wikimedia.org/wiki/File:Mojo_verde_and_mojo_rojo_dips_from_the_Canary_Islands,_Spain_(48293933857).jpg">dronepicr</a> · CC BY 2.0</figcaption></figure>
+Le **papas arrugadas con mojo** si ordinano come antipasto o contorno in qualsiasi ristorante canario e in tutti i guachinches. Un indizio per capire se il locale cura la cucina: mojo fatto in casa, con una certa consistenza, e patate piccole vere, non patate grandi tagliate a pezzi.
 
-## Carne e pesce
+<figure><img src="/blog/g-a-food/mojo-rojo-verde.webp" alt="Due ciotoline bianche affiancate con mojo rosso e mojo verde, le salse tipiche delle Canarie" width="1200" height="900"><figcaption>Mojo rosso e mojo verde, le due salse della tavola canaria. Foto: <a href="https://commons.wikimedia.org/wiki/File:Mojo_verde_and_mojo_rojo_dips_from_the_Canary_Islands,_Spain_(48293933857).jpg">dronepicr</a> · CC BY 2.0</figcaption></figure>
 
-Tra i **piatti tipici di Tenerife** a base di carne, da non perdere:
+## Carni canarie: capra, coniglio in salmorejo e carne fiesta
 
-- **Carne de cabra** o **cabrito**: capra o capretto stufati con spezie, il piatto forte di molti guachinches.
-- **Conejo en salmorejo**: coniglio marinato con aglio, vino, aceto e spezie, poi cotto in umido.
-- **Carne de fiesta**: bocconcini di maiale marinati e fritti, tipici delle feste paesane.
-- **Costillas con papas y piña**: costine di maiale con patate e pannocchie di mais (qui il mais si chiama *piña*).
-- **Puchero canario**: un bollito ricco con carni, ceci, verdure e patate dolci, piatto della domenica.
-- **Escaldón de gofio**: brodo caldo mescolato con farina di gofio fino a formare una crema densa, spesso servito con cipolla cruda.
+**3. Carne di capra.** Stufata a fuoco lento con spezie, vino e patate. È uno dei piatti più tradizionali del nord e delle zone collinari. Se sul menù c'è scritto «baifo», è capretto.
 
-Sulla costa chiedi sempre il **pesce del giorno**. Sul menù troverai nomi come *vieja* (pesce pappagallo, molto apprezzato), *cherne* (cernia atlantica), *sama*, *bocinegro* e *abadejo*, quasi sempre alla griglia oppure *sancochado*, cioè bollito con patate e servito con il mojo. Da provare anche le **lapas**, patelle alla piastra con mojo verde, e il **pulpo** (polpo). Il **potaje de berros**, zuppa di crescione, è un altro classico casalingo.
+**4. Coniglio in salmorejo.** Il coniglio viene lasciato marinare con aglio, paprika, timo, aceto e vino, poi si frigge o si stufa nella stessa marinata. Non ha niente a che vedere con il salmorejo di Cordova. Di solito arriva in tavola con le papas arrugadas.
 
-## Formaggi e dolci
+**5. Carne fiesta.** Bocconcini di maiale marinati con aglio, paprika e altre spezie, e poi fritti. Si chiama così perché era la carne delle feste. Oggi è il piatto più ordinato nei guachinches, e la troverai anche come tapa o nel panino.
 
-I formaggi di Tenerife sono soprattutto di **capra**: freschi, semistagionati o affumicati. Il modo più amato per mangiarli è il **queso asado**, formaggio alla piastra servito con mojo o con miele di palma (*miel de palma*, in realtà sciroppo di linfa di palma, tipico della vicina La Gomera).
+Altre carni che si vedono spesso: le **costillas con papas y piña de millo** (costine salate con patate e pannocchia di mais) e il **puchero canario**, un bollito con varie carni, verdure, ceci e zucca. Tutto questo si mangia meglio al nord, nei paesi di collina e nei guachinches; te lo raccontiamo zona per zona nella [nostra guida ai guachinches](/it/blog/guachinches-tenerife-migliori-zone).
 
-Il **gofio**, farina di cereali tostati, è l'ingrediente che unisce tutta la cucina canaria: si usa nelle zuppe, si impasta con acqua o latte, si trova nei gelati e nei dolci.
+## Pesce e frutti di mare: vieja, cherne e lapas
 
-Tra i dolci:
+**6. Vieja.** Il pesce pappagallo delle Canarie, dalla carne bianca e delicata, molto amato sulle isole. Di solito si mangia lessata o alla piastra, con patate e mojo verde.
 
-- **Bienmesabe**: crema di mandorle, zucchero, uova e limone, da mangiare da sola o sul gelato.
-- **Quesillo**: una specie di crème caramel densa, fatta con latte condensato.
-- **Frangollo**: dolce di farina di mais, latte, uvetta e mandorle.
-- **Truchas de batata**: frittelle ripiene di patata dolce, tipiche di Natale.
+**7. Cherne e altri pesci di scoglio.** Il cherne è il pesce del classico **sancocho canario**: pesce salato e poi dissalato, bollito con patate e patata dolce, servito con mojo e una pallina di gofio impastato. A seconda del giorno vedrai anche sama, bocinegro o abadejo.
 
-Per chiudere, prova un **barraquito**, il caffè a strati con latte condensato, liquore, scorza di limone e cannella: è nato proprio a Tenerife.
+**8. Lapas con mojo.** Un mollusco che vive attaccato agli scogli della costa. Si cuociono alla piastra con mojo verde e si mangiano nei ristoranti di pesce dei paesi costieri. [La Caleta](/it/tenerife/costa-adeje/la-caleta), Los Abrigos, El Médano, Bajamar o Puerto de la Cruz sono buoni esempi.
 
-## Vini
+Un consiglio: chiedi sempre il **pesce del giorno** e il suo prezzo. Il pesce fresco spesso si paga a peso, e se è locale te lo diranno con orgoglio.
 
-Il **vino di Tenerife** è una delle grandi sorprese dell'isola. Le viti crescono su terreni vulcanici, spesso su terrazzamenti ripidi, e molte non sono mai state toccate dalla fillossera. Le uve principali sono il **listán negro** per i rossi e il **listán blanco** per i bianchi, insieme a malvasía e altre varietà locali.
+<figure><img src="/blog/g-a-food/vieja-papas-mojo.webp" alt="Piatto canario di vieja alla piastra con papas arrugadas, mojo verde e insalata" width="1200" height="900"><figcaption>Vieja con patate e mojo verde, un piatto di pesce di sempre alle Canarie. Foto: <a href="https://commons.wikimedia.org/wiki/File:Barlovento,_La_Palma,_vieja.jpg">Gerda Arendt</a> · CC BY-SA 4.0</figcaption></figure>
 
-Sull'isola ci sono cinque denominazioni d'origine: **Tacoronte-Acentejo**, **Valle de La Orotava**, **Ycoden-Daute-Isora**, **Valle de Güímar** e **Abona**, quest'ultima con alcuni dei vigneti più alti d'Europa. Per un'introduzione, la **Casa del Vino** di El Sauzal è un museo con enoteca e degustazioni. Molte cantine del nord organizzano visite e assaggi.
+## Gofio, minestre e escaldón
 
-<figure><img src="/blog/g-a-food/listan-negro-grapes.webp" alt="Grappoli maturi di listán negro su una vecchia vite a Tenerife" width="1200" height="789"><figcaption>Listán negro, l'uva dei rossi di Tenerife. Foto: <a href="https://commons.wikimedia.org/wiki/File:Listan_Negro_grapes_in_Tenerife.jpg">Pamela Heywood</a> · CC BY 2.0</figcaption></figure>
+**9. Gofio.** Farina di cereali tostati: grano, mais o un misto. È stato la base dell'alimentazione alle Canarie e si trova ancora in tutte le case. Si mangia con il latte, impastato con banana o mandorle, nei dolci o nell'**escaldón**: gofio mescolato con brodo di pesce o di carne fino a formare una pasta, accompagnato da cipolla rossa.
 
-## Guachinches
+**10. Potajes.** Il **potaje de berros** è la minestra più famosa di Tenerife, con crescione, patate, mais e costine. Molto comuni anche il potaje di lenticchie, quello di verdure e la **garbanza**, ceci con carne sfilacciata. Sono piatti invernali, perfetti per una giornata nuvolosa al nord.
 
-I **guachinches di Tenerife** sono un'istituzione. In origine erano case di contadini che, per qualche mese all'anno, vendevano il vino della propria vendemmia insieme a pochi piatti semplici. Oggi ce ne sono decine, soprattutto nel nord: La Orotava, Los Realejos, La Matanza, La Victoria, Tacoronte, El Sauzal e La Laguna.
+## Formaggi di capra e dolci canari
 
-Come riconoscerli e cosa aspettarsi:
+**11. Formaggi di capra.** Alle Canarie si fa tantissimo formaggio di capra: fresco, semistagionato o stagionato, affumicato o con la crosta spalmata di paprika o gofio. A Tenerife abbondano i formaggi artigianali di piccoli caseifici, e troverai anche formaggi di altre isole, come il majorero di Fuerteventura o il palmero. Il **queso asado** con mojo o con miele di palma è un antipasto di sempre.
 
-- menù breve, spesso a voce: carne di capra, costine, *carne fiesta*, formaggio arrosto, papas arrugadas;
-- vino della casa, servito in caraffa;
-- prezzi bassi: in molti si mangia con 12–20 € a persona, ma i prezzi variano;
-- orari e aperture irregolari, spesso solo alcuni giorni della settimana: meglio verificare prima.
+**12. Dolci.** I più tipici:
 
-Ci sono anche **guachinches a Tenerife sud**, soprattutto nei paesi di montagna come Arona, Granadilla e San Miguel, ma sono molti meno.
+- **Bienmesabe:** crema di mandorle, tuorlo e zucchero, a volte con il gelato.
+- **Quesillo:** simile al crème caramel, fatto con latte condensato e molto cremoso.
+- **Frangollo:** dolce di farina di mais con latte, uvetta e mandorle.
+- **Truchas de batata:** fagottini dolci fritti ripieni di patata dolce, tipici di Natale.
 
-## Ristoranti nel sud
+E con il caffè, un **barraquito**: latte condensato, caffè, liquore, latte, cannella e limone, servito a strati. Se ti piace iniziare la giornata con calma, nella guida al [brunch a Tenerife](/it/blog/brunch-tenerife-dove-andare) trovi dove prenderlo.
 
-Nei **ristoranti di Tenerife sud** l'offerta è enorme e molto internazionale, con tanti locali italiani (la comunità italiana qui è numerosa). Per mangiare canario:
+## Vino di Tenerife, cantine e degustazioni
 
-- **Porticcioli di pescatori**: Los Abrigos, Las Galletas, Los Cristianos e Playa San Juan sono i posti dove cercare pesce fresco alla griglia.
-- **Paesi dell'interno**: Arona, Vilaflor, Granadilla e Adeje alta hanno locali di cucina tradizionale, più economici rispetto alla costa.
-- **Costa Adeje**: qui trovi i ristoranti con vista mare e quelli di alta cucina, a prezzi più alti.
+Tenerife ha una delle culture del vino più curiose d'Europa: vigne su suolo vulcanico, ad alta quota e con vitigni arrivati secoli fa, come il listán negro, il listán blanco o la malvasia. L'isola ha cinque denominazioni d'origine proprie:
 
-Un consiglio: diffida dei menù plastificati con foto in sei lingue nelle vie più turistiche. Per orientarti tra le zone leggi la nostra guida a [Los Cristianos e Playa de las Américas](/it/blog/los-cristianos-playa-de-las-americas-cosa-fare) e la pagina [dove mangiare a Tenerife](/it/dove-mangiare-a-tenerife).
+- **Tacoronte-Acentejo**, al nord, la più antica delle Canarie.
+- **Valle de La Orotava**, anche questa al nord.
+- **Ycoden-Daute-Isora**, a nord-ovest, intorno a Icod e Garachico.
+- **Valle de Güímar**, a est.
+- **Abona**, al sud, con alcune delle vigne più alte d'Europa.
 
-<figure><img src="/blog/g-a-food/los-abrigos-harbour.webp" alt="Barche da pesca colorate ormeggiate nel porticciolo di Los Abrigos, nel sud di Tenerife" width="1200" height="808"><figcaption>Il porticciolo di pescatori di Los Abrigos. Foto: <a href="https://commons.wikimedia.org/wiki/File:Los_Abrigos_III.jpg">Carlos Lopez Echeto Marrero</a> · CC BY 2.0</figcaption></figure>
+Per capire il **vino di Tenerife**, comincia dalla **Casa del Vino de Tenerife**, a [El Sauzal](/it/tenerife/el-sauzal), con museo, degustazioni e vista sul mare. Molte cantine dell'isola offrono visite e assaggi su prenotazione, soprattutto al nord. E una **degustazione di vini a Tenerife** con formaggi locali è un'ottima idea per una giornata di pioggia.
 
-## Ristoranti nel nord
+<figure><img src="/blog/g-a-food/listan-negro-grapes.webp" alt="Grappoli maturi di listán negro su una vecchia vite a Tenerife" width="1200" height="789"><figcaption>Il listán negro, l'uva rossa più coltivata dell'isola. Foto: <a href="https://commons.wikimedia.org/wiki/File:Listan_Negro_grapes_in_Tenerife.jpg">Pamela Heywood</a> · CC BY 2.0</figcaption></figure>
 
-Il nord è il cuore della cucina canaria. A **La Orotava** e dintorni trovi guachinches e trattorie a conduzione familiare; a **Puerto de la Cruz** ristoranti di pesce vicino al porticciolo e locali tradizionali nel centro storico; a **La Laguna** tapas e bar dove pranzano gli studenti; a **Santa Cruz** il Mercado de Nuestra Señora de África, perfetto per scoprire i prodotti locali e mangiare qualcosa ai banchi. Sulla costa di Anaga, a Taganana e dintorni, ci sono locali di pesce dove nel fine settimana vanno soprattutto i tinerfeñi.
+## Dove mangiare la cucina canaria a Tenerife
 
-Info utili sulle zone: [ristoranti a La Orotava](/it/tenerife/la-orotava/restaurantes), [Puerto de la Cruz](/it/tenerife/puerto-de-la-cruz), [La Laguna](/it/tenerife/la-laguna).
+Sapere cosa ordinare va bene, ma sapere dove è ciò che fa la differenza.
 
-## Offerte ristoranti
+- **Guachinches.** Per carne fiesta, capra, coniglio, costine e vino di produzione propria, non c'è niente di meglio. La maggior parte si trova al nord, nella Valle de [La Orotava](/it/tenerife/la-orotava) e nella zona di Tacoronte-Acentejo.
+- **Ristoranti di pesce nei paesi costieri.** Per vieja, cherne, lapas e polpo, vai nei paesi di pescatori: La Caleta, Los Abrigos, Puerto de la Cruz, San Andrés, Bajamar o Puerto de Santiago.
+- **Trattorie e osterie in città.** A La Laguna e Santa Cruz c'è cucina tradizionale a prezzi ragionevoli, con il menù del giorno nei feriali. Trovi idee quartiere per quartiere in [dove mangiare a La Laguna](/it/blog/ristoranti-la-laguna-dove-mangiare).
+- **Mercati.** Al Mercado de Nuestra Señora de África, a [Santa Cruz de Tenerife](/it/tenerife/santa-cruz-de-tenerife), puoi vedere e comprare formaggi, mojo, gofio, frutta tropicale e pesce dell'isola, e mangiare qualcosa ai banchi.
 
-Su VengaPass le offerte di ristoranti, degustazioni di vino e pasticcerie dipendono dai locali che aderiscono alla piattaforma. Dai un'occhiata alle offerte di [ristoranti a Tenerife](/it/categoria/restaurantes) e alle [degustazioni di vino e drink](/it/categoria/bebidas) per vedere cosa è disponibile.
+Nelle zone più turistiche del sud vedrai menù di «cucina canaria» in cinque lingue. Alcuni vanno bene, altri meno. I soliti indizi funzionano: menù corto, piatti del giorno e gente del posto ai tavoli.
+
+## Prezzi indicativi della cucina canaria
+
+Cambiano molto in base alla zona e al tipo di locale. Come riferimento approssimativo:
+
+| Cosa | Prezzo indicativo |
+|---|---|
+| Porzione di papas arrugadas con mojo | 4–7 € |
+| Formaggio alla piastra con mojo o miele di palma | 6–10 € |
+| Piatto di capra o coniglio in salmorejo | 8–15 € |
+| Pesce del giorno | secondo specie e peso; chiedi prima |
+| Pasto completo in un guachinche con vino | 12–25 € a persona |
+| Bicchiere di vino dell'isola al bar | 2,50–5 € |
+
+Per mangiare bene senza spendere troppo, il nord e le città costano di solito meno del lungomare del sud. Nei giorni feriali, il menù del giorno delle trattorie è tra le opzioni più economiche.
 
 ## Domande frequenti
 
 ### Qual è il piatto più tipico di Tenerife?
 
-Le papas arrugadas con mojo rosso e verde. Seguono la carne di capra, il coniglio in salmorejo, il pesce del giorno, il formaggio arrosto e il gofio.
+Le papas arrugadas con mojo sono il piatto più conosciuto di Tenerife e di tutte le Canarie. Tra i secondi, i più rappresentativi sono la carne fiesta, la carne di capra e il coniglio in salmorejo.
 
-### Il mojo è piccante?
+### Che differenza c'è tra mojo rosso e mojo verde?
 
-Il mojo rojo può esserlo, a seconda della quantità di peperoncino; il mojo verde no. Se non ami il piccante, chiedi se il mojo rojo è *picón*.
+Il mojo rosso, o picón, contiene peperoncino o paprika, aglio e cumino, e può essere piccante. Quello verde ha coriandolo o prezzemolo e si abbina meglio a pesce e formaggio. Entrambi contengono olio, aceto e sale.
 
-### Quanto costa mangiare a Tenerife?
+### Che vino si beve a Tenerife?
 
-In un guachinche o in una trattoria si spende spesso 12–25 € a persona; in un ristorante sul mare nelle zone turistiche 30–50 €; nell'alta cucina molto di più. I prezzi variano molto da zona a zona.
+Vino dell'isola, di una delle sue cinque denominazioni d'origine. I vitigni più comuni sono il listán negro per i rossi e il listán blanco per i bianchi. Nei guachinches si serve vino di produzione propria.
 
-### I guachinches sono aperti tutto l'anno?
+### Dove si mangia la cucina canaria più autentica?
 
-Non sempre. Molti aprono solo alcuni giorni a settimana o in alcuni periodi, finché c'è vino della propria produzione. Meglio verificare prima di andare.
+Nei guachinches del nord, nei ristoranti di pesce dei paesi costieri e nelle trattorie di La Laguna e Santa Cruz. Controlla che il menù sia corto e che ci siano piatti del giorno.
 
-Vuoi assaggiare l'isola con calma? Su VengaPass trovi idee e [offerte a Tenerife](/it/offerte-tenerife) per scoprire la cucina locale e molto altro.
+### Cos'è il gofio e come si mangia?
 
-Hai un ristorante, un guachinche o una cantina a Tenerife? Scopri come farti conoscere da chi cerca cucina canaria su [VengaPass per le aziende](/it/per-le-aziende).
+È una farina di cereali tostati, la base dell'alimentazione canaria per secoli. Si prende con il latte a colazione, impastato con banana, nei dolci o nell'escaldón con il brodo. Lo trovi in qualsiasi supermercato dell'isola.
 
-*Foto di copertina: [Jaume Escofet](https://commons.wikimedia.org/wiki/File:Papas_arrug%C3%A1s_%2817161386266%29.jpg) · CC BY 2.0*
+Hai fame? Su VengaPass aggiungiamo via via ristoranti, cantine e attività locali con voucher per mangiare e bere canario spendendo meno: guarda la categoria [ristoranti](/it/categoria/restaurantes), le [degustazioni e bevande](/it/categoria/bebidas) o la nostra guida su [dove mangiare a Tenerife](/it/dove-mangiare-a-tenerife).
+
+*Foto di copertina: [Jaume Escofet](https://commons.wikimedia.org/wiki/File:Papas_arrug%C3%A1s_(17161386266).jpg) · CC BY 2.0*

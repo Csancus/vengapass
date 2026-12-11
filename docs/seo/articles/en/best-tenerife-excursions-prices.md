@@ -2,138 +2,146 @@
 group: g-c-excursions
 lang: en
 slug: best-tenerife-excursions-prices
-title: "The best Tenerife excursions: what's worth it and what it costs"
-metaTitle: "Best Tenerife excursions: what's worth it and what it costs"
-metaDescription: "The best Tenerife excursions compared: Teide by day or for stargazing, whale watching, boat trips, La Gomera and motorbike tours, with typical prices."
-excerpt: "Teide, whales, a catamaran, La Gomera or a motorbike tour? An honest comparison of Tenerife's main excursions, with typical prices and booking tips."
-coverKey: teide
+title: "The best Tenerife excursions: what's included and what they cost"
+metaTitle: "Best Tenerife excursions: what's included and prices"
+metaDescription: "Tenerife excursions compared: Teide by day or for stargazing, whale watching, catamarans, La Gomera, 4x4 and motorbike tours, with typical prices and inclusions."
+excerpt: "Teide, whales, catamarans, La Gomera or a motorbike tour: we compare Tenerife's excursions by what they offer, who they suit and what they usually cost."
 cover: /blog/g-c-excursions/teide-cable-car.webp
 coverAlt: "Teide cable car cabin climbing above the lava fields of Las Cañadas, with the caldera walls behind"
 category: "Experiences"
-tags: ["excursions", "Teide", "whale watching", "day trips"]
-publishedAt: 2026-12-09
-relatedOffers: ["tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife", "tour-guiado-en-moto-por-anaga-bosques-miradores-y-carreteras-unicas", "tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas", "tour-guiado-en-moto-a-icod-de-los-vinos-y-garachico-la-ruta-mas-autentica-de-tenerife"]
+tags: ["excursions", "Teide", "whale watching", "La Gomera", "activities"]
+publishedAt: "2026-12-11"
+relatedOffers: ["tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife", "tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas"]
 primaryKeyword: "tenerife excursions"
-secondaryKeywords: ["tenerife activities", "teide excursions tenerife", "day trips tenerife", "tenerife la gomera day trips", "stargazing tenerife", "mount teide stargazing tour", "boat trip tenerife", "whale watching tenerife"]
+secondaryKeywords: ["tenerife activities", "teide excursions tenerife", "day trips tenerife", "tenerife la gomera day trips", "mount teide stargazing tour", "boat trip tenerife", "whale watching tenerife", "quad biking tenerife"]
 ---
 
-Stroll along any promenade in the south and someone will try to sell you Tenerife excursions every few metres: Teide tours, dolphin trips, catamarans, jeep safaris, island hopping. Most are perfectly fine, a few are superb and some are just pricier versions of something you could do on your own. On a one- or two-week holiday you'll probably have time for two or three big days out, so it pays to choose carefully.
+On a one or two-week holiday there's usually room for two or three days out, so it pays to choose well. **Tenerife excursions** range from a two-hour trip to see pilot whales to a full day on La Gomera, taking in Teide at sunset, 4x4 safaris and guided motorbike rides along the way.
 
-This guide compares the main Tenerife activities by what you actually get, who they suit and what they usually cost. Prices are approximate and depend on the operator, the season and what's included, so treat them as a guide rather than a quote.
+Here we compare the main ones by what they offer, who they suit and what they usually cost. Prices are a rough guide: they vary by company, season and what's included, so treat them as a reference rather than a quote.
 
 ## How to choose between Tenerife excursions
 
-Before booking anything, ask yourself four questions:
+Before you book, ask yourself four questions:
 
-1. **Am I happy to drive?** Teide and the north are easy enough in a hire car. If mountain roads aren't your thing, a guided tour makes sense.
-2. **Sea or land?** Boat trips are relaxing but at the mercy of the weather; mountain trips mean altitude and cooler air.
-3. **How much time have I got?** Half-day trips leave the afternoon free for the pool; full-day trips cover more ground but can be hard work with children.
-4. **How big a group?** Coach tours are cheaper; small-group tours cost more but feel more personal and stop where you want.
+1. **Do you want to drive?** Teide and the north are easy in a hire car. If mountain roads aren't your thing, a guided excursion makes sense.
+2. **Sea or mountains?** Boat trips are relaxed but depend on the weather; the mountains mean altitude and cooler air.
+3. **How much time do you have?** A half-day leaves the afternoon free for the pool; a full day covers more but is tiring with children.
+4. **Big group or small?** Coach trips are cheaper; small groups cost more but stop where you want and feel more personal.
+
+Check the pick-up point too. Most excursions leave from the south (Costa Adeje, Las Américas and Los Cristianos) and some also collect in Puerto de la Cruz. If you're staying in a small village, you may have to get yourself to a pick-up stop.
 
 ## Teide excursions: by day, at sunset and for stargazing
 
-Mount Teide is the highest peak in Spain and the one sight nobody should miss. Teide excursions in Tenerife come in three main versions.
+Teide is the excursion almost nobody skips. There are three main versions:
 
-**Day trips** usually climb through the pine forest into [Teide National Park](/en/tenerife/teide), stop at viewpoints such as the Roques de García and leave time for the cable car (the ticket is often extra). Coach tours from the south typically cost around €30–60 per adult without the cable car. To stand on the very summit you need a permit booked well in advance on Tenerife ON, which costs €15 for visitors from outside the Canary Islands (free for Tenerife residents and under-14s). Our [Mount Teide visit guide](/en/blog/mount-teide-visit-guide) explains how the cable car and permit work.
+- **By day:** you climb through the pine forest into the national park, stop at viewpoints such as the Roques de García and get time for the cable car, which is often paid separately.
+- **At sunset:** you arrive in time to watch the sun go down over the sea of clouds, sometimes with a light dinner included.
+- **Stargazing:** sunset followed by a guided telescope session. It's cold up there even in summer, so bring a warm layer.
 
-**Sunset tours** are timed for golden hour above the clouds, often with a light dinner. They're among the most memorable day trips in Tenerife.
+Day trips by coach from the south usually cost €30–60 per adult without the cable car; sunset and stargazing trips cost €60–100. Teide is also very doable on your own in a hire car: go up via Vilaflor and come down via Chío so you don't repeat the same road.
 
-**Stargazing tours** make the most of the island's famously clear skies. A Mount Teide stargazing tour usually pairs the sunset with a telescope session led by a guide, typically around €60–100 per person. It's cold at altitude even in summer, so bring warm layers.
+To stand on the summit you need a separate permit, which non-residents pay for. We explain how the cable car and the permit work in our guide to [visiting Mount Teide](/en/blog/mount-teide-visit-guide). General information about the park is on the [Teide National Park](/en/tenerife/teide) page.
 
-## Whale and dolphin trips
+## Whale and dolphin watching
 
-Tenerife is one of the best places in Europe for whale watching. Pilot whales live off the south-west coast all year round and bottlenose dolphins are a common sight. Trips leave from Los Gigantes, Puerto Colón in Costa Adeje and Los Cristianos.
+Tenerife is one of the best places in Europe to see whales and dolphins. The channel between Tenerife and La Gomera has a resident population of pilot whales that live there all year, and bottlenose dolphins are often seen too. Boats leave from Los Gigantes, Puerto Colón in Costa Adeje and Los Cristianos.
 
-- **Short trips (2 hours)**: typically around €25–40.
-- **Longer trips (3–5 hours)** with a swimming stop and lunch: typically around €40–70.
+<figure><img src="/blog/g-c-excursions/pilot-whale-teide.webp" alt="Dorsal fin of a pilot whale off the south coast of Tenerife, with Mount Teide on the skyline" width="1200" height="797"><figcaption>A short-finned pilot whale off southern Tenerife, with Teide behind. Photo: <a href="https://commons.wikimedia.org/wiki/File:Caladeron_Tropical_-_Globicephala_macrorhynchus.jpg">Gustavo A. Pérez</a> · CC BY-SA 4.0</figcaption></figure>
 
-Pick an authorised whale-watching boat; the Canary Islands government licenses operators and sets rules on distance and approach. Our guide to [whale and dolphin watching in Tenerife](/en/blog/whale-and-dolphin-watching-tenerife) covers where and when to go.
+- **Short trips of about 2 hours:** approx. €25–40 per adult.
+- **Trips of 3 to 5 hours:** with a swim stop and food on board, approx. €40–70.
 
-<figure><img src="/blog/g-c-excursions/pilot-whale-teide.webp" alt="Dorsal fin of a pilot whale off the south coast of Tenerife, with Mount Teide on the skyline" width="1200" height="797"><figcaption>A short-finned pilot whale, with Teide behind. Photo: <a href="https://commons.wikimedia.org/wiki/File:Caladeron_Tropical_-_Globicephala_macrorhynchus.jpg">Gustavo A. Pérez</a> · CC BY-SA 4.0</figcaption></figure>
+You see pilot whales on almost every trip, but they're wild animals and no boat can guarantee them. Early departures usually have calmer seas and the prettiest light for photos.
+
+Choose a boat licensed for whale watching: the Canary Islands Government regulates how close boats can get and how long they can stay with the animals. Everything about where and when to go is in our guide to [whale and dolphin watching in Tenerife](/en/blog/whale-and-dolphin-watching-tenerife).
 
 ## Boat trips and catamarans
 
-A boat trip in Tenerife can mean anything from a little fishing boat to a big catamaran with music, a bar and water slides. Most combine dolphin spotting with a swim in a quiet bay, often beneath the cliffs of Los Gigantes. Sailing trips and private charters cost more but make for a calmer day on the water.
+A boat trip in Tenerife might be a fishing boat, a sailing yacht or a large catamaran with music and a bar. Most combine wildlife spotting with a swim in a sheltered cove, often beneath the cliffs of [Los Gigantes](/en/tenerife/los-gigantes). Sailing trips and private charters cost more but are calmer.
 
-A half-day catamaran trip with food and drinks usually costs around €40–80 per adult; private charters start in the hundreds. The Atlantic can be lumpy, so if you're prone to seasickness, sit at the back, keep your eyes on the horizon and take tablets beforehand.
+The Atlantic moves. If you get seasick, sit at the back, look at the horizon and take something before boarding. The sea is usually calmer in the morning than in the afternoon.
 
-## La Gomera day trip
+A half-day catamaran trip with food and drinks usually costs €40–80 per adult. Private boats start at several hundred euros, though split between a group of friends or a family they can work out reasonably. Bring swimwear, a towel, sun cream and a sweatshirt: it's windier at sea than it looks from the beach.
 
-La Gomera is the green, rugged island you can see from the south coast. Tenerife–La Gomera day trips use the ferry from Los Cristianos harbour, which takes under an hour on the fast boats. You can go independently (ferry ticket plus a hire car or the local bus on La Gomera) or on an organised tour taking in Garajonay National Park, its laurel forest and the viewpoints.
+## Day trip to La Gomera from Tenerife
 
-Organised tours typically cost around €70–120 including the ferry and lunch. It's a long day, but La Gomera is wild and quiet in a way the south of Tenerife simply isn't.
+La Gomera is the green, rugged island you can see from the south. The ferry leaves from Los Cristianos harbour, and the fast boats take about an hour to San Sebastián de La Gomera.
 
-<figure><img src="/blog/g-c-excursions/la-gomera-harbour.webp" alt="Ferry at the quay in San Sebastián de La Gomera, with Tenerife and Mount Teide across the sea" width="1200" height="900"><figcaption>San Sebastián de La Gomera, looking back at Tenerife. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_Sebastian_harbour_%282163957732%29.jpg">Paul Stephenson</a> · CC BY 2.0</figcaption></figure>
+<figure><img src="/blog/g-c-excursions/la-gomera-harbour.webp" alt="Ferry at the quay in San Sebastián de La Gomera, with Tenerife and Mount Teide across the sea" width="1200" height="900"><figcaption>San Sebastián de La Gomera harbour, looking across to Teide. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_Sebastian_harbour_(2163957732).jpg">Paul Stephenson</a> · CC BY 2.0</figcaption></figure>
 
-## Motorbike, quad and jeep tours
+You can go independently, with a ferry ticket plus a hire car or bus on the island, or on an organised excursion that tours Garajonay National Park, its laurel forest and its viewpoints. If you hire a car in Tenerife, ask whether you can take it on the ferry: it depends on the company. Organised trips usually cost €70–120, with ferry and lunch included. It's a long day, but La Gomera has a calm that the south of Tenerife lacks.
 
-**Jeep safaris** follow mountain roads to Masca, Teide or the west coast in a convoy of 4x4s. Good fun for groups, and you cover a lot of ground in a day.
+## 4x4 safaris, quad bikes and adventure activities
 
-**Quad and buggy tours** stick to tracks and back roads in the hills above the south. They're more about the thrill than the sightseeing. See our guide to [adventure activities in Tenerife](/en/blog/adventure-activities-tenerife).
+- **4x4 safaris:** convoys along mountain roads to Masca, Teide or the west coast. Fun in a group and they cover a lot of ground in a day.
+- **Quads and buggies:** they use tracks and back roads in the southern hills. More about adrenaline than scenery.
+- **Tandem paragliding:** you fly with a pilot from the slopes above the coast, in both the south and the north. The price depends on the take-off height and whether you want photos or video.
+- **Guided hiking:** useful for Masca, Pico Viejo or Anaga if you don't have a car. We cover independent routes in our hiking guide.
 
-**Guided motorbike tours** get you closest to the island's roads. Teide Moto Experience, based in Costa Adeje, runs small-group tours on Voge adventure bikes, with a local guide, fuel, helmet and kit included. You need a valid A2 or A licence, must be at least 21 and need two years' riding experience.
+<figure><img src="/blog/g-c-excursions/paragliders-la-corona.webp" alt="Paragliders flying over the north coast of Tenerife, between a hillside village and the Atlantic" width="1200" height="800"><figcaption>Paragliders over the north coast, near La Corona. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paragliding_In_Tenerife_(65885149).jpeg">Jonas Wagner</a> · CC BY 3.0</figcaption></figure>
 
-- **Teide** (4–5 hours): from Costa Adeje up through Vilaflor to the national park, from around €189.
-- **Costa Sur and Los Gigantes** (3–4 hours): the panoramic roads of the south-west, from around €129.
-- **Icod de los Vinos and Garachico** (5 hours): the ancient dragon tree and the old town rebuilt on lava, from around €159.
-- **Anaga** (full day): laurel forest and mountain roads in the north-east, from around €245.
+## Guided motorbike tours
+
+If you hold a motorcycle licence, a guided tour is the most direct way to enjoy the island's roads. VengaPass lists four routes starting from Costa Adeje, in small groups on Voge trail bikes, with a local guide, fuel, helmet, jacket and gloves included. You need an A2 or A licence, to be 21 and to have two years' riding experience.
+
+- **Teide (4–5 h):** from Costa Adeje to Vilaflor and the national park, from €189.
+- **South coast and Los Gigantes (3–4 h):** scenic roads in the south-west, from €129.
+- **Icod de los Vinos and Garachico (5 h):** the Drago Milenario and the town rebuilt on lava, from €159.
+- **Anaga (full day):** laurel forest and mountain roads in the north-east, from €245.
 
 <div data-block="offer-card" data-slug="tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife"></div>
 
-For routes and tips, read our guide to [riding a motorbike up Teide](/en/blog/ride-motorbike-to-teide-guide).
+<div data-block="offer-card" data-slug="tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas"></div>
 
-## Prices compared
+For the roads and tips on riding independently, see [riding up to Teide by motorbike](/en/blog/ride-motorbike-to-teide-guide).
 
-| Excursion | Duration | Typical price per adult |
+## Tenerife excursion prices
+
+| Excursion | Duration | Rough price per adult |
 |---|---|---|
-| Teide coach tour (no cable car) | 6–8 h | around €30–60 |
-| Teide sunset and stargazing | 5–7 h | around €60–100 |
-| Teide cable car (ticket only) | 1–2 h | book online; check the official price |
-| Whale and dolphin trip | 2–3 h | around €25–50 |
-| Catamaran with lunch | 3–5 h | around €40–80 |
-| La Gomera organised day trip | 10–12 h | around €70–120 |
-| Jeep safari | full day | around €50–90 |
-| Guided motorbike tour | 3 h to full day | from around €129 |
+| Teide by coach (no cable car) | 6–8 h | approx. €30–60 |
+| Teide sunset and stargazing | 5–7 h | approx. €60–100 |
+| Teide cable car (ticket only) | 1–2 h | approx. €40–45 return |
+| Whale and dolphin watching | 2–3 h | approx. €25–50 |
+| Catamaran with lunch | 3–5 h | approx. €40–80 |
+| La Gomera, organised excursion | 10–12 h | approx. €70–120 |
+| 4x4 safari | full day | approx. €50–90 |
+| Guided motorbike tour | 3 h to full day | from €129 |
 
-Children usually pay less, and prices go up in peak season. Always check what's included: hotel pick-up, lunch, drinks and entrance tickets make a big difference.
+Children usually pay less and prices rise in high season. Always compare what each option includes: hotel pick-up, food, drinks and entry tickets make a big difference to the final price.
 
-## Booking direct vs. on the street
+## Booking tips
 
-Street sellers on the promenade often work on commission. Some offer fair prices; others charge more for the same trip, or sell you a cheaper version than the one you think you're getting. To protect yourself:
+- Book a few days ahead at Christmas, Easter and in summer, especially the cable car and sunset trips.
+- Put boat trips at the start of your holiday: if the sea isn't playing ball, you'll have days left to rebook.
+- Check the cancellation policy and whether you get a refund for bad weather.
+- Mix it up: one mountain day, one sea day and one free day is usually the perfect balance.
 
-- Ask for the operator's name and read reviews before paying.
-- Get a written ticket or voucher showing the date, time, meeting point and what's included.
-- Check the cancellation policy, especially for boat trips that depend on the weather.
-- Stick to licensed operators and official meeting points.
+For more ideas, see our page on [things to do in Tenerife](/en/things-to-do-in-tenerife).
 
-## Excursion deals
-
-On VengaPass you can buy vouchers for experiences from local Tenerife businesses, including the guided motorbike tours above. Browse all [experiences and activities](/en/category/experiencias), or find more ideas on our [things to do in Tenerife](/en/things-to-do-in-tenerife) page.
-
-## FAQ
+## Frequently asked questions
 
 ### What is the best excursion in Tenerife?
 
-For most visitors, a trip up Mount Teide is the highlight, ideally at sunset or combined with stargazing. Whale and dolphin watching comes a close second.
+For most people it's the trip up Teide, ideally at sunset or with stargazing. Pilot whale and dolphin watching comes a close second, and La Gomera is the favourite of those who already know the island.
 
 ### How much do Tenerife excursions cost?
 
-Anything from around €25 for a short dolphin trip to over €100 for a full day on La Gomera or a premium stargazing tour. Prices vary by operator and season.
+From about €25 for a short boat trip to over €100 for a full day on La Gomera or a stargazing tour with dinner. Prices vary by company and season.
 
-### Do I need a permit to climb Teide?
+### Do you need a permit to climb Teide on an excursion?
 
-To walk the final path to the summit between 9:00 and 17:00 you need a permit booked in advance on Tenerife ON. It costs €15 for visitors from outside the Canary Islands and €6 for residents of the other islands, and is free for Tenerife residents and under-14s. The cable car and most of the park don't require one.
+For the final stretch to the crater, yes, and it's booked separately on Tenerife ON. Non-residents pay for it. The cable car and most of the park don't need a permit.
 
-### Can I do a day trip to La Gomera from Tenerife?
+### Can you visit La Gomera in a day from Tenerife?
 
-Yes. Ferries leave from Los Cristianos and the crossing takes under an hour on the fast boats. Join an organised tour or hire a car when you arrive.
+Yes. The ferry leaves from Los Cristianos and the fast boats take about an hour. You can join an organised excursion or hire a car when you arrive.
 
-### Is it cheaper to book excursions on the street?
+### Which excursions are good with children?
 
-Not necessarily. Compare prices online, check exactly what's included and choose a licensed operator with a clear voucher and cancellation policy.
+Short boat trips to see dolphins, Teide with the viewpoints and the cable car, and the theme parks. Avoid very long days and activities with age limits, such as quad bikes or motorbike tours.
 
----
+Already know what you fancy? Book your plan from the [experiences in Tenerife](/en/category/experiencias) offered by local businesses, with vouchers you can buy in a couple of clicks.
 
-Found the trip for you? [Browse VengaPass experiences](/en/shop) and book with local operators.
-
-*Cover photo: [Carlos Teixidor Cadenas](https://commons.wikimedia.org/wiki/File:Cabina_del_Telef%C3%A9rico_del_Teide,_isla_de_Tenerife,_Canarias,_Espa%C3%B1a.jpg) · CC BY-SA 4.0*
+*Cover photo: [Carlos Teixidor Cadenas](https://commons.wikimedia.org/wiki/File:Cabina_del_Teleférico_del_Teide,_isla_de_Tenerife,_Canarias,_España.jpg) · CC BY-SA 4.0*

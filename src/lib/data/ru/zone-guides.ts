@@ -294,7 +294,7 @@ export const guides: ZoneGuidesT = {
           ],
           links: [
             { href: "/tenerife/puerto-de-la-cruz/restaurantes", label: "Рестораны Пуэрто-де-ла-Крус" },
-            { href: "/blog/guachinches-tenerife-que-son", label: "Что такое гуачинче?" },
+            { href: "/blog/mejores-guachinches-tenerife-por-zonas", label: "Что такое гуачинче?" },
           ],
         },
         {
@@ -345,7 +345,7 @@ export const guides: ZoneGuidesT = {
           links: [
             { href: "/tenerife/la-orotava/restaurantes", label: "Рестораны и гуачинче в Ла-Оротаве" },
             { href: "/tenerife/la-orotava/bebidas", label: "Дегустации вина в Ла-Оротаве" },
-            { href: "/blog/guachinches-tenerife-que-son", label: "Гид по гуачинче" },
+            { href: "/blog/mejores-guachinches-tenerife-por-zonas", label: "Гид по гуачинче" },
           ],
         },
         {

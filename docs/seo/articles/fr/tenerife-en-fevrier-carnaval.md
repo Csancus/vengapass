@@ -2,111 +2,134 @@
 group: g-carnival
 lang: fr
 slug: tenerife-en-fevrier-carnaval
-title: "Tenerife en février : carnaval, météo et idées de sorties"
-metaTitle: "Tenerife en février : carnaval, météo et que faire"
-metaDescription: "Tenerife en février : températures, eau de mer, carnaval de Santa Cruz, idées pour les vacances d'hiver, où dormir et où sortir. Le guide d'un local."
-excerpt: "Soleil doux, eau à 19 °C et le plus grand carnaval d'Europe : tout ce qu'il faut savoir pour passer les vacances d'hiver à Tenerife en février."
-coverKey: club
+title: "Carnaval de Santa Cruz de Tenerife 2027 : dates, programme, conseils"
+metaTitle: "Carnaval de Santa Cruz de Tenerife 2027 : dates et guide"
+metaDescription: "Carnaval de Santa Cruz de Tenerife 2027 : dates annoncées, élection de la Reine, cavalcade, coso, Carnaval de jour, où dormir, comment circuler, quoi emporter."
+excerpt: "Le Carnaval de Santa Cruz de Tenerife 2027 est décalé : la fête dans la rue a lieu du 19 au 28 février. Ce qu’il faut voir, où dormir et comment le vivre pour un séjour à Tenerife en février."
 cover: /blog/g-carnival/santa-cruz-carnival-parade.webp
 coverAlt: "Danseuses de comparsa en costumes à plumes roses et orange, défilé nocturne du carnaval de Santa Cruz"
 category: "Que faire"
-tags: ["février", "carnaval", "vacances d'hiver", "météo", "Santa Cruz"]
-publishedAt: 2026-12-09
-relatedOffers: []
-primaryKeyword: "tenerife en février"
-secondaryKeywords: ["carnaval tenerife", "carnaval de santa cruz de tenerife", "carnaval tenerife 2027", "tenerife en décembre", "tenerife en janvier", "tenerife en hiver"]
+tags: ["carnaval", "Santa Cruz", "février", "fêtes", "Puerto de la Cruz"]
+publishedAt: "2026-12-11"
+relatedOffers: ["tour-guiado-en-moto-por-anaga-bosques-miradores-y-carreteras-unicas"]
+primaryKeyword: "carnaval de santa cruz de tenerife"
+secondaryKeywords: ["carnaval tenerife", "tenerife en février", "carnaval tenerife 2027", "carnaval de santa cruz de tenerife 2027", "date carnaval tenerife 2027", "carnaval puerto de la cruz"]
 ---
 
-Partir à Tenerife en février, c'est troquer la grisaille contre 20 degrés, des journées de plage et, en prime, l'un des plus grands carnavals du monde. Le mois tombe pendant les vacances d'hiver, ce qui en fait l'une des périodes les plus demandées sur l'île. Voici l'essentiel : la météo réelle (pas celle des brochures), le carnaval de Santa Cruz de Tenerife, les activités en famille, où loger et où sortir.
+Le **carnaval de Santa Cruz de Tenerife** est l’une des plus grandes fêtes du monde et il est classé Fête d’intérêt touristique international. Pendant des semaines, la capitale vit au rythme des murgas, des comparsas et des rondallas, puis la ville entière descend dans la rue déguisée, de jour comme de nuit. En 2027, il y a du nouveau : le calendrier est décalé et la fête dans la rue tombe fin février, ce qui fait de Tenerife en février une destination parfaite.
 
-## Météo et température de l'eau à Tenerife en février
+Dans ce guide, vous trouverez les dates annoncées du carnaval 2027, les événements à ne pas manquer, le carnaval de Puerto de la Cruz, où dormir, comment circuler et que faire les jours libres. Les dates exactes et les horaires sont publiés par la mairie dans le programme officiel : vérifiez-les avant de réserver.
 
-L'hiver à Tenerife n'a rien de tropical, mais il est doux. En février, sur la côte sud (Costa Adeje, Los Cristianos, Las Américas), il fait généralement 20 à 23 °C en journée, avec beaucoup de soleil. Les soirées sont fraîches : prévoyez un pull ou une veste légère pour après le coucher du soleil.
+## Dates du carnaval de Santa Cruz de Tenerife 2027
 
-Au nord (Puerto de la Cruz, La Orotava, La Laguna), il fait quelques degrés de moins et le ciel est plus souvent couvert. Les averses ne sont pas rares, surtout à La Laguna, située en altitude. Tout là-haut, le Teide peut être enneigé : c'est superbe, mais la route du parc peut fermer quelques heures après une chute de neige, et il gèle la nuit.
+Le carnaval suit en général le calendrier du carême, mais en 2027 la mairie de Santa Cruz a décidé de décaler les festivités de deux semaines. La raison est pratique : il n’y avait pas le temps de monter la scène du Recinto Ferial. Selon le calendrier annoncé :
 
-La mer est à sa température la plus basse de l'année, autour de 18 à 19 °C. On se baigne, mais c'est vivifiant. Les enfants et les frileux préféreront les piscines chauffées des hôtels, le Lago Martiánez à Puerto de la Cruz par grand soleil ou les toboggans de Siam Park.
+- **22 janvier :** gala inaugural. C’est le coup d’envoi des concours.
+- **De fin janvier à mi-février :** concours de groupes musicaux, de rondallas, de murgas enfants et adultes, de comparsas et de costumes.
+- **17 février :** gala d’élection de la Reine du carnaval.
+- **19 février :** cavalcade d’ouverture et première nuit de bals dans la rue.
+- **23 février :** mardi gras, avec le coso apoteósico, le grand défilé. Ce jour-là est férié à Santa Cruz.
+- **Jusqu’au 28 février :** bals, Carnaval de jour et week-end de la piñata, qui clôt la fête.
 
-Vous hésitez sur le mois ? Tenerife en décembre et Tenerife en janvier offrent des conditions très proches, avec des journées un peu plus courtes et l'ambiance de Noël et des Rois.
+Les horaires, les scènes et certains événements peuvent changer : consultez le programme officiel de la mairie et de l’organisme des fêtes quelques semaines avant de partir. Si vous visez les nuits du carnaval, réservez vol et logement au plus vite, car ce sont parmi les semaines les plus demandées de l’année dans la capitale.
 
-<figure><img src="/blog/g-carnival/las-teresitas.webp" alt="La Playa de Las Teresitas vue d'en haut, longue plage dorée protégée par une digue, au pied des collines d'Anaga" width="1200" height="900"><figcaption>Las Teresitas, la plage de Santa Cruz, à dix minutes du carnaval. Photo : <a href="https://commons.wikimedia.org/wiki/File:La_playa_de_Las_Teresitas,_en_la_isla_de_Tenerife._Espa%C3%B1a._Spain.jpg">Carlos Teixidor Cadenas</a> · CC BY 4.0</figcaption></figure>
+<figure><img src="/blog/g-carnival/carnaval-neon-sign.webp" alt="Enseigne lumineuse Carnaval avec le chicharro, le poisson symbole du carnaval de Santa Cruz, allumée la nuit" width="1200" height="900"><figcaption>Le chicharro, symbole du carnaval « chicharrero » de Santa Cruz. Photo : <a href="https://commons.wikimedia.org/wiki/File:Anuncio_luminoso_del_Carnaval_chicharrero_(de_Santa_Cruz_de_Tenerife),_Canarias,_Espa%C3%B1a.JPG">Carlos Teixidor Cadenas</a> · CC BY-SA 4.0</figcaption></figure>
 
-## Le carnaval de Santa Cruz de Tenerife : dates et programme
+## Que voir au carnaval : les grands rendez-vous
 
-Le carnaval de Santa Cruz de Tenerife passe pour l'un des plus grands du monde, et on le compare volontiers à celui de Rio. Pendant plusieurs semaines, la capitale vit au rythme des murgas (chœurs satiriques), des comparsas (troupes de danse aux rythmes latinos) et des rondallas, avant que la fête n'envahisse la rue.
+Le carnaval de Santa Cruz n’est pas un seul événement, mais une série de rendez-vous différents :
 
-<figure><img src="/blog/g-carnival/carnaval-neon-sign.webp" alt="Enseigne lumineuse Carnaval avec le chicharro, le poisson symbole du carnaval de Santa Cruz, allumée la nuit" width="1200" height="900"><figcaption>Le chicharro, mascotte du carnaval de Santa Cruz de Tenerife. Photo : <a href="https://commons.wikimedia.org/wiki/File:Anuncio_luminoso_del_Carnaval_chicharrero_(de_Santa_Cruz_de_Tenerife),_Canarias,_Espa%C3%B1a.JPG">Carlos Teixidor Cadenas</a> · CC BY-SA 4.0</figcaption></figure>
+- **Murgas :** des groupes déguisés qui chantent des textes satiriques sur l’actualité, la politique locale et la vie quotidienne. Ce sont les préférées du public local ; il existe aussi des murgas d’enfants.
+- **Comparsas :** de grands groupes qui dansent sur des rythmes latinos en costumes de plumes et de paillettes. C’est le visage le plus spectaculaire du carnaval.
+- **Rondallas :** des chœurs accompagnés de guitares, de luths et de bandurrias, la tradition musicale la plus classique.
+- **Gala d’élection de la Reine :** le grand moment. Les candidates défilent dans des costumes immenses, qui pèsent des dizaines de kilos et reposent sur des structures à roulettes. On élit aussi la Reine enfant et la Reine des aînés.
+- **Cavalcade d’ouverture :** le défilé qui lance la fête dans la rue, avec chars, groupes et reines.
+- **Coso apoteósico :** le grand défilé du mardi gras dans les rues du centre.
+- **Bals dans la rue :** chaque soir, le centre devient un immense bal populaire avec scènes, orchestres et DJ jusqu’au petit matin.
+- **Carnaval de jour :** la fête dans la rue en plein jour, plus pratique pour les familles et pour ceux qui ne veulent pas veiller.
+- **Enterrement de la Sardine :** de fausses funérailles avec des « veuves » éplorées qui accompagnent une sardine géante jusqu’au bûcher.
 
-**Les dates du carnaval de Tenerife 2027.** Le carnaval suit le calendrier de Pâques. En 2027, Mardi gras tombe le 9 février et le mercredi des Cendres le 10 février : les temps forts du carnaval de rue se concentrent autour de ces dates. L'Ayuntamiento de Santa Cruz de Tenerife publie le programme officiel (galas, défilés, concerts) quelques semaines à l'avance : consultez-le avant de prendre vos billets d'avion, car certains événements changent de date d'une année sur l'autre.
+Les concours et galas ont lieu au Recinto Ferial, sur billet, et les plus demandés affichent vite complet. Beaucoup sont retransmis par la télévision canarienne, et tout ce qui se passe dans la rue est gratuit.
 
-**Les grands rendez-vous, selon la tradition :**
-- **Les concours** de murgas, comparsas et agrupaciones musicales, qui animent les soirées des semaines précédentes.
-- **Le gala d'élection de la Reine du carnaval**, avec des costumes spectaculaires qui pèsent parfois plusieurs dizaines de kilos et reposent sur des structures à roulettes.
-- **La Cabalgata Anunciadora**, le défilé qui lance la fête dans la rue.
-- **Le Carnaval de Día**, un samedi, quand tout le centre-ville se transforme en grande fête en plein jour : l'idéal en famille.
-- **Le Coso**, le grand défilé du Mardi gras, avec chars, troupes et reines.
-- **L'Entierro de la Sardina**, le mercredi des Cendres : un faux enterrement où des « veuves » éplorées (souvent des hommes déguisés) escortent une sardine géante en carton jusqu'au bûcher.
-- **Le week-end de la Piñata**, qui prolonge la fête après les Cendres.
+## Un peu d’histoire du carnaval chicharrero
 
-Rien n'oblige à se déguiser, mais à Santa Cruz presque tout le monde joue le jeu, touristes compris. Prévoyez votre costume avant de partir ou trouvez-en un sur place.
+On fête le carnaval à Santa Cruz depuis des siècles, mais la fête telle qu’on la connaît a pris forme au XXe siècle. Sous la dictature, quand le carnaval était interdit en Espagne, la ville a continué de le célébrer sous un autre nom : les Fêtes d’hiver. Cet entêtement fait partie de la fierté locale.
 
-**Les autres carnavals.** Puerto de la Cruz organise son propre carnaval, plus intime et très populaire, avec sa célèbre course en talons hauts, la « Mascarita Ponte Tacón ». Los Cristianos et d'autres communes ont aussi leurs défilés, souvent quelques semaines après ceux de la capitale.
+En 1980, il a été classé Fête d’intérêt touristique international, et en 1987 un concert de Celia Cruz dans la rue a réuni une foule si immense qu’il est entré dans le Livre Guinness des records. Depuis, le carnaval est le grand symbole d’identité de la capitale.
 
-<figure><img src="/blog/g-carnival/puerto-de-la-cruz-carnival.webp" alt="Groupes costumés et spectateurs dans une rue de Puerto de la Cruz pendant le défilé du carnaval" width="1200" height="789"><figcaption>Le coso du carnaval de Puerto de la Cruz. Photo : <a href="https://commons.wikimedia.org/wiki/File:CosoPuertodelaCruz2008.jpg">Pamela Heywood</a> · CC BY 2.0</figcaption></figure>
+Le mot « chicharrero » vient du surnom des habitants de Santa Cruz, les chicharreros, en référence au chicharro, le chinchard : selon l’explication la plus répandue, un poisson modeste que l’on mangeait beaucoup en ville. C’est pourquoi le poisson apparaît sur les enseignes, les affiches et les costumes. Et chaque édition a un thème différent qui inspire la décoration, les affiches et beaucoup de déguisements : celui de 2027 tourne autour de Rome.
 
-## Que faire pendant les vacances d'hiver à Tenerife
+## Le carnaval de Puerto de la Cruz et des autres communes
 
-Février se prête parfaitement à un séjour entre fête et nature :
+[Puerto de la Cruz](/fr/tenerife/puerto-de-la-cruz) a son propre carnaval, plus petit et très populaire, avec des traditions comme la Mascarita Ponte Tacón, une course d’hommes en talons hauts que le public adore. Il a généralement lieu à d’autres dates que celui de la capitale, si bien qu’on peut souvent vivre les deux. Consultez son programme, car il change chaque année.
 
-- **Le Teide sous la neige.** Un tableau saisissant : la lave noire et le sommet blanc. Vérifiez l'état des routes et du téléphérique avant de monter.
-- **Les amandiers en fleur.** De fin janvier à février, les amandiers fleurissent sur les hauteurs, notamment autour de Santiago del Teide, où un sentier est même consacré à cette floraison.
-- **La randonnée.** Février est l'un des meilleurs mois pour marcher : ni trop chaud ni trop froid. Voir notre [guide pratique pour randonner à Tenerife](/fr/blog/randonnee-tenerife-plus-beaux-sentiers).
-- **Baleines et dauphins.** Les globicéphales vivent toute l'année entre Tenerife et La Gomera : l'excursion fonctionne aussi en hiver.
-- **En famille.** Loro Parque à Puerto de la Cruz, Siam Park à Costa Adeje, la plage de Las Teresitas, les piscines naturelles par mer calme. Plus d'idées pour des [vacances à Tenerife en famille](/fr/tenerife-en-famille).
-- **Les jours de pluie.** Musées de Santa Cruz et de La Laguna, marchés, spa : notre page [que faire à Tenerife quand il pleut](/fr/tenerife-quand-il-pleut) vous dépanne.
+<figure><img src="/blog/g-carnival/puerto-de-la-cruz-carnival.webp" alt="Groupes costumés et spectateurs dans une rue de Puerto de la Cruz pendant le défilé du carnaval" width="1200" height="789"><figcaption>Le défilé du carnaval de Puerto de la Cruz. Photo : <a href="https://commons.wikimedia.org/wiki/File:CosoPuertodelaCruz2008.jpg">Pamela Heywood</a> · CC BY 2.0</figcaption></figure>
 
-Pour une vue d'ensemble, voyez aussi notre [itinéraire de 4 ou 7 jours à Tenerife](/fr/blog/que-faire-a-tenerife).
+La Laguna, Los Cristianos et d’autres communes organisent aussi défilés et bals, souvent dans les semaines qui suivent. Vous trouverez le reste du calendrier festif dans notre liste des [fêtes de Tenerife](/fr/tenerife/top-10/fetes-et-festivals-de-tenerife).
 
-## Où dormir pour le carnaval de Tenerife
+## Où dormir pendant le carnaval
 
-**À Santa Cruz.** Pour vivre le carnaval à fond, à pied, de jour comme de nuit. Revers de la médaille : les logements du centre sont pris d'assaut et chers à ces dates, et la musique dure jusqu'à l'aube. Réservez très tôt.
+- **Santa Cruz :** dormir dans le centre de [Santa Cruz de Tenerife](/fr/tenerife/santa-cruz-de-tenerife) permet de rentrer à pied, mais signifie aussi du bruit jusqu’à l’aube. C’est vite complet et les prix montent.
+- **La Laguna :** à environ 30–40 minutes en tramway du centre de Santa Cruz, avec un magnifique centre historique et des nuits plus calmes. Plus d’infos sur [La Laguna](/fr/tenerife/la-laguna).
+- **Le sud :** Los Cristianos, Las Américas et Costa Adeje sont à une heure par l’autoroute. C’est une option si vous voulez la plage le jour et une ou deux nuits de carnaval, mais comptez avec la circulation et un long retour.
+- **Le nord :** Puerto de la Cruz vous permet de vivre son carnaval et de descendre à la capitale en une quarantaine de minutes.
 
-**À La Laguna.** À une demi-heure environ de Santa Cruz en tramway, la ville étudiante est un bon compromis : vous rejoignez facilement la fête et dormez au calme.
+## Comment circuler et conseils pratiques
 
-**Dans le sud.** Si vous voulez la plage le jour et le carnaval une ou deux soirées, restez à Costa Adeje ou à Los Cristianos. Les bus TITSA renforcent généralement les liaisons vers Santa Cruz pendant les grandes nuits, mais le trajet retour est long et les taxis rares : organisez-le à l'avance. Et ne prenez pas le volant après la fête.
+| Sujet | Ce qu’il faut savoir |
+|---|---|
+| Transports | Tramway et bus (guaguas) renforcent généralement le service les grandes nuits ; laissez la voiture loin du centre |
+| Circulation | Beaucoup de rues du centre sont fermées ; se garer est presque impossible |
+| Météo | En février, environ 20–22 °C le jour sur la côte et autour de 15 °C la nuit |
+| Déguisement | Pas obligatoire, mais presque tout le monde est déguisé |
+| Billets | Galas et concours payants ; la fête dans la rue est gratuite |
+| Enfants | Mieux vaut le Carnaval de jour, le coso et les activités pour enfants |
 
-**Au nord.** Puerto de la Cruz permet de profiter de son propre carnaval et de rejoindre la capitale en environ 40 minutes.
+Quelques conseils de plus :
 
-## Restaurants et soirées pendant le carnaval
+- **Déguisement :** pas besoin de quelque chose d’élaboré ; une perruque et un peu de couleur suffisent. Dans les semaines précédentes, les magasins de la ville vendent costumes et accessoires.
+- **Groupe :** convenez d’un point de rendez-vous, car avec autant de monde le réseau mobile sature.
+- **Objets de valeur :** prenez le strict nécessaire, dans une poche fermée, avec une pièce d’identité.
+- **Eau :** alternez eau et alcool, mangez avant de sortir et ne prenez pas le volant après la fête.
 
-Pendant les grandes nuits, des stands de rue servent bocadillos, brochettes et boissons, et les terrasses débordent dans le centre de Santa Cruz. Les restaurants sont pleins aux heures de pointe : réservez, ou dînez tôt, à la française : les tables se libèrent plus facilement. Entre deux défilés, c'est l'occasion de goûter la cuisine canarienne : papas arrugadas, carne de fiesta, poisson grillé (voir [que manger à Tenerife](/fr/blog/que-manger-a-tenerife-specialites)).
+## Manger et sortir pendant le carnaval
 
-Côté sorties, le carnaval se vit surtout dans la rue ; le reste de l'année, la vie nocturne se concentre à Playa de las Américas et à La Laguna. Notre page [Tenerife la nuit](/fr/tenerife-la-nuit) vous donne les bonnes adresses.
+Les soirs de fête, le centre se remplit de stands qui vendent sandwichs, grillades et boissons. Si vous voulez dîner assis, réservez ou dînez tôt, avant que la fête ne batte son plein : les restaurants du centre sont pris d’assaut. Pour vous repérer par zones, consultez [où manger à Tenerife](/fr/ou-manger-a-tenerife), et pour savoir quoi commander, notre guide des [spécialités de Tenerife](/fr/blog/que-manger-a-tenerife-specialites).
 
-Quelques conseils de bon sens : gardez téléphone et papiers dans une poche fermée, buvez de l'eau entre deux verres et convenez d'un point de rendez-vous avec votre groupe, car le réseau mobile sature dans la foule.
+En dehors du carnaval, les nuits de l’île se partagent entre Santa Cruz, La Laguna et Las Américas ; nous vous en parlons dans le guide de la [vie nocturne à Tenerife](/fr/blog/vie-nocturne-tenerife-boites-de-nuit).
 
-## Bons plans pour février à Tenerife
+## Que faire les jours libres
 
-- Réservez vols et hébergement dès l'automne : en février, vacances scolaires et carnaval s'additionnent.
-- Alternez journées de fête et journées de repos, et profitez des [activités et expériences à Tenerife](/fr/categorie/experiencias) et des tables de l'île en dehors des grandes nuits.
-- Sortez des zones les plus touristiques pour manger : le nord de l'île reste plus abordable.
+Entre deux galas, il reste toujours des jours libres, et février est un bon mois pour en profiter. À dix minutes de Santa Cruz, vous avez la plage de Las Teresitas, et juste derrière commencent les forêts et les belvédères de l’Anaga. Le Teide est parfois enneigé et, dans l’ouest, les amandiers sont en fleurs. D’autres idées pour cette période dans notre guide [Tenerife en hiver](/fr/blog/que-faire-a-tenerife-en-hiver).
 
-## FAQ
+<figure><img src="/blog/g-carnival/las-teresitas.webp" alt="La Playa de Las Teresitas vue d’en haut, longue plage dorée protégée par une digue, au pied des collines d’Anaga" width="1200" height="900"><figcaption>Las Teresitas, la plage de Santa Cruz, à dix minutes du centre. Photo : <a href="https://commons.wikimedia.org/wiki/File:La_playa_de_Las_Teresitas,_en_la_isla_de_Tenerife._Espa%C3%B1a._Spain.jpg">Carlos Teixidor Cadenas</a> · CC BY 4.0</figcaption></figure>
 
-### Fait-il assez chaud pour se baigner à Tenerife en février ?
-Oui, surtout au sud, où il fait 20 à 23 °C en journée. L'eau, vers 18 à 19 °C, reste fraîche : parfaite pour une baignade rapide, sinon il y a les piscines chauffées.
+Si vous avez envie de voir l’Anaga autrement, un circuit guidé à moto parcourt ses routes de montagne et ses belvédères, parfait pour une journée de repos entre deux nuits de fête.
 
-### Quand a lieu le carnaval de Tenerife 2027 ?
-Il s'organise autour de Mardi gras (9 février 2027) et du mercredi des Cendres (10 février 2027). Les dates exactes de chaque événement sont publiées par l'Ayuntamiento de Santa Cruz : vérifiez le programme officiel.
+<div data-block="offer-card" data-slug="tour-guiado-en-moto-por-anaga-bosques-miradores-y-carreteras-unicas"></div>
 
-### Faut-il se déguiser pour le carnaval de Santa Cruz ?
-Ce n'est pas obligatoire, mais presque tout le monde se déguise et c'est bien plus drôle. Un simple accessoire suffit pour se fondre dans la fête.
+## Questions fréquentes
 
-### Le carnaval de Tenerife convient-il aux enfants ?
-Oui, en particulier le Carnaval de Día et les défilés de l'après-midi. Les grandes nuits dans le centre sont plutôt réservées aux adultes.
+### Quand a lieu le carnaval de Santa Cruz de Tenerife 2027 ?
 
-Préparez votre séjour avec les [offres VengaPass](/fr/offres-tenerife) : expériences et sorties pour profiter de l'île entre deux défilés.
+Selon le calendrier annoncé par la mairie, le gala inaugural a lieu le 22 janvier et la fête dans la rue se déroule du 19 au 28 février 2027, avec le coso le mardi 23. Vérifiez horaires et événements dans le programme officiel.
 
-*Vous tenez un restaurant, un bar ou une activité à Tenerife ? Faites-vous connaître des visiteurs du carnaval et de toute l'année sur [VengaPass pour les professionnels](/fr/professionnels).*
+### Pourquoi le carnaval 2027 est-il plus tard que d’habitude ?
+
+La mairie a repoussé de deux semaines le début des festivités car il n’était pas possible de monter la scène du Recinto Ferial à temps. C’est pourquoi la fête dans la rue ne coïncide pas cette année avec le mercredi des Cendres.
+
+### Quel est le meilleur jour pour aller au carnaval de Santa Cruz ?
+
+Pour le spectacle, la gala de la Reine et le coso du mardi. Pour l’ambiance, une nuit de bal le week-end. Avec des enfants, le Carnaval de jour.
+
+### Faut-il se déguiser pour le carnaval de Tenerife ?
+
+Ce n’est pas obligatoire, mais presque tout le monde se déguise, visiteurs compris, et on en profite beaucoup plus. Un costume simple ou une perruque suffisent.
+
+### Peut-on voir les galas en direct ?
+
+Oui, avec un billet au Recinto Ferial, mais les plus demandées partent vite. Beaucoup sont retransmises par la télévision canarienne, et la fête dans la rue est gratuite.
+
+Carnaval ou pas, VengaPass propose des [offres à Tenerife](/fr/offres-tenerife) pour manger, sortir et découvrir l’île entre deux fêtes, et d’autres idées pour la soirée dans [que faire à Tenerife le soir](/fr/tenerife-la-nuit).
 
 *Photo de couverture : [Carlos Teixidor Cadenas](https://commons.wikimedia.org/wiki/File:Desfile_del_S%C3%A1bado_de_Carnaval,_en_Santa_Cruz_de_Tenerife.JPG) · CC BY-SA 4.0*

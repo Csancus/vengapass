@@ -2,125 +2,154 @@
 group: g-h-south
 lang: fr
 slug: que-faire-tenerife-sud
-title: "Los Cristianos, Las Américas, Costa Adeje : le guide des stations du sud"
-metaTitle: "Los Cristianos, Las Américas, Costa Adeje : guide du sud"
-metaDescription: "Los Cristianos, Las Américas, Costa Adeje ou Los Gigantes ? Plages, ambiance, sorties en mer et tables : choisissez votre station du sud de Tenerife."
-excerpt: "Village de pêcheurs, quartier de la fête, station confort ou falaises au calme : notre guide des stations du sud de Tenerife pour choisir la vôtre."
-coverKey: costaSur
+title: "Los Cristianos et Playa de las Américas : que faire et où manger"
+metaTitle: "Los Cristianos et Las Américas : que faire, où manger"
+metaDescription: "Que faire à Los Cristianos et Playa de las Américas : plages, port, ferry pour La Gomera, Montaña de Guaza, surf, sorties et où manger, avec prix indicatifs."
+excerpt: "Un ancien village de pêcheurs avec son port et une ville de vacances collée à lui. Que faire dans chacun, où se baigner et où manger sans payer trop cher."
 cover: /blog/g-h-south/las-vistas-los-cristianos.webp
-coverAlt: "Playa de Las Vistas à Los Cristianos : sable clair, parasols bleus et immeubles blancs au pied des collines"
-category: "Zones"
-tags: ["Tenerife sud", "Los Cristianos", "Playa de las Américas", "Costa Adeje", "Los Gigantes"]
-publishedAt: 2026-12-09
-relatedOffers:
-  - tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas
-  - alquiler-de-moto-voge-525-dsx-en-tenerife
-  - tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife
-primaryKeyword: "stations tenerife sud"
-secondaryKeywords: ["tenerife sud", "où loger tenerife sud", "restaurant tenerife sud", "jet ski tenerife sud", "randonnée tenerife sud", "los cristianos", "costa adeje", "playa de las americas"]
+coverAlt: "Transats et parasols bleus sur le large sable de la plage de Las Vistas, avec Los Cristianos derrière"
+category: "Régions"
+tags: ["Los Cristianos", "Playa de las Américas", "sud de Tenerife", "Arona", "plages"]
+publishedAt: "2026-12-11"
+relatedOffers: ["tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas"]
+primaryKeyword: "los cristianos"
+secondaryKeywords: ["que faire tenerife sud", "playa de las americas", "playa de los cristianos", "restaurant los cristianos", "marché los cristianos", "excursion la gomera depuis tenerife", "tenerife sud"]
 ---
 
-Los Cristianos, Playa de las Américas, Costa Adeje : trois stations qui se touchent presque, mais qui ne se ressemblent pas. Sec et ensoleillé presque toute l'année, le sud de l'île concentre l'essentiel des hébergements, des plages aménagées, des sorties en mer et de la vie nocturne. Chaque station y a pourtant son caractère, et bien la choisir change tout le séjour. Voici notre guide, station par station, Los Gigantes compris.
+**Los Cristianos** était à l’origine un village de pêcheurs. C’est aujourd’hui l’un des pôles touristiques du sud, mais il a gardé son air de port. Les ferries partent pour La Gomera, les barques restent amarrées au quai et la promenade est animée du petit-déjeuner jusqu’au soir. Si vous cherchez que voir à Los Cristianos, voici ses plages, ses balades et ses excursions, ainsi que ce que propose Playa de las Américas, qui commence juste là où finit le village.
 
-## Stations du sud de Tenerife : laquelle choisir ?
+À la fin, vous verrez où manger dans chaque zone, quoi commander et combien ça coûte, plus quelques conseils pour vous déplacer sans voiture.
 
-En résumé : Los Cristianos est le village de pêcheurs devenu petite ville, Playa de las Américas l'adresse de la fête, Costa Adeje celle du confort, et Los Gigantes celle des falaises et du calme. Les trois premières se touchent presque et se rejoignent à pied par le front de mer ; Los Gigantes est à une quarantaine de minutes plus à l'ouest.
+## Los Cristianos et Las Américas : qui est où
 
-### Los Cristianos
+Los Cristianos appartient à la commune d’Arona. Il occupe une baie abritée du vent par la Montaña de Guaza, un ancien volcan au sommet plat. Près de la mer, tout est plat et compact, ce qui plaît beaucoup aux familles, aux seniors et à ceux qui passent tout l’hiver ici.
 
-Ancien village de pêcheurs, Los Cristianos a gardé un port actif et une vraie vie locale, avec beaucoup de résidents à l'année, dont une importante communauté italienne.
+Playa de las Américas s’étend vers l’ouest. Née dans les années soixante et soixante-dix comme zone hôtelière, elle se partage entre Arona et Adeje, le Barranco del Rey servant de frontière. Au-delà commence Costa Adeje, qui a [son propre guide](/fr/blog/que-faire-costa-adeje).
 
-**À faire :**
-- **La promenade du front de mer**, de la Playa de Los Cristianos, en plein centre et abritée par le port, jusqu'à la **Playa de Las Vistas**, grande plage de sable clair très prisée des familles.
-- **Le port**, d'où partent les ferries pour **La Gomera** : la journée sur l'île voisine (forêt de Garajonay, Valle Gran Rey) est un grand classique. C'est aussi un point de départ pour les sorties de pêche et d'observation des cétacés.
-- **La Montaña de Guaza**, qui domine la ville : une randonnée courte mais en plein soleil, avec vue sur toute la côte. Partez tôt.
-- **La plongée** : plusieurs centres proposent baptêmes et sorties depuis le port.
+Pour vous repérer, quatre points fixes :
 
-Los Cristianos convient bien aux familles et à ceux qui aiment flâner en ville le soir. Restaurants, sorties et bons plans : voir [que faire à Los Cristianos](/fr/tenerife/los-cristianos).
+- **Le port de Los Cristianos**, avec les ferries et les bateaux d’excursion.
+- **La plage de Los Cristianos**, à côté du port.
+- **La plage de Las Vistas**, entre Los Cristianos et Las Américas.
+- **La promenade du front de mer**, qui relie tout et continue jusqu’à Las Américas et Costa Adeje.
 
-### Playa de las Américas
+L’aéroport de Tenerife Sud est à une vingtaine de minutes par la TF-1. Plus d’infos dans notre guide de [Los Cristianos](/fr/tenerife/los-cristianos).
 
-Collée à Los Cristianos, Playa de las Américas est la station la plus animée de l'île.
+## Que voir à Los Cristianos : port et plages
 
-**En journée**, on profite des plages de **Troya** et du **Camisón**, des écoles de surf (les vagues de Las Américas comptent parmi les plus réputées du sud) et des activités nautiques : jet ski, parachute ascensionnel, sorties en bateau. Le jet ski à Tenerife sud part souvent de cette côte ou de Puerto Colón, tout proche.
+**Le port.** C’est le cœur du village. Le matin, on y voit les barques de pêche, les ferries qui font la navette avec La Gomera et les bateaux d’excursion. Un bon point de départ pour la balade.
 
-**Le soir**, l'ambiance change : restaurants et bars le long de l'avenue, puis la fête autour des **Verónicas** et du centre commercial **Starco**, les deux hauts lieux historiques de la nuit à Tenerife. Pour le shopping, c'est la **Golden Mile**, l'avenue commerçante qui file vers Costa Adeje.
+**La plage de Los Cristianos.** Sable clair, eau calme grâce au port et aux digues, et tout à portée de main : douches, transats et terrasses. Idéale avec des enfants.
 
-On vient ici pour se divertir plus que pour l'authenticité, et la station l'assume.
+**La plage de Las Vistas.** Environ 850 mètres de sable doré protégés par des épis, avec une eau presque toujours calme. Elle est accessible aux personnes à mobilité réduite, avec fauteuils amphibies et aide à la baignade. C’est l’une des plages les plus confortables du sud.
 
-<figure><img src="/blog/g-h-south/playa-de-las-americas.webp" alt="Plage et promenade de Playa de las Américas, avec ses brise-lames et ses hôtels sous un ciel du soir" width="1200" height="790"><figcaption>Le front de mer de Playa de las Américas, en fin de journée.</figcaption></figure>
+**La promenade.** Plate et longue, parfaite pour marcher au coucher du soleil. Comptez une demi-heure à pas tranquille jusqu’à Playa de las Américas.
 
-### Costa Adeje
+<figure><img src="/blog/g-h-south/los-cristianos-beach-port.webp" alt="Transats sur la plage de Los Cristianos, avec un grand ferry inter-îles amarré au port derrière" width="1200" height="490"><figcaption>La plage et le port, côte à côte, à Los Cristianos. Photo : <a href="https://commons.wikimedia.org/wiki/File:At_Tenerife_2023_487_-_Volcan_de_Teno_and_Ragnarok_at_the_Port_of_Los_Cristianos_behind_Playa_Honda.jpg">Mike Peel (www.mikepeel.net)</a> · CC BY-SA 4.0</figcaption></figure>
 
-Au nord de Las Américas, Costa Adeje joue la carte du haut de gamme : grands hôtels, plages soignées et restaurants avec vue.
+## Excursions depuis Los Cristianos
 
-**À ne pas manquer :**
-- **Playa del Duque**, son sable doré et son ambiance chic, puis **Fañabé** et **Torviscas**, plus familiales.
-- **Puerto Colón**, la marina d'où partent catamarans, voiliers et bateaux d'observation des baleines et des dauphins.
-- **La Caleta**, ancien village de pêcheurs, ses petites criques et ses restaurants de poisson.
-- **Siam Park**, le parc aquatique à thème thaïlandais, l'une des attractions les plus fréquentées de l'île.
-- **Le Barranco del Infierno**, au-dessus du vieux bourg d'Adeje : un sentier balisé jusqu'à une cascade, payant et sur réservation.
-- **Le parapente** depuis les hauteurs d'Adeje, avec atterrissage sur la côte.
+**Ferry pour La Gomera.** Les ferries rapides rejoignent San Sebastián de La Gomera en 50 minutes à une heure environ. De quoi remplir une journée : la forêt de lauriers de Garajonay, les miradors de Valle Gran Rey et un almogrote, la pâte de fromage de l’île. Si vous avez une voiture de location, demandez d’abord si le loueur autorise la traversée.
 
-Plages, tables et activités quartier par quartier : notre page [Costa Adeje](/fr/tenerife/costa-adeje) regroupe les offres du secteur.
+**Voir les globicéphales et les dauphins.** Dans le bras de mer entre Tenerife et La Gomera vivent toute l’année des globicéphales tropicaux, et les grands dauphins sont fréquents. Les bateaux partent du port. Choisissez-en un agréé qui respecte les distances. On vous explique tout dans le guide de l’[observation des cétacés](/fr/blog/observation-baleines-dauphins-tenerife).
 
-<figure><img src="/blog/g-h-south/playa-del-duque.webp" alt="Eau turquoise et sable doré de Playa del Duque, bordée d'hôtels, à Costa Adeje" width="1200" height="402"><figcaption>Playa del Duque, la plage chic de Costa Adeje. Photo : <a href="https://commons.wikimedia.org/wiki/File:Tenerife_Playa_El_Duque_R03.jpg">Marc Ryckaert</a> · CC BY 3.0</figcaption></figure>
+**Plongée et snorkeling.** La côte entre Los Cristianos et Las Galletas est très prisée des plongeurs. On y voit facilement des tortues, des raies pastenagues et des bancs de poissons. Des baptêmes de plongée sont proposés aux débutants. Ne touchez pas les animaux et ne les nourrissez pas.
 
-### Los Gigantes
+## Montaña de Guaza, Rasca et Arona
 
-À l'ouest, Los Gigantes doit son nom aux falaises qui plongent de plusieurs centaines de mètres dans l'océan. C'est l'un des plus beaux paysages de l'île.
+**Montaña de Guaza.** Classée monument naturel, elle se dresse à côté du village, avec un plateau vers 400 mètres. Le sentier part du bout de Los Cristianos et monte fort au début. Aucune ombre : partez tôt, avec de l’eau et de bonnes chaussures. En haut, toute la côte sud s’étale à vos pieds.
 
-- **En bateau** : le meilleur moyen de voir les falaises de près. Beaucoup de sorties associent la côte, une baignade et l'observation des globicéphales et des dauphins qui vivent entre Tenerife et La Gomera.
-- **La Playa de la Arena**, à Puerto Santiago, jolie plage de sable noir.
-- **Masca**, à une trentaine de minutes par une route en lacets spectaculaire, et le massif de Teno.
+**Phare de Rasca.** Depuis Palm-Mar, une piste plate traverse le Malpaís de Rasca, une réserve naturelle de lave, d’euphorbes cactiformes et de tabaibas, jusqu’au phare de l’extrême sud de l’île. Pas d’ombre non plus.
 
-Los Gigantes se prête aussi très bien à une balade à moto : notre [tour guidé à moto sur la côte sud](/fr/produit/tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas) part de Costa Adeje, passe par Guía de Isora et Santiago del Teide et fait halte face aux falaises (3 à 4 heures, à partir de 129 €, tarif indicatif au moment de la rédaction).
+**Las Galletas.** Ancien village de pêcheurs avec port de plaisance, plage et une ambiance bien plus tranquille. Une belle fin d’après-midi de balade.
 
-<figure><img src="/blog/g-h-south/los-gigantes.webp" alt="Toits et palmiers de Los Gigantes au pied des immenses falaises des Acantilados de Los Gigantes" width="1200" height="798"><figcaption>Le village de Los Gigantes et ses falaises. Photo : <a href="https://commons.wikimedia.org/wiki/File:Acantilados_de_Los_Gigantes_2024-03.jpg">Tuxyso</a> · CC BY-SA 4.0</figcaption></figure>
+**Le bourg d’Arona.** Vers 630 mètres d’altitude, avec des rues paisibles et l’église San Antonio Abad sur la place. On y monte depuis Los Cristianos par la TF-28 puis la TF-51.
 
-## Autres activités à Tenerife sud
+D’autres idées sur la commune dans [que faire à Arona](/fr/tenerife/arona/que-faire).
 
-- **Le Teide** : depuis le sud, la route de Vilaflor monte au parc national en une heure environ. Les motards peuvent aussi y monter avec un guide au départ de Costa Adeje.
-- **El Médano** : le spot de kitesurf et de windsurf, ambiance surf et nature, avec la Montaña Roja et la plage de La Tejita.
-- **Les villages des hauteurs** : Vilaflor, Arona, Adeje, pour découvrir un sud plus rural et plus paisible.
-- **La location de moto** : pour explorer à votre rythme, avec une moto accessible dès le permis A2.
+<figure><img src="/places/arona/montana-de-guaza.webp" alt="La Montaña de Guaza, au sommet plat, au-dessus de la côte sud près de Los Cristianos" width="1200" height="546"><figcaption>La Montaña de Guaza abrite la baie de Los Cristianos du vent. Photo : <a href="https://commons.wikimedia.org/wiki/File:Monta%C3%B1a_de_Guaza,_Tenerife,_Espa%C3%B1a,_2022-01-07,_DD_01.jpg">Diego Delso</a> · CC BY-SA 4.0</figcaption></figure>
 
-Pour comparer les [excursions à Tenerife et leurs prix](/fr/blog/activites-excursions-tenerife), voyez notre sélection ; côté océan, notre guide de la [plongée à Tenerife](/fr/blog/plongee-snorkeling-jet-ski-tenerife) couvre aussi le snorkeling et le jet ski.
+## Que faire à Playa de las Américas
 
-## Restaurants du sud de Tenerife
+Las Américas est plus grande, plus animée et davantage tournée vers le tourisme de masse, mais elle a ses atouts :
 
-Le choix de restaurants à Tenerife sud est immense et très international : italien (excellent à Los Cristianos), espagnol, asiatique, britannique. Pour manger canarien, quelques pistes :
+- **Surf.** Des vagues de récif le long de la promenade et des écoles pour débuter. Tôt le matin, vous verrez les surfeurs du coin.
+- **Plages de Troya et d’El Camisón.** Sable, transats et paillotes, avec une eau plus calme que dans les zones de vagues.
+- **Siam Park.** Le grand parc aquatique du sud est à quelques minutes en voiture, déjà sur Costa Adeje.
+- **Promenade et boutiques.** Le front de mer continue vers Costa Adeje et regorge de centres commerciaux.
 
-- **Les ports de pêche** : La Caleta, Los Abrigos et Las Galletas sont réputés pour leur poisson du jour.
-- **Les villages des hauteurs** : à Arona, à Vilaflor ou dans l'arrière-pays d'Adeje, on trouve des tables canariennes traditionnelles à prix plus doux.
-- **Les bords de mer** : Playa del Duque et La Caleta pour dîner avec vue, plus cher.
+Toute la zone sur notre page [Playa de las Américas](/fr/tenerife/playa-de-las-americas).
 
-Fuyez les cartes traduites en six langues avec photos des plats aux abords des grandes plages : ce sont rarement les meilleures adresses. Les prix varient beaucoup, d'environ 15 € pour un repas simple à bien davantage pour une table gastronomique. Pour savoir quoi commander, lisez notre guide des [spécialités de Tenerife](/fr/blog/que-manger-a-tenerife-specialites).
+<figure><img src="/blog/g-h-south/playa-de-las-americas.webp" alt="Plage et promenade de Playa de las Américas, avec ses brise-lames et ses hôtels sous un ciel du soir" width="1200" height="790"><figcaption>Le front de mer de Playa de las Américas, à une demi-heure à pied de Los Cristianos. Photo : <a href="https://commons.wikimedia.org/wiki/File:Playa_de_las_Am%C3%A9ricas.jpg">kallerna</a> · Public domain</figcaption></figure>
 
-## Sorties le soir dans le sud
+## Sortir le soir dans le sud
 
-- **Playa de las Américas** : bars, clubs et pubs autour des Verónicas et de Starco, jusqu'au petit matin le week-end.
-- **Costa Adeje** : bars à cocktails, rooftops et lounges, ambiance plus posée.
-- **Los Cristianos** : terrasses et bars de quartier, soirées tranquilles.
+Los Cristianos est calme le soir : terrasses sur la promenade, pubs avec le foot à la télé, bars avec musique live et quelques bars à cocktails près du port. La plupart ferment vers minuit ou un peu après.
 
-Quelques précautions : surveillez votre verre, prenez les taxis officiels et ignorez les rabatteurs. Plus d'idées pour [sortir le soir à Tenerife](/fr/tenerife-la-nuit).
+Si vous voulez danser tard, la zone de Las Verónicas, à Las Américas, concentre discothèques et bars de nuit, avec plus d’ambiance le week-end et en haute saison. D’autres idées dans [que faire à Tenerife le soir](/fr/tenerife-la-nuit) et dans notre guide de la [vie nocturne](/fr/blog/vie-nocturne-tenerife-boites-de-nuit).
 
-## FAQ
+## Où manger à Los Cristianos et Las Américas
 
-### Quelle est la meilleure station de Tenerife sud ?
-Costa Adeje pour le confort et les belles plages, Los Cristianos pour les familles et l'ambiance de petite ville, Playa de las Américas pour la fête, Los Gigantes pour le calme et les paysages.
+**Sur la promenade et près du port.** Le grand classique : poisson du jour à la plancha, calamars, poulpe, patelles au mojo vert et paella, avec des papas arrugadas et une boisson fraîche.
 
-### Peut-on profiter du sud de Tenerife sans voiture ?
-Plages, sorties en mer, plongée et vie nocturne sont accessibles à pied ou en bus entre Los Cristianos, Las Américas et Costa Adeje. Pour le Teide, optez pour une excursion organisée.
+**Une rue en retrait.** Dans les vieilles rues de Los Cristianos, autour de la place de l’église, des bars de cuisine canarienne moins chers et plus fréquentés par les gens du coin : chèvre, lapin au salmorejo, fromage grillé au mojo et potaje (soupe de légumes).
 
-### Peut-on faire de la randonnée dans le sud de Tenerife ?
-Oui : Montaña de Guaza, Montaña Roja à El Médano, Barranco del Infierno sur réservation et pinèdes de Vilaflor. Partez tôt, la chaleur arrive vite.
+**Italiens et cuisine du monde.** Une grande communauté italienne vit dans le sud, et ça se voit aux pizzerias et aux trattorias. On trouve aussi de la cuisine indienne, asiatique, des grills et des cafés à l’anglaise.
 
-### Où voir les dauphins dans le sud ?
-Au départ de Los Gigantes, de Puerto Colón ou de Los Cristianos. Globicéphales et grands dauphins vivent toute l'année au large de la côte ouest.
+**Las Américas.** Beaucoup de cartes internationales et de menus d’appel. En vous éloignant des rues les plus fréquentées, vous trouverez du bon poisson et des grillades.
 
-Envie d'explorer le sud ? Découvrez les [offres VengaPass à Tenerife](/fr/offres-tenerife), dont nos tours à moto et la location au départ de Costa Adeje.
+**Petits-déjeuners, cafés et glaces.** Los Cristianos se lève tôt. Les cafés de la promenade et des rues voisines servent aussi bien un café au lait avec une tartine à la tomate qu’un English breakfast complet, et beaucoup de résidents d’hiver ont déjà leur table attitrée. Commandez un barraquito, le café en couches au lait concentré typique de Tenerife. L’après-midi, les glaciers de la promenade font le plein : cherchez les parfums locaux, comme la banane, le gofio ou l’amande.
 
-*Vous tenez un restaurant, un bar ou une activité dans le sud de Tenerife ? Rejoignez VengaPass : [espace professionnels](/fr/professionnels).*
+L’heure compte aussi. Ici, on déjeune à partir de 13 h 30 et on dîne à partir de 20 h 30, même si, dans les zones touristiques, beaucoup de cuisines servent en continu de midi au soir.
+
+Conseils pour bien tomber :
+
+- Demandez le prix au kilo du poisson entier avant de commander.
+- Demandez quel poisson est arrivé le jour même.
+- Vérifiez si le pain et l’eau sont facturés à part.
+
+| Quoi | Prix indicatif |
+|---|---|
+| Menu du jour en semaine | 10 à 16 € |
+| Plat principal sur la promenade | 14 à 25 € |
+| Poisson entier ou grillade de fruits de mer | 25 à 50 € par personne |
+| Dîner décontracté avec boisson | 20 à 35 € par personne |
+
+## Conseils pratiques
+
+- **Sans voiture :** les bus TITSA relient Los Cristianos, Las Américas, Costa Adeje et l’aéroport. Par la promenade, presque tout se fait à pied.
+- **Meilleure période :** n’importe quel mois. En hiver, il fait entre 20 et 24 °C la journée et c’est la haute saison.
+- **Soleil :** le sud est sec et ensoleillé. Protection élevée, casquette et eau, même en hiver.
+- **Ferries et bateaux :** à Pâques, en été et à Noël, réservez à l’avance.
+- **Stationnement :** dans le centre de Los Cristianos, il y a peu de places dans la rue et plusieurs parkings payants. Si vous logez à proximité, gardez la voiture pour les excursions.
+- **Marché :** le mardi et le dimanche matin, un marché se tient sur l’avenue Juan Carlos I, près de la mer, avec artisanat, vêtements et souvenirs.
+
+D’autres idées dans le coin avec [que voir dans le sud de Tenerife](/fr/tenerife/top-10/que-voir-dans-le-sud-de-tenerife) et, si vous voyagez avec des enfants, dans nos [sorties en famille à Tenerife](/fr/tenerife-en-famille).
+
+## Questions fréquentes
+
+### Que voir à Los Cristianos en une journée ?
+
+Le port le matin, la plage de Las Vistas à midi et la promenade jusqu’à Las Américas au coucher du soleil. Si vous êtes matinal, montez d’abord à la Montaña de Guaza pour voir la côte d’en haut.
+
+### Peut-on aller à pied de Los Cristianos à Playa de las Américas ?
+
+Oui. La promenade relie les deux zones et le trajet prend une demi-heure à pas tranquille. C’est plat, avec des terrasses tout le long.
+
+### Combien de temps dure le ferry de Los Cristianos à La Gomera ?
+
+Les bateaux rapides mettent entre 50 minutes et une heure jusqu’à San Sebastián de La Gomera. Il y a des départs tous les jours et mieux vaut réserver en haute saison.
+
+### Où manger pas cher à Los Cristianos ?
+
+Une ou deux rues en retrait de la promenade, près de la place de l’église. Vous y trouverez des menus du jour et de la cuisine canarienne moins chers qu’en front de mer.
+
+### Los Cristianos ou Playa de las Américas pour loger ?
+
+Los Cristianos est plus calme, plat et familial. Las Américas a plus de vie nocturne et plus de loisirs. Les deux sont si proches que vous pouvez profiter de l’un et de l’autre.
+
+Envie de voir la côte sud depuis la route ? La balade guidée à moto sur la côte sud monte jusqu’aux falaises de Los Gigantes par des routes panoramiques. Et si vous préférez plage et bonne table, parcourez les [bons plans à Tenerife](/fr/offres-tenerife) des entreprises du sud.
+
+<div data-block="offer-card" data-slug="tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas"></div>
 
 *Photo de couverture : [Tuxyso](https://commons.wikimedia.org/wiki/File:Playa-Las-Vistas-Tenerife-03.jpg) · CC BY-SA 4.0*

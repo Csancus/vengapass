@@ -1,0 +1,272 @@
+[
+ {
+  "group": "g-a-food",
+  "topic": "Canarian food: what to eat in Tenerife (papas arrugadas, mojo, cheese, fish, wine, desserts)",
+  "existingSlugs": {
+   "de": "kanarische-kueche-teneriffa-essen",
+   "en": "tenerife-food-guide-what-to-eat",
+   "es": "comida-tipica-de-tenerife",
+   "fr": "que-manger-a-tenerife-specialites",
+   "it": "cosa-mangiare-a-tenerife-piatti-tipici",
+   "ru": "kanarskaya-kukhnya-chto-poprobovat"
+  },
+  "keepIds": {},
+  "masterExists": true
+ },
+ {
+  "group": "g-b-sights",
+  "topic": "What to see in Tenerife: island-wide top sights and itinerary",
+  "existingSlugs": {
+   "de": "teneriffa-sehenswuerdigkeiten-geheimtipps",
+   "fr": "que-faire-a-tenerife",
+   "it": "cosa-vedere-a-tenerife-itinerario",
+   "ru": "chto-posmotret-na-tenerife"
+  },
+  "keepIds": {},
+  "masterExists": false
+ },
+ {
+  "group": "g-c-excursions",
+  "topic": "Tenerife excursions and activities with typical prices",
+  "existingSlugs": {
+   "de": "teneriffa-aktivitaeten-ausfluege",
+   "en": "best-tenerife-excursions-prices",
+   "fr": "activites-excursions-tenerife",
+   "it": "escursioni-tenerife-prezzi",
+   "ru": "ekskursii-na-tenerife-na-russkom"
+  },
+  "keepIds": {},
+  "masterExists": false
+ },
+ {
+  "group": "g-d-moto",
+  "topic": "Motorbike rental in Tenerife: licence, prices, bike choice, routes",
+  "existingSlugs": {
+   "de": "motorrad-mieten-teneriffa",
+   "es": "alquilar-moto-en-tenerife",
+   "it": "noleggio-moto-scooter-tenerife",
+   "ru": "arenda-mototsikla-tenerife"
+  },
+  "keepIds": {},
+  "masterExists": true
+ },
+ {
+  "group": "g-e-water",
+  "topic": "Water sports and sea activities: jet ski, diving, snorkelling, kayak, surf, boat trips",
+  "existingSlugs": {
+   "de": "teneriffa-schnorcheln-tauchen-surfen",
+   "en": "adventure-activities-tenerife",
+   "es": "actividades-acuaticas-tenerife-moto-de-agua-buceo-kayak",
+   "fr": "plongee-snorkeling-jet-ski-tenerife",
+   "ru": "more-na-tenerife-progulki-yakhty-dayving"
+  },
+  "keepIds": {},
+  "masterExists": true
+ },
+ {
+  "group": "g-f-nightlife",
+  "topic": "Nightlife in Tenerife: Las Américas (Veronicas), Santa Cruz, La Laguna, Puerto de la Cruz",
+  "existingSlugs": {
+   "en": "veronicas-tenerife-nightlife-guide",
+   "it": "discoteche-vita-notturna-tenerife"
+  },
+  "keepIds": {},
+  "masterExists": false
+ },
+ {
+  "group": "g-g-north",
+  "topic": "North Tenerife: Puerto de la Cruz, La Orotava, Garachico, Icod",
+  "existingSlugs": {
+   "de": "puerto-de-la-cruz-tipps",
+   "en": "things-to-do-in-puerto-de-la-cruz",
+   "es": "que-ver-norte-tenerife-orotava-puerto-garachico",
+   "fr": "puerto-de-la-cruz-que-faire",
+   "ru": "sever-tenerife-puerto-de-la-krus-orotava-garachiko"
+  },
+  "keepIds": {},
+  "masterExists": true
+ },
+ {
+  "group": "g-h-south",
+  "topic": "South: Los Cristianos and Playa de las Américas – what to do, where to eat",
+  "existingSlugs": {
+   "en": "los-cristianos-restaurants-bars-things-to-do",
+   "fr": "que-faire-tenerife-sud",
+   "it": "los-cristianos-playa-de-las-americas-cosa-fare",
+   "ru": "yug-tenerife-kosta-adekhe-los-kristianos"
+  },
+  "keepIds": {},
+  "masterExists": false
+ },
+ {
+  "group": "g-i-hiking",
+  "topic": "Hiking in Tenerife: best routes (Anaga, Masca, Teide, Teno), permits, tips",
+  "existingSlugs": {
+   "de": "wandern-teneriffa-schoenste-routen",
+   "fr": "randonnee-tenerife-plus-beaux-sentiers",
+   "ru": "anaga-i-ushchele-maska"
+  },
+  "keepIds": {},
+  "masterExists": false
+ },
+ {
+  "group": "g-carnival",
+  "topic": "Carnival of Santa Cruz de Tenerife 2027 (and Puerto de la Cruz), February trip",
+  "existingSlugs": {
+   "fr": "tenerife-en-fevrier-carnaval",
+   "it": "carnevale-tenerife-2027"
+  },
+  "keepIds": {},
+  "masterExists": false
+ },
+ {
+  "group": "g-capodanno",
+  "topic": "Christmas and New Year in Tenerife: events, weather, what to do",
+  "existingSlugs": {
+   "it": "capodanno-natale-tenerife"
+  },
+  "keepIds": {},
+  "masterExists": false
+ },
+ {
+  "group": "g-de-teneriffa",
+  "topic": "Tenerife with kids: family activities, beaches, parks, practical tips",
+  "existingSlugs": {
+   "de": "teneriffa-mit-kindern"
+  },
+  "keepIds": {},
+  "masterExists": false
+ },
+ {
+  "group": "g-en-best-beach",
+  "topic": "Best beach clubs in Tenerife (by area, no invented venues)",
+  "existingSlugs": {
+   "en": "best-beach-clubs-tenerife"
+  },
+  "keepIds": {},
+  "masterExists": false
+ },
+ {
+  "group": "g-en-best-restaurants",
+  "topic": "Where to eat in Costa Adeje: best restaurant areas and food types",
+  "existingSlugs": {
+   "en": "best-restaurants-costa-adeje"
+  },
+  "keepIds": {},
+  "masterExists": false
+ },
+ {
+  "group": "g-es-donde",
+  "topic": "Where to eat in La Laguna",
+  "existingSlugs": {
+   "es": "donde-comer-en-la-laguna"
+  },
+  "keepIds": {},
+  "masterExists": true
+ },
+ {
+  "group": "g-es-mejores-brunch",
+  "topic": "Best brunch in Tenerife by area",
+  "existingSlugs": {
+   "es": "mejores-brunch-tenerife"
+  },
+  "keepIds": {},
+  "masterExists": true
+ },
+ {
+  "group": "g-es-mejores-guachinches",
+  "topic": "Guachinches in Tenerife: what they are, rules, best areas (merges the old short guachinche explainer)",
+  "existingSlugs": {
+   "es": "mejores-guachinches-tenerife-por-zonas"
+  },
+  "keepIds": {},
+  "masterExists": true
+ },
+ {
+  "group": "g-es-restaurantes",
+  "topic": "Restaurants in Santa Cruz de Tenerife by area",
+  "existingSlugs": {
+   "es": "restaurantes-santa-cruz-de-tenerife"
+  },
+  "keepIds": {},
+  "masterExists": true
+ },
+ {
+  "group": "g-teide-moto",
+  "topic": "Riding up to Teide by motorbike: the four access roads, tips (guided tour offers)",
+  "existingSlugs": {
+   "es": "subir-al-teide-en-moto-guia",
+   "en": "ride-motorbike-to-teide-guide"
+  },
+  "keepIds": {
+   "es": "post-teide-moto-es",
+   "en": "post-teide-moto-en"
+  },
+  "masterExists": false
+ },
+ {
+  "group": "g-delfines",
+  "topic": "Whale and dolphin watching in Tenerife: where, when, responsible boats, prices",
+  "existingSlugs": {
+   "es": "ver-delfines-en-tenerife",
+   "en": "whale-and-dolphin-watching-tenerife"
+  },
+  "keepIds": {
+   "es": "post-delfines-es",
+   "en": "post-delfines-en"
+  },
+  "masterExists": false
+ },
+ {
+  "group": "g-costa-adeje",
+  "topic": "Things to do in Costa Adeje: areas, beaches, activities",
+  "existingSlugs": {
+   "es": "que-hacer-en-costa-adeje-guia",
+   "en": "things-to-do-in-costa-adeje-guide"
+  },
+  "keepIds": {
+   "es": "post-costa-adeje-es",
+   "en": "post-costa-adeje-en"
+  },
+  "masterExists": false
+ },
+ {
+  "group": "g-teide",
+  "topic": "Visiting Mount Teide: cable car, permit for the summit, routes, tips",
+  "existingSlugs": {
+   "es": "excursion-al-teide-guia",
+   "en": "mount-teide-visit-guide"
+  },
+  "keepIds": {
+   "es": "post-teide-es",
+   "en": "post-teide-en"
+  },
+  "masterExists": false
+ },
+ {
+  "group": "g-spa-sur",
+  "topic": "Spa day in south Tenerife: how to choose, prices, what to expect",
+  "existingSlugs": {
+   "es": "spa-sur-de-tenerife-como-elegir",
+   "en": "spa-day-south-tenerife-guide"
+  },
+  "keepIds": {
+   "es": "post-spa-es",
+   "en": "post-spa-en"
+  },
+  "masterExists": false
+ },
+ {
+  "group": "g-invierno",
+  "topic": "Tenerife in winter: weather, what to do from November to March",
+  "existingSlugs": {
+   "es": "que-hacer-en-tenerife-en-invierno",
+   "en": "things-to-do-in-tenerife-in-winter"
+  },
+  "keepIds": {
+   "es": "post-invierno-es",
+   "en": "post-invierno-en"
+  },
+  "masterExists": false
+ }
+]

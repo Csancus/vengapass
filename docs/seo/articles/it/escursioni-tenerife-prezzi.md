@@ -2,135 +2,146 @@
 group: g-c-excursions
 lang: it
 slug: escursioni-tenerife-prezzi
-title: "Escursioni a Tenerife: le migliori e quanto costano"
+title: "Escursioni a Tenerife: le migliori, cosa includono e quanto costano"
 metaTitle: "Escursioni a Tenerife: le migliori e i prezzi"
-metaDescription: "Le migliori escursioni a Tenerife con prezzi indicativi: Teide, balene e delfini, gite in barca, moto e quad, parapendio. Come scegliere e cosa evitare."
-excerpt: "Teide, cetacei, barca, moto, quad e parapendio: le escursioni a Tenerife che valgono davvero, quanto costano più o meno e come scegliere quella giusta."
-coverKey: costaSur
+metaDescription: "Escursioni a Tenerife a confronto: Teide di giorno e con le stelle, cetacei, catamarano, La Gomera, 4x4 e tour in moto, con prezzi indicativi e cosa includono."
+excerpt: "Teide, balene, catamarano, La Gomera o un tour in moto: confrontiamo le escursioni di Tenerife per quello che offrono, per chi sono e quanto costano di solito."
 cover: /blog/g-c-excursions/teide-cable-car.webp
 coverAlt: "Cabina blu della funivia del Teide sopra le colate di lava di Las Cañadas, con le pareti della caldera"
-category: Esperienze
-tags: [escursioni, Teide, balene, barca, moto, parapendio]
-publishedAt: 2026-12-09
-relatedOffers:
-  - tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife
-  - tour-guiado-en-moto-por-anaga-bosques-miradores-y-carreteras-unicas
-  - tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas
-  - tour-guiado-en-moto-a-icod-de-los-vinos-y-garachico-la-ruta-mas-autentica-de-tenerife
-primaryKeyword: escursioni tenerife
-secondaryKeywords: [escursioni a tenerife, escursione teide, escursioni tenerife sud, tenerife attività, balene tenerife, escursioni balene, parapendio tenerife, quad tenerife]
+category: "Esperienze"
+tags: ["escursioni", "Teide", "whale watching", "La Gomera", "attività"]
+publishedAt: "2026-12-11"
+relatedOffers: ["tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife", "tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas"]
+primaryKeyword: "escursioni tenerife"
+secondaryKeywords: ["escursioni a tenerife", "escursione teide", "escursioni tenerife sud", "tenerife attività", "balene tenerife", "parapendio tenerife", "quad tenerife"]
 ---
 
-Le **escursioni a Tenerife** sono tantissime e orientarsi non è facile: sul lungomare di Playa de las Américas ti proporranno di tutto, dal catamarano al quad, dal Teide al parco acquatico. Alcune valgono fino all'ultimo euro, altre si fanno benissimo per conto proprio. In questa guida trovi le **escursioni a Tenerife** più interessanti, divise per tipo, con **prezzi indicativi** (cambiano a seconda dell'operatore, della stagione e di cosa è incluso) e qualche consiglio per scegliere bene. Si parte dal vulcano e si finisce in cielo, con il parapendio.
+In una vacanza di una o due settimane di solito c'è spazio per due o tre giorni di gite, quindi conviene scegliere bene. Le **escursioni a Tenerife** vanno da un'uscita di due ore per vedere i globicefali a una giornata intera a La Gomera, passando per il Teide al tramonto, i safari in 4x4 o un tour guidato in moto.
 
-## Come scegliere tra le escursioni a Tenerife
+Qui confrontiamo le principali per quello che offrono, per chi sono e quanto costano di solito. I prezzi sono indicativi: cambiano in base all'operatore, alla stagione e a cosa è incluso, quindi prendili come riferimento e non come preventivo.
 
-Prima di prenotare, fatti tre domande:
+## Come scegliere tra le escursioni di Tenerife
 
-1. **Posso farcela da solo?** Il Teide e Anaga si visitano benissimo in auto. L'escursione guidata conviene se non hai voglia di guidare, se vuoi qualcuno che ti racconti i posti o se servono attrezzatura e permessi (barca, parapendio, immersioni).
-2. **Cosa è incluso?** Transfer dall'hotel, biglietti (per esempio la funivia), pranzo, attrezzatura, assicurazione. Due escursioni allo stesso prezzo possono essere molto diverse.
-3. **Quanto è grande il gruppo?** Un pullman da 50 persone e un minivan da 8 sono due mondi opposti.
+Prima di prenotare, fatti quattro domande:
 
-Per le **escursioni a Tenerife sud** conta anche il punto di partenza: molte uscite in barca partono da Los Gigantes, Puerto Colón (Costa Adeje) e Los Cristianos, mentre il Teide è a circa un'ora da quasi tutte le località costiere.
+1. **Hai voglia di guidare?** Il Teide e il nord si fanno bene con l'auto a noleggio. Se le strade di montagna non fanno per te, un'escursione guidata ha senso.
+2. **Mare o montagna?** Le barche sono rilassanti ma dipendono dal meteo; la montagna significa quota e fresco.
+3. **Quanto tempo hai?** Mezza giornata ti lascia il pomeriggio libero per la piscina; una giornata intera copre di più, ma con i bambini stanca.
+4. **Gruppo grande o piccolo?** I pullman costano meno; i gruppi ridotti costano di più, ma si fermano dove vuoi e il rapporto è più diretto.
 
-## Teide: di giorno, al tramonto, sotto le stelle
+Guarda anche il punto di ritiro. La maggior parte delle escursioni parte dal sud (Costa Adeje, Las Américas e Los Cristianos) e alcune passano anche da Puerto de la Cruz. Se alloggi in un paesino, forse dovrai raggiungere una fermata.
 
-L'**escursione al Teide** è la più richiesta dell'isola. Le formule principali sono:
+## Escursione sul Teide: di giorno, al tramonto e con le stelle
 
-- **Tour in pullman di mezza giornata o giornata intera**: salita al parco, sosta a Roques de García e ai belvedere, a volte con visita a paesi come Vilaflor o La Orotava. Di solito tra 35 e 70 € senza funivia.
-- **Teide con funivia**: il Teleférico del Teide porta a 3.555 metri. Il biglietto andata e ritorno per i non residenti costa indicativamente intorno ai 40 €; i pacchetti con trasporto e funivia sono più cari. Per arrivare alla vetta (3.715 m) serve un permesso da prenotare con anticipo su Tenerife ON: costa 15 € per i visitatori che arrivano da fuori le Canarie ed è gratis per i residenti a Tenerife e i minori di 14 anni.
-- **Tramonto e stelle**: si sale nel pomeriggio, ci si gode il tramonto sopra il mare di nuvole e poi si osservano le stelle con i telescopi e una guida. Prezzi indicativi tra 50 e 100 €, a seconda di cena e attrezzatura.
+Il Teide è l'escursione che quasi nessuno salta. Ci sono tre versioni principali:
 
-Se vuoi arrivare in vetta, muoviti per tempo: il permesso si prenota su Tenerife ON e conviene farlo con largo anticipo.
+- **Di giorno:** salgono attraverso la pineta fino al parco nazionale, si fermano a belvedere come i Roques de García e lasciano tempo per la funivia, che spesso si paga a parte.
+- **Al tramonto:** arrivano per il calar del sole sul mare di nuvole e a volte includono una cena leggera.
+- **Con le stelle:** uniscono il tramonto a una sessione guidata al telescopio. In quota fa freddo anche d'estate, quindi porta qualcosa di pesante.
 
-## Balene e delfini
+Le escursioni diurne in pullman dal sud costano di solito tra 30 e 60 € per adulto senza funivia; quelle al tramonto e con le stelle tra 60 e 100 €. In autonomia, il Teide si fa benissimo con l'auto a noleggio: sali per Vilaflor e scendi per Chío per non rifare la stessa strada.
 
-Tra Tenerife e La Gomera vive tutto l'anno una popolazione stabile di **globicefali** e **tursiopi**, e in alcuni periodi passano anche altre specie. Le **escursioni per vedere le balene a Tenerife** (in realtà soprattutto globicefali e delfini) sono tra le più semplici e vanno bene per tutti:
+Per mettere piede sulla vetta serve un permesso a parte, a pagamento per i non residenti. Come funzionano funivia e permesso lo spieghiamo nella nostra guida per [visitare il Teide](/it/blog/escursione-teide-funivia-permesso). Informazioni generali sul parco nella pagina del [Parco Nazionale del Teide](/it/tenerife/teide).
 
-- **Uscita breve di 2 ore**: indicativamente 20–40 € a persona.
-- **Uscita di 3–5 ore** con sosta per il bagno, snorkeling e pranzo a bordo: indicativamente 40–80 €.
+## Avvistamento di balene e delfini
 
-Scegli barche autorizzate per l'avvistamento di cetacei, che rispettano distanze e tempi. Partenze principali: Los Gigantes, Puerto Colón, Los Cristianos.
+Tenerife è uno dei posti migliori d'Europa per vedere i cetacei. Il tratto di mare tra Tenerife e La Gomera ospita una popolazione di globicefali che ci vive tutto l'anno, e anche i tursiopi si vedono spesso. Le barche partono da Los Gigantes, da Puerto Colón a Costa Adeje e da Los Cristianos.
 
-<figure><img src="/blog/g-c-excursions/pilot-whale-teide.webp" alt="Pinna dorsale di un globicefalo al largo della costa sud di Tenerife, con il Teide sullo sfondo" width="1200" height="797"><figcaption>Un globicefalo davanti alla costa sud, con il Teide all'orizzonte. Foto: <a href="https://commons.wikimedia.org/wiki/File:Caladeron_Tropical_-_Globicephala_macrorhynchus.jpg">Gustavo A. Pérez</a> · CC BY-SA 4.0</figcaption></figure>
+<figure><img src="/blog/g-c-excursions/pilot-whale-teide.webp" alt="Pinna dorsale di un globicefalo al largo della costa sud di Tenerife, con il Teide sullo sfondo" width="1200" height="797"><figcaption>Un globicefalo al largo del sud di Tenerife, con il Teide sullo sfondo. Foto: <a href="https://commons.wikimedia.org/wiki/File:Caladeron_Tropical_-_Globicephala_macrorhynchus.jpg">Gustavo A. Pérez</a> · CC BY-SA 4.0</figcaption></figure>
 
-## Gite in barca e catamarani
+- **Uscite brevi, di circa 2 ore:** circa 25–40 € per adulto.
+- **Uscite da 3 a 5 ore:** con sosta per il bagno e pranzo a bordo, circa 40–70 €.
 
-Oltre ai cetacei ci sono gite in barca fatte apposta per staccare:
+I globicefali si vedono quasi sempre, ma sono animali selvatici e nessuna barca può garantirli. Le uscite del primo mattino di solito hanno il mare più calmo e la luce più bella per le foto.
 
-- **Catamarano** con open bar, musica e sosta per il bagno: tra 50 e 90 € a persona, di solito.
-- **Barca a vela** in piccoli gruppi: più tranquilla, prezzi simili o un po' superiori.
-- **Noleggio barca privata** con skipper: da qualche centinaio di euro per mezza giornata, conveniente se si è in gruppo.
-- **Gita a La Gomera**: il traghetto parte da Los Cristianos e arriva a San Sebastián in meno di un'ora. Esistono escursioni organizzate di un giorno con bus sull'isola, oppure si può andare da soli e noleggiare un'auto.
+Scegli una barca autorizzata all'avvistamento: il Governo delle Canarie regola la distanza e il tempo che si può passare accanto agli animali. Tutto su dove e quando andare nella nostra guida per [vedere i delfini a Tenerife](/it/blog/balene-e-delfini-tenerife).
 
-Le scogliere di **Los Gigantes** si apprezzano davvero solo dal mare: già questo è un ottimo motivo per salire su una barca.
+## Gite in barca e in catamarano
 
-<figure><img src="/blog/g-c-excursions/la-gomera-harbour.webp" alt="Porto di San Sebastián de La Gomera con un traghetto in banchina e Tenerife con il Teide all'orizzonte" width="1200" height="900"><figcaption>San Sebastián de La Gomera: da qui, nelle giornate limpide, si vede il Teide. Foto: <a href="https://commons.wikimedia.org/wiki/File:San_Sebastian_harbour_(2163957732).jpg">Paul Stephenson</a> · CC BY 2.0</figcaption></figure>
+Una gita in barca a Tenerife può essere un peschereccio, una barca a vela o un grande catamarano con musica e bar. Quasi tutte uniscono l'avvistamento a un bagno in una caletta tranquilla, spesso sotto le scogliere di [Los Gigantes](/it/tenerife/los-gigantes). Le uscite in barca a vela e le barche private costano di più, ma sono più tranquille.
 
-## Moto, quad e buggy
+L'Atlantico si muove. Se soffri il mal di mare, siediti a poppa, guarda l'orizzonte e mangia qualcosa prima di imbarcarti. Al mattino il mare di solito è più calmo che nel pomeriggio.
 
-Se ami i motori, sappi che Tenerife ha alcune delle strade più belle d'Europa.
+Un'uscita di mezza giornata in catamarano con pranzo e bevande costa in genere tra 40 e 80 € per adulto. Le barche private partono da diverse centinaia di euro, ma divise tra un gruppo di amici o una famiglia possono risultare ragionevoli. Porta costume, asciugamano, crema solare e una felpa: in mare tira più vento di quanto sembri dalla spiaggia.
 
-- **Tour guidati in moto**: su VengaPass trovi quattro tour reali con moto Voge e guida locale da Costa Adeje: il [tour in moto al Teide](/it/prodotto/tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife) (4–5 ore, indicativamente 189 €), il [tour per Anaga](/it/prodotto/tour-guiado-en-moto-por-anaga-bosques-miradores-y-carreteras-unicas) (giornata intera, 245 €), il [tour della Costa Sud fino a Los Gigantes](/it/prodotto/tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas) (3–4 ore, 129 €) e il [tour a Icod de los Vinos e Garachico](/it/prodotto/tour-guiado-en-moto-a-icod-de-los-vinos-y-garachico-la-ruta-mas-autentica-de-tenerife) (5 ore, 159 €). Prezzi al momento della pubblicazione. Servono patente adatta, 21 anni e 2 anni di esperienza. L'operatore parla anche italiano.
-- **Quad a Tenerife**: i tour in quad salgono di solito verso le pinete sopra il sud, con percorsi su strada e piste autorizzate. Indicativamente 60–120 € per quad, spesso guidabile in due.
-- **Buggy**: simili ai quad, con posti affiancati. Prezzi paragonabili.
+## Gita a La Gomera da Tenerife
 
-Se preferisci andare da solo, leggi la guida al [noleggio moto e scooter a Tenerife](/it/blog/noleggio-moto-scooter-tenerife).
+La Gomera è l'isola verde e scoscesa che si vede dal sud. Il traghetto parte dal porto di Los Cristianos e con le navi veloci impiega circa un'ora fino a San Sebastián de La Gomera.
 
-## Parapendio
+<figure><img src="/blog/g-c-excursions/la-gomera-harbour.webp" alt="Porto di San Sebastián de La Gomera con un traghetto in banchina e Tenerife con il Teide all'orizzonte" width="1200" height="900"><figcaption>Il porto di San Sebastián de La Gomera, con lo sguardo verso il Teide. Foto: <a href="https://commons.wikimedia.org/wiki/File:San_Sebastian_harbour_(2163957732).jpg">Paul Stephenson</a> · CC BY 2.0</figcaption></figure>
 
-Il **parapendio a Tenerife** è di quelle cose che non si dimenticano: si vola in tandem con un pilota professionista, e non serve nessuna esperienza. Il decollo più conosciuto è a **Ifonche**, sopra Adeje, a oltre 1.000 metri; l'atterraggio è sulla costa, nella zona di La Caleta o Playa Paraíso. Il volo dura di solito 15–25 minuti, a seconda del vento.
+Puoi andarci in autonomia, con biglietto del traghetto e auto a noleggio o autobus sull'isola, oppure con un'escursione organizzata che gira il Parco Nazionale di Garajonay, la sua laurisilva e i suoi belvedere. Se noleggi l'auto a Tenerife, chiedi se puoi portarla sul traghetto: dipende dalla compagnia. Le escursioni organizzate costano di solito tra 70 e 120 €, con traghetto e pranzo inclusi. È una giornata lunga, ma La Gomera ha una calma che il sud di Tenerife non ha.
 
-Prezzi indicativi: 70–150 € per un volo in tandem, con foto e video spesso a pagamento extra. Si vola quasi tutto l'anno, ma il meteo decide: tieni un giorno di margine nel programma.
+## Safari in 4x4, quad e attività d'avventura
 
-<figure><img src="/blog/g-c-excursions/paragliders-la-corona.webp" alt="Parapendii in volo sopra la costa nord di Tenerife, tra un paese sulla scogliera e l'Atlantico" width="1200" height="800"><figcaption>Parapendio sopra la costa nord, in volo da La Corona. Foto: <a href="https://commons.wikimedia.org/wiki/File:Paragliding_In_Tenerife_(65885149).jpeg">Jonas Wagner</a> · CC BY 3.0</figcaption></figure>
+- **Safari in 4x4:** percorrono in carovana strade di montagna verso Masca, il Teide o la costa ovest. Divertenti in gruppo e coprono tanto terreno in un giorno.
+- **Quad e buggy:** vanno su piste e strade secondarie delle medianías del sud. Sono più adrenalina che paesaggio.
+- **Parapendio in tandem:** si vola con un pilota dai pendii sopra la costa, sia al sud sia al nord. Il prezzo dipende dalla quota del decollo e da foto o video.
+- **Trekking guidato:** utile per Masca, il Pico Viejo o Anaga se non hai l'auto. I percorsi in autonomia li trovi nella guida al trekking.
 
-## Tabella prezzi indicativi
+<figure><img src="/blog/g-c-excursions/paragliders-la-corona.webp" alt="Parapendii in volo sopra la costa nord di Tenerife, tra un paese sulla scogliera e l'Atlantico" width="1200" height="800"><figcaption>Parapendii sopra la costa nord, vicino a La Corona. Foto: <a href="https://commons.wikimedia.org/wiki/File:Paragliding_In_Tenerife_(65885149).jpeg">Jonas Wagner</a> · CC BY 3.0</figcaption></figure>
 
-| Escursione | Durata | Prezzo indicativo |
+## Tour guidati in moto
+
+Se hai la patente della moto, un tour guidato è il modo più diretto per goderti le strade dell'isola. Su VengaPass ci sono quattro percorsi con partenza da Costa Adeje, in piccoli gruppi e con moto trail Voge, guida locale, benzina, casco, giacca e guanti inclusi. Richiedono patente A2 o A, 21 anni e due anni di esperienza.
+
+- **Teide (4–5 h):** da Costa Adeje a Vilaflor e al parco nazionale, da 189 €.
+- **Costa sud e Los Gigantes (3–4 h):** strade panoramiche del sud-ovest, da 129 €.
+- **Icod de los Vinos e Garachico (5 h):** il Drago Millenario e il paese ricostruito sulla lava, da 159 €.
+- **Anaga (giornata intera):** laurisilva e strade di montagna nel nord-est, da 245 €.
+
+<div data-block="offer-card" data-slug="tour-guiado-en-moto-al-teide-la-experiencia-definitiva-en-tenerife"></div>
+
+<div data-block="offer-card" data-slug="tour-guiado-en-moto-por-la-costa-sur-de-tenerife-acantilados-los-gigantes-y-carreteras-panoramicas"></div>
+
+Strade e consigli per andare per conto tuo li trovi in [salire sul Teide in moto](/it/blog/salire-sul-teide-in-moto).
+
+## Prezzi delle escursioni a Tenerife
+
+| Escursione | Durata | Prezzo indicativo per adulto |
 |---|---|---|
-| Teide in pullman (senza funivia) | 5–8 h | 35–70 € |
-| Funivia del Teide (A/R, non residenti) | 1–2 h in quota | circa 40 € |
-| Teide al tramonto e stelle | 5–7 h | 50–100 € |
-| Avvistamento cetacei | 2–5 h | 20–80 € |
-| Catamarano con bagno e pranzo | 3–5 h | 50–90 € |
-| Quad o buggy | 2–4 h | 60–120 € |
-| Parapendio in tandem | 15–25 min di volo | 70–150 € |
-| Tour guidato in moto (VengaPass) | 3 h – giornata | 129–245 € |
+| Teide in pullman (senza funivia) | 6–8 h | circa 30–60 € |
+| Teide al tramonto e con le stelle | 5–7 h | circa 60–100 € |
+| Funivia del Teide (solo biglietto) | 1–2 h | circa 40–45 € andata e ritorno |
+| Avvistamento di cetacei | 2–3 h | circa 25–50 € |
+| Catamarano con pranzo | 3–5 h | circa 40–80 € |
+| La Gomera, escursione organizzata | 10–12 h | circa 70–120 € |
+| Safari in 4x4 | giornata intera | circa 50–90 € |
+| Tour guidato in moto | da 3 h a giornata intera | da 129 € |
 
-I prezzi di terzi sono stime basate sulle tariffe tipiche e cambiano spesso: verifica sempre prima di prenotare.
+I bambini di solito pagano meno e in alta stagione i prezzi salgono. Confronta sempre cosa include ciascuna opzione: ritiro in hotel, pranzo, bevande e ingressi cambiano parecchio il prezzo finale.
 
 ## Consigli per prenotare
 
-- **Prenota direttamente** con operatori affidabili o su piattaforme con recensioni verificabili; diffida delle offerte troppo basse sul lungomare.
-- **Leggi le condizioni di cancellazione**: barca e parapendio dipendono dal meteo e un buon operatore rimborsa o sposta la data.
-- **Non riempire troppo il programma**: dopo una giornata sul Teide, il giorno seguente è perfetto per mare e relax.
-- **Porta sempre**: crema solare, acqua, una giacca (in barca e in quota fa più fresco di quanto pensi) e scarpe chiuse.
+- Prenota con qualche giorno d'anticipo a Natale, Pasqua e d'estate, soprattutto la funivia e le uscite al tramonto.
+- Metti le gite in barca all'inizio del viaggio: se il mare non collabora, avrai giorni per spostarle.
+- Controlla la politica di cancellazione e se è previsto il rimborso per maltempo.
+- Alterna: un giorno di montagna, uno di mare e uno libero di solito è l'equilibrio perfetto.
 
-Per una visione d'insieme dell'isola leggi [cosa vedere a Tenerife in 7 giorni](/it/blog/cosa-vedere-a-tenerife-itinerario) e la pagina [cosa fare a Tenerife](/it/cosa-fare-a-tenerife).
-
-## Offerte su escursioni
-
-Al momento le escursioni attive su VengaPass sono i quattro tour guidati in moto e il noleggio di moto Voge 525 DSX e 900 DSX. Le trovi tutte nella categoria esperienze qui sotto, insieme alle nuove attività che si aggiungeranno.
+Per altre idee, guarda la nostra pagina su [cosa fare a Tenerife](/it/cosa-fare-a-tenerife).
 
 ## Domande frequenti
 
 ### Qual è l'escursione migliore a Tenerife?
 
-Per la maggior parte delle persone il Teide, possibilmente al tramonto. Subito dopo l'uscita in barca per vedere i cetacei davanti a Los Gigantes.
+Per la maggior parte delle persone, la salita al Teide, meglio al tramonto o con l'osservazione delle stelle. Subito dopo viene l'avvistamento di globicefali e delfini, mentre La Gomera è la preferita da chi conosce già l'isola.
 
-### Quanto costa un'escursione al Teide?
+### Quanto costano le escursioni a Tenerife?
 
-Indicativamente 35–70 € per un tour in pullman senza funivia, circa 40 € per la sola funivia andata e ritorno, 50–100 € per tramonto e stelle. I prezzi variano.
+Da circa 25 € per una breve uscita in barca a oltre 100 € per una giornata intera a La Gomera o un tour delle stelle con cena. I prezzi variano in base all'operatore e alla stagione.
 
-### Si vedono davvero le balene a Tenerife?
+### Serve un permesso per salire sul Teide con un'escursione?
 
-Si vedono quasi sempre globicefali e delfini, che vivono qui tutto l'anno. Le grandi balene passano solo in alcuni periodi e non sono garantite.
+Per l'ultimo tratto fino al cratere sì, e si prenota a parte su Tenerife ON. È a pagamento per i non residenti. La funivia e la maggior parte del parco non richiedono permessi.
 
-### Serve esperienza per il parapendio?
+### Si può andare a La Gomera in giornata da Tenerife?
 
-No: si vola in tandem con un pilota. Basta seguire le istruzioni al decollo e all'atterraggio. Ci sono limiti di peso che variano a seconda dell'operatore.
+Sì. Il traghetto parte da Los Cristianos e le navi veloci impiegano circa un'ora. Puoi unirti a un'escursione organizzata o noleggiare un'auto all'arrivo.
 
-Pronto a scegliere? Su VengaPass trovi [esperienze a Tenerife](/it/categoria/experiencias) con guide locali, da vivere o da regalare.
+### Quali escursioni vanno bene con i bambini?
 
-*Foto di copertina: [Carlos Teixidor Cadenas](https://commons.wikimedia.org/wiki/File:Cabina_del_Telef%C3%A9rico_del_Teide,_isla_de_Tenerife,_Canarias,_Espa%C3%B1a.jpg) · CC BY-SA 4.0*
+Le brevi uscite in barca per vedere i delfini, il Teide con i belvedere e la funivia, e i parchi a tema. Evita le giornate troppo lunghe e le attività con limiti d'età, come i quad o i tour in moto.
+
+Sai già cosa ti va di fare? Prenota tra le [esperienze a Tenerife](/it/categoria/experiencias) delle attività locali, con voucher che acquisti in un paio di clic.
+
+*Foto di copertina: [Carlos Teixidor Cadenas](https://commons.wikimedia.org/wiki/File:Cabina_del_Teleférico_del_Teide,_isla_de_Tenerife,_Canarias,_España.jpg) · CC BY-SA 4.0*
