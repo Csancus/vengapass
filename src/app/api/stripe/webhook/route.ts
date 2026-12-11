@@ -1,5 +1,5 @@
 import { failOrder, fulfillOrder } from "@/lib/commerce/orders";
-import { findOrderBySession, getOrder, save } from "@/lib/commerce/store";
+import { findOrderBySession, getOrder, patchOrder } from "@/lib/commerce/store";
 import { sessionStripeFee, stripeEnabled, verifyWebhook } from "@/lib/commerce/stripe";
 import type { Order } from "@/lib/types";
 
@@ -42,5 +42,7 @@ export async function POST(req: Request) {
 async function recordFee(order: Order, sessionId: string) {
   if (order.stripeFee != null) return;
   const fee = await sessionStripeFee(sessionId);
-  if (fee != null) await save("order", { ...order, stripeFee: fee });
+  // Payload-only write: a full save of this (possibly stale) copy would reset the row status and break the
+  // fulfilment claim of a concurrent delivery of the same event, issuing the vouchers twice.
+  if (fee != null) await patchOrder(order.id, { stripeFee: fee });
 }

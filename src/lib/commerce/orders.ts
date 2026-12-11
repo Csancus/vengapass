@@ -9,7 +9,7 @@ import { voucherPdfPath } from "./access";
 import { sendSaleNotifications, sendVoucherEmail } from "./emails";
 import { round2, unitPaid, type Priced } from "./pricing";
 import { stripeEnabled } from "./stripe";
-import { allVouchers, claimOrder, findCouponByCode, getOrder, getVoucher, incrementCouponUse, newKey, nextInvoiceNumber, releaseOrder, save, vouchersOfOrder } from "./store";
+import { allVouchers, claimOrder, findCouponByCode, getOrder, getVoucher, incrementCouponUse, newKey, nextInvoiceNumber, releaseCouponUse, releaseOrder, reserveCouponUse, save, saveIf, vouchersOfOrder } from "./store";
 
 const DAY = 86400000;
 
@@ -40,6 +40,8 @@ export interface NewOrderInput {
   marketing?: boolean;
   lang: Lang;
   customerId?: string;
+  /** Set when reserveForCart() succeeded for this cart. */
+  reserved?: boolean;
 }
 
 /** Creates the order as "pendiente" with prices computed on the server. */
@@ -56,6 +58,8 @@ export async function createOrder(priced: Priced, input: NewOrderInput): Promise
     total: priced.total,
     status: "pendiente",
     createdAt: new Date().toISOString(),
+    stockReserved: input.reserved || undefined,
+    couponReserved: (input.reserved && !!priced.coupon) || undefined,
     source: "directo",
     accessKey: newKey(),
     lang: input.lang,
@@ -102,6 +106,8 @@ export async function fulfillOrder(orderId: string): Promise<{ order: Order; vou
 async function issue(order: Order): Promise<{ order: Order; vouchers: Voucher[] }> {
   const now = new Date();
   const holder = (order.gift && order.giftName) || order.customerName;
+  // A previous run that failed after saving vouchers but before marking the order paid: reuse them, never issue twice.
+  const earlier = await vouchersOfOrder(order.id);
   const issued: Voucher[] = [];
   const taken = new Set((await allVouchers()).map((v) => v.code));
   // Re-derive each line's coupon share from the stored totals (same split as at checkout).
@@ -120,7 +126,7 @@ async function issue(order: Order): Promise<{ order: Order; vouchers: Voucher[] 
     lineDisc[idx] = n === eligibleIdx.length - 1 ? round2(left) : round2((disc * lineTotals[idx]) / eligibleSum);
     left = round2(left - lineDisc[idx]);
   });
-  order.items.forEach((item, idx) => {
+  if (!earlier.length) order.items.forEach((item, idx) => {
     const offer = getOfferById(item.offerId);
     const expires = voucherExpiry(now, offer?.validityDays ?? 90);
     for (let u = 0; u < item.qty; u++) {
@@ -141,11 +147,13 @@ async function issue(order: Order): Promise<{ order: Order; vouchers: Voucher[] 
       });
     }
   });
-  for (const v of issued) await save("voucher", v);
+  if (earlier.length) issued.push(...earlier);
+  else for (const v of issued) await save("voucher", v);
   const paid: Order = { ...order, status: "pagado", paidAt: now.toISOString(), failedAt: undefined, invoiceNumber: order.invoiceNumber ?? (await nextInvoiceNumber(now)) };
   await save("order", paid);
-  if (coupon) await incrementCouponUse(coupon.id);
-  for (const item of order.items) await countSold(item.offerId, item.qty);
+  // Reserved at checkout (current orders) → already counted; older orders count here.
+  if (coupon && !order.couponReserved) await incrementCouponUse(coupon.id);
+  if (!order.stockReserved) for (const item of order.items) await countSold(item.offerId, item.qty);
   // Simulated payments never email real people: they only land in the preview outbox.
   const previewOnly = !stripeEnabled;
   await sendVoucherEmail(paid, issued, previewOnly);
@@ -172,10 +180,70 @@ async function countSold(offerId: number, n: number) {
   if (o) o.sold += n;
 }
 
+/** Payment failed / session expired: marks the order failed once and gives back its reserved stock and coupon use. */
 export async function failOrder(orderId: string) {
   const order = await getOrder(orderId);
   if (!order || order.status !== "pendiente") return order;
-  return save("order", { ...order, status: "fallido", failedAt: new Date().toISOString() });
+  const failed: Order = { ...order, status: "fallido", failedAt: new Date().toISOString(), stockReserved: undefined, couponReserved: undefined };
+  if (!(await saveIf("order", failed, ["pendiente"]))) return getOrder(orderId);
+  await releaseReservation(order);
+  return failed;
+}
+
+/**
+ * Reserves the cart's stock and the coupon use before the order exists (atomic in Postgres, so concurrent
+ * buyers can't oversell a limited offer or reuse a single-use coupon). All or nothing.
+ */
+export async function reserveForCart(items: { offerId: number; qty: number }[], couponCode?: string): Promise<"ok" | "stock" | "coupon"> {
+  const done: { offerId: number; qty: number }[] = [];
+  for (const i of items) {
+    if (!(await reserveStock(i.offerId, i.qty))) {
+      for (const d of done) await releaseStock(d.offerId, d.qty);
+      return "stock";
+    }
+    done.push(i);
+  }
+  const coupon = couponCode ? await findCouponByCode(couponCode) : undefined;
+  if (coupon && !(await reserveCouponUse(coupon.id))) {
+    for (const d of done) await releaseStock(d.offerId, d.qty);
+    return "coupon";
+  }
+  return "ok";
+}
+
+/** Gives back what reserveForCart took (order never paid). */
+export async function releaseReservation(o: { items: { offerId: number; qty: number }[]; coupon?: string; stockReserved?: boolean; couponReserved?: boolean }) {
+  if (o.stockReserved) for (const i of o.items) await releaseStock(i.offerId, i.qty);
+  if (o.couponReserved && o.coupon) {
+    const c = await findCouponByCode(o.coupon);
+    if (c) await releaseCouponUse(c.id);
+  }
+}
+
+const dbCounters = () => supabaseEnabled && !!process.env.SUPABASE_SERVICE_ROLE_KEY;
+
+async function reserveStock(offerId: number, n: number): Promise<boolean> {
+  const o = offers.find((x) => x.id === offerId);
+  if (dbCounters()) {
+    const { data, error } = await createAdminClient().rpc("reserve_offer_stock", { p_id: offerId, p_n: n });
+    if (!error) {
+      if (data === true && o) o.sold += n;
+      return data === true;
+    }
+    if (error.code !== "PGRST202") throw new Error(error.message);
+  }
+  if (o && o.stock != null && o.sold + n > o.stock) return false;
+  if (o) o.sold += n;
+  return true;
+}
+
+async function releaseStock(offerId: number, n: number) {
+  const o = offers.find((x) => x.id === offerId);
+  if (dbCounters()) {
+    const { error } = await createAdminClient().rpc("release_offer_stock", { p_id: offerId, p_n: n });
+    if (error && error.code !== "PGRST202") console.error("[orders] stock not released:", error.message);
+  }
+  if (o) o.sold = Math.max(0, o.sold - n);
 }
 
 /** Voucher data for the browser (confirmation page, localStorage copy for guests). */

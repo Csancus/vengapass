@@ -27,7 +27,7 @@ const T = {
     errors: {
       not_found: "Este cupón no existe.", inactive: "Este cupón ya no está activo.", not_started: "Este cupón todavía no es válido.", expired: "Este cupón ha caducado.",
       used_up: "Este cupón ya se ha agotado.", not_applicable: "Este cupón no vale para los productos del carrito.", min_amount: "Compra mínima para este cupón:",
-      invalid: "Revisa tus datos y el carrito.", rate: "Demasiados intentos. Espera unos minutos.", payment: "No se ha podido abrir el pago. Inténtalo de nuevo.", coupon: "El cupón ya no es válido.",
+      invalid: "Revisa tus datos y el carrito.", rate: "Demasiados intentos. Espera unos minutos.", payment: "No se ha podido abrir el pago. Inténtalo de nuevo.", soldout: "Una de las ofertas se ha agotado. Revisa el carrito.", coupon: "El cupón ya no es válido.",
     } as Record<string, string>,
   },
   en: {
@@ -46,7 +46,7 @@ const T = {
     errors: {
       not_found: "This coupon does not exist.", inactive: "This coupon is no longer active.", not_started: "This coupon is not valid yet.", expired: "This coupon has expired.",
       used_up: "This coupon has been used up.", not_applicable: "This coupon does not apply to the items in your cart.", min_amount: "Minimum spend for this coupon:",
-      invalid: "Please check your details and the cart.", rate: "Too many attempts. Please wait a few minutes.", payment: "We could not open the payment. Please try again.", coupon: "The coupon is no longer valid.",
+      invalid: "Please check your details and the cart.", rate: "Too many attempts. Please wait a few minutes.", payment: "We could not open the payment. Please try again.", soldout: "One of the deals has sold out. Please check your cart.", coupon: "The coupon is no longer valid.",
     } as Record<string, string>,
   },
   fr: {
@@ -65,7 +65,7 @@ const T = {
     errors: {
       not_found: "Ce code promo n’existe pas.", inactive: "Ce code promo n’est plus actif.", not_started: "Ce code promo n’est pas encore valable.", expired: "Ce code promo a expiré.",
       used_up: "Ce code promo est épuisé.", not_applicable: "Ce code promo ne s’applique pas aux articles de votre panier.", min_amount: "Montant minimum pour ce code promo :",
-      invalid: "Vérifiez vos coordonnées et votre panier.", rate: "Trop de tentatives. Patientez quelques minutes.", payment: "La page de paiement n’a pas pu s’ouvrir. Réessayez.", coupon: "Le code promo n’est plus valable.",
+      invalid: "Vérifiez vos coordonnées et votre panier.", rate: "Trop de tentatives. Patientez quelques minutes.", payment: "La page de paiement n’a pas pu s’ouvrir. Réessayez.", soldout: "Une des offres est épuisée. Vérifiez votre panier.", coupon: "Le code promo n’est plus valable.",
     } as Record<string, string>,
   },
   de: {
@@ -84,7 +84,7 @@ const T = {
     errors: {
       not_found: "Dieser Code existiert nicht.", inactive: "Dieser Code ist nicht mehr aktiv.", not_started: "Dieser Code ist noch nicht gültig.", expired: "Dieser Code ist abgelaufen.",
       used_up: "Dieser Code ist bereits aufgebraucht.", not_applicable: "Dieser Code gilt nicht für die Artikel in deinem Warenkorb.", min_amount: "Mindestbestellwert für diesen Code:",
-      invalid: "Bitte prüf deine Daten und den Warenkorb.", rate: "Zu viele Versuche. Bitte warte ein paar Minuten.", payment: "Die Zahlungsseite konnte nicht geöffnet werden. Bitte versuch es noch einmal.", coupon: "Der Code ist nicht mehr gültig.",
+      invalid: "Bitte prüf deine Daten und den Warenkorb.", rate: "Zu viele Versuche. Bitte warte ein paar Minuten.", payment: "Die Zahlungsseite konnte nicht geöffnet werden. Bitte versuch es noch einmal.", soldout: "Eines der Angebote ist ausverkauft. Bitte prüfen Sie den Warenkorb.", coupon: "Der Code ist nicht mehr gültig.",
     } as Record<string, string>,
   },
   it: {
@@ -103,7 +103,7 @@ const T = {
     errors: {
       not_found: "Questo coupon non esiste.", inactive: "Questo coupon non è più attivo.", not_started: "Questo coupon non è ancora valido.", expired: "Questo coupon è scaduto.",
       used_up: "Questo coupon è esaurito.", not_applicable: "Questo coupon non vale per i prodotti nel carrello.", min_amount: "Spesa minima per questo coupon:",
-      invalid: "Controlla i tuoi dati e il carrello.", rate: "Troppi tentativi. Aspetta qualche minuto.", payment: "Non siamo riusciti ad aprire la pagina di pagamento. Riprova.", coupon: "Il coupon non è più valido.",
+      invalid: "Controlla i tuoi dati e il carrello.", rate: "Troppi tentativi. Aspetta qualche minuto.", payment: "Non siamo riusciti ad aprire la pagina di pagamento. Riprova.", soldout: "Una delle offerte è esaurita. Controlla il carrello.", coupon: "Il coupon non è più valido.",
     } as Record<string, string>,
   },
   ru: {
@@ -122,7 +122,7 @@ const T = {
     errors: {
       not_found: "Такого промокода не существует.", inactive: "Этот промокод больше не активен.", not_started: "Этот промокод ещё не действует.", expired: "Срок действия промокода истёк.",
       used_up: "Лимит использований промокода исчерпан.", not_applicable: "Этот промокод не распространяется на товары в корзине.", min_amount: "Минимальная сумма заказа для этого промокода:",
-      invalid: "Проверьте свои данные и корзину.", rate: "Слишком много попыток. Подождите несколько минут.", payment: "Не удалось открыть оплату. Попробуйте ещё раз.", coupon: "Промокод больше не действует.",
+      invalid: "Проверьте свои данные и корзину.", rate: "Слишком много попыток. Подождите несколько минут.", payment: "Не удалось открыть оплату. Попробуйте ещё раз.", soldout: "Одно из предложений закончилось. Проверьте корзину.", coupon: "Промокод больше не действует.",
     } as Record<string, string>,
   },
 };

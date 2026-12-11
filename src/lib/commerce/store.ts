@@ -110,6 +110,59 @@ export async function releaseOrder(id: string, status?: string) {
   if (status) await createAdminClient().from("commerce_records").update({ status }).eq("kind", "order").eq("id", id).eq("status", "procesando");
 }
 
+const missingFn = (e: { code?: string } | null) => e?.code === "PGRST202"; // function not deployed yet
+
+/** Reserves one use of a coupon if it has uses left (atomic in Postgres). */
+export async function reserveCouponUse(id: string): Promise<boolean> {
+  if (dbMode()) {
+    const { data, error } = await createAdminClient().rpc("reserve_coupon_use", { p_id: id });
+    if (!error) return data === true;
+    if (!missingFn(error)) throw new Error(error.message);
+  }
+  const c = await getOne("coupon", id);
+  if (!c || (c.maxUses != null && c.uses >= c.maxUses)) return false;
+  await save("coupon", { ...c, uses: c.uses + 1 });
+  return true;
+}
+
+/** Gives a reserved coupon use back (failed / expired payment). */
+export async function releaseCouponUse(id: string) {
+  if (dbMode()) {
+    const { error } = await createAdminClient().rpc("release_coupon_use", { p_id: id });
+    if (!error) return;
+    if (!missingFn(error)) throw new Error(error.message);
+  }
+  const c = await getOne("coupon", id);
+  if (c) await save("coupon", { ...c, uses: Math.max(0, c.uses - 1) });
+}
+
+/**
+ * Merges fields into the stored order payload without touching the row's status column (which may hold an
+ * active fulfilment claim, "procesando"). Re-reads the current payload, so a stale copy never overwrites it.
+ */
+export async function patchOrder(id: string, patch: Partial<Order>) {
+  if (!dbMode()) {
+    const cur = mem().order.get(id);
+    if (cur) mem().order.set(id, { ...cur, ...patch });
+    return;
+  }
+  const db = createAdminClient();
+  for (let i = 0; i < 5; i++) {
+    const { data, error } = await db.from("commerce_records").select("data, updated_at").eq("kind", "order").eq("id", id).maybeSingle();
+    if (error) throw new Error(error.message);
+    if (!data) return;
+    const upd = await db
+      .from("commerce_records")
+      .update({ data: { ...(data.data as Order), ...patch } })
+      .eq("kind", "order")
+      .eq("id", id)
+      .eq("updated_at", data.updated_at)
+      .select("id");
+    if (upd.error) throw new Error(upd.error.message);
+    if (upd.data?.length) return;
+  }
+}
+
 /** Counts one coupon use atomically (Postgres function), falling back to read-modify-write. */
 export async function incrementCouponUse(id: string) {
   if (dbMode()) {

@@ -3,7 +3,7 @@
 import { headers } from "next/headers";
 import { getUser } from "@/lib/auth";
 import { canSeeOrder } from "@/lib/commerce/access";
-import { createOrder, fulfillOrder, voucherView } from "@/lib/commerce/orders";
+import { createOrder, failOrder, fulfillOrder, releaseReservation, reserveForCart, voucherView } from "@/lib/commerce/orders";
 import { priceCart, type CouponError } from "@/lib/commerce/pricing";
 import { createCheckoutSession, stripeEnabled } from "@/lib/commerce/stripe";
 import { getOrder, save, vouchersOfOrder } from "@/lib/commerce/store";
@@ -54,7 +54,7 @@ export interface PlaceOrderInput {
 
 export type PlaceOrderResult =
   | { ok: true; redirect: string; orderId: string; key: string; vouchers?: ReturnType<typeof voucherView>[] }
-  | { ok: false; error: "invalid" | "rate" | "coupon" | "payment"; couponError?: CouponError };
+  | { ok: false; error: "invalid" | "rate" | "coupon" | "payment" | "soldout"; couponError?: CouponError };
 
 const str = (v: unknown, max: number) => String(v ?? "").trim().slice(0, max);
 
@@ -71,8 +71,16 @@ export async function placeOrder(input: PlaceOrderInput): Promise<PlaceOrderResu
   const priced = await priceCart(input.items, str(input.coupon, 40));
   if (!priced) return { ok: false, error: "invalid" };
   if (priced.couponError) return { ok: false, error: "coupon", couponError: priced.couponError };
+  // Limited offers and coupons with a use limit: reserve now, atomically; released if the payment fails.
+  const cart = priced.lines.map((l) => ({ offerId: l.offer.id, qty: l.qty }));
+  const held = await reserveForCart(cart, priced.coupon?.code);
+  if (held === "stock") return { ok: false, error: "soldout" };
+  if (held === "coupon") return { ok: false, error: "coupon", couponError: "used_up" };
   const user = await getUser();
-  const order = await createOrder(priced, {
+  let order;
+  try {
+    order = await createOrder(priced, {
+    reserved: true,
     lang,
     name,
     email,
@@ -83,7 +91,11 @@ export async function placeOrder(input: PlaceOrderInput): Promise<PlaceOrderResu
     giftMessage: str(input.giftMessage, 200),
     marketing: !!input.marketing,
     customerId: user?.id,
-  });
+    });
+  } catch (e) {
+    await releaseReservation({ items: cart, coupon: priced.coupon?.code, stockReserved: true, couponReserved: !!priced.coupon });
+    throw e;
+  }
   const confirm = `${lp(lang, "/pedido-confirmado")}?pedido=${order.id}&k=${order.accessKey}`;
 
   if (stripeEnabled && priced.total > 0) {
@@ -106,7 +118,7 @@ export async function placeOrder(input: PlaceOrderInput): Promise<PlaceOrderResu
       return { ok: true, redirect: s.url, orderId: order.id, key: order.accessKey! };
     } catch (e) {
       console.error("stripe checkout", e);
-      await save("order", { ...order, status: "fallido", failedAt: new Date().toISOString() });
+      await failOrder(order.id);
       return { ok: false, error: "payment" };
     }
   }
@@ -115,7 +127,7 @@ export async function placeOrder(input: PlaceOrderInput): Promise<PlaceOrderResu
   // no Stripe keys the checkout fails closed: real vouchers are never issued without a payment. A 100 % coupon
   // (total 0) needs no payment.
   if (priced.total > 0 && !simulatedPaymentAllowed()) {
-    await save("order", { ...order, status: "fallido", failedAt: new Date().toISOString() });
+    await failOrder(order.id);
     return { ok: false, error: "payment" };
   }
   const done = await fulfillOrder(order.id);

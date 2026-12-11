@@ -149,6 +149,9 @@ export interface Order {
   stripeRefundId?: string;
   /** Real Stripe fee of this payment in € (from its balance transaction). Missing = estimated (payouts.ts). */
   stripeFee?: number;
+  /** Stock / coupon use reserved at checkout (released if the payment fails); the fulfilment doesn't count them again. */
+  stockReserved?: boolean;
+  couponReserved?: boolean;
   accessKey?: string; // lets the buyer open the confirmation page / PDFs without an account
   lang?: Lang;
   phone?: string;

@@ -3,7 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { getUser } from "@/lib/auth";
 import { refundOrder as refund } from "@/lib/commerce/refund";
-import { allCoupons, getCoupon, getVoucher, newKey, save } from "@/lib/commerce/store";
+import { allCoupons, getCoupon, getVoucher, newKey, save, saveIf } from "@/lib/commerce/store";
 import { categories } from "@/lib/data/catalog";
 import { getVendor } from "@/lib/queries";
 import type { CategorySlug, Coupon } from "@/lib/types";
@@ -24,7 +24,9 @@ export async function markNoShow(_: FormState, fd: FormData): Promise<FormState>
   const v = await getVoucher(code);
   if (!v) return { error: "Bono no encontrado." };
   if (v.status !== "activo" && v.status !== "caducado") return { error: `No se puede: el bono está ${v.status}.` };
-  await save("voucher", { ...v, status: "canjeado", redeemedAt: new Date().toISOString(), redeemedBy: user.email, redeemReason: "no-show", redeemReference: reference });
+  // Conditional: a refund or redemption that landed in between must not be overwritten.
+  const done = await saveIf("voucher", { ...v, status: "canjeado", redeemedAt: new Date().toISOString(), redeemedBy: user.email, redeemReason: "no-show", redeemReference: reference }, ["activo", "caducado"], v.status);
+  if (!done) return { error: "El bono ha cambiado mientras tanto. Recarga la página." };
   revalidatePath("/admin/bonos");
   return { ok: true, message: `${code} marcado como canjeado (no-show).` };
 }
