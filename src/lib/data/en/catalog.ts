@@ -47,7 +47,7 @@ export const categoriesEn: Record<
   fiesta: {
     label: "Nightlife",
     name: "Nightlife and parties",
-    seoTitle: "Nightlife in Tenerife: club tickets and VIP tables with discounts",
+    seoTitle: "Tenerife nightlife deals: club tickets and VIP tables",
     h1: "Nightlife in Tenerife",
     intro:
       "Tickets, VIP tables and drinks in Las Américas, Santa Cruz and La Laguna. Plans for a night out without overpaying.",

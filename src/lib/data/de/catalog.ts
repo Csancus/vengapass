@@ -93,7 +93,7 @@ export const catalog: CatalogT = {
     fiesta: {
       label: "Nachtleben",
       name: "Nachtleben und Partys",
-      seoTitle: "Nachtleben auf Teneriffa: Clubtickets und VIP-Tische mit Rabatt",
+      seoTitle: "Nachtleben Teneriffa: Clubtickets und VIP-Tische",
       h1: "Nachtleben auf Teneriffa",
       intro:
         "Eintrittskarten, VIP-Tische und Drinks in Las Américas, Santa Cruz und La Laguna. Feiern gehen, ohne zu viel zu zahlen.",

@@ -62,7 +62,7 @@ const T = {
     fallbackNote: "Auf Deutsch gibt es noch keine Reiseführer. Bis dahin findest du hier unsere Reiseführer auf Englisch.",
   },
   it: {
-    title: "Guide di Tenerife: cosa fare, dove mangiare e consigli locali",
+    title: "Guide di Tenerife: cosa fare, dove mangiare, consigli",
     description: "Guide scritte da chi vive qui: zone, itinerari, cucina, attività e consigli per goderti Tenerife spendendo meno.",
     home: "Home",
     crumb: "Guide",

@@ -20,7 +20,7 @@ const T = {
   es: {
     home: "Inicio",
     crumb: "Negocios",
-    metaTitle: (n: string, z?: string) => `${n} (${z}) · Ofertas y bonos`,
+    metaTitle: (n: string, z?: string) => `${n}${z ? ` (${z})` : ""} · Ofertas y bonos`,
     metaDesc: (d: string, n: string) => `${d} Compra bonos de ${n} con descuento en Vengapass.`,
     web: "Web del negocio",
     offersOf: (n: string) => `Ofertas de ${n}`,
@@ -30,7 +30,7 @@ const T = {
   en: {
     home: "Home",
     crumb: "Businesses",
-    metaTitle: (n: string, z?: string) => `${n} (${z}) · Deals and vouchers`,
+    metaTitle: (n: string, z?: string) => `${n}${z ? ` (${z})` : ""} · Deals and vouchers`,
     metaDesc: (d: string, n: string) => `${d} Buy ${n} vouchers at a discount on Vengapass.`,
     web: "Business website",
     offersOf: (n: string) => `Deals from ${n}`,
@@ -40,7 +40,7 @@ const T = {
   fr: {
     home: "Accueil",
     crumb: "Établissements",
-    metaTitle: (n: string, z?: string) => `${n} (${z}) · Bons de réduction`,
+    metaTitle: (n: string, z?: string) => `${n}${z ? ` (${z})` : ""} · Bons de réduction`,
     metaDesc: (d: string, n: string) => `${d} Vos bons de réduction chez ${n}, sur Vengapass.`,
     web: "Site de l’établissement",
     offersOf: (n: string) => `Offres de ${n}`,
@@ -50,7 +50,7 @@ const T = {
   de: {
     home: "Startseite",
     crumb: "Anbieter",
-    metaTitle: (n: string, z?: string) => `${n} (${z}) · Gutscheine`,
+    metaTitle: (n: string, z?: string) => `${n}${z ? ` (${z})` : ""} · Gutscheine`,
     metaDesc: (d: string, n: string) => `${d} Gutscheine für ${n} günstiger bei Vengapass kaufen.`,
     web: "Website des Anbieters",
     offersOf: (n: string) => `Angebote von ${n}`,
@@ -60,7 +60,7 @@ const T = {
   it: {
     home: "Home",
     crumb: "Locali",
-    metaTitle: (n: string, z?: string) => `${n} (${z}) · Buoni sconto`,
+    metaTitle: (n: string, z?: string) => `${n}${z ? ` (${z})` : ""} · Buoni sconto`,
     metaDesc: (d: string, n: string) => `${d} Acquista buoni sconto per ${n} su Vengapass.`,
     web: "Sito del locale",
     offersOf: (n: string) => `Offerte di ${n}`,
@@ -70,7 +70,7 @@ const T = {
   ru: {
     home: "Главная",
     crumb: "Заведения",
-    metaTitle: (n: string, z?: string) => `${n} (${z}) · Скидки и купоны`,
+    metaTitle: (n: string, z?: string) => `${n}${z ? ` (${z})` : ""} · Скидки и купоны`,
     metaDesc: (d: string, n: string) => `${d} Купоны ${n} со скидкой на Vengapass.`,
     web: "Сайт заведения",
     offersOf: (n: string) => `Предложения ${n}`,
@@ -94,7 +94,8 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/vendors/[s
     lang,
     esPath: `/vendors/${v.slug}`,
     langs: catalogLangs("vendors", v.slug),
-    title: T[lang].metaTitle(v.name, z?.name),
+    // Long business + zone names: drop the zone so the title stays within ~60 characters.
+    title: T[lang].metaTitle(v.name, z?.name).length > 60 ? T[lang].metaTitle(v.name) : T[lang].metaTitle(v.name, z?.name),
     description: clip(T[lang].metaDesc(v.description, v.name)),
     ...(v.status !== "activo" ? { robots: { index: false } } : {}),
   });

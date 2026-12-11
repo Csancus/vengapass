@@ -26,6 +26,7 @@ export function pageMeta(opts: {
   absoluteTitle?: boolean;
   article?: { publishedTime?: string; modifiedTime?: string; authors?: string[]; tags?: string[] };
 }): Metadata {
+  opts = { ...opts, description: padDescription(opts.description, opts.lang) };
   const alt = opts.alternates ?? alternates(opts.lang, opts.esPath, opts.langs);
   const robots = opts.robots ?? (opts.langs && !opts.langs.includes(opts.lang) ? { index: false, follow: true } : undefined);
   const url = typeof alt?.canonical === "string" ? alt.canonical : undefined;
@@ -68,4 +69,27 @@ export function clip(s: string, max = 155) {
   if (t.length <= max) return t;
   const cut = t.slice(0, max - 1);
   return `${cut.slice(0, cut.lastIndexOf(" "))}…`;
+}
+
+// Generic closing sentences for descriptions that come out short (product summaries, contact/map pages…).
+const DESC_TAIL: Record<Lang, string[]> = {
+  es: ["Ofertas de negocios locales de Tenerife.", "Compra online y recibe tu bono al instante."],
+  en: ["Deals from local businesses in Tenerife.", "Buy online and get your voucher instantly."],
+  fr: ["Offres de commerces locaux à Tenerife.", "Achetez en ligne et recevez votre bon aussitôt."],
+  de: ["Angebote lokaler Betriebe auf Teneriffa.", "Online kaufen, Gutschein sofort erhalten."],
+  it: ["Offerte di attività locali a Tenerife.", "Compra online e ricevi subito il buono."],
+  ru: ["Предложения местных заведений Тенерифе.", "Купите онлайн и сразу получите купон."],
+};
+
+/** Brings a description under ~120 characters up to a useful length (max 158) with the language's closing sentences. */
+export function padDescription(desc: string, lang: Lang): string {
+  let d = desc.replace(/\s+/g, " ").trim();
+  if (!d) return d;
+  for (const extra of DESC_TAIL[lang] ?? []) {
+    if (d.length >= 120) break;
+    if (d.toLowerCase().includes(extra.toLowerCase().slice(0, 20))) continue;
+    const next = `${/[.!?…]$/.test(d) ? d : `${d}.`} ${extra}`;
+    if (next.length <= 158) d = next;
+  }
+  return d;
 }
