@@ -74,56 +74,6 @@ export const seedPosts: BlogPost[] = [
 <div data-block="offer-card" data-slug="${MOTO_TEIDE}"></div>`,
   }),
   es({
-    id: "post-guachinches-es",
-    group: "g-guachinches",
-    lang: "es",
-    slug: "guachinches-tenerife-que-son",
-    title: "Guachinches en Tenerife: qué son y cómo elegir uno",
-    metaTitle: "Guachinches en Tenerife: qué son y cómo elegir uno",
-    metaDescription: "Qué es un guachinche, qué pedir, en qué pueblos del norte de Tenerife hay más y cómo distinguir uno tradicional. Vino de cosecha y comida casera canaria.",
-    excerpt: "Vino de cosecha, comida casera y precios de antes. Así funcionan los guachinches del norte de Tenerife.",
-    coverUrl: IMG.groupDinner,
-    coverAlt: "Mesa compartida con platos caseros y vino en una comida en grupo",
-    category: "Gastro",
-    tags: ["guachinches", "La Orotava", "vino"],
-    publishedAt: "2026-11-05",
-    relatedOffers: ["comida-guachinche-para-cuatro-la-orotava"],
-    html: `<p>Un guachinche es una casa o bodega donde el productor vende su vino acompañado de unos pocos platos caseros. Nacieron en el norte de la isla y hoy son parte de la cultura tinerfeña.</p>
-<h2>Qué pedir</h2>
-<p>Carne de cabra, costillas con papas y piña, queso asado con mojo y, por supuesto, el vino de la casa.</p>
-<h2>Dónde encontrarlos</h2>
-<p>La Orotava, Tacoronte, La Matanza y La Victoria concentran los más conocidos.</p>
-<h2>Cómo reconocer uno tradicional</h2>
-<p>La carta es corta y cambia según lo que haya. El vino es el del propio productor. Muchos abren solo unos días a la semana o unos meses al año, así que llama antes o consulta si está abierto.</p>
-<p>Si vas en coche, decide antes quién conduce. Las carreteras del norte tienen muchas curvas y el vino de cosecha entra fácil.</p>
-<div data-block="offer-grid" data-category="restaurantes" data-zone="la-orotava" data-limit="3"></div>`,
-  }),
-  en({
-    id: "post-guachinches-en",
-    group: "g-guachinches",
-    lang: "en",
-    slug: "guachinches-tenerife-what-are-they",
-    title: "Guachinches in Tenerife: What They Are and How to Pick One",
-    metaTitle: "Guachinches in Tenerife: what they are and how to pick one",
-    metaDescription: "What a guachinche is, what to order, which northern Tenerife towns have the most and how to spot a traditional one. House wine and Canarian home cooking.",
-    excerpt: "Harvest wine, home cooking and old-time prices. This is how the guachinches of northern Tenerife work.",
-    coverUrl: IMG.groupDinner,
-    coverAlt: "Shared table with home-cooked dishes and wine at a group lunch",
-    category: "Food and drink",
-    tags: ["guachinches", "La Orotava", "wine"],
-    publishedAt: "2026-11-05",
-    relatedOffers: ["comida-guachinche-para-cuatro-la-orotava"],
-    html: `<p>A guachinche is a house or winery where the grower sells their wine with a few home-cooked dishes. They started in the north of the island and are now part of Tenerife culture.</p>
-<h2>What to order</h2>
-<p>Goat meat, ribs with potatoes and corn on the cob, grilled cheese with mojo and, of course, the house wine.</p>
-<h2>Where to find them</h2>
-<p>La Orotava, Tacoronte, La Matanza and La Victoria have the best known ones.</p>
-<h2>How to spot a traditional one</h2>
-<p>The menu is short and changes with what is available. The wine is the grower's own. Many open only a few days a week or a few months a year, so ring ahead or check that it is open.</p>
-<p>If you are driving, agree on a driver first. The northern roads are full of bends and the harvest wine goes down easily.</p>
-<div data-block="offer-grid" data-category="restaurantes" data-zone="la-orotava" data-limit="3"></div>`,
-  }),
-  es({
     id: "post-delfines-es",
     group: "g-delfines",
     lang: "es",

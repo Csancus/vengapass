@@ -123,7 +123,7 @@ await step("seo", async () => {
   ok((await p.locator('link[rel="canonical"]').getAttribute("href"))?.endsWith("/en/product/" + TEIDE), "EN canonical");
   await p.goto(base + "/en/tenerife-activity-deals");
   ok((await p.locator("h1").count()) > 0 && p.url().endsWith("/en/tenerife-activity-deals"), "EN landing slug works");
-  await p.goto(base + "/en/blog/guachinches-tenerife-what-are-they");
+  await p.goto(base + "/en/blog/ride-motorbike-to-teide-guide");
   ok((await p.locator("h1").count()) > 0, "EN blog post works");
   await p.goto(base + "/es/tienda");
   ok(p.url().endsWith("/tienda") && !p.url().includes("/es/"), "/es/tienda redirects to /tienda");
