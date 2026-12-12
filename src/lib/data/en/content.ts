@@ -96,7 +96,7 @@ export const landingsEn: Record<string, LandingEn> = {
     keyword: "family deals Tenerife",
     title: "Family Deals in Tenerife: Discounted Days Out with Kids",
     h1: "Family deals in Tenerife",
-    h2: "Discounted things to do with kids in Tenerife",
+    h2: "Family days out with kids in Tenerife, at a discount",
     description: "Dolphin boat trips, discovery dives, ice cream and excursions at a discount for families in Tenerife. Buy online and get your voucher instantly.",
     intro: "Discounted vouchers for activities that work with little ones: boat trips, the sea, artisan ice cream and short excursions.",
     blocks: [

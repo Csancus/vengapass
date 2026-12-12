@@ -91,7 +91,7 @@ export const landings: Record<string, LandingT> = {
     keyword: "Familien-Angebote Teneriffa",
     title: "Familien-Angebote auf Teneriffa: Ausflüge mit Kindern",
     h1: "Familien-Angebote auf Teneriffa",
-    h2: "Mit Kindern auf Teneriffa: Ausflüge mit Rabatt",
+    h2: "Familien-Ausflüge mit Kindern auf Teneriffa, mit Rabatt",
     description: "Bootstouren zu den Delfinen, Schnuppertauchen, Eis und Ausflüge für Familien auf Teneriffa mit Rabatt. Online kaufen und den Gutschein sofort erhalten.",
     intro: "Gutscheine mit Rabatt für Aktivitäten, die mit Kindern gut klappen: Boote, Meer, hausgemachtes Eis und kurze Ausflüge.",
     blocks: [

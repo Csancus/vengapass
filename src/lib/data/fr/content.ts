@@ -90,7 +90,7 @@ export const landings: Record<string, LandingT> = {
     keyword: "offres pour les familles à Tenerife",
     title: "Offres pour familles à Tenerife : sorties avec enfants",
     h1: "Offres pour les familles à Tenerife",
-    h2: "Sorties avec enfants à Tenerife à prix réduit",
+    h2: "Sorties pour les familles avec enfants à prix réduit",
     description: "Bateaux pour voir les dauphins, baptêmes de plongée, glaces et excursions à prix réduit avec des enfants à Tenerife. Achat en ligne, bon reçu aussitôt.",
     intro: "Des bons à prix réduit pour des activités qui plaisent aux enfants : bateaux, mer, glaces artisanales et excursions courtes.",
     blocks: [

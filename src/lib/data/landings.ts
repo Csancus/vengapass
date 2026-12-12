@@ -103,7 +103,7 @@ export const landings: Landing[] = [
     keyword: "ofertas para familias en Tenerife",
     title: "Ofertas para familias en Tenerife: planes con niños",
     h1: "Ofertas para familias en Tenerife",
-    h2: "Planes con niños en Tenerife con descuento",
+    h2: "Planes con niños en Tenerife: ofertas para familias",
     description: "Barcos para ver delfines, bautismos de buceo, helados y excursiones con descuento para ir con niños en Tenerife. Compra online y recibe el bono al instante.",
     intro: "Bonos con descuento para actividades que funcionan con peques: barcos, mar, helados artesanos y excursiones cortas.",
     filter: { tags: ["ninos"] },
