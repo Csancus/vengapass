@@ -151,6 +151,7 @@ export default async function Blog({ params }: PageProps<"/[lang]/blog">) {
             <p className="mt-4 text-xs font-bold uppercase tracking-wider text-magenta-500">{p.category}</p>
             <h3 className="mt-1 text-lg font-bold group-hover:text-brand-600">{p.title}</h3>
             <p className="mt-1 text-sm text-black/55">{p.excerpt}</p>
+            <p className="mt-2 text-xs text-black/45">{t.read(p.minutes)}</p>
           </Link>
         ))}
       </div>
