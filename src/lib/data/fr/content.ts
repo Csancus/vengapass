@@ -17,6 +17,9 @@ export const landings: Record<string, LandingT> = {
       { title: "Avant de vous décider", body: "Vous ne savez pas encore quoi visiter ? La liste [que voir à Tenerife : les 10 lieux incontournables](/tenerife/top-10/que-ver-en-tenerife) réunit l’essentiel, et le guide [activités et excursions à Tenerife et leurs prix](/blog/excursiones-en-tenerife-precios) vous aide à comparer avant d’acheter un bon. Pour les jours sans dépenser, voyez [que faire gratuitement à Tenerife](/tenerife/top-10/que-hacer-gratis-en-tenerife)." },
       { title: "Des offres pour les touristes et les résidents", body: "Certaines offres sont pensées pour une semaine dans le sud, avec activités en mer et dîners avec vue. D’autres visent ceux qui vivent sur l’île et cherchent un menu en semaine ou un massage. Pour ces derniers, voyez les [offres pour les résidents à Tenerife](/ofertas-residentes-canarias). Première visite ? Commencez par les [offres d’activités à Tenerife](/que-hacer-en-tenerife)." },
       { title: "À offrir", body: "Toutes les offres peuvent s’offrir. Au paiement, cochez « C’est un cadeau » et indiquez le prénom de la personne : nous vous envoyons un bon sans prix, prêt à imprimer ou à transférer. D’autres idées dans [cadeaux originaux à Tenerife](/regalos-tenerife)." },
+      { title: "De l’achat à l’utilisation, étape par étape", body: "Choisissez d’abord l’offre et lisez « Ce qui est inclus » ainsi que les conditions. Si plusieurs offres vous intéressent, ajoutez-les au panier et payez tout en une fois par carte. Quelques secondes plus tard, vous recevez un e-mail avec le code, le QR et la facture, et le bon apparaît aussi dans « Mes bons ». Si l’offre demande une réservation, écrivez ou appelez l’établissement avec votre numéro de commande. Le jour venu, vous montrez le QR sur votre téléphone, l’établissement le valide et c’est tout." },
+      { title: "Comment choisir entre deux offres proches", body: "Si vous avez peu de jours, choisissez la zone avant l’activité : traverser l’île du nord au sud prend du temps et on finit vite par passer la journée en voiture. Ajoutez à vos favoris ce qui vous plaît et comparez tranquillement. Entre deux offres qui se ressemblent, la différence tient souvent à trois détails : le prix est-il par personne ou par groupe, quels jours l’offre est-elle valable, et la boisson ou le transfert sont-ils compris." },
+      { title: "Qui publie les offres", body: "Ce sont des établissements de l’île : restaurants, spas, organisateurs d’activités, bars à cocktails, glaciers et lieux de sortie. Chacun fixe son prix, ses jours et le nombre de bons qu’il vend. C’est pour cela que certaines offres disparaissent une fois épuisées et que d’autres n’apparaissent qu’en basse saison. Si une offre colle à votre voyage, ne la gardez pas pour le dernier jour." },
     ],
     faq: [
       { q: "Les offres incluent-elles l’IGIC ?", a: "Oui. Le prix affiché est le prix final, taxes comprises." },
@@ -24,6 +27,8 @@ export const landings: Record<string, LandingT> = {
       { q: "Dois-je imprimer le bon ?", a: "Non. Il suffit de montrer le QR ou le code sur votre téléphone. L’établissement le valide depuis son espace." },
       { q: "Puis-je acheter plusieurs bons à la fois ?", a: "Oui. Ajoutez-les au panier et payez en une seule fois." },
       { q: "Et si l’établissement n’assure pas la prestation ?", a: "S’il ferme ou n’assure pas la prestation, nous vous remboursons le montant en crédit Vengapass, valable 12 mois." },
+      { q: "Est-ce que je reçois une facture ?", a: "Oui. La facture arrive avec le bon dès la fin de l’achat." },
+      { q: "Puis-je acheter une fois sur l’île ?", a: "Oui. Le bon arrive en quelques secondes, vous pouvez donc l’acheter le jour même. Ce qui dépend de l’établissement, c’est d’avoir de la place quand vous voulez y aller." },
     ],
   },
   "que-hacer-en-tenerife": {
@@ -40,6 +45,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Ce qu’il faut regarder dans l’offre", body: "Vérifiez la durée réelle (avec ou sans transferts), la taille du groupe, l’âge minimum et ce qui se passe en cas d’annulation pour cause de météo. Comparez le prix avec celui que pratique l’établissement sans bon. Et si vous voyagez avec des enfants, regardez si le prix est par personne ou par groupe." },
       { title: "Des idées avant d’acheter", body: "Pour choisir quoi visiter, servez-vous de la liste [que voir à Tenerife : les 10 lieux incontournables](/tenerife/top-10/que-ver-en-tenerife) et du guide [itinéraire à Tenerife et incontournables](/blog/que-ver-en-tenerife). Si vous comparez des excursions, le guide [activités et excursions à Tenerife et leurs prix](/blog/excursiones-en-tenerife-precios) explique ce que comprend chaque type." },
       { title: "À combiner avec des sorties gratuites", body: "Tout n’a pas besoin de coûter de l’argent. Associez un bon bateau ou Teide à une plage ou à un point de vue : la liste [que faire gratuitement à Tenerife](/tenerife/top-10/que-hacer-gratis-en-tenerife) propose dix idées. Si le ciel est gris, changez de programme avec les [offres pour un jour de pluie à Tenerife](/que-hacer-en-tenerife-cuando-llueve)." },
+      { title: "Une activité pour chaque jour du séjour", body: "Une façon simple de répartir la semaine : une journée en mer dans le sud avec une sortie en bateau ou un baptême de plongée, une journée au [Teide](/tenerife/teide) en partant tôt, une journée dans le nord entre bodega et guachinche, et le reste pour la plage et les balades. Placez les activités qui dépendent de la météo en début de séjour. S’il faut les déplacer, il vous restera encore des jours." },
+      { title: "Quoi emporter selon l’activité", body: "Pour le bateau et la plongée : maillot, serviette, crème solaire et une petite veste pour le retour. Pour le Teide, des vêtements en couches : là-haut il fait nettement plus froid que sur la côte, même en été. Pour une balade à moto, le permis demandé par l’offre et une pièce d’identité. Chaque offre précise l’équipement fourni et ce que vous devez apporter." },
     ],
     faq: [
       { q: "Les activités incluent-elles la prise en charge à l’hôtel ?", a: "Seulement si l’offre l’indique dans « Ce qui est inclus ». Sinon, le point de rendez-vous figure dans les conditions." },
@@ -47,6 +54,8 @@ export const landings: Record<string, LandingT> = {
       { q: "Faut-il une voiture ?", a: "C’est très utile pour le nord et le Teide. Sans voiture, choisissez des offres avec prise en charge ou louez une moto." },
       { q: "Combien de jours faut-il pour voir Tenerife ?", a: "Avec cinq ou six jours, vous pouvez combiner Teide, côte et nord sans courir." },
       { q: "Puis-je offrir une activité ?", a: "Oui. Au paiement, cochez « C’est un cadeau » et nous vous envoyons un bon sans prix, prêt à offrir." },
+      { q: "Puis-je acheter le bon avant d’arriver à Tenerife ?", a: "Oui. Le bon est généralement valable 90 jours après l’achat : vous pouvez l’acheter avant le départ et réserver la date avec l’établissement depuis chez vous." },
+      { q: "Et si je veux changer la date réservée ?", a: "Contactez l’établissement au plus vite. S’il a de la place pendant la validité du bon, il vous propose en général un autre jour." },
     ],
   },
   "planes-en-pareja-tenerife": {
@@ -64,6 +73,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Un dîner pour deux", body: "Pour le soir, les [offres de dîner romantique à Tenerife](/cena-romantica-tenerife) réunissent les menus pour deux à prix réduit : vue sur la mer dans le sud, cuisine canarienne dans le nord. Réservez la table une demi-heure avant le coucher du soleil si vous voulez le voir depuis la terrasse." },
       { title: "Un week-end dans le nord", body: "[Puerto de la Cruz](/tenerife/puerto-de-la-cruz), [La Orotava](/tenerife/la-orotava) et [Garachico](/tenerife/garachico) ont des rues où flâner, une cuisine canarienne et moins de monde que le sud. Combinez la promenade avec un menu pour deux et une dégustation dans une bodega du coin." },
       { title: "Pour faire une surprise", body: "Presque toutes ces sorties peuvent s’offrir. Au paiement, cochez « C’est un cadeau » : nous vous envoyons un bon sans prix, prêt à imprimer ou à transférer. Pour le 14 février, voyez [Saint-Valentin à Tenerife](/san-valentin-tenerife)." },
+      { title: "Une journée entière à deux", body: "Le matin, un brunch sans se presser : les [offres de brunch à Tenerife](/brunch-tenerife) se trouvent à La Laguna, à Santa Cruz et sur la côte sud. À midi, un circuit spa pour deux. Au coucher du soleil, un cocktail face à La Gomera, puis le dîner avec votre bon. Avec deux ou trois bons et une balade jusqu’à un mirador, qui ne coûte rien, la journée est faite." },
+      { title: "Réserver pour deux", body: "Si vous prenez deux bons individuels au lieu d’un bon pour deux, dites-le à l’établissement au moment de réserver pour avoir le même horaire. Au spa, demandez une cabine double s’il y a un massage. Au restaurant, demandez la terrasse ou une table près de la fenêtre, selon les disponibilités du jour. Gardez les deux codes sur votre téléphone." },
     ],
     faq: [
       { q: "Pouvons-nous choisir la date plus tard ?", a: "Oui. Vous achetez le bon et réservez avec l’établissement quand vous voulez, pendant la validité." },
@@ -71,6 +82,8 @@ export const landings: Record<string, LandingT> = {
       { q: "Faut-il réserver ?", a: "Pour le spa et les restaurants, presque toujours. Chaque offre précise combien de temps à l’avance." },
       { q: "Combien de temps avons-nous pour l’utiliser ?", a: "En général 90 jours à compter de l’achat. La validité exacte figure sur chaque offre." },
       { q: "Pouvons-nous l’offrir à un autre couple ?", a: "Oui. Cochez « C’est un cadeau » au paiement et nous vous envoyons un bon sans prix, prêt à offrir." },
+      { q: "Y a-t-il des activités en couple autres que les dîners ?", a: "Oui. Spa, balades à moto, sorties en bateau, dégustations en bodega et cocktails au coucher du soleil. Filtrez par catégorie si vous cherchez quelque chose de précis." },
+      { q: "Peut-on l’utiliser le jour même de l’achat ?", a: "Oui, le bon arrive en quelques secondes. Il faut simplement que l’établissement ait de la place ce jour-là." },
     ],
   },
   "planes-con-ninos-tenerife": {
@@ -88,6 +101,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Sud ou nord avec des enfants", body: "Le sud est la base la plus pratique : plages calmes et sorties en bateau depuis [Los Cristianos](/tenerife/los-cristianos) et [Costa Adeje](/tenerife/costa-adeje). Le nord, avec [Puerto de la Cruz](/tenerife/puerto-de-la-cruz), est plus frais et propose des piscines naturelles et de courtes promenades." },
       { title: "Pour l’après-midi", body: "Après le bateau, une glace artisanale sur la promenade de Los Cristianos ou une baignade dans une piscine naturelle du nord. [Les 10 plus belles plages de Tenerife](/tenerife/top-10/mejores-playas-de-tenerife) et [les 10 plus belles piscines naturelles de Tenerife](/tenerife/top-10/piscinas-naturales-de-tenerife) vous aident à choisir où aller avec les petits." },
       { title: "Les meilleures idées avec des enfants", body: "Parcs, piscines naturelles et excursions faciles pour tous les âges : la liste [activités pour enfants à Tenerife : les 10 meilleures sorties en famille](/tenerife/top-10/que-hacer-en-tenerife-con-ninos) réunit l’essentiel et le guide [Tenerife en famille](/blog/tenerife-con-ninos) vous aide à organiser les journées. Avant le bateau, lisez [où et quand voir dauphins et globicéphales à Tenerife](/blog/ver-delfines-en-tenerife)." },
+      { title: "Acheter pour toute la famille", body: "Comptez les places nécessaires, enfants compris, et vérifiez si l’offre est par personne ou par famille. Ajoutez les bons au panier et payez en une seule fois : chaque bon a son propre code. Appelez ensuite l’établissement avec votre numéro de commande et réservez toutes les places pour le même jour et la même heure. Le jour de l’activité, vous montrez tous les codes depuis votre téléphone." },
+      { title: "Une journée avec enfants, sans stress", body: "Mieux vaut une seule activité avec bon par jour, et le reste à la plage ou à la piscine. Les sorties en bateau ont souvent lieu le matin, ce qui laisse l’après-midi pour déjeuner tranquillement et se reposer. Si l’activité comprend la prise en charge à l’hôtel et que vos enfants sont petits, demandez à la réservation s’il y a des sièges enfant. Sinon, il peut être plus simple d’y aller par vos propres moyens." },
     ],
     faq: [
       { q: "Les enfants paient-ils un bon ?", a: "Cela dépend de l’offre. Vous le verrez dans les conditions avant d’acheter." },
@@ -95,6 +110,8 @@ export const landings: Record<string, LandingT> = {
       { q: "Peuvent-ils faire de la plongée ?", a: "Le baptême de plongée se fait en général dès 10 ans, toujours avec un moniteur." },
       { q: "Et si un enfant tombe malade le jour de la réservation ?", a: "Prévenez l’établissement au plus vite et demandez une autre date pendant la validité du bon." },
       { q: "Puis-je offrir une sortie en famille ?", a: "Oui. Cochez « C’est un cadeau » au paiement et nous vous envoyons un bon sans prix." },
+      { q: "Que choisir si les enfants sont tout petits ?", a: "Quelque chose de court et sans âge minimum : une glace artisanale, un goûter dans un café ou une courte sortie en bateau le matin. Vérifiez l’âge minimum de chaque offre avant d’acheter." },
+      { q: "Puis-je acheter les bons avant le voyage ?", a: "Oui. Ils sont généralement valables 90 jours après l’achat : vous pouvez les acheter avant d’arriver et réserver les dates depuis chez vous." },
     ],
   },
   "que-hacer-en-tenerife-cuando-llueve": {
@@ -111,6 +128,9 @@ export const landings: Record<string, LandingT> = {
       { title: "Quand il pleut", body: "Les jours de pluie se concentrent en hiver, surtout dans le nord. Le guide [Tenerife en hiver : météo et que faire](/blog/que-hacer-en-tenerife-en-invierno) donne le climat par zone et des idées pour cette période. Pour choisir un circuit, lisez [spa à Tenerife sud : bien choisir](/blog/spa-sur-de-tenerife-como-elegir)." },
       { title: "D’autres idées pour un jour gris", body: "Musées, grottes, marchés et villages qui se visitent aussi bien sous les nuages : vous les trouverez dans [que faire à Tenerife quand il pleut](/tenerife/top-10/que-hacer-en-tenerife-si-llueve). Associez-en un à un bon repas ou spa, et la journée est réussie." },
       { title: "Un jour de pluie, étape par étape", body: "Le matin, un musée ou un marché. À midi, un menu avec bon à [La Laguna](/tenerife/la-laguna) ou à [Santa Cruz de Tenerife](/tenerife/santa-cruz-de-tenerife). L’après-midi, circuit spa ou dégustation dans une bodega de la vallée de [La Orotava](/tenerife/la-orotava). Avec des enfants, les [offres pour les familles à Tenerife](/planes-con-ninos-tenerife) incluent glaciers et cafés." },
+      { title: "Acheter un bon pour aujourd’hui", body: "Regardez la météo le matin et choisissez une offre en intérieur dans la zone où vous êtes. Payez en ligne : le bon arrive en quelques secondes par e-mail et dans « Mes bons ». Avant de partir, appelez l’établissement avec votre numéro de commande pour vérifier qu’il a de la place l’après-midi. Sur place, vous montrez le QR. Vous évitez ainsi de faire la route pour trouver le spa complet." },
+      { title: "Quelle idée selon avec qui vous êtes", body: "En couple, un circuit spa pour deux ou une dégustation. Avec des enfants, un après-midi pâtisseries et glaces dans un café. Seul, un massage ou un long repas sans regarder l’heure. Et si vous vivez sur l’île, un jour de pluie est une bonne excuse pour tester ce spa d’hôtel que vous remettez toujours à plus tard." },
+      { title: "Si vous aviez prévu une activité en plein air", body: "S’il pleut le jour du bateau ou de l’excursion, contactez l’établissement au plus vite. En général, il vous propose une autre date pendant la validité du bon. En attendant, profitez de l’après-midi avec une activité à l’abri et gardez la sortie pour le prochain jour de soleil." },
     ],
     faq: [
       { q: "Pleut-il beaucoup à Tenerife ?", a: "Peu. Les jours de pluie se concentrent en hiver, surtout dans le nord." },
@@ -118,6 +138,7 @@ export const landings: Record<string, LandingT> = {
       { q: "Et si finalement le soleil revient ?", a: "Aucun problème. Le bon vaut en général 90 jours : utilisez-le un autre jour." },
       { q: "Quelles offres se font en intérieur ?", a: "Spa, massages, dégustations, cafés et restaurants. Les activités en mer et en montagne dépendent de la météo." },
       { q: "Où pleut-il le moins ?", a: "Dans le sud et le sud-ouest. Costa Adeje, Los Cristianos et Playa de las Américas ont plus de jours de soleil que le nord." },
+      { q: "Faut-il une voiture pour aller dans une bodega ?", a: "Les bodegas du nord sont souvent en dehors des villages. Si vous comptez goûter le vin, laissez conduire quelqu’un d’autre ou prenez un taxi." },
     ],
   },
   "que-hacer-en-tenerife-de-noche": {
@@ -135,6 +156,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Cocktails au coucher du soleil", body: "Une façon plus calme de sortir : terrasses et rooftops du sud avec vue sur La Gomera, certains avec DJ dès la fin d’après-midi. Les bons cocktail comprennent en général un ou deux verres. Regardez dans « Ce qui est inclus » s’il y a une heure limite." },
       { title: "Des tapas avant de sortir", body: "À La Laguna et Santa Cruz, la soirée commence par des tapas et du vin. Un bon tapas pour deux est une bonne base avant les verres. Pour choisir l’adresse, voyez [restaurants à La Laguna : où manger](/blog/donde-comer-en-la-laguna) et les [offres dans les restaurants de Tenerife](/donde-comer-en-tenerife)." },
       { title: "Les guides de la nuit", body: "Pour choisir quartier et établissement, lisez le guide [vie nocturne à Tenerife : boîtes de nuit et sorties](/blog/discotecas-tenerife-vida-nocturna). En journée, les [beach clubs à Tenerife](/blog/mejores-beach-clubs-tenerife) sont une autre façon de sortir. Et si vous tombez sur le carnaval ou une fête locale, consultez [fêtes et festivals de Tenerife](/tenerife/top-10/fiestas-de-tenerife)." },
+      { title: "Une soirée, étape par étape", body: "Commencez par un cocktail au coucher du soleil sur une terrasse du sud : vers six heures et demie en hiver, après neuf heures en été. Enchaînez avec des tapas ou un menu avec bon. Vers une heure du matin, l’entrée avec boisson dans le quartier des sorties. Achetez les bons dans l’après-midi : ils arrivent en quelques secondes et vous les avez tous sur votre téléphone, sans papier." },
+      { title: "Groupes et enterrements de vie", body: "Si vous êtes plusieurs, chacun peut acheter son bon d’entrée, ou une seule personne les paie tous dans le même panier. Pour les espaces réservés, la personne qui réserve donne le numéro de commande et indique combien vous serez. Demandez s’il y a un nombre maximum de personnes et s’il faut arriver tous ensemble." },
     ],
     faq: [
       { q: "Faut-il réserver ?", a: "Pour une entrée classique, non. Pour un carré VIP, oui, au moins 72 heures avant." },
@@ -142,6 +165,8 @@ export const landings: Record<string, LandingT> = {
       { q: "Le bon vaut-il tous les soirs ?", a: "Cela dépend de l’offre. Certaines ne valent que certains jours ou jusqu’à une heure précise. Vous le verrez dans les conditions." },
       { q: "Puis-je acheter le bon le soir même ?", a: "Oui. Il arrive par e-mail en quelques secondes et vous le montrez sur votre téléphone à l’entrée." },
       { q: "Comment rentrer à l’hôtel ?", a: "Dans les quartiers festifs du sud, on trouve facilement un taxi. Si vous sortez dans le nord, vérifiez avant les horaires des transports publics ou réservez un taxi." },
+      { q: "Puis-je acheter les entrées pour tout le groupe ?", a: "Oui. Ajoutez plusieurs bons au panier et payez une fois. Chaque bon a son propre code." },
+      { q: "Y a-t-il des sorties plus calmes ?", a: "Oui. Cocktails au coucher du soleil, tapas et vin à La Laguna ou à Santa Cruz, ou un dîner avec vue. Il n’y a pas que les discothèques." },
     ],
   },
   "donde-comer-en-tenerife": {
@@ -159,6 +184,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Du poisson au bord de la mer", body: "Sur la côte, demandez le poisson du jour : vieja, cherne ou sama, à la plancha avec papas et mojo. Les villages de pêcheurs comme [Los Cristianos](/tenerife/los-cristianos) dans le sud ou [Garachico](/tenerife/garachico) dans le nord ont des restaurants au bord de l’eau." },
       { title: "En semaine, on mange mieux", body: "Du lundi au jeudi, vous trouverez le plus de menus avec bon : les restaurants veulent remplir leurs tables les jours calmes. Si vous vivez sur l’île, voyez aussi les [offres pour les résidents à Tenerife](/ofertas-residentes-canarias)." },
       { title: "Avant de réserver", body: "Vérifiez les jours de l’offre : certains menus ne valent que du lundi au jeudi. Pour le week-end, réservez quelques jours à l’avance. Pour un tête-à-tête, voyez les [offres de dîner romantique à Tenerife](/cena-romantica-tenerife) ; pour le matin, les [offres de brunch à Tenerife](/brunch-tenerife)." },
+      { title: "Du bon à la table, étape par étape", body: "Choisissez le menu et vérifiez les jours où il est valable. Payez en ligne et gardez le numéro de commande. Appelez ou écrivez au restaurant pour réserver, en précisant que vous venez avec un bon et combien vous serez. En arrivant, montrez le QR avant de commander pour qu’il soit validé. Ce que vous prenez en dehors du menu se règle au restaurant, comme pour n’importe quel client." },
+      { title: "Quels restaurants proposent des offres", body: "Des restaurants avec vue sur la mer dans le sud, des tables de cuisine canarienne dans le nord, des gastrobars et des bars à tapas à Santa Cruz et à La Laguna, et de la cuisine internationale dans les zones touristiques. Si vous cherchez quelque chose de précis, filtrez par zone : ce que l’on trouve à [Puerto de la Cruz](/tenerife/puerto-de-la-cruz) n’a rien à voir avec [Playa de las Américas](/tenerife/playa-de-las-americas)." },
     ],
     faq: [
       { q: "La boisson est-elle comprise dans le menu ?", a: "Cela dépend de l’offre. Dans « Ce qui est inclus », vous verrez si le vin, l’eau ou le café sont compris." },
@@ -166,6 +193,9 @@ export const landings: Record<string, LandingT> = {
       { q: "Qu’est-ce qu’un guachinche ?", a: "Une table du nord où le producteur vend son vin avec une cuisine maison. Simple, pas cher et très canarien." },
       { q: "Y a-t-il des options végétariennes ?", a: "Cela dépend du restaurant. Si l’offre ne le précise pas, demandez à la réservation si le menu peut être adapté." },
       { q: "Puis-je utiliser deux bons à la même table ?", a: "Si vous êtes plusieurs, achetez un bon par menu et prévenez à la réservation. Le restaurant doit savoir combien de bons vous allez utiliser." },
+      { q: "Que se passe-t-il si je commande en dehors du menu ?", a: "Vous le payez au restaurant. Le bon couvre uniquement ce qui figure dans « Ce qui est inclus »." },
+      { q: "Y a-t-il des menus pour les groupes ?", a: "Certaines offres sont pour deux ou pour une famille. Si vous êtes plus nombreux, achetez plusieurs bons et réservez tout en une fois." },
+      { q: "Puis-je acheter le bon et manger le jour même ?", a: "Oui, le bon arrive en quelques secondes. Appelez d’abord le restaurant pour vérifier qu’il a une table." },
     ],
   },
   "brunch-tenerife": {
@@ -182,12 +212,17 @@ export const landings: Record<string, LandingT> = {
       { title: "Week-end ou semaine", body: "Le samedi et le dimanche sont les jours les plus demandés. Si l’offre le permet, allez-y en semaine : plus de tables libres et moins d’attente. Pour le week-end, réservez deux jours à l’avance." },
       { title: "Un brunch à offrir", body: "Un brunch pour deux est un cadeau facile à réussir. Au paiement, cochez « C’est un cadeau » et nous vous envoyons un bon sans prix, prêt à imprimer ou à transférer. La personne qui le reçoit choisit le jour. D’autres idées dans [cadeaux originaux à Tenerife](/regalos-tenerife)." },
       { title: "Après le brunch", body: "Depuis La Laguna, les points de vue de l’[Anaga](/tenerife/anaga) sont à une vingtaine de minutes. Depuis le sud, un après-midi à la plage avec [les 10 plus belles plages de Tenerife](/tenerife/top-10/mejores-playas-de-tenerife). C’est un jour spécial ? Voyez comment [fêter un anniversaire à Tenerife](/celebrar-cumpleanos-tenerife)." },
+      { title: "Comment fonctionne un bon brunch", body: "Vous achetez le bon en ligne, il arrive aussitôt par e-mail et reste enregistré dans « Mes bons ». Si l’offre demande une réservation, écrivez à l’établissement avec votre numéro de commande et l’heure à laquelle vous comptez venir. En arrivant, montrez le QR avant de commander. Si vous voulez quelque chose qui n’est pas compris, comme un deuxième café ou un jus de plus, cela se paie à part." },
+      { title: "Pour qui c’est une bonne idée", body: "Pour les couples qui veulent commencer le samedi sans se presser, pour les amis qui se retrouvent le dimanche matin et pour les vacanciers lassés du petit-déjeuner de l’hôtel. Aussi pour les résidents qui cherchent une sortie du matin différente. Si vous venez avec de jeunes enfants, demandez à la réservation s’il y a de la place pour la poussette." },
     ],
     faq: [
       { q: "À quelle heure se prend le brunch à Tenerife ?", a: "En général entre 10 h et 14 h, surtout le samedi et le dimanche. En semaine, beaucoup d’adresses servent le petit-déjeuner jusqu’en milieu de matinée." },
       { q: "Faut-il réserver ?", a: "C’est conseillé pour le week-end. Chaque offre indique s’il faut réserver et combien de temps à l’avance." },
       { q: "Le bon est-il pour une ou deux personnes ?", a: "Cela dépend de l’offre. Vous le verrez dans le titre et dans « Ce qui est inclus » avant de payer." },
       { q: "Y a-t-il des options sans gluten ou véganes ?", a: "Chaque adresse est différente. Si l’offre ne le précise pas, demandez à la réservation." },
+      { q: "Puis-je utiliser le bon dans un autre établissement ?", a: "Non. Chaque bon est valable pour l’établissement et le menu de l’offre achetée." },
+      { q: "Peut-on offrir un brunch ?", a: "Oui. Cochez « C’est un cadeau » au paiement et nous vous envoyons un bon sans prix. La personne qui le reçoit choisit le jour." },
+      { q: "Y a-t-il des brunchs dans le sud ?", a: "Oui. À Costa Adeje et à Los Cristianos, plusieurs établissements servent un brunch, souvent avec une terrasse face à la mer. Filtrez par zone pour voir les offres de chacune." },
     ],
   },
   "cena-romantica-tenerife": {
@@ -204,6 +239,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Ce qu’il faut regarder dans le menu", body: "Les menus pour deux sont en général fixes : entrée, plat et dessert à prix fixe. Vérifiez si le vin est compris ou seulement l’eau, s’il existe une option végétarienne et quels jours le menu est valable. En cas d’allergie, prévenez à la réservation." },
       { title: "Avant ou après le dîner", body: "Commencez par deux cocktails sur un rooftop ou gardez pour le lendemain un [spa à deux](/spa-tenerife). D’autres idées dans les [offres pour couples à Tenerife](/planes-en-pareja-tenerife) et, pour le 14 février, dans [Saint-Valentin à Tenerife](/san-valentin-tenerife)." },
       { title: "Pour faire une surprise", body: "Achetez le bon en cadeau : il arrive aussitôt par e-mail et n’affiche pas le prix. L’autre personne n’a plus qu’à réserver la date avec le restaurant. Et pour une matinée tranquille le lendemain, un [brunch à Tenerife](/brunch-tenerife)." },
+      { title: "Un dîner sans surprise, étape par étape", body: "Choisissez le menu et regardez les jours où il est valable. Payez en ligne ; si c’est une surprise, cochez l’option cadeau et le bon n’affichera pas le prix. Appelez le restaurant avec le numéro de commande, dites que c’est pour deux et demandez l’heure : une demi-heure avant le coucher du soleil si vous voulez le voir. Sur place, montrez le QR. Ce que vous commandez hors menu se paie à part." },
+      { title: "Sud, nord ou ville", body: "Pour la vue sur la mer et le coucher de soleil, le sud et l’ouest. Pour la cuisine canarienne et le vin du coin, le nord. Pour un rendez-vous plus urbain, des tapas à [Santa Cruz de Tenerife](/tenerife/santa-cruz-de-tenerife) ou dans le centre historique de [La Laguna](/tenerife/la-laguna). Si vous logez loin du restaurant, prévoyez le retour, surtout si vous comptez boire du vin." },
     ],
     faq: [
       { q: "La boisson est-elle comprise dans le menu ?", a: "Cela dépend de l’offre. Dans « Ce qui est inclus », vous verrez si le vin, l’eau ou le café sont compris." },
@@ -211,6 +248,8 @@ export const landings: Record<string, LandingT> = {
       { q: "Puis-je demander une table avec vue ?", a: "Demandez-le en réservant auprès du restaurant. Les tables près de la fenêtre ou en terrasse dépendent des disponibilités du jour." },
       { q: "Combien de temps ai-je pour l’utiliser ?", a: "En général 90 jours à compter de l’achat. La validité exacte figure sur chaque offre." },
       { q: "Puis-je offrir le dîner ?", a: "Oui. Cochez « C’est un cadeau » au paiement et nous vous envoyons un bon sans prix." },
+      { q: "Puis-je signaler que c’est une occasion spéciale ?", a: "Oui, dites-le au restaurant en réservant. Ce qu’il peut préparer dépend de chaque établissement." },
+      { q: "Et s’il fait mauvais ce soir-là ?", a: "Demandez une table à l’intérieur. La réservation se fait avec le restaurant, vous pouvez donc passer de la terrasse à la salle s’il reste de la place." },
     ],
   },
   "spa-tenerife": {
@@ -228,6 +267,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Où ils se trouvent", body: "La plupart des spas d’hôtel sont à [Costa Adeje](/tenerife/costa-adeje) et dans le reste du sud. Dans le nord, [Puerto de la Cruz](/tenerife/puerto-de-la-cruz) propose des adresses plus calmes. Pour comparer les types de spa avant d’acheter, lisez [spa à Tenerife sud : bien choisir](/blog/spa-sur-de-tenerife-como-elegir)." },
       { title: "Quoi emporter", body: "Maillot de bain et tongs. La plupart des spas fournissent peignoir et serviette, mais vérifiez-le dans l’offre. Arrivez 15 minutes avant pour vous changer sans empiéter sur le circuit. Et s’il pleut dans le nord, le spa fait partie des meilleures [offres pour un jour de pluie](/que-hacer-en-tenerife-cuando-llueve)." },
       { title: "À offrir", body: "Un spa fait partie des cadeaux qui ne déçoivent presque jamais. Cochez « C’est un cadeau » au paiement et nous vous envoyons un bon sans prix ; la personne qui le reçoit choisit le jour et réserve auprès du spa. D’autres idées dans [cadeaux originaux à Tenerife](/regalos-tenerife)." },
+      { title: "Du bon au circuit, étape par étape", body: "Choisissez le spa et vérifiez la durée, les jours et si le bon est pour une ou deux personnes. Payez en ligne : le bon arrive par e-mail et dans « Mes bons ». Appelez ou écrivez au spa avec votre numéro de commande et demandez un créneau. Le jour du rendez-vous, arrivez un peu en avance avec maillot et tongs. À l’accueil, vous montrez le QR et on vous donne accès." },
+      { title: "Pour qui", body: "Pour ceux qui ont besoin d’une journée de repos après plusieurs excursions, pour les couples qui cherchent un moment calme et pour les résidents qui profitent des après-midi en semaine. C’est aussi un cadeau facile pour un anniversaire ou pour Noël. Si vous êtes enceinte ou avez un problème de santé, demandez au spa avant de réserver quels espaces vous pouvez utiliser." },
     ],
     faq: [
       { q: "Puis-je y aller sans loger à l’hôtel ?", a: "Oui, les bons Vengapass sont valables même si vous n’y logez pas." },
@@ -235,6 +276,9 @@ export const landings: Record<string, LandingT> = {
       { q: "Les enfants sont-ils admis ?", a: "Beaucoup de circuits sont réservés aux adultes ou ont un âge minimum. Chaque offre l’indique." },
       { q: "Combien de temps dure un circuit ?", a: "Chaque offre l’indique dans « Ce qui est inclus ». La durée est en général fixe : si vous arrivez en retard, elle n’est pas prolongée." },
       { q: "Puis-je offrir un spa ?", a: "Oui. Cochez « C’est un cadeau » au paiement et nous vous envoyons un bon sans prix, prêt à offrir." },
+      { q: "Puis-je ajouter un massage qui n’est pas dans le bon ?", a: "Demandez-le en réservant. Ce que vous prenez en plus se paie directement au spa." },
+      { q: "Y a-t-il des spas dans le nord ?", a: "Oui. Puerto de la Cruz propose des adresses plus calmes que le sud. Les offres de chaque zone figurent sur sa page." },
+      { q: "Puis-je y aller seul ?", a: "Oui. Beaucoup de bons sont pour une personne. Vous le verrez dans le titre et dans « Ce qui est inclus »." },
     ],
   },
   "ofertas-residentes-canarias": {
@@ -252,6 +296,9 @@ export const landings: Record<string, LandingT> = {
       { title: "La basse saison", body: "En mai et juin, et de septembre à octobre, il y a moins de touristes et les établissements du sud cherchent une clientèle locale. C’est le bon moment pour tester un spa d’hôtel ou un restaurant avec vue que vous ne regarderiez pas en haute saison." },
       { title: "Des cadeaux pour les gens d’ici", body: "Pour les anniversaires et Noël, un bon restaurant ou spa s’offre sans prix. Des idées dans [cadeaux originaux à Tenerife](/regalos-tenerife) et [cadeaux de Noël à Tenerife](/regalo-navidad-tenerife)." },
       { title: "Le commerce local", body: "Chaque bon acheté va à un établissement de l’île. Comme les bons d’achat publics, mais toute l’année, et sans autre démarche que payer en ligne et montrer le code." },
+      { title: "Si vous n’avez jamais utilisé de bon", body: "Vous payez en ligne par carte et recevez le code par e-mail avec la facture. Si l’offre demande une réservation, vous appelez l’établissement et donnez votre numéro de commande. Le jour venu, vous montrez le QR sur votre téléphone et on vous applique le prix du bon. Pas besoin de vous inscrire comme résident ni de remplir quoi que ce soit d’autre." },
+      { title: "Des idées par zone", body: "Dans l’agglomération, menus du midi et tapas à [Santa Cruz de Tenerife](/tenerife/santa-cruz-de-tenerife) et à [La Laguna](/tenerife/la-laguna). Dans le nord, cuisine canarienne et bodegas à [La Orotava](/tenerife/la-orotava) et à [Puerto de la Cruz](/tenerife/puerto-de-la-cruz). Dans le sud, spas d’hôtel et restaurants avec vue à [Costa Adeje](/tenerife/costa-adeje), qui cherchent des clients de l’île en basse saison." },
+      { title: "Une sortie en semaine", body: "Si vous travaillez en horaires décalés ou avez un après-midi libre, c’est en semaine que l’économie se sent le plus : un massage un mardi, un menu du midi un mercredi ou des tapas un jeudi. Vérifiez les jours de chaque offre, car beaucoup ne sont valables que du lundi au jeudi." },
     ],
     faq: [
       { q: "Dois-je prouver que je suis résident ?", a: "Non. Ces offres sont ouvertes à tous ; elles sont simplement pensées pour le quotidien sur l’île." },
@@ -259,6 +306,8 @@ export const landings: Record<string, LandingT> = {
       { q: "Quels jours sont valables ?", a: "Beaucoup d’offres vont du lundi au jeudi, quand les établissements ont moins de monde. Chaque offre indique ses jours." },
       { q: "Comment payer ?", a: "Par carte, en ligne, via Stripe. Vous recevez le code et la facture aussitôt." },
       { q: "Combien de temps ai-je pour utiliser le bon ?", a: "En général 90 jours à compter de l’achat. La validité exacte figure sur chaque offre." },
+      { q: "Puis-je acheter des sorties pour de la famille en visite ?", a: "Oui. Achetez les bons et utilisez-les avec eux, ou offrez-les. Vérifiez que la validité couvre les dates de leur séjour." },
+      { q: "Y a-t-il des offres dans ma commune ?", a: "Filtrez par zone sur le site. S’il y en a peu dans la vôtre, regardez celles des communes voisines." },
     ],
   },
   "regalos-tenerife": {
@@ -276,6 +325,9 @@ export const landings: Record<string, LandingT> = {
       { title: "Des cadeaux pour tous les budgets", body: "Il y a de petites attentions, comme des cocktails, des petits-déjeuners ou des glaces, et des expériences complètes pour deux, comme un dîner dégustation ou un circuit spa avec massage. Le prix final figure sur chaque offre, IGIC compris, et n’apparaît pas sur le bon cadeau." },
       { title: "Pour plusieurs personnes", body: "Si le cadeau est pour un groupe ou une famille, achetez un bon par personne ou choisissez une offre pour deux. Ajoutez-les tous au panier et payez en une seule fois. Pour les familles avec enfants, voyez les [offres pour les familles à Tenerife](/planes-con-ninos-tenerife)." },
       { title: "Par occasion", body: "Il y a des idées de [cadeaux de Noël à Tenerife](/regalo-navidad-tenerife), pour [fêter un anniversaire à Tenerife](/celebrar-cumpleanos-tenerife) et pour la [Saint-Valentin à Tenerife](/san-valentin-tenerife)." },
+      { title: "Offrir, étape par étape", body: "Choisissez l’offre en pensant à la personne. Au paiement, cochez « C’est un cadeau » et indiquez son prénom. Quelques secondes plus tard, vous recevez le bon, sans prix. Vous pouvez l’imprimer et le glisser dans une enveloppe, ou le transférer par e-mail ou WhatsApp. Ensuite, la personne réserve avec l’établissement le jour qui lui convient, pendant la validité du bon." },
+      { title: "Comment viser juste", body: "Pensez à ce qu’elle fait déjà de son temps libre. Si elle va souvent au restaurant, un menu dans une adresse qu’elle ne connaît pas. Si elle ne prend jamais de temps pour elle, un massage. Si elle aime le plein air, une sortie en bateau ou une balade à moto. Et dans le doute, mieux vaut une idée simple et facile à réserver qu’une expérience trop pointue." },
+      { title: "Ce que reçoit la personne", body: "Un bon à son nom avec l’activité, l’établissement et les conditions, mais sans le prix. Il comporte aussi le code et le QR à montrer le jour venu. Si vous le lui envoyez par WhatsApp, elle le garde sur son téléphone et n’a rien à imprimer." },
     ],
     faq: [
       { q: "Le prix figure-t-il sur le bon ?", a: "Non. Le bon cadeau n’affiche pas ce que vous avez payé." },
@@ -283,6 +335,8 @@ export const landings: Record<string, LandingT> = {
       { q: "Pouvez-vous l’envoyer directement à la personne ?", a: "Nous vous l’envoyons à vous, pour que vous choisissiez quand et comment l’offrir : imprimé, par e-mail ou par WhatsApp." },
       { q: "Combien de temps a-t-elle pour l’utiliser ?", a: "En général 90 jours à compter de l’achat. La validité exacte figure sur chaque offre." },
       { q: "Et si l’établissement n’assure pas la prestation ?", a: "Nous vous remboursons le montant en crédit Vengapass, valable 12 mois." },
+      { q: "Puis-je l’offrir à quelqu’un qui ne vit pas à Tenerife ?", a: "Oui, si la personne vient sur l’île pendant la validité du bon." },
+      { q: "Puis-je acheter le cadeau longtemps à l’avance ?", a: "Oui, mais la validité court à partir de l’achat. Si vous l’offrez dans quelques semaines, vérifiez qu’il restera largement le temps de l’utiliser." },
     ],
   },
   "tarjeta-regalo-tenerife": {
@@ -299,6 +353,10 @@ export const landings: Record<string, LandingT> = {
       { title: "En attendant : offrez un bon", body: "Vous pouvez déjà offrir n’importe quelle offre. Au paiement, cochez « C’est un cadeau » et indiquez le prénom de la personne : nous vous envoyons un bon sans prix, prêt à imprimer ou à transférer. Toutes les idées sont dans [cadeaux originaux à Tenerife](/regalos-tenerife)." },
       { title: "Si vous ne savez pas ce qu’elle aime", body: "Choisissez quelque chose que presque tout le monde apprécie : un repas dans un bon restaurant, un circuit spa ou un brunch le week-end. Voyez les [offres dans les restaurants de Tenerife](/donde-comer-en-tenerife), les [offres de spa à Tenerife](/spa-tenerife) ou les [offres de brunch à Tenerife](/brunch-tenerife)." },
       { title: "Pour chaque occasion", body: "Pour Noël et l’Épiphanie, les [cadeaux de Noël à Tenerife](/regalo-navidad-tenerife). Pour un anniversaire, [fêter un anniversaire à Tenerife](/celebrar-cumpleanos-tenerife). Pour le 14 février, [Saint-Valentin à Tenerife](/san-valentin-tenerife)." },
+      { title: "Ce que sera la carte cadeau", body: "Un crédit à dépenser sur Vengapass, au lieu d’une activité précise. La personne qui la recevra choisira l’offre : un menu, un massage, une sortie en bateau ou une soirée. Elle est pensée pour les cas où vous ne connaissez pas bien ses goûts, ou quand le cadeau est payé à plusieurs." },
+      { title: "Bon cadeau ou carte cadeau", body: "Le bon cadeau qui existe déjà porte sur une offre précise : vous choisissez l’activité et l’autre personne choisit seulement le jour. La carte permettra aussi de choisir l’activité. Si vous connaissez bien la personne, un bon précis fait souvent plus plaisir, parce qu’on voit que vous y avez réfléchi. Sinon, la carte lui laissera plus de liberté." },
+      { title: "Comment remettre un bon", body: "Imprimez le bon et glissez-le dans une enveloppe avec un mot, ou transférez-le par WhatsApp avec un message de votre part. Comme il n’affiche pas le prix, vous pouvez l’accompagner d’une petite attention. Si le cadeau est pour un couple, choisissez une activité pour deux." },
+      { title: "Un cadeau à plusieurs", body: "Si plusieurs amis participent, choisissez ensemble une expérience complète pour deux, comme un circuit spa avec massage ou un menu dégustation. Une personne fait l’achat, coche « C’est un cadeau » et partage le bon avec le groupe avant de l’offrir." },
     ],
     faq: [
       { q: "A-t-elle une date d’expiration ?", a: "La carte cadeau sera valable 12 mois." },
@@ -306,6 +364,9 @@ export const landings: Record<string, LandingT> = {
       { q: "Le bon cadeau affiche-t-il le prix ?", a: "Non. Le bon cadeau n’affiche pas ce que vous avez payé." },
       { q: "Combien de temps a-t-on pour utiliser un bon offert ?", a: "En général 90 jours à compter de l’achat. La validité exacte figure sur chaque offre." },
       { q: "Et si l’établissement ferme avant qu’elle l’utilise ?", a: "Nous vous remboursons le montant en crédit Vengapass, valable 12 mois." },
+      { q: "Quel cadeau choisir aujourd’hui si je ne connais pas ses goûts ?", a: "Quelque chose qui plaît à presque tout le monde : un brunch, un repas dans un bon restaurant ou un circuit spa." },
+      { q: "Puis-je offrir un bon à quelqu’un qui vit ailleurs ?", a: "Oui, si la personne vient à Tenerife pendant la validité du bon." },
+      { q: "Puis-je offrir plusieurs bons ensemble ?", a: "Oui. Ajoutez-les au panier, payez une fois et offrez-les ensemble : par exemple un dîner et un brunch pour le lendemain matin." },
     ],
   },
   "regalo-navidad-tenerife": {
@@ -323,6 +384,9 @@ export const landings: Record<string, LandingT> = {
       { title: "Noël sur l’île", body: "Si vous passez les fêtes à Tenerife, le guide [Tenerife en décembre : Noël et Nouvel An](/blog/navidad-y-fin-de-ano-en-tenerife) explique quoi faire ces jours-là. D’autres idées dans [cadeaux originaux à Tenerife](/regalos-tenerife)." },
       { title: "Pour celui qui a déjà tout", body: "Un baptême de plongée, une balade à moto ou une sortie en bateau. Avant de choisir, lisez [le Teide à moto : routes d’accès et itinéraires](/blog/subir-al-teide-en-moto-guia) ou [où et quand voir dauphins et globicéphales à Tenerife](/blog/ver-delfines-en-tenerife)." },
       { title: "Pour quelqu’un qui vit ailleurs", body: "Si la personne vit hors de l’île et vient en visite, un bon expérience est un cadeau qui attend son voyage. Vérifiez la validité pour qu’elle corresponde aux dates." },
+      { title: "Étape par étape, même le 24 décembre", body: "Choisissez l’offre et regardez les jours où elle est valable. Cochez « C’est un cadeau » et indiquez le prénom de la personne. Le bon arrive en quelques secondes, sans prix. Imprimez-le pour le glisser sous le sapin, ou transférez-le par WhatsApp. La personne qui le reçoit peut réserver avec l’établissement après les fêtes, si elle préfère." },
+      { title: "Pour ceux qui vivent ici et ceux qui viennent en visite", body: "Pour quelqu’un qui vit sur l’île, une sortie qu’il ne ferait pas de lui-même : un spa d’hôtel ou un menu dans une zone où il ne va jamais. Pour quelqu’un qui vient passer les fêtes, une activité possible pendant son séjour, comme une sortie en bateau ou un brunch. Dans ce cas, réservez tôt : décembre et janvier sont très demandés." },
+      { title: "Tous les cadeaux d’un coup", body: "Si vous avez toute la famille à gâter, ajoutez plusieurs bons au panier et payez une seule fois. Ils restent tous enregistrés dans « Mes bons », prêts à être imprimés ou transférés le jour voulu." },
     ],
     faq: [
       { q: "Puis-je acheter plusieurs bons à la fois ?", a: "Oui, ajoutez-les tous au panier et payez en une seule fois." },
@@ -330,6 +394,9 @@ export const landings: Record<string, LandingT> = {
       { q: "Le prix figure-t-il sur le bon ?", a: "Non. Le bon cadeau n’affiche pas ce que vous avez payé." },
       { q: "Puis-je l’offrir à quelqu’un qui ne vit pas à Tenerife ?", a: "Oui, s’il vient sur l’île pendant la validité du bon, en général 90 jours." },
       { q: "Est-il valable à Noël et au Nouvel An ?", a: "Cela dépend de l’établissement et de l’offre. Vérifiez les jours dans les conditions avant de l’offrir pour une date précise." },
+      { q: "Quel petit cadeau puis-je faire ?", a: "Des cocktails, un petit-déjeuner ou des glaces. Ce sont des sorties courtes qui font plaisir et ne prennent pas de place." },
+      { q: "Puis-je l’acheter maintenant et l’offrir pour l’Épiphanie ?", a: "Oui. La validité court à partir de l’achat : en janvier, il restera encore presque toute la durée pour l’utiliser." },
+      { q: "Puis-je offrir une sortie pour le réveillon du Nouvel An ?", a: "Vérifiez les jours dans les conditions : certaines offres ne sont pas valables les jours fériés. Si la date compte, renseignez-vous auprès de l’établissement avant d’acheter." },
     ],
   },
   "celebrar-cumpleanos-tenerife": {
@@ -346,6 +413,9 @@ export const landings: Record<string, LandingT> = {
       { title: "Cadeau de dernière minute", body: "L’anniversaire, c’est aujourd’hui ? Le bon part par e-mail en quelques secondes, sans prix, prêt à imprimer ou à transférer par WhatsApp. La personne qui le reçoit choisit la date et réserve auprès de l’établissement. Le bon reste aussi dans votre compte, rubrique « Mes bons », au cas où il faudrait le renvoyer." },
       { title: "Plus tranquille, dans le nord", body: "Si vous préférez un anniversaire sans fête : un menu canarien à [La Orotava](/tenerife/la-orotava) ou à [Puerto de la Cruz](/tenerife/puerto-de-la-cruz), ou un après-midi tapas à [La Laguna](/tenerife/la-laguna)." },
       { title: "Pour un anniversaire avec des enfants", body: "Une sortie en bateau ou une glace artisanale sur la promenade plaisent à tout âge. Vérifiez l’âge minimum de chaque offre et voyez d’autres idées dans les [offres pour les familles à Tenerife](/planes-con-ninos-tenerife)." },
+      { title: "Un anniversaire sans tracas, étape par étape", body: "Décidez d’abord du type de fête : entre amis, à deux ou en famille. Achetez les bons nécessaires dans un seul panier. Réservez avec l’établissement en donnant le numéro de commande et précisez que c’est un anniversaire ; demandez si vous pouvez apporter un gâteau ou s’il est déjà compris. Les espaces réservés demandent au moins 72 heures à l’avance. Le jour de la fête, montrez les codes en arrivant." },
+      { title: "Des idées selon l’âge", body: "Pour les vingt ans, une soirée à Las Américas avec espace réservé. Pour les trente ou quarante ans, un dîner avec vue ou un spa à deux. Pour ceux qui en fêtent beaucoup plus, un repas canarien dans le nord en famille ou une sortie en bateau tranquille. Pour les enfants, bateau le matin et glace l’après-midi." },
+      { title: "Si l’anniversaire tombe en semaine", body: "Beaucoup d’offres sont valables du lundi au jeudi et certaines pas le week-end. Si la date tombe un mardi, il peut être intéressant de fêter ce jour-là avec un bon et de garder le samedi pour la fête. Vérifiez les jours dans les conditions avant d’acheter." },
     ],
     faq: [
       { q: "Combien de temps à l’avance réserver un carré VIP d’anniversaire ?", a: "Les conditions de chaque offre l’indiquent. Le carré VIP d’anniversaire à Las Américas demande au moins 72 heures." },
@@ -353,6 +423,9 @@ export const landings: Record<string, LandingT> = {
       { q: "Voit-on ce que j’ai payé ?", a: "Non. Le bon cadeau n’affiche pas le prix." },
       { q: "Puis-je apporter mon propre gâteau ?", a: "Demandez-le à l’établissement en réservant. Certains carrés VIP incluent déjà un gâteau ; vous le verrez dans « Ce qui est inclus »." },
       { q: "Puis-je acheter des bons pour tout le groupe ?", a: "Oui. Ajoutez-en plusieurs au panier et payez en une seule fois. Indiquez à l’établissement combien vous serez en réservant." },
+      { q: "Puis-je payer et laisser la personne fêtée réserver ?", a: "Oui. Vous achetez le bon en cadeau et la personne qui le reçoit réserve avec l’établissement la date qu’elle préfère." },
+      { q: "Y a-t-il des idées d’anniversaire pour les enfants ?", a: "Oui : surtout des sorties en bateau et des glaciers. Vérifiez l’âge minimum de chaque offre." },
+      { q: "Puis-je acheter le cadeau le jour même de l’anniversaire ?", a: "Oui. Le bon arrive par e-mail en quelques secondes, sans prix." },
     ],
   },
   "san-valentin-tenerife": {
@@ -369,6 +442,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Si ce n’est pas possible le 14", body: "Les bons valent en général environ 90 jours : vous pouvez fêter ça un autre week-end, avec moins de monde. Pour une escapade dans le nord, [Puerto de la Cruz](/tenerife/puerto-de-la-cruz) et [Garachico](/tenerife/garachico) sont idéals pour flâner à deux." },
       { title: "Février à Tenerife", body: "En février tombe souvent le carnaval, avec beaucoup d’ambiance à Santa Cruz et à Puerto de la Cruz. Pour une soirée tranquille, réservez loin des quartiers de fête. Le guide [carnaval de Santa Cruz de Tenerife 2027](/blog/carnaval-santa-cruz-de-tenerife-2027) donne les dates." },
       { title: "Au-delà du dîner", body: "Une sortie en bateau, une balade à moto jusqu’à un point de vue ou un brunch le 15 au matin. Voyez les [offres de brunch à Tenerife](/brunch-tenerife) et [les 10 plus beaux couchers de soleil à Tenerife](/tenerife/top-10/mejores-atardeceres-de-tenerife)." },
+      { title: "Le 14 février, étape par étape", body: "Choisissez l’activité et vérifiez qu’elle est valable ce jour de la semaine. Payez et, si c’est une surprise, cochez « C’est un cadeau ». Appelez l’établissement avec le numéro de commande et réservez au plus vite, car le 14 février se remplit vite. S’il n’y a plus de place ce jour-là, réservez pour le week-end suivant : le bon reste valable." },
+      { title: "Si c’est une surprise", body: "Vérifiez d’abord les jours où votre partenaire est libre et s’il y a quelque chose qu’il ou elle n’aime pas : tout le monde n’apprécie pas le bateau ou le massage. Réservez vous-même la date avec l’établissement et offrez le bon imprimé pendant le dîner, ou envoyez-le le matin même. Comme il n’affiche pas le prix, vous pouvez y joindre un mot écrit à la main." },
     ],
     faq: [
       { q: "Puis-je utiliser le bon le 14 février même ?", a: "Oui, si l’offre est valable ce jour de la semaine et que l’établissement a de la place. Réservez à l’avance : la table n’est garantie qu’une fois la réservation confirmée par l’établissement." },
@@ -376,6 +451,9 @@ export const landings: Record<string, LandingT> = {
       { q: "Arrive-t-il à temps si je l’achète le jour même ?", a: "Oui. Le bon est envoyé par e-mail en quelques secondes." },
       { q: "Le prix figure-t-il sur le bon ?", a: "Non. Le bon cadeau n’affiche pas ce que vous avez payé." },
       { q: "Puis-je l’offrir sans savoir quel jour l’autre sera libre ?", a: "Oui. L’autre personne réserve la date auprès de l’établissement, pendant la validité du bon." },
+      { q: "Que faire si nous n’avons pas envie de dîner dehors ?", a: "Un circuit spa, une balade à moto ou une sortie en bateau. Il y a des activités pour deux dans presque toutes les catégories." },
+      { q: "Puis-je réserver moi-même si c’est un cadeau ?", a: "Oui. Avec le numéro de commande, vous pouvez réserver la date vous-même et offrir le bon ensuite." },
+      { q: "Y a-t-il des idées de Saint-Valentin dans le nord ?", a: "Oui. Puerto de la Cruz et La Orotava proposent des dîners de cuisine canarienne et des balades tranquilles, avec moins de monde que dans le sud." },
     ],
   },
   "captar-turistas-para-tu-negocio-tenerife": {
@@ -393,6 +471,9 @@ export const landings: Record<string, LandingT> = {
       { title: "On vous aide à démarrer", body: "Nous sommes de Tenerife. Nous vous aidons à monter votre première offre, avec photos et textes, et à choisir un prix qui attire sans brader votre travail. L’offre est publiée une fois votre demande vérifiée." },
       { title: "Des touristes qui décident dans la journée", body: "Beaucoup de visiteurs choisissent l’activité du lendemain la veille au soir, depuis l’hôtel. Une offre avec des photos claires, un prix final et des conditions simples convainc mieux qu’une longue carte dans une langue qu’ils ne comprennent pas." },
       { title: "Les établissements concernés", body: "Restaurants, bars à cocktails, glaciers et pâtisseries, spas et centres de massage, activités en mer et en montagne, location de motos et vie nocturne. Si votre établissement est à Tenerife et peut valider un code depuis un téléphone, il est concerné." },
+      { title: "De la demande à la première vente", body: "Vous remplissez le formulaire avec les informations de votre établissement. Nous examinons la demande et activons votre compte sous 24 à 48 heures. Vous créez l’offre dans le tableau de bord : prix, réduction, jours, horaires et nombre de bons, et nous vous aidons pour les photos et les textes. Une fois l’offre publiée, le client achète, vous contacte avec son numéro de commande pour réserver et, le jour du service, vous validez son code." },
+      { title: "Ce qu’un touriste regarde dans une offre", body: "Des photos réelles du lieu et de ce qu’il va recevoir, un prix final tout compris, les jours de validité et l’adresse exacte. Il veut aussi savoir s’il faut réserver et comment. Plus c’est clair dans l’offre, moins on vous posera de questions au téléphone et moins il y aura de malentendus à son arrivée." },
+      { title: "Touristes et résidents", body: "Sur Vengapass, les acheteurs ne sont pas seulement des touristes. Il y a aussi des résidents qui cherchent où manger ou quoi faire en semaine. La même offre vous sert pour les deux publics : les visiteurs en haute saison et les gens de l’île les jours creux." },
     ],
     faq: [
       { q: "Combien ça coûte ?", a: "L’inscription est gratuite. Il n’y a qu’une commission sur les ventes. Pendant le lancement, 0 % de commission." },
@@ -400,6 +481,8 @@ export const landings: Record<string, LandingT> = {
       { q: "Puis-je suspendre l’offre ?", a: "Oui. Vous pouvez créer, suspendre ou supprimer des offres quand vous voulez depuis votre tableau de bord." },
       { q: "Faut-il des connaissances techniques ?", a: "Non. Le tableau de bord est très simple et nous vous aidons à créer la première offre." },
       { q: "De quoi ai-je besoin pour m’inscrire ?", a: "Les coordonnées de votre établissement et d’une personne de contact. Le formulaire prend quelques minutes et nous vérifions chaque demande avant publication." },
+      { q: "Combien de temps avant d’être en ligne ?", a: "Nous examinons chaque demande sous 24 à 48 heures. Ensuite vous créez l’offre, publiée après notre vérification." },
+      { q: "Puis-je avoir plusieurs offres en même temps ?", a: "Oui. Pendant le lancement, les offres sont illimitées." },
     ],
   },
   "marketing-restaurantes-tenerife": {
@@ -417,6 +500,9 @@ export const landings: Record<string, LandingT> = {
       { title: "La validation en salle", body: "Le serveur scanne le QR du client depuis son téléphone ou saisit le code. Le système indique aussitôt s’il est valide, déjà utilisé ou expiré. Vous pouvez créer des comptes employés qui valident seulement les bons, sans voir vos ventes ni vos paiements." },
       { title: "Touristes et résidents", body: "Votre menu apparaît en six langues pour les touristes, mais aussi pour les résidents qui cherchent où manger en semaine. Dans votre tableau de bord, vous voyez les visites, les ventes, les bons utilisés et d’où viennent vos clients." },
       { title: "Sans risque", body: "Inscription gratuite, sans abonnement et sans engagement. Seulement une commission par vente, 0 % pendant le lancement, et vous êtes payé chaque mois pour les bons utilisés." },
+      { title: "Publier votre menu, étape par étape", body: "Vous vous inscrivez avec les informations du restaurant et nous examinons la demande sous 24 à 48 heures. Vous composez le menu : quels plats, boisson comprise ou non, pour combien de personnes. Vous fixez le prix, les jours, les horaires et le nombre de bons. Vous ajoutez des photos de la salle et des plats du menu. Une fois en ligne, vous gérez les réservations comme d’habitude : le client vous appelle avec son numéro de commande." },
+      { title: "Les erreurs à éviter", body: "Proposer un menu qui ne ressemble pas à ce que vous servez d’habitude, accepter des bons les jours de forte affluence ou ne pas préciser si la boisson est comprise. Traiter différemment le client qui vient avec un bon n’aide pas non plus. C’est la première impression de quelqu’un qui peut revenir et en parler autour de lui." },
+      { title: "Quels restaurants s’y prêtent", body: "Restaurants avec vue dans le sud, tables canariennes et guachinches dans le nord, gastrobars et bars à tapas à Santa Cruz et à La Laguna, cafés qui servent un brunch et pâtisseries. Si vous pouvez servir un menu fixe dont vous maîtrisez le coût, ça marche." },
     ],
     faq: [
       { q: "Et si je n’ai plus de tables ?", a: "Le client réserve toujours à l’avance. Si vous êtes complet un jour, proposez-lui simplement une autre date." },
@@ -424,6 +510,10 @@ export const landings: Record<string, LandingT> = {
       { q: "Comment valider les bons ?", a: "Depuis votre téléphone : vous scannez le QR du client ou saisissez le code, et vous voyez aussitôt s’il est valide." },
       { q: "Combien ça coûte ?", a: "L’inscription est gratuite et il n’y a pas d’abonnement. Seulement une commission par vente, 0 % pendant le lancement." },
       { q: "Y a-t-il un engagement ?", a: "Non. Vous pouvez suspendre ou supprimer vos offres quand vous voulez." },
+      { q: "Puis-je modifier le menu plus tard ?", a: "Oui. Vous modifiez ou mettez en pause l’offre depuis le tableau de bord quand vous voulez." },
+      { q: "Puis-je publier plusieurs menus ?", a: "Oui. Pendant le lancement, les offres sont illimitées : par exemple un menu du midi et un menu du soir." },
+      { q: "Faut-il un terminal ou un appareil spécial ?", a: "Non. Vous validez les bons depuis votre téléphone, en scannant le QR ou en tapant le code." },
+      { q: "La boisson est-elle à part ?", a: "Cela dépend de la façon dont vous composez le menu. Indiquez dans « Ce qui est inclus » si la boisson est comprise ; le reste, vous l’encaissez comme d’habitude." },
     ],
   },
   "promocionar-actividades-turisticas-tenerife": {
@@ -441,6 +531,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Des paiements clairs", body: "Chaque mois, nous vous virons le montant des bons utilisés. Dans votre tableau de bord, vous voyez les ventes, les bons utilisés et ce que vous toucherez ce mois-ci, avec l’historique des virements." },
       { title: "Pour les mois calmes", body: "Activez l’offre les mois ou les jours où vous avez moins de réservations et mettez-la en pause quand la saison est pleine. Vous le changez en un instant depuis votre tableau de bord, sans appeler personne." },
       { title: "Des clients qui arrivent déjà payés", body: "Le client achète le bon avant de réserver avec vous. Il arrive avec l’activité déjà payée et sait ce qui est inclus, car il a lu les conditions dans l’offre." },
+      { title: "Publier votre activité, étape par étape", body: "Vous vous inscrivez avec les informations de l’entreprise et nous envoyez les documents de l’activité. Nous examinons la demande sous 24 à 48 heures. Vous créez l’offre : durée, point de rendez-vous, ce qui est inclus, âge minimum, nombre de bons et ce qui se passe s’il faut changer de jour à cause de la météo. Une fois l’offre publiée, le client achète et vous contacte avec son numéro de commande pour choisir la date. Le jour de la sortie, vous validez son code sur votre téléphone." },
+      { title: "Une fiche qui évite les appels", body: "Indiquez l’heure et le point de rendez-vous exacts, s’il y a un parking à proximité, ce que le client doit apporter et ce qui se passe si la mer ou le vent obligent à décaler la sortie. Pour les motos, le permis nécessaire. Pour la plongée, l’âge minimum et s’il faut savoir nager. Tout ce que vous écrivez dans les conditions, le client le lit avant de payer." },
     ],
     faq: [
       { q: "Faut-il une licence ?", a: "Oui, nous demandons les documents habituels pour l’activité avant de publier." },
@@ -449,6 +541,10 @@ export const landings: Record<string, LandingT> = {
       { q: "Puis-je fixer un âge minimum ou des conditions ?", a: "Oui. Vous l’indiquez dans les conditions de l’offre et le client le voit avant d’acheter." },
       { q: "Quand suis-je payé ?", a: "Chaque mois, par virement, pour les bons utilisés dans votre établissement." },
       { q: "Mes employés peuvent-ils valider les bons ?", a: "Oui. Créez des comptes employés qui peuvent seulement valider les bons, sans voir vos ventes ni vos paiements." },
+      { q: "Puis-je publier plusieurs activités ?", a: "Oui. Pendant le lancement, les offres sont illimitées." },
+      { q: "Comment valider un groupe ?", a: "Chaque bon a son propre code. Vous les validez un par un depuis votre téléphone, ou un employé le fait avec son compte." },
+      { q: "Puis-je mettre l’activité en pause en haute saison ?", a: "Oui. Vous la mettez en pause depuis le tableau de bord quand vos places sont pleines et la réactivez quand vous voulez." },
+      { q: "Dois-je proposer la prise en charge à l’hôtel ?", a: "Non. Si vous la proposez, indiquez-le dans « Ce qui est inclus » ; sinon, précisez le point de rendez-vous dans les conditions." },
     ],
   },
   "alternativa-groupon-tenerife": {
@@ -467,6 +563,9 @@ export const landings: Record<string, LandingT> = {
       { title: "Seulement Tenerife", body: "Nous ne vous mettons pas en concurrence avec des milliers d’offres d’autres villes. Votre établissement apparaît à côté d’autres de l’île, sur les pages de votre zone et en six langues." },
       { title: "Sans engagement", body: "Inscription gratuite et sans abonnement. Seulement une commission par vente, et pendant le lancement elle est de 0 %. Vous pouvez suspendre ou supprimer vos offres quand vous voulez." },
       { title: "Des outils simples", body: "Vous validez les bons depuis votre téléphone en scannant le QR ou en saisissant le code. Vous pouvez créer des comptes employés qui valident seulement, sans voir les ventes ni les paiements." },
+      { title: "Comment démarrer, étape par étape", body: "Vous vous inscrivez gratuitement et nous examinons la demande sous 24 à 48 heures. Nous préparons avec vous la première offre : prix, réduction, jours, horaires et nombre maximum de bons. Elle est publiée en six langues, sur les pages de votre zone et de votre catégorie. Le client achète, réserve avec vous et vous validez le code depuis votre téléphone. Chaque mois, nous vous virons le montant des bons utilisés." },
+      { title: "Ce que voit votre client", body: "Le prix final IGIC compris et les conditions, avant de payer. Il reçoit le bon immédiatement et le montre sur son téléphone. Si l’établissement ne pouvait pas assurer la prestation, Vengapass lui rembourse le montant en crédit. Cela lui donne confiance pour essayer une adresse qu’il ne connaît pas encore." },
+      { title: "Pour qui c’est pertinent", body: "Pour les établissements de Tenerife qui veulent de nouveaux clients sans s’engager dans un contrat : restaurants, spas, activités, bars à cocktails, glaciers et sorties nocturnes. Si vous avez déjà travaillé avec un grand portail de coupons, comparez : ici, c’est vous qui fixez la réduction et le nombre de bons, et vous parlez à des gens de l’île." },
     ],
     faq: [
       { q: "Y a-t-il un engagement minimum ?", a: "Non. Vous pouvez suspendre ou supprimer vos offres quand vous voulez." },
@@ -474,6 +573,10 @@ export const landings: Record<string, LandingT> = {
       { q: "Quand suis-je payé ?", a: "Chaque mois, par virement, pour les bons utilisés dans votre établissement." },
       { q: "Quelle remise dois-je accorder ?", a: "Celle que vous voulez. 10 à 20 % suffisent déjà." },
       { q: "Vous m’aidez à créer l’offre ?", a: "Oui. Nous vous aidons avec le prix, les photos et les textes de la première offre." },
+      { q: "Puis-je commencer avec une seule offre pour tester ?", a: "Oui. Vous publiez une offre, voyez comment elle fonctionne dans votre tableau de bord et la mettez en pause quand vous voulez." },
+      { q: "Qui voit mon offre ?", a: "Des touristes et des résidents qui cherchent des activités à Tenerife, en espagnol, anglais, allemand, français, italien et russe." },
+      { q: "Quelles données vois-je sur mon offre ?", a: "Les visites, les ventes, les bons utilisés et la provenance de vos clients, ainsi que ce que vous allez toucher ce mois-ci." },
+      { q: "Comment valider les bons ?", a: "Depuis votre téléphone : vous scannez le QR ou tapez le code et voyez tout de suite s’il est valable, déjà utilisé ou expiré." },
     ],
   },
 };

@@ -20,6 +20,9 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "Before you decide", body: "If you don't know what to see yet, the list of the [best places to visit in Tenerife](/tenerife/top-10/que-ver-en-tenerife) covers the ten must-sees, and the guide to [the best Tenerife excursions and what they cost](/en/blog/best-tenerife-excursions-prices) helps you compare before buying a voucher. For days without spending, see [free things to do in Tenerife](/tenerife/top-10/que-hacer-gratis-en-tenerife)." },
       { title: "Deals for tourists and residents", body: "Some plans are made for a week in the south, with sea activities and dinners with a view. Others are for people who live on the island and want a weekday set menu or a massage. For those, see the [deals for Tenerife residents](/ofertas-residentes-canarias). If it's your first visit, start with the [activity deals in Tenerife](/que-hacer-en-tenerife)." },
       { title: "To give as a gift", body: "Any deal can be a gift. At checkout, tick “It's a gift” and enter the person's name: we send you a voucher without the price, ready to print or forward. More ideas in [unique gifts in Tenerife](/regalos-tenerife)." },
+      { title: "From checkout to redemption, step by step", body: "First pick a deal and read “What's included” and the conditions. If you like several, add them to the cart and pay for them all at once by card. Within seconds you get an email with the code, the QR and the invoice, and the voucher also shows up under “My vouchers”. If the deal needs a booking, email or call the business with your order number. On the day, show the QR on your phone, the business validates it and you're done." },
+      { title: "Choosing between similar deals", body: "If you only have a few days, pick the area before the plan: crossing from north to south takes time and it's easy to spend the day in the car. Save anything that catches your eye to your favourites and compare later. When two deals look alike, the difference is usually in three details: whether the price is per person or per group, which days it's valid, and whether drinks or transfers are included." },
+      { title: "Who posts the deals", body: "Businesses from the island itself: restaurants, spas, activity companies, cocktail bars, ice cream shops and nightlife venues. Each one sets its own price, days and number of vouchers. That's why some deals disappear when they sell out and others only show up in the low season. If you see something that fits your trip, don't leave it until the last day." },
     ],
     faq: [
       { q: "Do the deals include IGIC?", a: "Yes. The price you see is the final price, taxes included." },
@@ -27,6 +30,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "Do I need to print the voucher?", a: "No. Just show the QR or the code on your phone. The business validates it in its dashboard." },
       { q: "Can I buy several vouchers at once?", a: "Yes. Add them to the cart and pay once." },
       { q: "What if the business doesn't provide the service?", a: "If the business closes or doesn't provide the service, we refund the amount as Vengapass credit, valid for 12 months." },
+      { q: "Do I get an invoice?", a: "Yes. The invoice arrives with the voucher as soon as you complete your purchase." },
+      { q: "Can I buy once I'm already on the island?", a: "Yes. The voucher arrives in seconds, so you can buy it on the day. Whether there's space when you want to go depends on the business." },
     ],
   },
   "que-hacer-en-tenerife": {
@@ -44,6 +49,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "What to check on the deal", body: "Look at the real duration (with or without transfers), the group size, whether there's a minimum age and what happens if the weather cancels it. Compare the price with what the business charges without a voucher. And if you're travelling with kids, check whether the price is per person or per group." },
       { title: "Ideas before you buy", body: "To decide what to see, use the list of the [best places to visit in Tenerife](/tenerife/top-10/que-ver-en-tenerife) and the [Tenerife itinerary guide](/en/blog/things-to-do-in-tenerife-sights-itinerary). If you're comparing excursions, the guide to [the best Tenerife excursions and what they cost](/en/blog/best-tenerife-excursions-prices) explains what each type includes." },
       { title: "Mix with free plans", body: "Not everything has to cost money. Pair a boat or Teide voucher with a beach or a viewpoint: the list of [free things to do in Tenerife](/tenerife/top-10/que-hacer-gratis-en-tenerife) has ten ideas. If the day turns grey, switch plans with the [rainy day deals](/que-hacer-en-tenerife-cuando-llueve)." },
+      { title: "One plan for each day of your trip", body: "An easy way to split the week: a sea day in the south with a boat trip or a discovery dive, a [Teide](/tenerife/teide) day with an early start, a day in the north with a winery or a guachinche, and the rest for beaches and walks. Put the weather-dependent activities at the start of your trip. If they have to be moved, you still have days left." },
+      { title: "What to bring to each activity", body: "For boats and diving: swimwear, a towel, sun cream and something warm for the way back. For Teide, layers: it's a lot colder up there than on the coast, even in summer. For a motorbike ride, the licence the deal asks for and your ID. Each deal says which equipment is included and what you need to bring yourself." },
     ],
     faq: [
       { q: "Do activities include hotel pickup?", a: "Only if the deal says so under “What's included”. If not, the meeting point is listed in the conditions." },
@@ -51,6 +58,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "Do I need a car?", a: "It helps a lot for the north and Teide. If you don't have one, choose deals with pickup or rent a motorbike." },
       { q: "How many days do I need to see Tenerife?", a: "With five or six days you can fit in Teide, the coast and the north without rushing." },
       { q: "Can I give an activity as a gift?", a: "Yes. At checkout, tick “It's a gift” and we send you a voucher without the price, ready to hand over." },
+      { q: "Can I buy the voucher before I arrive in Tenerife?", a: "Yes. Vouchers are usually valid for 90 days from purchase, so you can buy before your trip and book the day with the business from home." },
+      { q: "What if I want to change the date I booked?", a: "Talk to the business as soon as possible. If they have space within the voucher's validity, they will normally move your day." },
     ],
   },
   "planes-en-pareja-tenerife": {
@@ -69,6 +78,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "Dinner for two", body: "For the evening, the [romantic dinner deals in Tenerife](/cena-romantica-tenerife) bring together the discounted menus for two: sea views in the south, Canarian food in the north. Book the table half an hour before sunset if you want to watch it from the terrace." },
       { title: "A weekend in the north", body: "[Puerto de la Cruz](/tenerife/puerto-de-la-cruz), [La Orotava](/tenerife/la-orotava) and [Garachico](/tenerife/garachico) have streets to stroll, Canarian food and fewer people than the south. Combine the walk with a menu for two and a tasting at a local winery." },
       { title: "To surprise someone", body: "Almost all of these plans can be a gift. At checkout, tick “It's a gift”: we send you a voucher without the price, ready to print or forward. For 14 February, see [Valentine's Day in Tenerife](/san-valentin-tenerife)." },
+      { title: "A whole day for two", body: "In the morning, an unhurried brunch: the [brunch deals in Tenerife](/brunch-tenerife) are in La Laguna, Santa Cruz and on the south coast. Around midday, a spa circuit for two. At sunset, a cocktail looking out at La Gomera, and to finish, dinner with a voucher. Two or three vouchers plus a stroll to a viewpoint, which costs nothing, and your day is sorted." },
+      { title: "Booking for both of you", body: "If you buy two single vouchers instead of one for a couple, tell the business when you book so they give you the same time slot. At a spa, ask for a double room if there's a massage. At restaurants, ask for the terrace or a window table, though it depends on how busy they are that day. Keep both codes on your phone." },
     ],
     faq: [
       { q: "Can we choose the date later?", a: "Yes. You buy the voucher and book with the business whenever suits you, within the validity period." },
@@ -76,6 +87,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "Do we need to book?", a: "For spa and restaurants, almost always. Each deal says how far in advance." },
       { q: "How long do we have to use it?", a: "Usually 90 days from purchase. The exact validity is shown on each deal." },
       { q: "Can we give it to another couple?", a: "Yes. Tick “It's a gift” at checkout and we send you a voucher without the price, ready to hand over." },
+      { q: "Are there couples deals that aren't dinners?", a: "Yes. Spa, motorbike rides, boat trips, winery tastings and sunset cocktails. Filter by category if you're after something specific." },
+      { q: "Can we use it on the day we buy it?", a: "Yes, the voucher arrives in seconds. Whether there's space that day depends on the business." },
     ],
   },
   "planes-con-ninos-tenerife": {
@@ -94,6 +107,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "South or north with kids", body: "The south is the easiest base: calm beaches and boat trips from [Los Cristianos](/tenerife/los-cristianos) and [Costa Adeje](/tenerife/costa-adeje). The north, with [Puerto de la Cruz](/tenerife/puerto-de-la-cruz), is cooler and has natural pools and short walks." },
       { title: "Plans for the afternoon", body: "After the boat, an artisan ice cream on the Los Cristianos promenade or a swim in a natural pool in the north. The [best beaches in Tenerife](/tenerife/top-10/mejores-playas-de-tenerife) and the [best natural pools in Tenerife](/tenerife/top-10/piscinas-naturales-de-tenerife) help you choose where to go with the kids." },
       { title: "The best ideas with kids", body: "Parks, natural pools and easy excursions for all ages: the list of the [best kids' activities in Tenerife](/tenerife/top-10/que-hacer-en-tenerife-con-ninos) has the top 10, and the guide [Tenerife with kids](/en/blog/tenerife-with-kids) helps you plan the days. Before the boat, read [whale and dolphin watching in Tenerife](/en/blog/whale-and-dolphin-watching-tenerife)." },
+      { title: "Buying for the whole family", body: "Count the places you need, children included, and check whether the deal is per person or per family. Add the vouchers to the cart and pay once: each voucher gets its own code. Then call the business with your order number and book every place for the same day and time. On the day, show all the codes on your phone." },
+      { title: "A relaxed day with kids", body: "One voucher activity a day is plenty; keep the rest for the beach or the pool. Boat trips usually go out in the morning, which leaves the afternoon for a slow lunch and a rest. If the activity includes hotel pickup and your children are small, ask when you book whether they have child seats. If not, it may be easier to get there on your own." },
     ],
     faq: [
       { q: "Do kids need a voucher?", a: "It depends on the deal. You'll see it in the conditions before you buy." },
@@ -101,6 +116,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "Can they go diving?", a: "Discovery dives are usually from age 10 and always with an instructor." },
       { q: "What if a child falls ill on the day?", a: "Let the business know as soon as possible and ask for another date within the voucher's validity." },
       { q: "Can I give a family plan as a gift?", a: "Yes. Tick “It's a gift” at checkout and we send you a voucher without the price." },
+      { q: "What should I choose if the kids are very young?", a: "Something short with no minimum age: artisan ice cream, an afternoon snack at a café or a short morning boat trip. Check each deal's minimum age before you buy." },
+      { q: "Can I buy the vouchers before the trip?", a: "Yes. They're usually valid for 90 days from purchase, so you can buy before you arrive and book your dates from home." },
     ],
   },
   "que-hacer-en-tenerife-cuando-llueve": {
@@ -118,6 +135,9 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "When it rains", body: "Rainy days are concentrated in winter and mostly in the north. The guide to [Tenerife in winter](/en/blog/things-to-do-in-tenerife-in-winter) has the weather by area and plans for that season. To pick a circuit, read the [Tenerife spa guide](/en/blog/spa-day-south-tenerife-guide)." },
       { title: "More ideas for a grey day", body: "Museums, caves, markets and towns you can enjoy just as much under clouds: they're in [things to do in Tenerife when it rains](/tenerife/top-10/que-hacer-en-tenerife-si-llueve). Pair one with a food or spa voucher and your day is sorted." },
       { title: "A rainy day, step by step", body: "In the morning, a museum or a market. At lunchtime, a voucher menu in [La Laguna](/tenerife/la-laguna) or [Santa Cruz de Tenerife](/tenerife/santa-cruz-de-tenerife). In the afternoon, a spa circuit or a tasting at a winery in the [La Orotava](/tenerife/la-orotava) valley. If you have kids with you, the [family deals in Tenerife](/planes-con-ninos-tenerife) include ice cream shops and cafés." },
+      { title: "Buying a voucher for today", body: "Check the forecast in the morning and pick an indoor deal in the area where you are. Pay online: the voucher arrives in seconds by email and under “My vouchers”. Before you set off, call the business with your order number to make sure they have space that afternoon. When you get there, show the QR on your phone. That way you don't drive over only to find the spa full." },
+      { title: "Which plan suits who you're with", body: "As a couple, a spa circuit for two or a wine tasting. With kids, an afternoon of cakes and ice cream at a café. On your own, a massage or a long lunch without watching the clock. And if you live on the island, a rainy day is a good excuse to finally try that hotel spa you keep putting off." },
+      { title: "If you had an outdoor plan", body: "If it rains on the day of your boat trip or excursion, talk to the business as soon as you can. They will normally offer another date within the voucher's validity. In the meantime, make the most of the afternoon with an indoor plan and save the activity for the next sunny day." },
     ],
     faq: [
       { q: "Does it rain a lot in Tenerife?", a: "Not much. Rainy days are concentrated in winter and mostly in the north." },
@@ -125,6 +145,7 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "What if the sun comes out after all?", a: "No problem. The voucher is usually valid for 90 days: use it another day." },
       { q: "Which deals are indoors?", a: "Spa, massages, tastings, cafés and restaurants. Sea and mountain activities depend on the weather." },
       { q: "Where does it rain least?", a: "In the south and southwest. Costa Adeje, Los Cristianos and Playa de las Américas get more sunny days than the north." },
+      { q: "Do I need a car to get to a winery?", a: "The wineries in the north are usually outside the towns. If you're going to taste wine, let someone else drive or take a taxi." },
     ],
   },
   "que-hacer-en-tenerife-de-noche": {
@@ -143,6 +164,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "Sunset cocktails", body: "A more relaxed way to go out: terraces and rooftops in the south with views of La Gomera, some with a DJ from late afternoon. Cocktail vouchers usually include one or two drinks. Check under “What's included” for a time limit." },
       { title: "Tapas before going out", body: "In La Laguna and Santa Cruz the night starts with tapas and wine. A tapas voucher for two is a good base before drinks. To pick a place, see the [best restaurants in La Laguna](/en/blog/best-restaurants-la-laguna-tenerife) and the [restaurant deals in Tenerife](/donde-comer-en-tenerife)." },
       { title: "Nightlife guides", body: "To pick an area and a venue, read the [Tenerife nightlife guide](/en/blog/veronicas-tenerife-nightlife-guide). By day, the [beach clubs in Tenerife](/en/blog/best-beach-clubs-tenerife) are another way to go out. And if your trip coincides with carnival or local fiestas, check the [best festivals and fiestas in Tenerife](/tenerife/top-10/fiestas-de-tenerife)." },
+      { title: "A night out, step by step", body: "Start with a sunset cocktail on a terrace in the south: around half past six in winter, after nine in summer. Move on to tapas or a set menu with a voucher. Around one in the morning, the entry-plus-drink voucher in the nightlife area. Buy your vouchers in the afternoon: they arrive in seconds and you carry them all on your phone, no paper needed." },
+      { title: "Groups and stag or hen parties", body: "If there are several of you, everyone can buy their own entry voucher, or one person can pay for all of them in the same cart. For VIP tables, whoever books gives the order number and says how many are coming. Ask whether the table has a maximum number of people and whether you all need to arrive together." },
     ],
     faq: [
       { q: "Do I need to book?", a: "Not for normal entry. For VIP areas, yes, at least 72 hours ahead." },
@@ -150,6 +173,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "Is the voucher valid any night?", a: "It depends on the deal. Some are only valid on certain days or until a specific time. You'll see it in the conditions." },
       { q: "Can I buy the voucher the same night?", a: "Yes. It arrives by email in seconds and you show it on your phone at the door." },
       { q: "How do I get back to the hotel?", a: "In the south's nightlife areas it's easy to find a taxi. If you go out in the north, check public transport times first or book a taxi." },
+      { q: "Can I buy entry for the whole group?", a: "Yes. Add several vouchers to the cart and pay once. Each voucher has its own code." },
+      { q: "Are there quieter night-time plans?", a: "Yes. Sunset cocktails, tapas and wine in La Laguna or Santa Cruz, or dinner with a view. It's not all clubs." },
     ],
   },
   "donde-comer-en-tenerife": {
@@ -168,6 +193,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "Fish by the sea", body: "On the coast, order the catch of the day: vieja (parrotfish), cherne or sama, grilled with papas and mojo. Fishing towns like [Los Cristianos](/tenerife/los-cristianos) in the south or [Garachico](/tenerife/garachico) in the north have seafront restaurants." },
       { title: "Weekdays are better", body: "Monday to Thursday is when you'll find the most voucher menus: restaurants want to fill tables on their quiet days. If you live on the island, also see the [deals for Tenerife residents](/ofertas-residentes-canarias)." },
       { title: "Before you book", body: "Check the deal's days: some menus are only valid Monday to Thursday. For the weekend, book a few days ahead. If you want something for two, see the [romantic dinner deals in Tenerife](/cena-romantica-tenerife); for the morning, the [brunch deals](/brunch-tenerife)." },
+      { title: "From voucher to table, step by step", body: "Pick the menu and check which days it's valid. Pay online and keep your order number. Call or message the restaurant to book, saying you have a voucher and how many of you there are. When you arrive, show the QR before ordering so they can validate it. Anything you order outside the menu you pay at the restaurant, like any other customer." },
+      { title: "What kinds of restaurants there are", body: "Sea-view restaurants in the south, Canarian eateries in the north, gastrobars and tapas in Santa Cruz and La Laguna, and international food in the tourist areas. If you want something specific, filter by area: what you find in [Puerto de la Cruz](/tenerife/puerto-de-la-cruz) is nothing like [Playa de las Américas](/tenerife/playa-de-las-americas)." },
     ],
     faq: [
       { q: "Does the menu include drinks?", a: "It depends on the deal. Under “What's included” you'll see whether there's wine, water or coffee." },
@@ -175,6 +202,9 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "What is a guachinche?", a: "A simple eatery in the north where the producer sells their own wine with home cooking. Basic, cheap and very Canarian." },
       { q: "Are there vegetarian options?", a: "It depends on the restaurant. If the deal doesn't say, ask when booking whether they can adapt the menu." },
       { q: "Can we use two vouchers at the same table?", a: "If there are more of you, buy one voucher per menu and say so when booking. The restaurant needs to know how many vouchers you'll use." },
+      { q: "What if I order something that isn't on the menu?", a: "You pay for it at the restaurant. The voucher only covers what's listed under “What's included”." },
+      { q: "Are there menus for groups?", a: "Some deals are for two or for families. If there are more of you, buy several vouchers and book everything at once." },
+      { q: "Can I buy the voucher and eat the same day?", a: "Yes, the voucher arrives in seconds. Call the restaurant first to check they have a table." },
     ],
   },
   "brunch-tenerife": {
@@ -192,12 +222,17 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "Weekend or weekday", body: "Saturdays and Sundays are the busiest days. If the deal allows it, go on a weekday: more free tables and less waiting. For the weekend, book a couple of days ahead." },
       { title: "Brunch as a gift", body: "Brunch for two is an easy gift to get right. At checkout, tick “It's a gift” and we send you a voucher without the price, ready to print or forward. The recipient picks the day. More ideas in [unique gifts in Tenerife](/regalos-tenerife)." },
       { title: "After brunch", body: "From La Laguna, the viewpoints of [Anaga](/tenerife/anaga) are about twenty minutes away. From the south, an afternoon at the beach with the list of the [best beaches in Tenerife](/tenerife/top-10/mejores-playas-de-tenerife). A special day? See the [birthday deals in Tenerife](/celebrar-cumpleanos-tenerife)." },
+      { title: "How a brunch voucher works", body: "You buy the voucher online, it arrives by email straight away and is saved under “My vouchers”. If the deal needs a booking, message the place with your order number and the time you plan to go. When you arrive, show the QR before ordering. Anything not included in the voucher, like a second coffee or another juice, is paid separately." },
+      { title: "Who it suits", body: "Couples who want a slow start to Saturday, friends meeting up on a Sunday morning and tourists who are tired of the hotel breakfast. It also works for residents looking for a different morning plan. If you're bringing small children, ask when you book whether there's room for a pushchair." },
     ],
     faq: [
       { q: "What time is brunch in Tenerife?", a: "Usually between 10:00 and 14:00, mostly on Saturdays and Sundays. On weekdays many places serve breakfast until mid-morning." },
       { q: "Do I need to book?", a: "For the weekend it's a good idea. Each deal says whether you need to book and how far in advance." },
       { q: "Is the voucher for one or two people?", a: "It depends on the deal. You'll see it in the title and under “What's included” before you pay." },
       { q: "Are there gluten-free or vegan options?", a: "Every place is different. If the deal doesn't say, ask when booking." },
+      { q: "Can I use the voucher at another place?", a: "No. Each voucher is for the place and the menu of the deal you bought." },
+      { q: "Can I give brunch as a gift?", a: "Yes. Tick “It's a gift” at checkout and we send you a voucher without the price. The person who gets it picks the day." },
+      { q: "Is there brunch in the south?", a: "Yes. Costa Adeje and Los Cristianos have places serving brunch, many with a seafront terrace. Filter by area to see the deals in each one." },
     ],
   },
   "cena-romantica-tenerife": {
@@ -215,6 +250,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "What to check on the menu", body: "Menus for two are usually set: starters, main and dessert at a fixed price. Check whether they include wine or only water, whether there's a vegetarian option and which days they're valid. If either of you has an allergy, say so when booking." },
       { title: "Before or after dinner", body: "Start with two cocktails on a rooftop, or save a [spa for two](/spa-tenerife) for the next day. More ideas in [couples deals in Tenerife](/planes-en-pareja-tenerife) and, if it's for 14 February, in [Valentine's Day in Tenerife](/san-valentin-tenerife)." },
       { title: "To surprise someone", body: "Buy the voucher as a gift: it arrives instantly by email and doesn't show the price. The other person just has to book the date with the restaurant. And for a slow morning the next day, a [brunch in Tenerife](/brunch-tenerife)." },
+      { title: "A dinner without surprises, step by step", body: "Pick the menu and check which days it's valid. Pay online; if it's a surprise, mark it as a gift and the voucher won't show the price. Call the restaurant with the order number, say it's for two and ask for a time: half an hour before sunset if you want to watch it. When you arrive, show the QR. Anything you order outside the menu is paid separately." },
+      { title: "South, north or city", body: "For sea views and sunsets, the south and west. For Canarian food and local wine, the north. For a more urban date, tapas in [Santa Cruz de Tenerife](/tenerife/santa-cruz-de-tenerife) or in the old town of [La Laguna](/tenerife/la-laguna). If you're staying far from the restaurant, think about how you'll get back beforehand, especially if you're having wine." },
     ],
     faq: [
       { q: "Does the menu include drinks?", a: "It depends on the deal. Under “What's included” you'll see whether there's wine, water or coffee." },
@@ -222,6 +259,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "Can I ask for a table with a view?", a: "Ask when you book with the restaurant. Window or terrace tables depend on availability that day." },
       { q: "How long do I have to use it?", a: "Usually 90 days from purchase. The exact validity is shown on each deal." },
       { q: "Can I give the dinner as a gift?", a: "Yes. Tick “It's a gift” at checkout and we send you a voucher without the price." },
+      { q: "Can I tell them it's a special occasion?", a: "Yes, mention it to the restaurant when you book. What they can arrange depends on each place." },
+      { q: "What if the weather is bad that night?", a: "Ask for a table inside. You book directly with the restaurant, so you can switch from the terrace to the dining room if there's space." },
     ],
   },
   "spa-tenerife": {
@@ -240,6 +279,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "Where they are", body: "Most hotel spas are in [Costa Adeje](/tenerife/costa-adeje) and the rest of the south. In the north, [Puerto de la Cruz](/tenerife/puerto-de-la-cruz) has quieter options. To compare types of spa before you buy, read the [Tenerife spa guide](/en/blog/spa-day-south-tenerife-guide)." },
       { title: "What to bring", body: "Swimwear and flip-flops. Most spas give you a robe and towel, but check the deal. Arrive 15 minutes early so you can change without losing circuit time. And if it's raining in the north, a spa is one of the best [rainy day deals](/que-hacer-en-tenerife-cuando-llueve)." },
       { title: "As a gift", body: "A spa is one of the gifts that almost never misses. Tick “It's a gift” at checkout and we send you a voucher without the price; the recipient picks the day and books with the spa. More ideas in [unique gifts in Tenerife](/regalos-tenerife)." },
+      { title: "From voucher to circuit, step by step", body: "Pick the spa and check the duration, the days and whether the voucher is for one or two people. Pay online: the voucher arrives by email and under “My vouchers”. Call or message the spa with your order number and ask for a time. On the day, arrive a little early with swimwear and flip-flops. At reception you show the QR and they let you in." },
+      { title: "Who it's for", body: "Anyone who needs a day off after several excursions, couples looking for a quiet plan and residents who make the most of weekday afternoons. It's also an easy birthday or Christmas present. If you're pregnant or have a health condition, ask the spa before booking which areas you can use." },
     ],
     faq: [
       { q: "Can I go without staying at the hotel?", a: "Yes, Vengapass vouchers are valid even if you're not staying there." },
@@ -247,6 +288,9 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "Can children go?", a: "Many circuits are adults only or have a minimum age. Each deal states it." },
       { q: "How long does a circuit last?", a: "Each deal shows it under “What's included”. It's usually a fixed time; if you arrive late, it isn't extended." },
       { q: "Can I give a spa as a gift?", a: "Yes. Tick “It's a gift” at checkout and we send you a voucher without the price, ready to hand over." },
+      { q: "Can I add a massage that isn't in the voucher?", a: "Ask when you book. Anything extra is paid directly at the spa." },
+      { q: "Are there spas in the north?", a: "Yes. Puerto de la Cruz has quieter options than the south. The deals for each area are on its page." },
+      { q: "Can I go on my own?", a: "Yes. Many vouchers are for one person. You'll see it in the title and under “What's included”." },
     ],
   },
   "ofertas-residentes-canarias": {
@@ -265,6 +309,9 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "Low season", body: "In May and June, and between September and October, there are fewer tourists and businesses in the south look for local customers. It's a good time to try a hotel spa or a restaurant with a view you wouldn't consider in high season." },
       { title: "Gifts for people here", body: "For birthdays and Christmas, a restaurant or spa voucher can be given without the price. Ideas in [unique gifts in Tenerife](/regalos-tenerife) and [Christmas gifts in Tenerife](/regalo-navidad-tenerife)." },
       { title: "Shop local", body: "Every voucher you buy goes to an island business. Like the public spending vouchers, but all year, with no paperwork beyond paying online and showing the code." },
+      { title: "If you've never used a voucher", body: "You pay online by card and get the code by email, together with the invoice. If the deal needs a booking, you call the business and give your order number. On the day, you show the QR on your phone and they apply the voucher price. You don't need to register as a resident or fill anything else in." },
+      { title: "Ideas by area", body: "In the metropolitan area, lunchtime menus and tapas in [Santa Cruz de Tenerife](/tenerife/santa-cruz-de-tenerife) and [La Laguna](/tenerife/la-laguna). In the north, Canarian food and wineries in [La Orotava](/tenerife/la-orotava) and [Puerto de la Cruz](/tenerife/puerto-de-la-cruz). In the south, hotel spas and sea-view restaurants in [Costa Adeje](/tenerife/costa-adeje), which look for island customers in the low season." },
+      { title: "A weekday plan", body: "If you work shifts or have a free afternoon, weekdays are when the savings show most: a massage on a Tuesday, a lunchtime menu on a Wednesday or tapas on a Thursday. Check each deal's days, because many are only valid Monday to Thursday." },
     ],
     faq: [
       { q: "Do I have to prove I'm a resident?", a: "No. These deals are open to everyone; they're simply designed for everyday life on the island." },
@@ -272,6 +319,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "Which days are they valid?", a: "Many are Monday to Thursday, when businesses are quieter. Each deal states its days." },
       { q: "How do I pay?", a: "By card, online, through Stripe. You get the code and the invoice instantly." },
       { q: "How long do I have to use the voucher?", a: "Usually 90 days from purchase. The exact validity is shown on each deal." },
+      { q: "Can I buy plans for family who are visiting?", a: "Yes. Buy the vouchers and use them together or give them as a gift. Check the validity so it matches their visit." },
+      { q: "Are there deals in my town?", a: "Filter by area on the site. If there are only a few in your area, look at the ones in nearby towns." },
     ],
   },
   "regalos-tenerife": {
@@ -290,6 +339,9 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "Gifts for every budget", body: "There are small treats, like cocktails, breakfasts or ice cream, and full experiences for two, like a tasting dinner or a spa circuit with massage. The final price is on each deal, IGIC included, and it doesn't appear on the gift voucher." },
       { title: "For several people", body: "If the gift is for a group or a family, buy one voucher per person or pick a deal for two. Add them all to the cart and pay once. For families with kids, see the [family deals in Tenerife](/planes-con-ninos-tenerife)." },
       { title: "By occasion", body: "There are ideas for [Christmas gifts in Tenerife](/regalo-navidad-tenerife), for [birthday deals in Tenerife](/celebrar-cumpleanos-tenerife) and for [Valentine's Day in Tenerife](/san-valentin-tenerife)." },
+      { title: "Giving a gift, step by step", body: "Pick the deal with the person in mind. At checkout, tick “It's a gift” and enter their name. Within seconds you get the voucher, without the price. You can print it and put it in an envelope, or forward it by email or WhatsApp. From then on, the person books with the business whenever they like, within the validity." },
+      { title: "Getting it right", body: "Think about what they already do in their free time. If they eat out a lot, a menu at a restaurant they don't know yet. If they never make time for themselves, a massage. If they love being outdoors, a boat trip or a motorbike ride. And if you're not sure, a simple plan that's easy to book beats an experience that's too specific." },
+      { title: "What the other person gets", body: "A voucher with their name, the plan, the business and the conditions, but no price. It also has the code and the QR they'll show on the day. If you forward it by WhatsApp, they keep it on their phone and don't need to print anything." },
     ],
     faq: [
       { q: "Does the voucher show the price?", a: "No. The gift voucher doesn't show what you paid." },
@@ -297,6 +349,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "Can I send it straight to the other person?", a: "We send it to you, so you decide when and how to give it: printed, by email or by WhatsApp." },
       { q: "How long do they have to use it?", a: "Usually 90 days from purchase. The exact validity is shown on each deal." },
       { q: "What if the business doesn't provide the service?", a: "We refund the amount as Vengapass credit, valid for 12 months." },
+      { q: "Can I give it to someone who lives outside Tenerife?", a: "Yes, as long as they come to the island within the voucher's validity." },
+      { q: "Can I buy the gift well in advance?", a: "Yes, but the validity counts from the purchase date. If you're handing it over in a few weeks, make sure they'll still have plenty of time to use it." },
     ],
   },
   "tarjeta-regalo-tenerife": {
@@ -314,6 +368,10 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "Meanwhile: give a voucher", body: "You can already give any deal as a gift. At checkout, tick “It's a gift” and enter the person's name: we send you a voucher without the price, ready to print or forward. All the ideas are in [unique gifts in Tenerife](/regalos-tenerife)." },
       { title: "If you don't know what they like", body: "Choose something almost everyone enjoys: a meal at a good restaurant, a spa circuit or a weekend brunch. See the [restaurant deals in Tenerife](/donde-comer-en-tenerife), the [spa deals in Tenerife](/spa-tenerife) or the [brunch deals](/brunch-tenerife)." },
       { title: "For every occasion", body: "For Christmas and Three Kings' Day, the [Christmas gifts in Tenerife](/regalo-navidad-tenerife). For a birthday, the [birthday deals in Tenerife](/celebrar-cumpleanos-tenerife). For 14 February, [Valentine's Day in Tenerife](/san-valentin-tenerife)." },
+      { title: "What the gift card will be", body: "Credit to spend on Vengapass instead of one specific plan. Whoever receives it will choose the deal: a set menu, a massage, a boat trip or a night out. It's meant for when you don't know the person's tastes well, or when several of you are chipping in." },
+      { title: "Gift voucher or gift card", body: "The gift voucher that already exists is for a specific deal: you choose the plan and the other person only chooses the day. The card will let them choose the plan too. If you know the person well, a specific voucher usually means more, because it shows you thought about it. If not, the card will give them more freedom." },
+      { title: "How to hand over a voucher", body: "Print the voucher and put it in an envelope with a note, or forward it on WhatsApp with a message of your own. Since it doesn't show the price, you can add a small present alongside it. If the gift is for a couple, choose a plan for two." },
+      { title: "Gifts from a group", body: "If several friends are chipping in, choose a full experience for two together, such as a spa circuit with a massage or a tasting dinner. One person makes the purchase, ticks “It's a gift” and forwards the voucher to the group before handing it over." },
     ],
     faq: [
       { q: "Does it expire?", a: "The gift card will be valid for 12 months." },
@@ -321,6 +379,9 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "Does the gift voucher show the price?", a: "No. The gift voucher doesn't show what you paid." },
       { q: "How long does the recipient have to use a gift voucher?", a: "Usually 90 days from purchase. The exact validity is shown on each deal." },
       { q: "What if the business closes before they use it?", a: "We refund the amount as Vengapass credit, valid for 12 months." },
+      { q: "What should I give today if I don't know their tastes?", a: "Something almost everyone enjoys: brunch, a meal at a good restaurant or a spa circuit." },
+      { q: "Can I give a voucher to someone who lives elsewhere?", a: "Yes, as long as they come to Tenerife within the voucher's validity." },
+      { q: "Can I give several vouchers together?", a: "Yes. Add them to the cart, pay once and hand them over together: for example, a dinner and a brunch for the next morning." },
     ],
   },
   "regalo-navidad-tenerife": {
@@ -339,6 +400,9 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "Christmas on the island", body: "If you're spending the holidays in Tenerife, the guide to [Christmas in Tenerife](/en/blog/christmas-new-year-tenerife) covers what to do on those days. More gift ideas in [unique gifts in Tenerife](/regalos-tenerife)." },
       { title: "For the person who has everything", body: "A discovery dive, a motorbike ride or a boat trip. Before choosing, read about the [Teide volcano tour by motorbike](/en/blog/ride-motorbike-to-teide-guide) or [whale and dolphin watching in Tenerife](/en/blog/whale-and-dolphin-watching-tenerife)." },
       { title: "For someone who lives elsewhere", body: "If the person lives off the island and is coming to visit, an experience voucher is a gift that waits for their trip. Check the validity so it matches their dates." },
+      { title: "Step by step, even on 24 December", body: "Pick the deal and check which days it's valid. Tick “It's a gift” and enter the person's name. The voucher arrives in seconds, without the price. Print it to put under the tree or in a shoe for Three Kings' Day, or forward it on WhatsApp. Whoever receives it can book with the business once the holidays are over, if they prefer." },
+      { title: "For people who live here and people visiting", body: "For someone who lives on the island, a plan they wouldn't treat themselves to: a hotel spa or a menu in an area they don't usually go to. For someone coming over for the holidays, something they can do during their stay, like a boat trip or brunch. In that case, book early: December and January are busy." },
+      { title: "All your gifts in one go", body: "If you're buying for half the family, add several vouchers to the cart and pay once. They're all saved under “My vouchers”, ready to print or forward on the right day." },
     ],
     faq: [
       { q: "Can I buy several vouchers at once?", a: "Yes, add them all to the cart and pay once." },
@@ -346,6 +410,9 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "Does the voucher show the price?", a: "No. The gift voucher doesn't show what you paid." },
       { q: "Can I give it to someone who doesn't live in Tenerife?", a: "Yes, if they come to the island within the voucher's validity, which is usually 90 days." },
       { q: "Is it valid on Christmas Day and New Year's Day?", a: "It depends on the business and the deal. Check the days in the conditions before giving it for a specific date." },
+      { q: "What's a good small gift?", a: "Cocktails, breakfasts or ice cream. Short plans that people enjoy and that don't take up space at home." },
+      { q: "Can I buy it now and give it on Three Kings' Day?", a: "Yes. Validity counts from the purchase date, so in January they'll still have almost the whole period left to use it." },
+      { q: "Can I give a plan for New Year's Eve?", a: "Check the days in the conditions: some deals aren't valid on public holidays. If the date matters, ask the business before you buy." },
     ],
   },
   "celebrar-cumpleanos-tenerife": {
@@ -363,6 +430,9 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "Last-minute gift", body: "Is the birthday today? The voucher is sent by email in seconds, without the price, ready to print or forward by WhatsApp. The recipient picks the date and books with the business. The voucher also stays in your account, under “My vouchers”, in case you need to resend it." },
       { title: "Something quieter in the north", body: "If you'd rather have a birthday without a party, a Canarian menu in [La Orotava](/tenerife/la-orotava) or [Puerto de la Cruz](/tenerife/puerto-de-la-cruz), or an afternoon of tapas in [La Laguna](/tenerife/la-laguna)." },
       { title: "For a birthday with kids", body: "A boat trip or an artisan ice cream on the promenade works at any age. Check each deal's minimum age and see more ideas in the [family deals in Tenerife](/planes-con-ninos-tenerife)." },
+      { title: "A hassle-free birthday, step by step", body: "First decide what kind of celebration it is: with friends, as a couple or with family. Buy the vouchers you need in a single cart. Book with the business using your order number and tell them it's a birthday; ask whether you can bring a cake or if one is included. VIP tables need at least 72 hours' notice. On the day, show the codes when you arrive." },
+      { title: "Ideas by age", body: "In your twenties, a night out in Las Américas with a VIP table. In your thirties or forties, dinner with a view or a spa for two. For someone celebrating a big number, a Canarian lunch in the north with the family or a relaxed boat trip. For kids, a boat in the morning and ice cream in the afternoon." },
+      { title: "If the birthday falls on a weekday", body: "Many deals are valid Monday to Thursday and some can't be used at weekends. If the day falls on a Tuesday, it may be worth celebrating on the day with a voucher and keeping Saturday for the party. Check the days in the conditions before you buy." },
     ],
     faq: [
       { q: "How far ahead should I book a birthday VIP area?", a: "Each deal's conditions say. The birthday VIP area in Las Américas requires at least 72 hours." },
@@ -370,6 +440,9 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "Can they see what I paid?", a: "No. The gift voucher doesn't show the price." },
       { q: "Can I bring my own cake?", a: "Ask the business when booking. Some VIP areas already include a cake; you'll see it under “What's included”." },
       { q: "Can I buy vouchers for the whole group?", a: "Yes. Add several to the cart and pay once. Tell the business how many of you there are when booking." },
+      { q: "Can I pay and let the birthday person book?", a: "Yes. Buy the voucher as a gift and whoever receives it books the date they prefer with the business." },
+      { q: "Are there birthday plans for kids?", a: "Yes: mainly boat trips and ice cream shops. Check each deal's minimum age." },
+      { q: "Can I buy the gift on the birthday itself?", a: "Yes. The voucher arrives by email in seconds, without the price." },
     ],
   },
   "san-valentin-tenerife": {
@@ -387,6 +460,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "If the 14th doesn't work", body: "Vouchers are usually valid for about 90 days, so you can celebrate on a quieter weekend. For a trip to the north, [Puerto de la Cruz](/tenerife/puerto-de-la-cruz) and [Garachico](/tenerife/garachico) are ideal for a stroll together." },
       { title: "February in Tenerife", body: "Carnival usually falls in February, with lots going on in Santa Cruz and Puerto de la Cruz. If you want a quiet night, book away from the party areas. The guide to the [Tenerife Carnival 2027](/en/blog/tenerife-carnival-2027) has the dates." },
       { title: "Beyond dinner", body: "A boat trip, a motorbike ride to a viewpoint or brunch on the morning of the 15th. See the [brunch deals in Tenerife](/brunch-tenerife) and the [best sunset spots in Tenerife](/tenerife/top-10/mejores-atardeceres-de-tenerife)." },
+      { title: "Step by step for the 14th", body: "Pick the plan and check that it's valid on that day of the week. Pay and, if it's a surprise, tick “It's a gift”. Call the business with the order number and book as soon as you can, because 14 February fills up fast. If there's no space that day, book the following weekend instead: the voucher is still valid." },
+      { title: "If it's a surprise", body: "First find out which days your partner is free and whether there's anything they don't like: not everyone enjoys a boat trip or a massage. Book the date with the business yourself and hand over the printed voucher at dinner, or forward it that morning. Since it doesn't show the price, you can add a handwritten note." },
     ],
     faq: [
       { q: "Can I use the voucher on 14 February itself?", a: "Yes, if the deal is valid on that day of the week and the business has room. Book ahead: the table isn't guaranteed until the business confirms your booking." },
@@ -394,6 +469,9 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "Will it arrive in time if I buy it on the day?", a: "Yes. The voucher is sent by email in seconds." },
       { q: "Does the voucher show the price?", a: "No. The gift voucher doesn't show what you paid." },
       { q: "Can I give it without knowing which day they can go?", a: "Yes. The other person books the date with the business, within the voucher's validity." },
+      { q: "What can we do if we don't fancy eating out?", a: "A spa circuit, a motorbike ride or a boat trip. There are plans for two in almost every category." },
+      { q: "Can I book it myself even though it's a gift?", a: "Yes. With the order number you can book the date yourself and give the voucher afterwards." },
+      { q: "Are there Valentine's plans in the north?", a: "Yes. Puerto de la Cruz and La Orotava have Canarian dinners and quiet walks, with fewer people than the south." },
     ],
   },
   "captar-turistas-para-tu-negocio-tenerife": {
@@ -412,6 +490,9 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "We help you get started", body: "We're from Tenerife. We help you set up your first deal, with photos and copy, and choose a price that attracts customers without giving your work away. The deal goes live once we've reviewed your application." },
       { title: "Tourists who decide on the day", body: "Many visitors choose tomorrow's plan the night before, from the hotel. A deal with clear photos, a final price and simple conditions convinces more than a long menu in a language they don't understand." },
       { title: "Which businesses fit", body: "Restaurants, cocktail bars, ice cream shops and bakeries, spas and massage centres, sea and mountain activities, motorbike hire and nightlife. If your business is in Tenerife and can validate a code from a phone, it fits." },
+      { title: "From application to first sale", body: "You fill in the form with your business details. We review the application and activate your account within 24 to 48 hours. You create the deal in the dashboard: price, discount, days, hours and number of vouchers, and we help with the photos and the copy. Once it's live, the customer buys, contacts you with their order number to book, and on the day you validate their code." },
+      { title: "What a tourist looks for in a deal", body: "Real photos of the place and of what they're getting, a final price with everything included, which days it's valid and exactly where you are. They also want to know whether they need to book and how. The clearer you make it in the deal, the fewer questions you'll get on the phone and the fewer misunderstandings when they arrive." },
+      { title: "Tourists and residents", body: "It's not only tourists who buy on Vengapass. Residents looking for somewhere to eat or something to do on a weekday come too. The same deal works for both: visitors in the high season and locals on your quiet days." },
     ],
     faq: [
       { q: "How much does it cost?", a: "Signing up is free. There's only a commission on sales. During the launch, 0% commission." },
@@ -419,6 +500,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "Can I pause the deal?", a: "Yes. You can create, pause or delete deals whenever you like from your dashboard." },
       { q: "Do I need technical knowledge?", a: "No. The dashboard is very simple and we help you create your first deal." },
       { q: "What do I need to sign up?", a: "Your business details and a contact person. The form takes a few minutes and we review every application before publishing." },
+      { q: "How long until I'm live?", a: "We review every application within 24 to 48 hours. Then you create the deal and it goes live once we've checked it." },
+      { q: "Can I have several deals at once?", a: "Yes. During the launch, deals are unlimited." },
     ],
   },
   "marketing-restaurantes-tenerife": {
@@ -437,6 +520,9 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "Validation at the table", body: "The waiter scans the customer's QR from a phone or types in the code. The system says instantly whether it's valid, already used or expired. You can create staff users who can only validate vouchers, without seeing your sales or payouts." },
       { title: "Tourists and residents", body: "Your menu appears in six languages for tourists, and also for residents looking for somewhere to eat on weekdays. In the dashboard you see views, sales, redemptions and where your customers come from." },
       { title: "No risk", body: "Free sign-up, no fixed fee and no lock-in. There's only a commission per sale, 0% during the launch, and you get paid every month for redeemed vouchers." },
+      { title: "Publishing your menu, step by step", body: "You sign up with the restaurant's details and we review the application within 24 to 48 hours. You design the menu: which dishes are in it, whether drinks are included and how many people it's for. You set the price, days, hours and number of vouchers. You upload photos of the place and of the dishes on the menu. Once it's live, you handle bookings as usual: the customer calls you with their order number." },
+      { title: "Mistakes worth avoiding", body: "A menu that looks nothing like what you normally serve, accepting vouchers on your busiest days, or not making it clear whether drinks are included. Treating voucher customers differently doesn't help either. It's the first impression of someone who could come back and tell others about you." },
+      { title: "Which restaurants fit", body: "Sea-view restaurants in the south, Canarian eateries and guachinches in the north, gastrobars and tapas places in Santa Cruz and La Laguna, cafés serving brunch and bakeries. If you can serve a set menu at a cost you control, you fit." },
     ],
     faq: [
       { q: "What if I run out of tables?", a: "The customer always books first. If you're full one day, you simply offer another date." },
@@ -444,6 +530,10 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "How do I validate vouchers?", a: "From your phone: scan the customer's QR or type in the code, and you see instantly whether it's valid." },
       { q: "How much does it cost?", a: "Sign-up is free and there's no fixed fee. Only a commission per sale, 0% during the launch." },
       { q: "Is there a minimum term?", a: "No. You can pause or delete your deals whenever you like." },
+      { q: "Can I change the menu later?", a: "Yes. You edit or pause the deal from the dashboard whenever you like." },
+      { q: "Can I have more than one menu live?", a: "Yes. During the launch, deals are unlimited: for example, a lunch menu and a dinner menu." },
+      { q: "Do I need a card terminal or special device?", a: "No. You validate vouchers from your phone by scanning the QR or typing in the code." },
+      { q: "Are drinks extra?", a: "That depends on how you build the menu. State under “What's included” whether drinks are in; anything that isn't, you charge as usual." },
     ],
   },
   "promocionar-actividades-turisticas-tenerife": {
@@ -462,6 +552,8 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "Clear payouts", body: "Every month we transfer you the redeemed vouchers. In the dashboard you see sales, redemptions and what you'll be paid that month, with your transfer history." },
       { title: "For quiet months", body: "Switch the deal on in the months or days with fewer bookings and pause it when your season is full. You change it from the dashboard in a moment, without calling anyone." },
       { title: "Customers who arrive already paid", body: "The customer buys the voucher before booking with you. They arrive with the plan already paid and knowing what's included, because they've read the conditions on the deal." },
+      { title: "Publishing your activity, step by step", body: "You sign up with your company details and send us the activity's paperwork. We review the application within 24 to 48 hours. You create the deal: duration, meeting point, what's included, minimum age, number of vouchers and what happens if the day has to change because of the weather. Once it's live, the customer buys and contacts you with their order number to pick a date. On the day, you validate their code on your phone." },
+      { title: "A listing that saves you phone calls", body: "Give the exact time and meeting point, whether there's parking nearby, what the customer needs to bring and what happens if the sea or the wind forces you to move the trip. For motorbikes, the licence required. For diving, the minimum age and whether they need to be able to swim. Everything you write in the conditions, the customer reads before paying." },
     ],
     faq: [
       { q: "Do I need a licence?", a: "Yes, we ask for the usual activity documents before publishing." },
@@ -470,6 +562,10 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "Can I set a minimum age or requirements?", a: "Yes. You state them in the deal's conditions and the customer sees them before buying." },
       { q: "When do I get paid?", a: "Every month, by bank transfer, for the vouchers redeemed at your business." },
       { q: "Can my staff validate vouchers?", a: "Yes. Create staff users who can only validate vouchers, without seeing your sales or payouts." },
+      { q: "Can I list several activities?", a: "Yes. During the launch, deals are unlimited." },
+      { q: "How do I validate a group?", a: "Each voucher has its own code. You validate them one by one from your phone, or a staff member does it with their own login." },
+      { q: "Can I pause the activity in the high season?", a: "Yes. Pause it from the dashboard when you're fully booked and switch it back on whenever you like." },
+      { q: "Do I have to offer hotel pickup?", a: "No. If you do, say so under “What's included”; if not, put the meeting point in the conditions." },
     ],
   },
   "alternativa-groupon-tenerife": {
@@ -489,6 +585,9 @@ export const landingsEn: Record<string, LandingEn> = {
       { title: "Tenerife only", body: "We don't compete with thousands of deals from other cities. Your business appears next to others from the island, on the pages for your area and in six languages." },
       { title: "No lock-in", body: "Free sign-up and no fixed fee. There's only a commission per sale, and during the launch it's 0%. You can pause or delete your deals whenever you like." },
       { title: "Simple tools", body: "You validate vouchers from your phone by scanning the QR or typing in the code. You can create staff users who can only validate, without seeing sales or payouts." },
+      { title: "Getting started, step by step", body: "You sign up for free and we review the application within 24 to 48 hours. We put your first deal together with you: price, discount, days, hours and voucher limit. It goes live in six languages, on the pages for your area and your category. The customer buys, books with you and you validate the code from your phone. Every month we transfer you the redeemed vouchers." },
+      { title: "What your customer sees", body: "The final price with IGIC included and the conditions, before paying. They get the voucher straight away and show it on their phone. If the business couldn't provide the service, Vengapass refunds the amount as credit. That gives them the confidence to try a place they don't know yet." },
+      { title: "Who it makes sense for", body: "Tenerife businesses that want new customers without being tied to a contract: restaurants, spas, activities, cocktail bars, ice cream shops and nightlife. If you've worked with a big coupon portal before, compare: here you decide the discount and the number of vouchers, and you deal with people from the island." },
     ],
     faq: [
       { q: "Is there a minimum term?", a: "No. You can pause or delete your deals whenever you like." },
@@ -496,6 +595,10 @@ export const landingsEn: Record<string, LandingEn> = {
       { q: "When do I get paid?", a: "Every month, by bank transfer, for the vouchers redeemed at your business." },
       { q: "How big a discount do I have to offer?", a: "Whatever you decide. 10–20% already works." },
       { q: "Will you help me with the deal?", a: "Yes. We help you with the price, the photos and the copy for your first deal." },
+      { q: "Can I start with a single trial deal?", a: "Yes. Publish one deal, see how it does in your dashboard and pause it whenever you like." },
+      { q: "Who sees my deal?", a: "Tourists and residents looking for things to do in Tenerife, in Spanish, English, German, French, Italian and Russian." },
+      { q: "What data do I see about my deal?", a: "Views, sales, redemptions and where your customers come from, plus what you'll be paid that month." },
+      { q: "How do I validate vouchers?", a: "From your phone: scan the QR or type in the code and you see straight away whether it's valid, already used or expired." },
     ],
   },
 };

@@ -18,6 +18,9 @@ export const landings: Record<string, LandingT> = {
       { title: "Bevor du dich entscheidest", body: "Weißt du noch nicht, was du sehen willst? Die Liste [Teneriffa Sehenswürdigkeiten: Top 10](/tenerife/top-10/que-ver-en-tenerife) zeigt die zehn wichtigsten Orte, und der Guide [Teneriffa Aktivitäten und Ausflüge mit Preisen](/blog/excursiones-en-tenerife-precios) hilft dir beim Vergleichen, bevor du einen Gutschein kaufst. Für Tage ohne Ausgaben: [Kostenlose Aktivitäten auf Teneriffa](/tenerife/top-10/que-hacer-gratis-en-tenerife)." },
       { title: "Angebote für Urlauber und Residenten", body: "Manche Angebote passen zu einer Woche im Süden, mit Aktivitäten auf dem Meer und Abendessen mit Aussicht. Andere sind für alle, die auf der Insel leben und ein Mittagsmenü unter der Woche oder eine Massage suchen. Für sie gibt es die [Angebote für Residenten auf Teneriffa](/ofertas-residentes-canarias). Bist du zum ersten Mal hier, fang mit den [Aktivitäten-Angeboten auf Teneriffa](/que-hacer-en-tenerife) an." },
       { title: "Zum Verschenken", body: "Jedes Angebot lässt sich verschenken. Wähl beim Bezahlen „Das ist ein Geschenk“ und gib den Namen der beschenkten Person ein: Wir schicken dir einen Gutschein ohne Preis, fertig zum Ausdrucken oder Weiterleiten. Mehr Ideen unter [originelle Geschenke auf Teneriffa](/regalos-tenerife)." },
+      { title: "Vom Kauf bis zum Einlösen, Schritt für Schritt", body: "Zuerst suchst du dir ein Angebot aus und liest „Leistungen“ und die Bedingungen. Gefallen dir mehrere, legst du sie in den Warenkorb und bezahlst alle zusammen per Karte. Nach wenigen Sekunden kommt eine E-Mail mit Code, QR-Code und Rechnung, und der Gutschein erscheint auch unter „Meine Gutscheine“. Verlangt das Angebot eine Reservierung, schreib oder ruf den Betrieb an und nenn deine Bestellnummer. Am Tag selbst zeigst du den QR-Code auf dem Handy, der Betrieb prüft ihn, und das war es auch schon." },
+      { title: "Wie du zwischen ähnlichen Angeboten wählst", body: "Wenn du nur ein paar Tage hast, entscheide zuerst die Gegend und dann das Angebot: Von Nord nach Süd und zurück zu fahren kostet Zeit, und schnell verbringst du den halben Tag im Auto. Speichere dir als Favoriten, was dich interessiert, und vergleiche in Ruhe. Bei zwei ähnlichen Angeboten liegen die Unterschiede meist in drei Details: ob der Preis pro Person oder pro Gruppe gilt, an welchen Tagen das Angebot gilt und ob Getränke oder Transfer dabei sind." },
+      { title: "Wer die Angebote einstellt", body: "Es sind Betriebe von der Insel selbst: Restaurants, Spas, Anbieter von Aktivitäten, Cocktailbars, Eisdielen und Ausgehlokale. Jeder legt seinen Preis, seine Tage und die Zahl der Gutscheine selbst fest. Deshalb verschwinden manche Angebote, wenn sie ausverkauft sind, und andere tauchen nur in der Nebensaison auf. Passt etwas zu deiner Reise, warte nicht bis zum letzten Tag." },
     ],
     faq: [
       { q: "Ist die IGIC im Preis enthalten?", a: "Ja. Der angezeigte Preis ist der Endpreis inklusive Steuern." },
@@ -25,6 +28,8 @@ export const landings: Record<string, LandingT> = {
       { q: "Muss ich den Gutschein ausdrucken?", a: "Nein. Es reicht, den QR-Code oder den Code auf dem Handy zu zeigen. Der Betrieb prüft ihn in seinem Partnerbereich." },
       { q: "Kann ich mehrere Gutscheine auf einmal kaufen?", a: "Ja. Leg sie in den Warenkorb und bezahl alles auf einmal." },
       { q: "Was ist, wenn der Betrieb die Leistung nicht erbringt?", a: "Schließt der Betrieb oder erbringt er die Leistung nicht, bekommst du den Betrag als Vengapass-Guthaben zurück, 12 Monate gültig." },
+      { q: "Bekomme ich eine Rechnung?", a: "Ja. Die Rechnung kommt zusammen mit dem Gutschein, sobald du den Kauf abgeschlossen hast." },
+      { q: "Kann ich auch noch kaufen, wenn ich schon auf der Insel bin?", a: "Ja. Der Gutschein kommt in wenigen Sekunden, du kannst ihn also am selben Tag kaufen. Ob es klappt, hängt davon ab, ob der Betrieb zu deiner Wunschzeit Platz hat." },
     ],
   },
   "que-hacer-en-tenerife": {
@@ -41,6 +46,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Worauf du beim Angebot achten solltest", body: "Achte auf die echte Dauer (mit oder ohne Transfer), die Gruppengröße, ein mögliches Mindestalter und darauf, was bei einer wetterbedingten Absage passiert. Vergleich den Preis mit dem, was der Betrieb ohne Gutschein verlangt. Und reist du mit Kindern, prüf, ob der Preis pro Person oder pro Gruppe gilt." },
       { title: "Ideen vor dem Kauf", body: "Was du sehen solltest, zeigt dir die Liste [Teneriffa Sehenswürdigkeiten: Top 10](/tenerife/top-10/que-ver-en-tenerife) und der Guide [Teneriffa Rundreise: Routen und Highlights](/blog/que-ver-en-tenerife). Vergleichst du Ausflüge, erklärt der Guide [Teneriffa Aktivitäten und Ausflüge mit Preisen](/blog/excursiones-en-tenerife-precios), was bei welcher Art enthalten ist." },
       { title: "Mit Gratis-Ideen kombinieren", body: "Nicht alles muss Geld kosten. Kombinier einen Gutschein für ein Boot oder den Teide mit einem Strand oder einem Aussichtspunkt: Die Liste [Kostenlose Aktivitäten auf Teneriffa](/tenerife/top-10/que-hacer-gratis-en-tenerife) hat zehn Ideen. Wird der Tag grau, steig auf die [Angebote für Regentage auf Teneriffa](/que-hacer-en-tenerife-cuando-llueve) um." },
+      { title: "Ein Plan für jeden Urlaubstag", body: "So lässt sich eine Woche gut aufteilen: ein Tag auf dem Meer im Süden mit Bootstour oder Schnuppertauchen, ein Tag am [Teide](/tenerife/teide) mit frühem Start, ein Tag im Norden mit Weingut oder Guachinche, und der Rest für Strand und Spaziergänge. Leg die wetterabhängigen Aktivitäten an den Anfang der Reise. Muss etwas verschoben werden, bleiben dir dann noch genug Tage." },
+      { title: "Was du zu welcher Aktivität mitnimmst", body: "Für Boot und Tauchen: Badesachen, Handtuch, Sonnencreme und etwas Warmes für die Rückfahrt. Für den Teide: Kleidung im Zwiebellook, denn oben ist es deutlich kälter als an der Küste, auch im Sommer. Für eine Motorradtour: den Führerschein, den das Angebot verlangt, und deinen Ausweis. Bei jedem Angebot steht, welche Ausrüstung gestellt wird und was du selbst mitbringen musst." },
     ],
     faq: [
       { q: "Ist eine Abholung am Hotel dabei?", a: "Nur wenn es im Angebot unter „Leistungen“ steht. Sonst findest du den Treffpunkt in den Bedingungen." },
@@ -48,6 +55,8 @@ export const landings: Record<string, LandingT> = {
       { q: "Brauche ich ein Auto?", a: "Für den Norden und den Teide hilft es sehr. Ohne Auto wählst du Angebote mit Abholung oder mietest ein Motorrad." },
       { q: "Wie viele Tage brauche ich für Teneriffa?", a: "Mit fünf oder sechs Tagen schaffst du Teide, Küste und Norden ganz entspannt." },
       { q: "Kann ich eine Aktivität verschenken?", a: "Ja. Wähl beim Bezahlen „Das ist ein Geschenk“ und wir schicken dir einen Gutschein ohne Preis, fertig zum Überreichen." },
+      { q: "Kann ich den Gutschein schon vor der Reise kaufen?", a: "Ja. Der Gutschein gilt meist 90 Tage ab Kauf. Du kannst ihn also vor dem Abflug kaufen und den Termin schon von zu Hause aus mit dem Anbieter ausmachen." },
+      { q: "Und wenn ich den reservierten Termin ändern möchte?", a: "Sprich so früh wie möglich mit dem Anbieter. Hat er innerhalb der Gültigkeit noch etwas frei, verlegt er den Termin in der Regel." },
     ],
   },
   "planes-en-pareja-tenerife": {
@@ -65,6 +74,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Ein Abendessen für zwei", body: "Für den Abend sammeln die [Angebote für ein romantisches Dinner auf Teneriffa](/cena-romantica-tenerife) die Menüs für zwei mit Rabatt: Meerblick im Süden, kanarische Küche im Norden. Reservier den Tisch eine halbe Stunde vor Sonnenuntergang, wenn ihr ihn von der Terrasse aus sehen wollt." },
       { title: "Ein Wochenende im Norden", body: "[Puerto de la Cruz](/tenerife/puerto-de-la-cruz), [La Orotava](/tenerife/la-orotava) und [Garachico](/tenerife/garachico) haben Gassen zum Bummeln, kanarische Küche und weniger Trubel als der Süden. Verbinde den Spaziergang mit einem Menü für zwei und einer Weinprobe auf einem Weingut der Gegend." },
       { title: "Zum Überraschen", body: "Fast alle diese Erlebnisse lassen sich verschenken. Wähl beim Bezahlen „Das ist ein Geschenk“: Wir schicken dir einen Gutschein ohne Preis, fertig zum Ausdrucken oder Weiterleiten. Für den 14. Februar schau beim [Valentinstag auf Teneriffa](/san-valentin-tenerife) vorbei." },
+      { title: "Ein ganzer Tag zu zweit", body: "Morgens ein entspannter Brunch: Die [Brunch-Angebote auf Teneriffa](/brunch-tenerife) gibt es in La Laguna, Santa Cruz und an der Südküste. Mittags ein Spa-Rundgang für zwei. Zum Sonnenuntergang ein Cocktail mit Blick auf La Gomera und zum Schluss das Abendessen mit Gutschein. Mit zwei oder drei Gutscheinen und einem Abstecher zu einem Aussichtspunkt, der nichts kostet, ist euer Tag gefüllt." },
+      { title: "Für beide gleichzeitig reservieren", body: "Kauft ihr statt eines Paar-Gutscheins zwei einzelne, sagt das bei der Reservierung, damit ihr dieselbe Uhrzeit bekommt. Im Spa fragt nach einer Doppelkabine, wenn eine Massage dabei ist. Im Restaurant fragt nach der Terrasse oder einem Fensterplatz, auch wenn das vom Betrieb an dem Tag abhängt. Habt beide Codes auf dem Handy dabei." },
     ],
     faq: [
       { q: "Können wir den Termin später wählen?", a: "Ja. Ihr kauft den Gutschein und reserviert beim Betrieb, wann es euch passt – innerhalb der Gültigkeit." },
@@ -72,6 +83,8 @@ export const landings: Record<string, LandingT> = {
       { q: "Muss man reservieren?", a: "Beim Spa und im Restaurant fast immer. Bei jedem Angebot steht, wie weit im Voraus." },
       { q: "Wie lange können wir den Gutschein nutzen?", a: "In der Regel 90 Tage ab Kauf. Die genaue Gültigkeit steht bei jedem Angebot." },
       { q: "Können wir ihn einem anderen Paar schenken?", a: "Ja. Wähl beim Bezahlen „Das ist ein Geschenk“ und wir schicken dir einen Gutschein ohne Preis, fertig zum Überreichen." },
+      { q: "Gibt es Angebote für Paare, die kein Abendessen sind?", a: "Ja. Spa, Motorradtouren, Bootsausflüge, Weinproben und Cocktails zum Sonnenuntergang. Filtert nach Kategorie, wenn ihr etwas Bestimmtes sucht." },
+      { q: "Können wir den Gutschein noch am Kauftag nutzen?", a: "Ja, der Gutschein kommt in wenigen Sekunden. Ob es klappt, hängt davon ab, ob der Betrieb an dem Tag Platz hat." },
     ],
   },
   "planes-con-ninos-tenerife": {
@@ -89,6 +102,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Süden oder Norden mit Kindern", body: "Der Süden ist die bequemste Basis: ruhige Strände und Bootstouren ab [Los Cristianos](/tenerife/los-cristianos) und [Costa Adeje](/tenerife/costa-adeje). Der Norden rund um [Puerto de la Cruz](/tenerife/puerto-de-la-cruz) ist kühler und hat Naturschwimmbecken und kurze Spazierwege." },
       { title: "Ideen für den Nachmittag", body: "Nach dem Boot ein hausgemachtes Eis an der Promenade von Los Cristianos oder ein Bad in einem Naturschwimmbecken im Norden. Die [schönsten Strände auf Teneriffa](/tenerife/top-10/mejores-playas-de-tenerife) und die [schönsten Naturschwimmbecken auf Teneriffa](/tenerife/top-10/piscinas-naturales-de-tenerife) helfen dir bei der Wahl, wohin es mit den Kleinen geht." },
       { title: "Die besten Ideen mit Kindern", body: "Parks, Naturschwimmbecken und leichte Ausflüge für jedes Alter: Die Liste [Ausflüge mit Kindern auf Teneriffa](/tenerife/top-10/que-hacer-en-tenerife-con-ninos) zeigt die 10 besten Ideen, und der Guide [Teneriffa mit Kindern](/blog/tenerife-con-ninos) hilft dir, die Tage zu planen. Lies vor der Bootstour [Whale Watching auf Teneriffa: wo du Wale und Delfine siehst](/blog/ver-delfines-en-tenerife)." },
+      { title: "So kaufst du für die ganze Familie", body: "Zähl die Plätze, die du brauchst, Kinder eingeschlossen, und schau, ob das Angebot pro Person oder pro Familie gilt. Leg die Gutscheine in den Warenkorb und bezahl einmal: Jeder Gutschein hat seinen eigenen Code. Danach rufst du den Anbieter mit deiner Bestellnummer an und reservierst alle Plätze für denselben Tag und dieselbe Uhrzeit. Am Tag der Aktivität zeigst du alle Codes auf dem Handy." },
+      { title: "Ein Tag mit Kindern ohne Stress", body: "Besser nur eine Aktivität mit Gutschein pro Tag und den Rest am Strand oder im Pool. Bootstouren sind meist vormittags, dann bleibt der Nachmittag für ein ruhiges Mittagessen und eine Pause. Gibt es eine Abholung am Hotel und sind deine Kinder klein, frag bei der Reservierung, ob Kindersitze vorhanden sind. Wenn nicht, fährst du vielleicht besser selbst hin." },
     ],
     faq: [
       { q: "Brauchen Kinder einen eigenen Gutschein?", a: "Das hängt vom Angebot ab. Du siehst es vor dem Kauf in den Bedingungen." },
@@ -96,6 +111,8 @@ export const landings: Record<string, LandingT> = {
       { q: "Können Kinder tauchen?", a: "Schnuppertauchen geht meist ab 10 Jahren und immer mit Tauchlehrer." },
       { q: "Was ist, wenn ein Kind am Tag der Reservierung krank wird?", a: "Sag dem Betrieb so früh wie möglich Bescheid und bitte um einen anderen Termin innerhalb der Gültigkeit des Gutscheins." },
       { q: "Kann ich einen Familienausflug verschenken?", a: "Ja. Wähl beim Bezahlen „Das ist ein Geschenk“ und wir schicken dir einen Gutschein ohne Preis." },
+      { q: "Was passt, wenn die Kinder noch sehr klein sind?", a: "Etwas Kurzes ohne Mindestalter: ein Eis aus der Eisdiele, ein Nachmittag im Café oder eine kurze Bootstour am Vormittag. Prüf vor dem Kauf das Mindestalter des Angebots." },
+      { q: "Kann ich die Gutscheine schon vor der Reise kaufen?", a: "Ja. Sie gelten meist 90 Tage ab Kauf. Du kannst sie also vor der Ankunft kaufen und die Termine von zu Hause aus reservieren." },
     ],
   },
   "que-hacer-en-tenerife-cuando-llueve": {
@@ -112,6 +129,9 @@ export const landings: Record<string, LandingT> = {
       { title: "Wann es regnet", body: "Regentage gibt es vor allem im Winter und vor allem im Norden. Im Guide [Teneriffa im Winter](/blog/que-hacer-en-tenerife-en-invierno) findest du das Wetter nach Gegend und Ideen für diese Zeit. Bei der Wahl eines Spas hilft [Spa auf Teneriffa im Süden](/blog/spa-sur-de-tenerife-como-elegir)." },
       { title: "Mehr Ideen für einen grauen Tag", body: "Museen, Höhlen, Märkte und Orte, die auch mit Wolken Spaß machen, findest du in [Teneriffa bei Regen: 10 Ideen für einen grauen Tag](/tenerife/top-10/que-hacer-en-tenerife-si-llueve). Kombinier eine davon mit einem Gutschein fürs Essen oder das Spa, und der Tag ist gerettet." },
       { title: "Ein Regentag, Schritt für Schritt", body: "Vormittags ein Museum oder ein Markt. Mittags ein Menü mit Gutschein in [La Laguna](/tenerife/la-laguna) oder [Santa Cruz de Tenerife](/tenerife/santa-cruz-de-tenerife). Nachmittags Spa oder eine Weinprobe auf einem Weingut im Tal von [La Orotava](/tenerife/la-orotava). Mit Kindern findest du bei den [Familien-Angeboten auf Teneriffa](/planes-con-ninos-tenerife) auch Eisdielen und Cafés." },
+      { title: "So kaufst du einen Gutschein für heute", body: "Schau morgens auf die Vorhersage und such dir ein Angebot drinnen in der Gegend, in der du gerade bist. Bezahl online: Der Gutschein ist in Sekunden in deinem Postfach und unter „Meine Gutscheine“. Bevor du losfährst, ruf den Betrieb mit deiner Bestellnummer an und frag, ob am Nachmittag noch Platz ist. Vor Ort zeigst du den QR-Code auf dem Handy. So stehst du nicht umsonst vor einem vollen Spa." },
+      { title: "Was zu wem passt", body: "Zu zweit ein Spa-Rundgang für zwei oder eine Weinprobe. Mit Kindern ein Nachmittag mit Kuchen und Eis im Café. Allein eine Massage oder ein langes Essen, ohne auf die Uhr zu schauen. Und wer auf der Insel lebt, hat an einem Regentag einen guten Grund, endlich das Hotel-Spa auszuprobieren, das man sonst immer auf später verschiebt." },
+      { title: "Wenn eigentlich etwas draußen geplant war", body: "Regnet es am Tag der Bootstour oder des Ausflugs, sprich so früh wie möglich mit dem Anbieter. Normalerweise schlägt er dir einen anderen Termin innerhalb der Gültigkeit vor. Den Nachmittag nutzt du dann für etwas drinnen und holst die Aktivität am nächsten sonnigen Tag nach." },
     ],
     faq: [
       { q: "Regnet es viel auf Teneriffa?", a: "Wenig. Regentage gibt es vor allem im Winter und vor allem im Norden." },
@@ -119,6 +139,7 @@ export const landings: Record<string, LandingT> = {
       { q: "Und wenn dann doch die Sonne scheint?", a: "Kein Problem. Der Gutschein gilt in der Regel 90 Tage: Lös ihn an einem anderen Tag ein." },
       { q: "Welche Angebote sind drinnen?", a: "Spa, Massagen, Weinproben, Cafés und Restaurants. Aktivitäten auf dem Meer und in den Bergen hängen vom Wetter ab." },
       { q: "Wo regnet es am wenigsten?", a: "Im Süden und Südwesten. Costa Adeje, Los Cristianos und Playa de las Américas haben mehr Sonnentage als der Norden." },
+      { q: "Brauche ich ein Auto für eine Weinprobe?", a: "Die Weingüter im Norden liegen meist außerhalb der Orte. Wenn du Wein probieren willst, lass jemand anderen fahren oder nimm ein Taxi." },
     ],
   },
   "que-hacer-en-tenerife-de-noche": {
@@ -136,6 +157,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Cocktails zum Sonnenuntergang", body: "Die ruhigere Art auszugehen: Terrassen und Dachterrassen im Süden mit Blick auf La Gomera, manche mit DJ ab dem späten Nachmittag. Cocktail-Gutscheine enthalten meist ein oder zwei Drinks. Schau unter „Leistungen“, ob es eine Uhrzeitgrenze gibt." },
       { title: "Tapas vor dem Ausgehen", body: "In La Laguna und Santa Cruz beginnt die Nacht mit Tapas und Wein. Ein Tapas-Gutschein für zwei ist eine gute Grundlage vor den Drinks. Bei der Wahl helfen [La Laguna Restaurants: wo du isst](/blog/donde-comer-en-la-laguna) und die [Restaurant-Angebote auf Teneriffa](/donde-comer-en-tenerife)." },
       { title: "Guides für die Nacht", body: "Welche Gegend und welcher Club zu dir passt, liest du im Guide [Party auf Teneriffa: Nachtleben und Clubs](/blog/discotecas-tenerife-vida-nocturna). Tagsüber sind die [Beach Clubs auf Teneriffa](/blog/mejores-beach-clubs-tenerife) eine andere Art auszugehen. Und fällt dein Urlaub auf Karneval oder ein Ortsfest, schau bei [Feste und Fiestas auf Teneriffa](/tenerife/top-10/fiestas-de-tenerife) nach." },
+      { title: "Ein Abend, Schritt für Schritt", body: "Fang mit einem Cocktail zum Sonnenuntergang auf einer Terrasse im Süden an: gegen halb sieben im Winter, nach neun im Sommer. Dann Tapas oder ein Menü mit Gutschein. Gegen eins der Eintritt mit Getränk im Ausgehviertel. Kauf die Gutscheine am Nachmittag: Sie kommen in Sekunden, und du hast alle auf dem Handy, ganz ohne Papier." },
+      { title: "Für Gruppen und Junggesellenabschiede", body: "Seid ihr mehrere, kann jeder seinen eigenen Eintrittsgutschein kaufen, oder eine Person bezahlt alle im selben Warenkorb. Bei VIP-Bereichen nennt die Person, die reserviert, die Bestellnummer und sagt, wie viele ihr seid. Fragt nach, ob es eine Höchstzahl an Personen gibt und ob ihr alle gemeinsam ankommen müsst." },
     ],
     faq: [
       { q: "Muss ich reservieren?", a: "Für normalen Eintritt nicht. Für VIP-Bereiche schon, mindestens 72 Stunden vorher." },
@@ -143,6 +166,8 @@ export const landings: Record<string, LandingT> = {
       { q: "Gilt der Gutschein an jedem Abend?", a: "Das hängt vom Angebot ab. Manche gelten nur an bestimmten Tagen oder bis zu einer bestimmten Uhrzeit. Das steht in den Bedingungen." },
       { q: "Kann ich den Gutschein noch am selben Abend kaufen?", a: "Ja. Er kommt in Sekunden per E-Mail, und du zeigst ihn am Eingang auf dem Handy vor." },
       { q: "Wie komme ich zurück ins Hotel?", a: "In den Ausgehvierteln im Süden findest du leicht ein Taxi. Gehst du im Norden aus, schau vorher nach den Fahrzeiten der öffentlichen Verkehrsmittel oder bestell ein Taxi." },
+      { q: "Kann ich Eintritte für die ganze Gruppe kaufen?", a: "Ja. Leg mehrere Gutscheine in den Warenkorb und bezahl einmal. Jeder Gutschein hat seinen eigenen Code." },
+      { q: "Gibt es auch ruhigere Abendpläne?", a: "Ja. Cocktails zum Sonnenuntergang, Tapas und Wein in La Laguna oder Santa Cruz oder ein Abendessen mit Aussicht. Nicht alles ist Disco." },
     ],
   },
   "donde-comer-en-tenerife": {
@@ -160,6 +185,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Fisch am Meer", body: "An der Küste bestellst du den Fisch des Tages: Vieja, Cherne oder Sama, vom Grill mit Papas und Mojo. Fischerorte wie [Los Cristianos](/tenerife/los-cristianos) im Süden oder [Garachico](/tenerife/garachico) im Norden haben Restaurants direkt am Meer." },
       { title: "Unter der Woche isst du besser", body: "Von Montag bis Donnerstag findest du die meisten Menüs mit Gutschein: Die Restaurants wollen an ihren ruhigen Tagen die Tische füllen. Lebst du auf der Insel, schau auch bei den [Angeboten für Residenten auf Teneriffa](/ofertas-residentes-canarias) vorbei." },
       { title: "Bevor du reservierst", body: "Prüf die Tage des Angebots: Manche Menüs gelten nur von Montag bis Donnerstag. Fürs Wochenende reservierst du ein paar Tage im Voraus. Suchst du etwas für zwei, schau bei den [Angeboten für ein romantisches Dinner auf Teneriffa](/cena-romantica-tenerife); für den Vormittag bei den [Brunch-Angeboten auf Teneriffa](/brunch-tenerife)." },
+      { title: "Vom Gutschein an den Tisch, Schritt für Schritt", body: "Such dir das Menü aus und prüf, an welchen Tagen es gilt. Bezahl online und heb die Bestellnummer auf. Ruf im Restaurant an oder schreib, um zu reservieren, und sag dazu, dass du mit Gutschein kommst und wie viele ihr seid. Zeig den QR-Code vor der Bestellung, damit er geprüft wird. Was du zusätzlich zum Menü bestellst, bezahlst du im Restaurant wie jeder andere Gast." },
+      { title: "Welche Restaurants es gibt", body: "Restaurants mit Meerblick im Süden, kanarische Gasthäuser im Norden, Gastrobars und Tapas in Santa Cruz und La Laguna und internationale Küche in den Urlaubsorten. Suchst du etwas Bestimmtes, filter nach Gegend: Was du in [Puerto de la Cruz](/tenerife/puerto-de-la-cruz) findest, hat wenig mit [Playa de las Américas](/tenerife/playa-de-las-americas) gemeinsam." },
     ],
     faq: [
       { q: "Sind Getränke im Menü enthalten?", a: "Das hängt vom Angebot ab. Unter „Leistungen“ siehst du, ob Wein, Wasser oder Kaffee dabei ist." },
@@ -167,6 +194,9 @@ export const landings: Record<string, LandingT> = {
       { q: "Was ist ein Guachinche?", a: "Ein einfaches Lokal im Norden, in dem der Winzer seinen Wein mit Hausmannskost verkauft. Schlicht, günstig und sehr kanarisch." },
       { q: "Gibt es vegetarische Optionen?", a: "Das hängt vom Restaurant ab. Steht nichts im Angebot, frag bei der Reservierung, ob das Menü angepasst werden kann." },
       { q: "Kann ich zwei Gutscheine am selben Tisch einlösen?", a: "Seid ihr mehr Leute, kauf einen Gutschein pro Menü und sag es bei der Reservierung. Das Restaurant muss wissen, wie viele Gutscheine ihr einlöst." },
+      { q: "Was passiert, wenn ich etwas außerhalb des Menüs bestelle?", a: "Das bezahlst du im Restaurant. Der Gutschein deckt nur ab, was unter „Leistungen“ steht." },
+      { q: "Gibt es Menüs für Gruppen?", a: "Manche Angebote sind für zwei oder für Familien. Seid ihr mehr, kauf mehrere Gutscheine und reservier alles auf einmal." },
+      { q: "Kann ich den Gutschein kaufen und am selben Tag essen gehen?", a: "Ja, der Gutschein kommt in wenigen Sekunden. Ruf vorher im Restaurant an und frag, ob ein Tisch frei ist." },
     ],
   },
   "brunch-tenerife": {
@@ -183,12 +213,17 @@ export const landings: Record<string, LandingT> = {
       { title: "Wochenende oder unter der Woche", body: "Samstags und sonntags ist am meisten los. Wenn das Angebot es erlaubt, geh unter der Woche: Dann sind mehr Tische frei und du wartest weniger. Fürs Wochenende reservierst du ein paar Tage vorher." },
       { title: "Ein Brunch zum Verschenken", body: "Ein Brunch für zwei ist ein Geschenk, mit dem du fast nichts falsch machst. Wähl beim Bezahlen „Das ist ein Geschenk“ und wir schicken dir einen Gutschein ohne Preis, fertig zum Ausdrucken oder Weiterleiten. Die beschenkte Person wählt den Tag. Mehr Ideen unter [originelle Geschenke auf Teneriffa](/regalos-tenerife)." },
       { title: "Nach dem Brunch", body: "Von La Laguna aus sind die Aussichtspunkte im [Anaga-Gebirge](/tenerife/anaga) etwa zwanzig Minuten entfernt. Vom Süden aus ein Nachmittag am Strand mit der Liste der [schönsten Strände auf Teneriffa](/tenerife/top-10/mejores-playas-de-tenerife). Ist es ein besonderer Tag? Dann schau bei [Geburtstag auf Teneriffa feiern](/celebrar-cumpleanos-tenerife) vorbei." },
+      { title: "So funktioniert ein Brunch-Gutschein", body: "Du kaufst den Gutschein online, er kommt sofort per E-Mail und liegt unter „Meine Gutscheine“. Verlangt das Angebot eine Reservierung, schreib dem Lokal mit deiner Bestellnummer und der Uhrzeit, zu der ihr kommen wollt. Zeig den QR-Code vor der Bestellung. Was nicht im Gutschein steckt, etwa ein zweiter Kaffee oder noch ein Saft, zahlst du extra." },
+      { title: "Für wen das passt", body: "Für Paare, die den Samstag ohne Eile beginnen wollen, für Freunde, die sich am Sonntagvormittag treffen, und für Urlauber, die das Hotelfrühstück nicht mehr sehen können. Und für alle, die auf der Insel leben und mal einen anderen Vormittag erleben wollen. Mit kleinen Kindern fragt bei der Reservierung, ob Platz für den Kinderwagen ist." },
     ],
     faq: [
       { q: "Wann wird auf Teneriffa gebruncht?", a: "Meist zwischen 10 und 14 Uhr, vor allem samstags und sonntags. Unter der Woche servieren viele Lokale Frühstück bis zum späten Vormittag." },
       { q: "Muss ich reservieren?", a: "Fürs Wochenende ist es zu empfehlen. Bei jedem Angebot steht, ob und wie weit im Voraus du reservieren musst." },
       { q: "Gilt der Gutschein für eine oder zwei Personen?", a: "Das hängt vom Angebot ab. Du siehst es vor dem Bezahlen im Titel und unter „Leistungen“." },
       { q: "Gibt es glutenfreie oder vegane Optionen?", a: "Jedes Lokal ist anders. Steht nichts im Angebot, frag bei der Reservierung nach." },
+      { q: "Kann ich den Gutschein in einem anderen Lokal einlösen?", a: "Nein. Jeder Gutschein gilt für das Lokal und das Menü des Angebots, das du gekauft hast." },
+      { q: "Kann ich einen Brunch verschenken?", a: "Ja. Wähl beim Bezahlen „Das ist ein Geschenk“, und wir schicken dir einen Gutschein ohne Preis. Die beschenkte Person sucht sich den Tag aus." },
+      { q: "Gibt es Brunch auch im Süden?", a: "Ja. In Costa Adeje und Los Cristianos gibt es Lokale mit Brunch, viele mit Terrasse am Meer. Filter nach Gegend, um die Angebote dort zu sehen." },
     ],
   },
   "cena-romantica-tenerife": {
@@ -205,6 +240,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Worauf du beim Menü achten solltest", body: "Menüs für zwei sind meist feste Menüs: Vorspeise, Hauptgang und Dessert zum Festpreis. Prüf, ob Wein dabei ist oder nur Wasser, ob es eine vegetarische Option gibt und an welchen Tagen es gilt. Habt ihr Allergien, sagt es bei der Reservierung." },
       { title: "Vor oder nach dem Essen", body: "Fangt mit zwei Cocktails auf einer Dachterrasse an oder hebt euch einen [Spa-Besuch zu zweit](/spa-tenerife) für den nächsten Tag auf. Mehr Ideen bei den [Angeboten für Paare auf Teneriffa](/planes-en-pareja-tenerife) und, für den 14. Februar, beim [Valentinstag auf Teneriffa](/san-valentin-tenerife)." },
       { title: "Zum Überraschen", body: "Kauf den Gutschein als Geschenk: Er kommt sofort per E-Mail und zeigt keinen Preis. Die beschenkte Person muss nur noch den Termin beim Restaurant reservieren. Und für einen ruhigen Morgen danach: [Brunch-Angebote auf Teneriffa](/brunch-tenerife)." },
+      { title: "Ein Abendessen ohne Überraschungen, Schritt für Schritt", body: "Such das Menü aus und schau, an welchen Tagen es gilt. Bezahl online; soll es eine Überraschung sein, wähl „Das ist ein Geschenk“, dann steht kein Preis auf dem Gutschein. Ruf im Restaurant mit der Bestellnummer an, sag, dass ihr zu zweit seid, und frag nach der Uhrzeit: eine halbe Stunde vor Sonnenuntergang, wenn ihr ihn sehen wollt. Vor Ort zeigst du den QR-Code. Was ihr außerhalb des Menüs bestellt, zahlt ihr extra." },
+      { title: "Süden, Norden oder Stadt", body: "Für Meerblick und Sonnenuntergang der Süden und Westen. Für kanarische Küche und Wein aus der Gegend der Norden. Für ein Date in der Stadt Tapas in [Santa Cruz de Tenerife](/tenerife/santa-cruz-de-tenerife) oder in der Altstadt von [La Laguna](/tenerife/la-laguna). Wohnt ihr weit vom Restaurant entfernt, überlegt vorher, wie ihr zurückkommt, vor allem wenn ihr Wein trinken wollt." },
     ],
     faq: [
       { q: "Sind Getränke im Menü enthalten?", a: "Das hängt vom Angebot ab. Unter „Leistungen“ siehst du, ob Wein, Wasser oder Kaffee dabei ist." },
@@ -212,6 +249,8 @@ export const landings: Record<string, LandingT> = {
       { q: "Kann ich einen Tisch mit Aussicht bekommen?", a: "Frag bei der Reservierung im Restaurant danach. Tische am Fenster oder auf der Terrasse hängen davon ab, was an dem Tag frei ist." },
       { q: "Wie lange kann ich den Gutschein nutzen?", a: "In der Regel 90 Tage ab Kauf. Die genaue Gültigkeit steht bei jedem Angebot." },
       { q: "Kann ich das Abendessen verschenken?", a: "Ja. Wähl beim Bezahlen „Das ist ein Geschenk“ und wir schicken dir einen Gutschein ohne Preis." },
+      { q: "Kann ich sagen, dass es ein besonderer Anlass ist?", a: "Ja, sag es dem Restaurant bei der Reservierung. Was sie vorbereiten können, hängt vom Lokal ab." },
+      { q: "Und wenn an dem Abend schlechtes Wetter ist?", a: "Fragt nach einem Tisch drinnen. Die Reservierung macht ihr direkt mit dem Restaurant, ihr könnt also von der Terrasse in den Saal wechseln, wenn Platz ist." },
     ],
   },
   "spa-tenerife": {
@@ -229,6 +268,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Wo die Spas liegen", body: "Die meisten Hotel-Spas liegen in [Costa Adeje](/tenerife/costa-adeje) und im übrigen Süden. Im Norden hat [Puerto de la Cruz](/tenerife/puerto-de-la-cruz) ruhigere Optionen. Wenn du Spa-Arten vor dem Kauf vergleichen willst, lies [Spa auf Teneriffa im Süden: Wasserlandschaft, Massage und Gegend](/blog/spa-sur-de-tenerife-como-elegir)." },
       { title: "Was du mitnimmst", body: "Badesachen und Badeschlappen. Die meisten Spas stellen Bademantel und Handtuch, aber prüf das im Angebot. Komm 15 Minuten früher, damit du dich umziehen kannst, ohne Spa-Zeit zu verlieren. Und regnet es im Norden, gehört ein Spa zu den besten [Angeboten für Regentage auf Teneriffa](/que-hacer-en-tenerife-cuando-llueve)." },
       { title: "Zum Verschenken", body: "Ein Spa gehört zu den Geschenken, die fast immer ankommen. Wähl beim Bezahlen „Das ist ein Geschenk“ und wir schicken dir einen Gutschein ohne Preis; die beschenkte Person wählt den Tag und reserviert beim Spa. Mehr Ideen unter [originelle Geschenke auf Teneriffa](/regalos-tenerife)." },
+      { title: "Vom Gutschein in den Spa, Schritt für Schritt", body: "Such dir das Spa aus und prüf Dauer, Tage und ob der Gutschein für eine oder zwei Personen gilt. Bezahl online: Der Gutschein kommt per E-Mail und liegt unter „Meine Gutscheine“. Ruf oder schreib dem Spa mit deiner Bestellnummer und mach einen Termin aus. Am Tag selbst kommst du etwas früher, mit Badesachen und Badelatschen. An der Rezeption zeigst du den QR-Code und bekommst Zugang." },
+      { title: "Für wen das passt", body: "Für alle, die nach ein paar Tagen voller Ausflüge einen Ruhetag brauchen, für Paare, die etwas Entspanntes suchen, und für Residenten, die freie Nachmittage unter der Woche nutzen. Ein Spa ist auch ein einfaches Geschenk zum Geburtstag oder zu Weihnachten. Bist du schwanger oder hast gesundheitliche Probleme, frag vor der Reservierung, welche Bereiche du nutzen kannst." },
     ],
     faq: [
       { q: "Kann ich hin, ohne im Hotel zu wohnen?", a: "Ja, Vengapass-Gutscheine gelten auch, wenn du dort nicht übernachtest." },
@@ -236,6 +277,9 @@ export const landings: Record<string, LandingT> = {
       { q: "Dürfen Kinder mit?", a: "Viele Spas sind nur für Erwachsene oder haben ein Mindestalter. Das steht bei jedem Angebot." },
       { q: "Wie lange dauert ein Spa-Besuch?", a: "Das steht bei jedem Angebot unter „Leistungen“. Meist ist es eine feste Zeit; kommst du zu spät, wird sie nicht verlängert." },
       { q: "Kann ich einen Spa-Besuch verschenken?", a: "Ja. Wähl beim Bezahlen „Das ist ein Geschenk“ und wir schicken dir einen Gutschein ohne Preis, fertig zum Überreichen." },
+      { q: "Kann ich eine Massage dazubuchen, die nicht im Gutschein ist?", a: "Frag bei der Reservierung danach. Was du zusätzlich buchst, bezahlst du direkt im Spa." },
+      { q: "Gibt es Spas im Norden?", a: "Ja. In Puerto de la Cruz gibt es ruhigere Möglichkeiten als im Süden. Die Angebote jeder Gegend findest du auf ihrer Seite." },
+      { q: "Kann ich auch allein gehen?", a: "Ja. Viele Gutscheine gelten für eine Person. Das steht im Titel und unter „Leistungen“." },
     ],
   },
   "ofertas-residentes-canarias": {
@@ -253,6 +297,9 @@ export const landings: Record<string, LandingT> = {
       { title: "Nebensaison", body: "Im Mai und Juni sowie von September bis Oktober sind weniger Touristen da, und die Betriebe im Süden suchen Gäste von der Insel. Eine gute Zeit, um ein Hotel-Spa oder ein Restaurant mit Aussicht auszuprobieren, das du in der Hochsaison nicht in Betracht ziehen würdest." },
       { title: "Geschenke für Leute von hier", body: "Zu Geburtstagen und Weihnachten verschenkst du einen Restaurant- oder Spa-Gutschein ohne Preis. Ideen unter [originelle Geschenke auf Teneriffa](/regalos-tenerife) und [Weihnachtsgeschenke auf Teneriffa](/regalo-navidad-tenerife)." },
       { title: "Lokale Betriebe", body: "Jeder Gutschein, den du kaufst, geht an einen Betrieb auf der Insel. Wie die „Bonos Consumo“, aber das ganze Jahr und ohne weiteren Aufwand als online bezahlen und den Code vorzeigen." },
+      { title: "Falls du noch nie einen Gutschein benutzt hast", body: "Du bezahlst online per Karte und bekommst den Code per E-Mail, zusammen mit der Rechnung. Verlangt das Angebot eine Reservierung, rufst du den Betrieb an und nennst deine Bestellnummer. Am Tag selbst zeigst du den QR-Code auf dem Handy und zahlst den Gutscheinpreis. Du musst dich nicht als Resident registrieren und auch sonst nichts ausfüllen." },
+      { title: "Ideen nach Gegend", body: "Im Großraum der Hauptstadt Mittagsmenüs und Tapas in [Santa Cruz de Tenerife](/tenerife/santa-cruz-de-tenerife) und [La Laguna](/tenerife/la-laguna). Im Norden kanarische Küche und Weingüter in [La Orotava](/tenerife/la-orotava) und [Puerto de la Cruz](/tenerife/puerto-de-la-cruz). Im Süden Hotel-Spas und Restaurants mit Aussicht in [Costa Adeje](/tenerife/costa-adeje), die in der Nebensaison Gäste von der Insel suchen." },
+      { title: "Etwas unter der Woche", body: "Arbeitest du im Schichtdienst oder hast einen freien Nachmittag, spürst du die Ersparnis unter der Woche am meisten: eine Massage am Dienstag, ein Mittagsmenü am Mittwoch, Tapas am Donnerstag. Schau dir die Tage jedes Angebots an, denn viele gelten nur von Montag bis Donnerstag." },
     ],
     faq: [
       { q: "Muss ich nachweisen, dass ich Resident bin?", a: "Nein. Diese Angebote stehen allen offen; sie sind einfach für den Alltag auf der Insel gedacht." },
@@ -260,6 +307,8 @@ export const landings: Record<string, LandingT> = {
       { q: "An welchen Tagen gelten sie?", a: "Viele gelten von Montag bis Donnerstag, wenn bei den Betrieben weniger los ist. Bei jedem Angebot stehen die Tage." },
       { q: "Wie bezahle ich?", a: "Online per Karte über Stripe. Code und Rechnung bekommst du sofort." },
       { q: "Wie lange kann ich den Gutschein einlösen?", a: "In der Regel 90 Tage ab Kauf. Die genaue Gültigkeit steht bei jedem Angebot." },
+      { q: "Kann ich Angebote für Familie kaufen, die zu Besuch kommt?", a: "Ja. Kauf die Gutscheine und nutze sie gemeinsam oder verschenk sie. Achte darauf, dass die Gültigkeit zum Besuch passt." },
+      { q: "Gibt es Angebote in meiner Gemeinde?", a: "Filter auf der Website nach Gegend. Gibt es in deiner Gegend nur wenige, schau dir die Nachbargemeinden an." },
     ],
   },
   "regalos-tenerife": {
@@ -277,6 +326,9 @@ export const landings: Record<string, LandingT> = {
       { title: "Geschenke für jedes Budget", body: "Es gibt kleine Aufmerksamkeiten wie Cocktails, Frühstück oder Eis und komplette Erlebnisse für zwei, etwa ein Degustationsmenü oder Spa mit Massage. Der Endpreis steht bei jedem Angebot, IGIC inklusive, und erscheint nicht auf dem Geschenkgutschein." },
       { title: "Für mehrere Personen", body: "Ist das Geschenk für eine Gruppe oder eine Familie, kauf einen Gutschein pro Person oder wähl ein Angebot für zwei. Leg alle in den Warenkorb und bezahl auf einmal. Für Familien mit Kindern schau bei den [Familien-Angeboten auf Teneriffa](/planes-con-ninos-tenerife)." },
       { title: "Nach Anlass", body: "Es gibt Ideen für [Weihnachtsgeschenke auf Teneriffa](/regalo-navidad-tenerife), um [Geburtstag auf Teneriffa zu feiern](/celebrar-cumpleanos-tenerife), und für den [Valentinstag auf Teneriffa](/san-valentin-tenerife)." },
+      { title: "Schritt für Schritt verschenken", body: "Such das Angebot mit Blick auf die Person aus. Wähl beim Bezahlen „Das ist ein Geschenk“ und gib ihren Namen ein. Nach wenigen Sekunden hast du den Gutschein, ohne Preis. Du kannst ihn ausdrucken und in einen Umschlag stecken oder per E-Mail oder WhatsApp weiterleiten. Danach reserviert die beschenkte Person beim Betrieb, wann sie möchte, innerhalb der Gültigkeit." },
+      { title: "So triffst du den Geschmack", body: "Denk daran, was die Person in ihrer Freizeit sowieso gern macht. Geht sie oft essen, ein Menü in einem Restaurant, das sie noch nicht kennt. Nimmt sie sich nie Zeit für sich, eine Massage. Ist sie gern draußen, eine Bootstour oder eine Motorradtour. Und wenn du unsicher bist, lieber etwas Einfaches, leicht zu Reservierendes als ein sehr spezielles Erlebnis." },
+      { title: "Was die beschenkte Person bekommt", body: "Einen Gutschein mit ihrem Namen, dem Angebot, dem Betrieb und den Bedingungen, aber ohne Preis. Dazu den Code und den QR-Code, die sie am Tag selbst vorzeigt. Schickst du ihn per WhatsApp, speichert sie ihn einfach auf dem Handy und muss nichts ausdrucken." },
     ],
     faq: [
       { q: "Steht der Preis auf dem Gutschein?", a: "Nein. Der Geschenkgutschein zeigt nicht, was du bezahlt hast." },
@@ -284,6 +336,8 @@ export const landings: Record<string, LandingT> = {
       { q: "Könnt ihr ihn direkt an die beschenkte Person schicken?", a: "Wir schicken ihn an dich, damit du entscheidest, wann und wie du ihn überreichst: ausgedruckt, per E-Mail oder per WhatsApp." },
       { q: "Wie lange kann die beschenkte Person ihn nutzen?", a: "In der Regel 90 Tage ab Kauf. Die genaue Gültigkeit steht bei jedem Angebot." },
       { q: "Was ist, wenn der Betrieb die Leistung nicht erbringt?", a: "Du bekommst den Betrag als Vengapass-Guthaben zurück, 12 Monate gültig." },
+      { q: "Kann ich jemandem schenken, der nicht auf Teneriffa lebt?", a: "Ja, wenn die Person innerhalb der Gültigkeit des Gutscheins auf die Insel kommt." },
+      { q: "Kann ich das Geschenk lange im Voraus kaufen?", a: "Ja, aber die Gültigkeit läuft ab dem Kauf. Überreichst du es erst in ein paar Wochen, prüf, ob noch genug Zeit zum Einlösen bleibt." },
     ],
   },
   "tarjeta-regalo-tenerife": {
@@ -300,6 +354,10 @@ export const landings: Record<string, LandingT> = {
       { title: "Bis dahin: Verschenk einen Gutschein", body: "Schon heute kannst du jedes Angebot verschenken. Wähl beim Bezahlen „Das ist ein Geschenk“ und gib den Namen der beschenkten Person ein: Wir schicken dir einen Gutschein ohne Preis, fertig zum Ausdrucken oder Weiterleiten. Alle Ideen findest du unter [originelle Geschenke auf Teneriffa](/regalos-tenerife)." },
       { title: "Wenn du nicht weißt, was gefällt", body: "Wähl etwas, das fast allen Freude macht: ein Essen in einem guten Restaurant, einen Spa-Besuch oder einen Brunch am Wochenende. Schau bei den [Restaurant-Angeboten auf Teneriffa](/donde-comer-en-tenerife), den [Spa-Angeboten auf Teneriffa](/spa-tenerife) oder den [Brunch-Angeboten auf Teneriffa](/brunch-tenerife)." },
       { title: "Für jeden Anlass", body: "Für Weihnachten und den Dreikönigstag: [Weihnachtsgeschenke auf Teneriffa](/regalo-navidad-tenerife). Für einen Geburtstag: [Geburtstag auf Teneriffa feiern](/celebrar-cumpleanos-tenerife). Für den 14. Februar: [Valentinstag auf Teneriffa](/san-valentin-tenerife)." },
+      { title: "Was die Geschenkkarte sein wird", body: "Ein Guthaben für Vengapass statt eines bestimmten Angebots. Wer sie bekommt, sucht sich selbst aus, was es wird: ein Menü, eine Massage, eine Bootstour oder eine Partynacht. Gedacht ist sie für Fälle, in denen du den Geschmack der Person nicht gut kennst oder mehrere zusammenlegen." },
+      { title: "Geschenkgutschein oder Geschenkkarte", body: "Den Geschenkgutschein gibt es schon, und er gilt für ein bestimmtes Angebot: Du suchst das Erlebnis aus, die andere Person nur den Tag. Mit der Karte wird sie auch das Erlebnis selbst wählen können. Kennst du die Person gut, freut sie sich über den konkreten Gutschein oft mehr, weil man merkt, dass du nachgedacht hast. Wenn nicht, lässt ihr die Karte mehr Freiheit." },
+      { title: "Wie du einen Gutschein überreichst", body: "Druck den Gutschein aus und steck ihn mit ein paar Zeilen in einen Umschlag, oder leite ihn per WhatsApp mit einer eigenen Nachricht weiter. Da kein Preis darauf steht, kannst du eine kleine Aufmerksamkeit dazulegen. Ist das Geschenk für ein Paar, nimm ein Angebot für zwei." },
+      { title: "Gemeinsam schenken", body: "Legt ihr als Freunde zusammen, sucht gemeinsam ein komplettes Erlebnis für zwei aus, etwa einen Spa-Rundgang mit Massage oder ein Degustationsmenü. Eine Person kauft, wählt „Das ist ein Geschenk“ und schickt den Gutschein vor der Übergabe in die Gruppe." },
     ],
     faq: [
       { q: "Läuft sie ab?", a: "Die Geschenkkarte wird 12 Monate gültig sein." },
@@ -307,6 +365,9 @@ export const landings: Record<string, LandingT> = {
       { q: "Zeigt der Geschenkgutschein den Preis?", a: "Nein. Der Geschenkgutschein zeigt nicht, was du bezahlt hast." },
       { q: "Wie lange kann man einen verschenkten Gutschein nutzen?", a: "In der Regel 90 Tage ab Kauf. Die genaue Gültigkeit steht bei jedem Angebot." },
       { q: "Was ist, wenn der Betrieb schließt, bevor er eingelöst wird?", a: "Du bekommst den Betrag als Vengapass-Guthaben zurück, 12 Monate gültig." },
+      { q: "Was schenke ich heute, wenn ich den Geschmack nicht kenne?", a: "Etwas, das fast allen gefällt: einen Brunch, ein Essen in einem guten Restaurant oder einen Spa-Rundgang." },
+      { q: "Kann ich einen Gutschein jemandem schenken, der woanders lebt?", a: "Ja, wenn die Person innerhalb der Gültigkeit des Gutscheins nach Teneriffa kommt." },
+      { q: "Kann ich mehrere Gutscheine zusammen verschenken?", a: "Ja. Leg sie in den Warenkorb, bezahl einmal und überreich sie zusammen: zum Beispiel ein Abendessen und einen Brunch für den Morgen danach." },
     ],
   },
   "regalo-navidad-tenerife": {
@@ -324,6 +385,9 @@ export const landings: Record<string, LandingT> = {
       { title: "Weihnachten auf der Insel", body: "Verbringst du die Feiertage auf Teneriffa, verrät dir der Guide [Weihnachten auf Teneriffa: Silvester, Heilige Drei Könige, Wetter](/blog/navidad-y-fin-de-ano-en-tenerife), was du in diesen Tagen unternehmen kannst. Mehr Geschenkideen unter [originelle Geschenke auf Teneriffa](/regalos-tenerife)." },
       { title: "Für alle, die schon alles haben", body: "Ein Schnuppertauchgang, eine Motorradtour oder eine Bootstour. Lies vor der Wahl [Teneriffa Motorradtour zum Teide](/blog/subir-al-teide-en-moto-guia) oder [Whale Watching auf Teneriffa: wo du Wale und Delfine siehst](/blog/ver-delfines-en-tenerife)." },
       { title: "Für alle, die nicht hier leben", body: "Lebt die Person nicht auf der Insel und kommt zu Besuch, ist ein Erlebnis-Gutschein ein Geschenk, das auf ihre Reise wartet. Prüf die Gültigkeit, damit sie zu den Reisedaten passt." },
+      { title: "Schritt für Schritt, auch noch am 24. Dezember", body: "Such das Angebot aus und schau, an welchen Tagen es gilt. Wähl „Das ist ein Geschenk“ und gib den Namen der Person ein. Der Gutschein kommt in Sekunden und ohne Preis. Druck ihn aus und leg ihn unter den Baum, oder schick ihn per WhatsApp. Die beschenkte Person reserviert beim Betrieb, wenn die Feiertage vorbei sind, falls ihr das lieber ist." },
+      { title: "Für alle, die hier leben, und für Besuch", body: "Wer auf der Insel lebt, freut sich über etwas, das er allein nie machen würde: ein Hotel-Spa oder ein Menü in einer Gegend, in die er sonst nicht kommt. Wer über die Feiertage zu Besuch ist, braucht etwas für die Zeit des Aufenthalts, etwa eine Bootstour oder einen Brunch. Dann früh reservieren: Dezember und Januar sind sehr gefragt." },
+      { title: "Alle Geschenke auf einmal", body: "Musst du die halbe Familie beschenken, leg mehrere Gutscheine in den Warenkorb und bezahl einmal. Alle liegen dann unter „Meine Gutscheine“, bereit zum Ausdrucken oder Weiterleiten, wenn es so weit ist." },
     ],
     faq: [
       { q: "Kann ich mehrere Gutscheine auf einmal kaufen?", a: "Ja, leg alle in den Warenkorb und bezahl auf einmal." },
@@ -331,6 +395,9 @@ export const landings: Record<string, LandingT> = {
       { q: "Steht der Preis auf dem Gutschein?", a: "Nein. Der Geschenkgutschein zeigt nicht, was du bezahlt hast." },
       { q: "Kann ich ihn jemandem schenken, der nicht auf Teneriffa lebt?", a: "Ja, wenn die Person innerhalb der Gültigkeit des Gutscheins auf die Insel kommt, meist 90 Tage." },
       { q: "Gilt er an Weihnachten und Neujahr?", a: "Das hängt vom Betrieb und vom Angebot ab. Prüf die Tage in den Bedingungen, bevor du ihn für ein bestimmtes Datum verschenkst." },
+      { q: "Was ist ein gutes kleines Geschenk?", a: "Cocktails, Frühstück oder Eis. Kurze Erlebnisse, die Freude machen und zu Hause keinen Platz wegnehmen." },
+      { q: "Kann ich jetzt kaufen und am Dreikönigstag schenken?", a: "Ja. Die Gültigkeit läuft ab dem Kauf, im Januar bleibt also noch fast die ganze Frist zum Einlösen." },
+      { q: "Kann ich etwas für Silvester verschenken?", a: "Schau dir die Tage in den Bedingungen an: Manche Angebote gelten nicht an Feiertagen. Ist das Datum wichtig, frag vor dem Kauf beim Betrieb nach." },
     ],
   },
   "celebrar-cumpleanos-tenerife": {
@@ -347,6 +414,9 @@ export const landings: Record<string, LandingT> = {
       { title: "Last-Minute-Geschenk", body: "Ist der Geburtstag heute? Der Gutschein kommt in Sekunden per E-Mail, ohne Preis, fertig zum Ausdrucken oder Weiterleiten per WhatsApp. Die beschenkte Person wählt den Termin und reserviert beim Betrieb. Der Gutschein liegt außerdem in deinem Konto unter „Meine Gutscheine“, falls du ihn noch einmal weiterleiten musst." },
       { title: "Etwas Ruhigeres im Norden", body: "Lieber ein Geburtstag ohne Party? Dann ein kanarisches Menü in [La Orotava](/tenerife/la-orotava) oder [Puerto de la Cruz](/tenerife/puerto-de-la-cruz) oder ein Tapas-Abend in [La Laguna](/tenerife/la-laguna)." },
       { title: "Kindergeburtstag", body: "Eine Bootstour oder ein hausgemachtes Eis an der Promenade funktionieren in jedem Alter. Prüf das Mindestalter bei jedem Angebot und hol dir mehr Ideen bei den [Familien-Angeboten auf Teneriffa](/planes-con-ninos-tenerife)." },
+      { title: "Ein Geburtstag ohne Stress, Schritt für Schritt", body: "Entscheide zuerst, wie gefeiert wird: mit Freunden, zu zweit oder mit der Familie. Kauf alle Gutscheine, die du brauchst, in einem Warenkorb. Reservier beim Betrieb mit der Bestellnummer und sag, dass es ein Geburtstag ist; frag, ob ihr eine eigene Torte mitbringen dürft oder ob schon eine dabei ist. VIP-Bereiche brauchen mindestens 72 Stunden Vorlauf. Am Tag der Feier zeigt ihr die Codes beim Ankommen." },
+      { title: "Ideen nach Alter", body: "Zum Zwanzigsten eine Nacht in Las Américas mit VIP-Bereich. Zum Dreißigsten oder Vierzigsten ein Abendessen mit Aussicht oder ein Spa für zwei. Für runde Geburtstage im höheren Alter ein kanarisches Essen im Norden mit der Familie oder eine gemütliche Bootstour. Für Kinder morgens aufs Boot und nachmittags ein Eis." },
+      { title: "Wenn der Geburtstag unter der Woche ist", body: "Viele Angebote gelten von Montag bis Donnerstag, und manche nicht am Wochenende. Fällt der Tag auf einen Dienstag, lohnt es sich vielleicht, am Tag selbst mit Gutschein zu feiern und die Party auf Samstag zu legen. Prüf die Tage in den Bedingungen, bevor du kaufst." },
     ],
     faq: [
       { q: "Wie weit im Voraus reserviere ich einen Geburtstags-VIP-Bereich?", a: "Das steht in den Bedingungen jedes Angebots. Der Geburtstags-VIP-Bereich in Las Américas verlangt mindestens 72 Stunden." },
@@ -354,6 +424,9 @@ export const landings: Record<string, LandingT> = {
       { q: "Sieht man, was ich bezahlt habe?", a: "Nein. Der Geschenkgutschein zeigt keinen Preis." },
       { q: "Darf ich eine eigene Torte mitbringen?", a: "Frag bei der Reservierung den Betrieb. Manche VIP-Bereiche enthalten schon eine Torte; das siehst du unter „Leistungen“." },
       { q: "Kann ich Gutscheine für die ganze Gruppe kaufen?", a: "Ja. Leg mehrere in den Warenkorb und bezahl auf einmal. Sag dem Betrieb bei der Reservierung, wie viele ihr seid." },
+      { q: "Kann ich bezahlen und das Geburtstagskind reserviert selbst?", a: "Ja. Du kaufst den Gutschein als Geschenk, und die beschenkte Person reserviert beim Betrieb das Datum, das ihr passt." },
+      { q: "Gibt es Geburtstagsideen für Kinder?", a: "Ja, vor allem Bootstouren und Eisdielen. Prüf das Mindestalter bei jedem Angebot." },
+      { q: "Kann ich das Geschenk noch am Geburtstag selbst kaufen?", a: "Ja. Der Gutschein kommt in Sekunden per E-Mail, ohne Preis." },
     ],
   },
   "san-valentin-tenerife": {
@@ -370,6 +443,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Wenn es am 14. nicht klappt", body: "Die Gutscheine gelten meist rund 90 Tage, ihr könnt also an einem anderen, ruhigeren Wochenende feiern. Für einen Ausflug in den Norden sind [Puerto de la Cruz](/tenerife/puerto-de-la-cruz) und [Garachico](/tenerife/garachico) ideal zum Bummeln zu zweit." },
       { title: "Februar auf Teneriffa", body: "Im Februar ist oft Karneval, mit viel Trubel in Santa Cruz und Puerto de la Cruz. Wollt ihr einen ruhigen Abend, reserviert abseits der Partyviertel. Der Guide [Karneval Teneriffa 2027: Termine und Programm](/blog/carnaval-santa-cruz-de-tenerife-2027) hat die Termine." },
       { title: "Mehr als ein Abendessen", body: "Eine Bootstour, eine Motorradtour zu einem Aussichtspunkt oder ein Brunch am Morgen des 15. Schau bei den [Brunch-Angeboten auf Teneriffa](/brunch-tenerife) und den [schönsten Sonnenuntergängen auf Teneriffa](/tenerife/top-10/mejores-atardeceres-de-tenerife)." },
+      { title: "Schritt für Schritt zum 14. Februar", body: "Such das Angebot aus und prüf, ob es an diesem Wochentag gilt. Bezahl, und wenn es eine Überraschung ist, wähl „Das ist ein Geschenk“. Ruf den Betrieb mit der Bestellnummer an und reservier so früh wie möglich, denn der 14. Februar ist schnell ausgebucht. Ist an dem Tag nichts mehr frei, reservier fürs folgende Wochenende: Der Gutschein bleibt gültig." },
+      { title: "Wenn es eine Überraschung sein soll", body: "Schau vorher, an welchen Tagen dein Partner oder deine Partnerin frei hat und ob es etwas gibt, das ihm oder ihr nicht gefällt: Nicht jeder mag Boote oder Massagen. Reservier den Termin selbst und überreich den ausgedruckten Gutschein beim Essen, oder schick ihn am Morgen. Da kein Preis darauf steht, passt eine handgeschriebene Karte dazu." },
     ],
     faq: [
       { q: "Kann ich den Gutschein genau am 14. Februar einlösen?", a: "Ja, wenn das Angebot an diesem Wochentag gilt und der Betrieb Platz hat. Reservier früh: Der Tisch ist erst sicher, wenn der Betrieb deine Reservierung bestätigt." },
@@ -377,6 +452,10 @@ export const landings: Record<string, LandingT> = {
       { q: "Kommt er rechtzeitig an, wenn ich am selben Tag kaufe?", a: "Ja. Der Gutschein wird in Sekunden per E-Mail verschickt." },
       { q: "Steht der Preis auf dem Gutschein?", a: "Nein. Der Geschenkgutschein zeigt nicht, was du bezahlt hast." },
       { q: "Kann ich ihn verschenken, ohne zu wissen, wann die Person Zeit hat?", a: "Ja. Die beschenkte Person reserviert den Termin beim Betrieb, innerhalb der Gültigkeit des Gutscheins." },
+      { q: "Was machen wir, wenn wir keine Lust auf Essen gehen haben?", a: "Einen Spa-Rundgang, eine Motorradtour oder eine Bootstour. In fast jeder Kategorie gibt es Angebote für zwei." },
+      { q: "Kann ich selbst reservieren, obwohl es ein Geschenk ist?", a: "Ja. Mit der Bestellnummer reservierst du den Termin selbst und überreichst den Gutschein danach." },
+      { q: "Gibt es Valentinsideen im Norden?", a: "Ja. Puerto de la Cruz und La Orotava haben Abendessen mit kanarischer Küche und ruhige Spazierwege, mit weniger Trubel als im Süden." },
+      { q: "Können wir den Gutschein auch an einem anderen Tag als dem 14. nutzen?", a: "Ja. Die Gutscheine gelten meist rund 90 Tage, ihr könnt also auch an einem ruhigeren Wochenende feiern." },
     ],
   },
   "captar-turistas-para-tu-negocio-tenerife": {
@@ -394,6 +473,9 @@ export const landings: Record<string, LandingT> = {
       { title: "Wir helfen beim Start", body: "Wir sind von Teneriffa. Wir helfen Ihnen beim ersten Angebot, mit Fotos und Texten, und bei einem Preis, der Gäste anzieht, ohne Ihre Arbeit zu verschenken. Das Angebot geht online, sobald wir Ihre Anfrage geprüft haben." },
       { title: "Touristen, die spontan entscheiden", body: "Viele Urlauber wählen das Programm für morgen am Vorabend im Hotel. Ein Angebot mit klaren Fotos, Endpreis und einfachen Bedingungen überzeugt mehr als eine lange Speisekarte in einer Sprache, die sie nicht verstehen." },
       { title: "Welche Betriebe passen", body: "Restaurants, Cocktailbars, Eisdielen und Konditoreien, Spas und Massagestudios, Aktivitäten auf dem Meer und in den Bergen, Motorradverleih und Nachtleben. Liegt Ihr Betrieb auf Teneriffa und können Sie einen Code auf dem Handy prüfen, passt er." },
+      { title: "Vom Antrag zum ersten Verkauf", body: "Sie füllen das Formular mit den Daten Ihres Betriebs aus. Wir prüfen den Antrag und schalten Ihr Konto in 24–48 Stunden frei. Im Partnerbereich legen Sie das Angebot an: Preis, Rabatt, Tage, Uhrzeiten und Zahl der Gutscheine, und wir helfen Ihnen bei Fotos und Texten. Ist das Angebot online, kauft der Kunde, meldet sich mit seiner Bestellnummer zur Reservierung, und am Tag der Leistung lösen Sie seinen Code ein." },
+      { title: "Worauf Urlauber bei einem Angebot achten", body: "Echte Fotos vom Lokal und von dem, was sie bekommen, ein Endpreis mit allem Drum und Dran, die Tage, an denen es gilt, und wo genau der Betrieb liegt. Sie wollen auch wissen, ob sie reservieren müssen und wie. Je klarer das im Angebot steht, desto weniger Fragen kommen am Telefon und desto weniger Missverständnisse gibt es bei der Ankunft." },
+      { title: "Urlauber und Residenten", body: "Bei Vengapass kaufen nicht nur Urlauber. Es kommen auch Residenten, die unter der Woche ein Restaurant oder etwas zu tun suchen. Dasselbe Angebot erreicht beide: Besucher in der Hochsaison und Leute von der Insel an den ruhigen Tagen." },
     ],
     faq: [
       { q: "Was kostet das?", a: "Die Anmeldung ist kostenlos. Es fällt nur eine Provision auf Verkäufe an. Während der Startphase 0 % Provision." },
@@ -401,6 +483,8 @@ export const landings: Record<string, LandingT> = {
       { q: "Kann ich das Angebot pausieren?", a: "Ja. Sie können Angebote jederzeit in Ihrem Partnerbereich erstellen, pausieren oder löschen." },
       { q: "Brauche ich technische Kenntnisse?", a: "Nein. Der Partnerbereich ist sehr einfach, und wir helfen Ihnen beim ersten Angebot." },
       { q: "Was brauche ich für die Anmeldung?", a: "Die Daten Ihres Betriebs und einer Kontaktperson. Das Formular dauert ein paar Minuten, und wir prüfen jede Anfrage vor der Veröffentlichung." },
+      { q: "Wie lange dauert es, bis ich online bin?", a: "Wir prüfen jeden Antrag in 24–48 Stunden. Danach legen Sie das Angebot an, und es geht online, sobald wir es geprüft haben." },
+      { q: "Kann ich mehrere Angebote gleichzeitig haben?", a: "Ja. Während der Startphase sind die Angebote unbegrenzt." },
     ],
   },
   "marketing-restaurantes-tenerife": {
@@ -418,6 +502,9 @@ export const landings: Record<string, LandingT> = {
       { title: "Einlösen am Tisch", body: "Die Bedienung scannt den QR-Code des Gastes mit dem Handy oder tippt den Code ein. Das System zeigt sofort an, ob er gültig, schon eingelöst oder abgelaufen ist. Sie können Mitarbeiterzugänge anlegen, die nur Gutscheine einlösen und weder Verkäufe noch Auszahlungen sehen." },
       { title: "Touristen und Residenten", body: "Ihr Menü erscheint in sechs Sprachen für Touristen und ebenso für Residenten, die unter der Woche einen Ort zum Essen suchen. Im Partnerbereich sehen Sie Aufrufe, Verkäufe, Einlösungen und woher Ihre Gäste kommen." },
       { title: "Ohne Risiko", body: "Kostenlose Anmeldung, keine Grundgebühr, keine Mindestlaufzeit. Es gibt nur eine Provision pro Verkauf, 0 % während der Startphase, und die eingelösten Gutscheine werden Ihnen jeden Monat ausgezahlt." },
+      { title: "Ihr Menü veröffentlichen, Schritt für Schritt", body: "Sie registrieren sich mit den Daten des Restaurants, und wir prüfen den Antrag in 24–48 Stunden. Sie stellen das Menü zusammen: welche Gerichte dabei sind, ob ein Getränk enthalten ist und für wie viele Personen es gilt. Sie legen Preis, Tage, Uhrzeiten und Zahl der Gutscheine fest und laden Fotos vom Lokal und von den Gerichten hoch. Danach nehmen Sie Reservierungen an wie immer: Der Gast ruft mit seiner Bestellnummer an." },
+      { title: "Fehler, die Sie vermeiden sollten", body: "Ein Menü, das mit Ihrer normalen Küche wenig zu tun hat, Gutscheine an den vollsten Tagen oder unklare Angaben dazu, ob das Getränk inklusive ist. Ebenso wenig hilft es, Gäste mit Gutschein anders zu behandeln. Es ist der erste Eindruck von jemandem, der wiederkommen und anderen davon erzählen kann." },
+      { title: "Welche Restaurants passen", body: "Restaurants mit Aussicht im Süden, kanarische Gasthäuser und Guachinches im Norden, Gastrobars und Tapas-Lokale in Santa Cruz und La Laguna, Cafés mit Brunch und Konditoreien. Wenn Sie ein festes Menü mit kontrollierten Kosten servieren können, passt es." },
     ],
     faq: [
       { q: "Was ist, wenn keine Tische mehr frei sind?", a: "Der Gast reserviert immer vorher. Sind Sie an einem Tag voll, bieten Sie ihm einfach einen anderen Termin an." },
@@ -425,6 +512,10 @@ export const landings: Record<string, LandingT> = {
       { q: "Wie löse ich die Gutscheine ein?", a: "Mit dem Handy: Sie scannen den QR-Code des Gastes oder tippen den Code ein und sehen sofort, ob er gültig ist." },
       { q: "Was kostet das?", a: "Die Anmeldung ist kostenlos, und es gibt keine Grundgebühr. Nur eine Provision pro Verkauf, 0 % während der Startphase." },
       { q: "Gibt es eine Mindestlaufzeit?", a: "Nein. Sie können Ihre Angebote jederzeit pausieren oder löschen." },
+      { q: "Kann ich das Menü später ändern?", a: "Ja. Sie bearbeiten oder pausieren das Angebot jederzeit im Partnerbereich." },
+      { q: "Kann ich mehr als ein Menü anbieten?", a: "Ja. Während der Startphase sind die Angebote unbegrenzt: zum Beispiel ein Mittagsmenü und ein Abendmenü." },
+      { q: "Brauche ich ein Kartenterminal oder ein spezielles Gerät?", a: "Nein. Sie lösen die Gutscheine mit dem Handy ein, indem Sie den QR-Code scannen oder den Code eintippen." },
+      { q: "Ist das Getränk extra?", a: "Das hängt davon ab, wie Sie das Menü gestalten. Geben Sie unter „Leistungen“ an, ob ein Getränk dabei ist; alles andere kassieren Sie wie gewohnt." },
     ],
   },
   "promocionar-actividades-turisticas-tenerife": {
@@ -442,6 +533,8 @@ export const landings: Record<string, LandingT> = {
       { title: "Klare Auszahlungen", body: "Jeden Monat überweisen wir Ihnen die eingelösten Gutscheine. Im Partnerbereich sehen Sie Verkäufe, Einlösungen und was Sie in diesem Monat ausgezahlt bekommen, mit dem Verlauf aller Überweisungen." },
       { title: "Für ruhige Monate", body: "Aktivieren Sie das Angebot in Monaten oder an Tagen mit weniger Buchungen und pausieren Sie es, wenn die Saison voll ist. Im Partnerbereich ändern Sie das in einem Augenblick, ohne jemanden anzurufen." },
       { title: "Gäste, die schon bezahlt haben", body: "Der Gast kauft den Gutschein, bevor er bei Ihnen reserviert. Er kommt mit bereits bezahltem Angebot und weiß, was enthalten ist, weil er die Bedingungen im Angebot gelesen hat." },
+      { title: "Ihre Aktivität veröffentlichen, Schritt für Schritt", body: "Sie registrieren sich mit den Firmendaten und schicken uns die Unterlagen zur Aktivität. Wir prüfen den Antrag in 24–48 Stunden. Sie legen das Angebot an: Dauer, Treffpunkt, Leistungen, Mindestalter, Zahl der Gutscheine und was passiert, wenn der Termin wegen des Wetters verschoben werden muss. Ist das Angebot online, kauft der Kunde und meldet sich mit seiner Bestellnummer, um ein Datum zu wählen. Am Tag der Tour lösen Sie seinen Code mit dem Handy ein." },
+      { title: "Eine Beschreibung, die Anrufe erspart", body: "Geben Sie Uhrzeit und Treffpunkt genau an, ob es Parkplätze in der Nähe gibt, was der Kunde mitbringen muss und was passiert, wenn Meer oder Wind eine Verschiebung erzwingen. Bei Motorrädern den nötigen Führerschein. Beim Tauchen das Mindestalter und ob man schwimmen können muss. Alles, was in den Bedingungen steht, liest der Kunde vor dem Bezahlen." },
     ],
     faq: [
       { q: "Brauche ich eine Lizenz?", a: "Ja. Vor der Veröffentlichung fordern wir die für Ihre Aktivität üblichen Unterlagen an." },
@@ -450,6 +543,10 @@ export const landings: Record<string, LandingT> = {
       { q: "Kann ich ein Mindestalter oder Voraussetzungen festlegen?", a: "Ja. Sie tragen es in die Bedingungen des Angebots ein, und der Gast sieht es vor dem Kauf." },
       { q: "Wann werde ich ausgezahlt?", a: "Jeden Monat per Überweisung, für die in Ihrem Betrieb eingelösten Gutscheine." },
       { q: "Können Mitarbeiter Gutscheine einlösen?", a: "Ja. Legen Sie Mitarbeiterzugänge an, die nur Gutscheine einlösen können und weder Verkäufe noch Auszahlungen sehen." },
+      { q: "Kann ich mehrere Aktivitäten einstellen?", a: "Ja. Während der Startphase sind die Angebote unbegrenzt." },
+      { q: "Wie löse ich die Gutscheine einer Gruppe ein?", a: "Jeder Gutschein hat seinen eigenen Code. Sie lösen sie einzeln mit dem Handy ein, oder ein Mitarbeiter macht das mit seinem eigenen Mitarbeiterzugang." },
+      { q: "Kann ich die Aktivität in der Hochsaison pausieren?", a: "Ja. Sie pausieren sie im Partnerbereich, wenn Ihre Plätze voll sind, und aktivieren sie wieder, wann Sie wollen." },
+      { q: "Muss ich eine Abholung am Hotel anbieten?", a: "Nein. Wenn Sie eine anbieten, geben Sie sie unter „Leistungen“ an; sonst nennen Sie den Treffpunkt in den Bedingungen." },
     ],
   },
   "alternativa-groupon-tenerife": {
@@ -468,6 +565,9 @@ export const landings: Record<string, LandingT> = {
       { title: "Nur Teneriffa", body: "Wir konkurrieren nicht mit tausenden Angeboten aus anderen Städten. Ihr Betrieb erscheint neben anderen von der Insel, auf den Seiten Ihrer Gegend und in sechs Sprachen." },
       { title: "Keine Mindestlaufzeit", body: "Kostenlose Anmeldung und keine Grundgebühr. Es gibt nur eine Provision pro Verkauf, und während der Startphase liegt sie bei 0 %. Sie können Ihre Angebote jederzeit pausieren oder löschen." },
       { title: "Einfache Werkzeuge", body: "Sie lösen Gutscheine mit dem Handy ein, indem Sie den QR-Code scannen oder den Code eintippen. Sie können Mitarbeiterzugänge anlegen, die nur einlösen und weder Verkäufe noch Auszahlungen sehen." },
+      { title: "So fangen Sie an, Schritt für Schritt", body: "Sie melden sich kostenlos an, und wir prüfen den Antrag in 24–48 Stunden. Gemeinsam mit Ihnen bereiten wir das erste Angebot vor: Preis, Rabatt, Tage, Uhrzeiten und Höchstzahl der Gutscheine. Es erscheint in sechs Sprachen, auf den Seiten Ihrer Gegend und Ihrer Kategorie. Der Kunde kauft, reserviert bei Ihnen, und Sie lösen den Code mit dem Handy ein. Jeden Monat überweisen wir Ihnen die eingelösten Gutscheine." },
+      { title: "Was Ihr Kunde sieht", body: "Den Endpreis inklusive IGIC und die Bedingungen, noch vor dem Bezahlen. Er bekommt den Gutschein sofort und zeigt ihn auf dem Handy vor. Könnte der Betrieb die Leistung nicht erbringen, erstattet Vengapass ihm den Betrag als Guthaben. Das gibt ihm das Vertrauen, einen Betrieb auszuprobieren, den er noch nicht kennt." },
+      { title: "Für wen es sich lohnt", body: "Für Betriebe auf Teneriffa, die neue Kunden wollen, ohne sich vertraglich zu binden: Restaurants, Spas, Aktivitäten, Cocktailbars, Eisdielen und Nachtleben. Haben Sie schon mit einem großen Gutscheinportal gearbeitet, vergleichen Sie: Hier bestimmen Sie Rabatt und Zahl der Gutscheine selbst und sprechen mit Leuten von der Insel." },
     ],
     faq: [
       { q: "Gibt es eine Mindestlaufzeit?", a: "Nein. Sie können Ihre Angebote jederzeit pausieren oder löschen." },
@@ -475,6 +575,10 @@ export const landings: Record<string, LandingT> = {
       { q: "Wann werde ich ausgezahlt?", a: "Jeden Monat per Überweisung, für die in Ihrem Betrieb eingelösten Gutscheine." },
       { q: "Wie viel Rabatt muss ich geben?", a: "So viel, wie Sie entscheiden. Schon 10–20 % wirken." },
       { q: "Helfen Sie mir mit dem Angebot?", a: "Ja. Wir helfen Ihnen bei Preis, Fotos und Texten für das erste Angebot." },
+      { q: "Kann ich mit einem einzigen Testangebot anfangen?", a: "Ja. Sie veröffentlichen ein Angebot, sehen im Partnerbereich, wie es läuft, und pausieren es, wann Sie wollen." },
+      { q: "Wer sieht mein Angebot?", a: "Urlauber und Residenten, die Angebote auf Teneriffa suchen, auf Spanisch, Englisch, Deutsch, Französisch, Italienisch und Russisch." },
+      { q: "Welche Zahlen sehe ich zu meinem Angebot?", a: "Aufrufe, Verkäufe, Einlösungen und woher Ihre Kunden kommen, dazu den Betrag, den Sie in diesem Monat bekommen." },
+      { q: "Wie löse ich die Gutscheine ein?", a: "Mit dem Handy: Sie scannen den QR-Code oder tippen den Code ein und sehen sofort, ob er gültig, schon benutzt oder abgelaufen ist." },
     ],
   },
 };
