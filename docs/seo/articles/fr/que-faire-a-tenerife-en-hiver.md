@@ -36,7 +36,7 @@ Sur les sommets, c’est une autre histoire : dans le parc national du Teide, l
 | Février | 20–22 °C | 18–19 °C | Amandiers en fleurs, carnaval |
 | Mars | 21–23 °C | 18–19 °C | Journées plus longues, bon mois pour randonner |
 
-Ce sont des valeurs indicatives : un jour de calima (vent chargé de poussière saharienne) peut apporter plus de chaleur, et une dépression, plusieurs jours gris même dans le sud.
+Ce sont des valeurs indicatives : un jour de calima (vent chargé de poussière saharienne) peut apporter plus de chaleur, et une dépression, plusieurs jours gris même dans le sud. Pour le reste de l’année, notre guide de la [meilleure période pour aller à Tenerife](/fr/blog/meilleure-periode-pour-aller-a-tenerife-mois-par-mois) détaille la météo et les fêtes mois par mois.
 
 ## La plage en hiver : peut-on se baigner ?
 

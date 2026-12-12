@@ -36,7 +36,7 @@ In quota è tutta un'altra storia: nel Parco Nazionale del Teide le notti scendo
 | Febbraio | 20–22 °C | 18–19 °C | Mandorli in fiore, carnevale |
 | Marzo | 21–23 °C | 18–19 °C | Giornate più lunghe, ottimo mese per camminare |
 
-Sono valori indicativi: un giorno di calima (vento caldo e polveroso dall'Africa) può portare più caldo, e una perturbazione diversi giorni grigi anche al sud.
+Sono valori indicativi: un giorno di calima (vento caldo e polveroso dall'Africa) può portare più caldo, e una perturbazione diversi giorni grigi anche al sud. Per il resto dell'anno, il meteo e le feste mese per mese sono nella nostra guida al [periodo migliore per andare a Tenerife](blog:g-meses).
 
 ## Mare in inverno: si può fare il bagno?
 

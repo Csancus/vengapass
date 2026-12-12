@@ -37,7 +37,7 @@ Up in the mountains it's a different story: in Teide National Park nights drop b
 | February | 20–22°C | 18–19°C | Almond blossom, carnival |
 | March | 21–23°C | 18–19°C | Longer days, a good month for walking |
 
-These are rough figures: a day of calima (dust haze from Africa) can bring more heat, and a low-pressure system can mean several grey days, even in the south.
+These are rough figures: a day of calima (dust haze from Africa) can bring more heat, and a low-pressure system can mean several grey days, even in the south. For the rest of the year, our guide to the [best time to visit Tenerife](blog:g-meses) covers the weather and fiestas month by month.
 
 ## Beaches in winter: can you swim?
 

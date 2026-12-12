@@ -36,7 +36,7 @@ In den Höhenlagen sieht es ganz anders aus: Im Teide-Nationalpark fallen die Te
 | Februar | 20–22 °C | 18–19 °C | Mandelblüte, Karneval |
 | März | 21–23 °C | 18–19 °C | Längere Tage, guter Monat zum Wandern |
 
-Das sind Richtwerte: Ein Tag mit Calima (Saharastaub) kann wärmer werden, und ein Tiefdruckgebiet bringt selbst im Süden mehrere graue Tage.
+Das sind Richtwerte: Ein Tag mit Calima (Saharastaub) kann wärmer werden, und ein Tiefdruckgebiet bringt selbst im Süden mehrere graue Tage. Wetter und Feste für die übrigen Monate findest du in unserem Artikel zur [besten Reisezeit für Teneriffa](blog:g-meses).
 
 ## Strand im Winter: Kann man baden?
 

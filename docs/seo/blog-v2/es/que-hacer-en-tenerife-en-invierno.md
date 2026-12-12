@@ -37,7 +37,7 @@ En las cumbres es otra historia: en el Parque Nacional del Teide las noches baja
 | Febrero | 20–22 °C | 18–19 °C | Almendros en flor, carnaval |
 | Marzo | 21–23 °C | 18–19 °C | Días más largos, buen mes para caminar |
 
-Son valores orientativos: un día de calima puede dar más calor, y una borrasca, varios días grises incluso en el sur.
+Son valores orientativos: un día de calima puede dar más calor, y una borrasca, varios días grises incluso en el sur. Para el resto del año, tienes el tiempo y las fiestas de cada mes en nuestra guía de la [mejor época para ir a Tenerife](blog:g-meses).
 
 ## Playa en invierno: ¿se puede uno bañar?
 

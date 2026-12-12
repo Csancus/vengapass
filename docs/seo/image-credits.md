@@ -4,7 +4,7 @@ Photos used by the SEO blog articles (`docs/seo/articles`), served from `public/
 
 CC BY and CC BY-SA photos carry a visible credit in the article: a localised `<figcaption>` (Foto / Photo / Bild / Фото: author · licence, linked to the source page) for in-article images, and a credit line at the end of the article for covers. Changes made: resized, cropped (covers), recompressed. CC BY-SA derivatives (these WebP files) are shared under the same licence.
 
-97 files, 11.0 MB in total. Licences: CC BY-SA 4.0 38, CC BY 2.0 16, CC BY-SA 3.0 16, CC BY-SA 3.0 de 2, CC BY 3.0 11, CC0 6, CC BY 4.0 5, CC BY-SA 2.0 2, Public domain 1.
+101 files, 11.7 MB in total. Licences: CC BY-SA 4.0 42, CC BY 2.0 16, CC BY-SA 3.0 16, CC BY-SA 3.0 de 2, CC BY 3.0 11, CC0 6, CC BY 4.0 5, CC BY-SA 2.0 2, Public domain 1.
 
 | File | Use | Shows | Source | Author | Licence | Licence URL |
 |---|---|---|---|---|---|---|
@@ -105,6 +105,10 @@ CC BY and CC BY-SA photos carry a visible credit in the article: a localised `<f
 | `public/blog/g-papas-mojo/papas-arrugadas-costra-sal.webp` | inline | Close-up of three papas arrugadas with wrinkled skin and a thin white salt crust | [source](https://commons.wikimedia.org/wiki/File:Wrinkly-potatoes-406479.jpg) | Hans | CC0 | [licence](https://creativecommons.org/publicdomain/zero/1.0) |
 | `public/blog/g-papas-mojo/mojo-verde-mojo-picon-cuencos.webp` | inline | Two clay bowls of green mojo and red mojo picón next to a basket of bread | [source](https://commons.wikimedia.org/wiki/File:Mojo_Pic%C3%B3n_en_Lanzarote.jpg) | Axel Cotón Gutiérrez | CC BY-SA 4.0 | [licence](https://creativecommons.org/licenses/by-sa/4.0) |
 | `public/blog/g-papas-mojo/tarros-mojo-rojo-verde.webp` | inline | Shop shelf with rows of jars of Canarian green and red mojo | [source](https://commons.wikimedia.org/wiki/File:Mojo_rojo_y_verde.jpg) | Zarateman | CC0 | [licence](https://creativecommons.org/publicdomain/zero/1.0) |
+| `public/blog/g-meses/playa-de-las-teresitas-vista-aerea.webp` | cover | Aerial view of Playa de Las Teresitas near San Andrés, with golden sand, the breakwater and turquoise water | [source](https://commons.wikimedia.org/wiki/File:At_Tenerife_2022_079.jpg) | Mike Peel (www.mikepeel.net) | CC BY-SA 4.0 | [licence](https://creativecommons.org/licenses/by-sa/4.0) |
+| `public/blog/g-meses/alfombras-corpus-la-orotava.webp` | inline | The large Corpus Christi sand tapestry in the Plaza del Ayuntamiento of La Orotava, with the Concepción church and the sea behind | [source](https://commons.wikimedia.org/wiki/File:Exhibici%C3%B3n_de_alfombras_naturales_(villa_de_La_Orotava).jpg) | Joslumefe | CC BY-SA 4.0 | [licence](https://creativecommons.org/licenses/by-sa/4.0) |
+| `public/blog/g-meses/basilica-de-candelaria.webp` | inline | White façade and bell tower of the Basilica of Our Lady of Candelaria facing the large square of Candelaria | [source](https://commons.wikimedia.org/wiki/File:Tenerife_Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_de_la_Candelaria_03.jpg) | Ad Meskens | CC BY-SA 4.0 | [licence](https://creativecommons.org/licenses/by-sa/4.0) |
+| `public/blog/g-meses/tajinaste-rojo-y-teide.webp` | inline | A red tajinaste (Echium wildpretii) in flower in front of the Teide peak under a blue sky, in Teide National Park | [source](https://commons.wikimedia.org/wiki/File:Pico_del_Teide_y_Tajinaste_rojo_en_flor.jpg) | Carlos Martin Diaz | CC BY-SA 4.0 | [licence](https://creativecommons.org/licenses/by-sa/4.0) |
 
 ## Places and Top 10 image credits
 

@@ -304,5 +304,14 @@
   },
   "keepIds": {},
   "masterExists": true
+ },
+ {
+  "group": "g-meses",
+  "topic": "Best time to visit Tenerife, month by month: weather north vs south, sea temperature, fixed festivals and what to do each month (links to g-invierno, g-carnival, g-capodanno instead of repeating them)",
+  "existingSlugs": {
+   "es": "mejor-epoca-para-ir-a-tenerife-mes-a-mes"
+  },
+  "keepIds": {},
+  "masterExists": true
  }
 ]
