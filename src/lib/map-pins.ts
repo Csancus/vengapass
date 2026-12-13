@@ -18,7 +18,19 @@ const LABEL = {
   ru: (n: number) => (n > 1 ? `Смотреть ${n} ${ruPl(n, "предложение", "предложения", "предложений")} →` : "Смотреть предложение →"),
 };
 
-/** One pin per vendor, listing its offers (already localized). */
+/**
+ * Pin emoji for a set of offers: the category most of them belong to (ties go to the first offer),
+ * falling back to the business's own category when there are no offers.
+ */
+export function pinEmoji(offers: Offer[], vendorCategory?: Offer["category"]): string | undefined {
+  const count = new Map<Offer["category"], number>();
+  for (const o of offers) count.set(o.category, (count.get(o.category) ?? 0) + 1);
+  let best = offers[0]?.category ?? vendorCategory;
+  for (const [c, n] of count) if (n > (count.get(best!) ?? 0)) best = c;
+  return best ? getCategory(best)?.emoji : undefined;
+}
+
+/** One pin per vendor, listing its offers (already localized). The icon follows the offers' category. */
 export function offerPins(offers: Offer[], lang: Lang): MapPin[] {
   const byVendor = new Map<string, Offer[]>();
   for (const o of offers) byVendor.set(o.vendor, [...(byVendor.get(o.vendor) ?? []), o]);
@@ -30,7 +42,7 @@ export function offerPins(offers: Offer[], lang: Lang): MapPin[] {
       {
         pos,
         title: v.name,
-        emoji: getCategory(v.category)?.emoji,
+        emoji: pinEmoji(list, v.category),
         lines: list.slice(0, 4).map((o) => `${o.shortTitle} · ${eur(o.price, lang)}`),
         href: list.length > 1 ? lp(lang, `/vendors/${slug}`) : lp(lang, `/producto/${list[0].slug}`),
         linkLabel: LABEL[lang](list.length),

@@ -337,7 +337,7 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/product
                 center={VENDOR_POS[v.slug]}
                 zoom={14}
                 label={v.name}
-                pins={[{ pos: VENDOR_POS[v.slug], title: v.name, lines: [v.address] }]}
+                pins={[{ pos: VENDOR_POS[v.slug], title: v.name, lines: [v.address], emoji: c.emoji }]}
               />
             )}
             <a href={maps} target="_blank" rel="noopener" className="btn-ghost btn-sm mt-4">{t.directions} <ExternalLink className="size-3.5" /></a>

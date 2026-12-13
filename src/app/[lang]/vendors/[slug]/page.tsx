@@ -7,6 +7,7 @@ import { OfferMap } from "@/components/map";
 import { KNOWN_POS, VENDOR_POS } from "@/lib/data/geo";
 import { Clock, Globe, Languages, MapPin, Phone } from "lucide-react";
 import { OfferGrid } from "@/components/offer-card";
+import { pinEmoji } from "@/lib/map-pins";
 import { list as listRecords } from "@/lib/partners/store";
 import { Breadcrumbs, DemoBadge, Empty, JsonLd, Stars } from "@/components/ui";
 import { vendors } from "@/lib/data/catalog";
@@ -173,7 +174,7 @@ export default async function VendorPage({ params }: PageProps<"/[lang]/vendors/
             <a href={v.web} target="_blank" rel="noopener nofollow" className="btn-ghost btn-sm mt-4"><Globe className="size-3.5" /> {t.web}</a>
           )}
           {VENDOR_POS[v.slug] && (
-            <OfferMap className="mt-6 h-64" center={VENDOR_POS[v.slug]} zoom={14} label={v.name} pins={[{ pos: VENDOR_POS[v.slug], title: v.name, lines: [v.address, v.hours] }]} />
+            <OfferMap className="mt-6 h-64" center={VENDOR_POS[v.slug]} zoom={14} label={v.name} pins={[{ pos: VENDOR_POS[v.slug], title: v.name, lines: [v.address, v.hours], emoji: pinEmoji(list, v.category) }]} />
           )}
         </div>
       </section>
