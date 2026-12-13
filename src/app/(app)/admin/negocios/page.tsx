@@ -3,6 +3,7 @@ import { CsvLink } from "@/components/csv-link";
 import { PageHead, Panel, StatusPill, Table } from "@/components/dash";
 import { DemoBadge } from "@/components/ui";
 import { adminStartExit, closeExit, reactivateVendor } from "@/app/actions/lifecycle";
+import { startActingAs } from "@/app/actions/act-as";
 import { offers, vendors } from "@/lib/data/catalog";
 import { list } from "@/lib/partners/store";
 import { eur, fmtDate, getCategory, getZone } from "@/lib/queries";
@@ -67,6 +68,9 @@ export default async function Vendors() {
             <tr key={v.slug}>
               <td className="px-5 py-3">
                 <Link href={`/vendors/${v.slug}`} target="_blank" className="font-medium hover:text-brand-600">{v.name}</Link> {v.demo && <DemoBadge className="ml-1" />}
+                <form action={startActingAs.bind(null, v.slug, "/panel")} className="mt-1">
+                  <button className="text-xs font-semibold text-brand-700 hover:underline" data-testid={`act-as-${v.slug}`}>Ver su panel →</button>
+                </form>
               </td>
               <td className="px-5 py-3">{getCategory(v.category)?.name}</td>
               <td className="px-5 py-3">{getZone(v.zone)?.name}</td>

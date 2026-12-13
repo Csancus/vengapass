@@ -4,17 +4,31 @@ import { lp } from "@/lib/i18n/paths";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { users } from "./data/ops";
+import { vendors } from "./data/catalog";
 import { createAdminClient, createClient, productionDeploy, supabaseEnabled } from "./supabase/server";
 import { isOwnerAdmin } from "./admins";
 import type { Role, User } from "./types";
 
 export const SESSION_COOKIE = "vp_session";
+/** Admin viewing a partner's panel: vendor slug. Honoured only while the signed-in account really is an admin. */
+export const ACT_AS_COOKIE = "vp_as";
+
+async function actAs(u: User | null): Promise<User | null> {
+  if (!u || u.role !== "admin") return u;
+  const slug = (await cookies()).get(ACT_AS_COOKIE)?.value;
+  if (!slug || !vendors.some((v) => v.slug === slug)) return u;
+  return { ...u, role: "colaborador", vendor: slug, impersonating: u.email };
+}
 
 /**
  * With Supabase configured: Supabase Auth session (email magic link) + profiles row (role, vendor).
  * Without it (preview): DEMO session cookie holding a demo user id.
  */
 export async function getUser(): Promise<User | null> {
+  return actAs(await realUser());
+}
+
+async function realUser(): Promise<User | null> {
   if (supabaseEnabled) {
     const supabase = await createClient();
     const { data } = await supabase.auth.getUser();

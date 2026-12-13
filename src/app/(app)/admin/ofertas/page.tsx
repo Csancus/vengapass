@@ -6,6 +6,7 @@ import { offers } from "@/lib/data/catalog";
 import { discount, eur, fmtDate, getCategory, getVendor, getZone, isScheduled } from "@/lib/queries";
 import { unoptimizedSrc } from "@/lib/format";
 import { reviewOffer, setOfferStatus } from "@/app/actions/partners";
+import { startActingAs } from "@/app/actions/act-as";
 import { findOffer, offerFields, offerImages } from "@/lib/partners/lifecycle";
 import { list as listRecords, type OfferFields, type OfferSubmission } from "@/lib/partners/store";
 import { ReviewActions } from "../review-actions";
@@ -142,6 +143,11 @@ export default async function AdminOffers() {
                     {o.status === "archivada" ? <span className="font-medium">{o.shortTitle}</span> : <Link href={`/producto/${o.slug}`} target="_blank" className="font-medium hover:text-brand-600">{o.shortTitle}</Link>}
                     {o.demo && <DemoBadge className="ml-1" />}
                     {o.featured && <span className="ml-1 text-xs">⭐</span>}
+                    {o.status !== "archivada" && (
+                      <form action={startActingAs.bind(null, o.vendor, `/panel/ofertas/nueva?editar=${o.id}`)} className="inline">
+                        <button className="ml-2 text-xs font-semibold text-brand-700 hover:underline" data-testid={`edit-offer-${o.id}`}>Editar</button>
+                      </form>
+                    )}
                   </span>
                 </div>
               </td>

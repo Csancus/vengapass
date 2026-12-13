@@ -185,4 +185,35 @@ await step("old urls + voucher email", async () => {
   await admin.goto(base + "/admin/emails");
   ok((await admin.locator("[data-testid=outbox]").textContent()).includes("Tu código VENGA!PASS"), "voucher email generated");
 });
+await step("admin opens a partner panel (Ver su panel) and edits an offer", async () => {
+  const a = await login("admin@vengapass.com");
+  await a.goto(base + "/admin/negocios");
+  await a.getByTestId("act-as-teide-moto-experience").click();
+  await a.waitForURL((u) => u.pathname === "/panel");
+  ok((await a.getByTestId("acting-as").textContent()).includes("Teide Moto Experience"), "admin sees Teide's panel with the acting-as banner");
+  await a.goto(base + "/panel/contrasena");
+  await a.fill("#password", "NoCambiar2027"); await a.fill("#password2", "NoCambiar2027");
+  await a.getByRole("button", { name: "Guardar contraseña" }).click();
+  await a.waitForSelector("text=aquí no se cambia ninguna contraseña");
+  ok(true, "no password change while acting as a partner");
+  await a.goto(base + "/admin/ofertas");
+  ok(new URL(a.url()).pathname.startsWith("/panel"), "admin area closed while acting as a partner");
+  await a.getByRole("button", { name: "Volver al admin" }).click();
+  await a.waitForURL((u) => u.pathname === "/admin/negocios");
+  ok(true, "back to the admin");
+  await a.goto(base + "/admin/ofertas");
+  const btn = a.locator("[data-testid^=edit-offer-]").first();
+  await btn.click();
+  await a.waitForURL((u) => u.pathname === "/panel/ofertas/nueva" && u.search.includes("editar="));
+  const title = a.locator("input[name=title]");
+  const old = await title.inputValue();
+  await title.fill(old.replace(/\s*·?\s*editado$/, "") + " · editado");
+  await a.getByRole("button", { name: "Enviar cambios a revisión" }).click();
+  await a.waitForURL((u) => u.pathname === "/panel/ofertas", { timeout: 15000 });
+  ok(true, "admin edit from the partner panel is published directly");
+  await a.getByRole("button", { name: "Volver al admin" }).click();
+  await a.waitForURL((u) => u.pathname === "/admin/negocios");
+  await a.context().close();
+});
+
 await b.close();

@@ -93,6 +93,8 @@ export interface User {
   city?: string;
   /** Agreed to commercial email (profiles.marketing_opt_in). */
   marketing?: boolean;
+  /** Set while an admin views a partner's panel as that partner ("Ver su panel"): the admin's email. */
+  impersonating?: string;
 }
 
 export type VoucherStatus = "activo" | "canjeado" | "caducado" | "reembolsado";

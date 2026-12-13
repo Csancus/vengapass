@@ -42,7 +42,8 @@ function limited(key: string, max: number, windowMs: number) {
 }
 async function requireRoleIn(roles: string[]) {
   const u = await getUser();
-  if (!u || !roles.includes(u.role)) throw new Error("forbidden");
+  // An admin viewing a partner panel ("Ver su panel") is still an admin for staff actions.
+  if (!u || !roles.includes(u.impersonating ? "admin" : u.role)) throw new Error("forbidden");
   return u;
 }
 const requireAdmin = () => requireRoleIn(["admin"]);
@@ -437,6 +438,13 @@ export async function submitOffer(_p: FormState, fd: FormData): Promise<FormStat
   }
 
   const isChange = kind === "cambios";
+  // An admin editing from the partner's panel is the reviewer too: publish straight away (the business gets
+  // the usual "published" email with a note) instead of queueing it for review.
+  if (u.impersonating) {
+    const r = await reviewOffer(o.id, "publicada", "Cambios hechos por el equipo de Vengapass.");
+    revalidatePath("/panel/ofertas");
+    return r.status === "ok" ? { status: "ok", message: isChange ? "Cambios publicados (como administrador)." : "Oferta publicada (como administrador)." } : r;
+  }
   await mailPartner(u.vendor, {
     es: {
       subject: isChange ? `Cambios recibidos: ${o.title}` : `Oferta recibida: ${o.title}`,

@@ -10,6 +10,7 @@ const ERR: Record<string, string> = {
   mismatch: "Las contraseñas no coinciden.",
   same: "La nueva contraseña tiene que ser distinta de la actual.",
   auth: "Tu sesión ha caducado. Vuelve a entrar.",
+  acting: "Estás viendo el panel de un negocio como administrador: aquí no se cambia ninguna contraseña. El negocio la elige desde su propia cuenta.",
   failed: "No hemos podido guardar la contraseña. Inténtalo de nuevo.",
 };
 

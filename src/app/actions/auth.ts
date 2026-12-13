@@ -138,12 +138,13 @@ export async function passwordLogin(_prev: PasswordLoginState, formData: FormDat
   redirect(next || homeFor(role, lang));
 }
 
-export type SetPasswordState = { status: "idle" | "ok" | "error"; code?: PasswordProblem | "auth" | "same" | "failed" };
+export type SetPasswordState = { status: "idle" | "ok" | "error"; code?: PasswordProblem | "auth" | "same" | "failed" | "acting" };
 
 /** Choose or change the password of the signed-in account. */
 export async function setPassword(_prev: SetPasswordState, formData: FormData): Promise<SetPasswordState> {
   const u = await getUser();
   if (!u) return { status: "error", code: "auth" };
+  if (u.impersonating) return { status: "error", code: "acting" };
   const pw = String(formData.get("password") ?? "");
   const problem = passwordProblem(pw, String(formData.get("password2") ?? ""));
   if (problem) return { status: "error", code: problem };
