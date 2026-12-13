@@ -36,7 +36,7 @@ export default async function VendorHome() {
         <Stat label="Ventas (30 días)" value={eur(revenue30)} hint={`${last30.length} bonos`} />
         <Stat label="Bonos por canjear" value={String(active)} hint="Clientes que van a venir" tone="pink" />
         <Stat label="Canjeados (total)" value={String(redeemed)} tone="green" />
-        <Stat label="Próximo pago" value={eur(pending)} hint={vendor.commission === 0 ? "0 % comisión (lanzamiento)" : `Comisión ${vendor.commission} %`} tone="amber" />
+        <Stat label="Próximo pago" value={eur(pending)} hint={vendor.commission === 0 ? "0 % comisión" : `Comisión ${vendor.commission} %`} tone="amber" />
       </div>
       <div className="mt-6 grid gap-6 lg:grid-cols-[1.6fr_1fr]">
         <Panel title="Bonos vendidos por semana">

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { clip, pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { COMMON } from "@/lib/i18n/common";
-import { ArrowRight, BarChart3, Check, Globe2, QrCode, ScanLine, Store, Users, Wallet } from "lucide-react";
+import { ArrowRight, BarChart3, Check, Globe2, Megaphone, Plus, QrCode, ScanLine, Store, Users, Wallet, Wrench } from "lucide-react";
 import { Breadcrumbs, Faq, JsonLd, SectionTitle, faqJsonLd } from "@/components/ui";
 import type { Lang } from "@/lib/i18n/config";
 import { landingsFor } from "@/lib/i18n/localize";
@@ -11,16 +11,16 @@ import { lp } from "@/lib/i18n/paths";
 const T = {
   es: {
     title: "Vende en Vengapass: más clientes para tu negocio en Tenerife",
-    description: "Publica tus ofertas gratis y llega a turistas y residentes en Tenerife. Sin cuota fija, solo comisión por venta. Promo de lanzamiento: 0 %.",
+    description: "Publica tus ofertas gratis y llega a turistas y residentes en Tenerife. Sin cuota fija: tú eliges la comisión por venta, desde 0 %.",
     faq: [
-      { q: "¿Cuánto cuesta formar parte?", a: "El alta y la presencia en la web son gratis. Durante la promoción de lanzamiento no hay comisión por venta: ganas lo mismo y tú decides." },
+      { q: "¿Cuánto cuesta formar parte?", a: "El alta y la presencia en la web son gratis. La comisión por venta la eliges tú: puedes empezar con 0 %, poner 1 % o la que quieras. Te recomendamos un mínimo del 5 % para que podamos promocionar tus ofertas. Los paquetes Básico y Marketing son opcionales." },
       { q: "¿Puedo modificar mis ofertas?", a: "Sí. Puedes crear, pausar o eliminar ofertas cuando quieras desde tu panel." },
       { q: "¿Cómo recibo mis pagos?", a: "Te pagamos por transferencia los bonos canjeados en tu negocio, cada mes. En el panel ves lo pendiente y lo ya cobrado." },
       { q: "¿Cómo valido los bonos?", a: "Desde el móvil: escaneas el QR del cliente o escribes el código. El sistema te dice al momento si es válido, ya usado o caducado." },
       { q: "¿Necesito conocimientos técnicos?", a: "No. El panel es muy sencillo y te ayudamos a crear la primera oferta, fotos incluidas." },
       { q: "¿Pueden validar bonos mis empleados?", a: "Sí. Crea usuarios de empleado que solo pueden validar bonos, sin ver tus ventas ni tus pagos." },
     ],
-    chip: "🚀 Promo de lanzamiento · 0 % de comisión",
+    chip: "🚀 Tú eliges tu comisión · desde 0 %",
     h1: "Promociona tu negocio en Tenerife sin coste",
     lead: "Publica una oferta, llega a turistas y residentes de Tenerife y llena tus horas flojas. Solo pagas cuando vendes.",
     register: "Registra tu negocio gratis",
@@ -49,14 +49,6 @@ const T = {
       { t: "Seis idiomas", d: "Tu oferta en español, inglés, alemán, francés, italiano y ruso para llegar a más turistas." },
     ],
     priceEyebrow: "Precio",
-    priceTitle: "Sin cuota. Sin sorpresas.",
-    launch: "Lanzamiento",
-    launchSub: "de comisión por venta, por tiempo limitado",
-    launchList: ["Alta y ficha de negocio gratis", "Ofertas ilimitadas", "Panel y validación con QR", "Pagos mensuales"],
-    after: "Después",
-    afterSub: "solo sobre bonos vendidos. Los grandes portales cobran 20–30 %.",
-    afterList: ["Todo lo del lanzamiento", "Destacados en la portada (opcional)", "Campañas en Google y redes", "Soporte local en Tenerife"],
-    note: "La comisión definitiva la fija Vengapass; estos importes son orientativos para la vista previa.",
     doubts: "Dudas",
     faqTitle: "Preguntas frecuentes",
     guides: "Guías por sector",
@@ -64,16 +56,16 @@ const T = {
   },
   en: {
     title: "Sell on Vengapass: more customers for your business in Tenerife",
-    description: "List your deals for free and reach tourists and residents in Tenerife. No fixed fee, only a commission per sale. Launch promo: 0%.",
+    description: "List your deals for free and reach tourists and residents in Tenerife. No fixed fee: you choose your commission per sale, from 0%.",
     faq: [
-      { q: "How much does it cost to join?", a: "Signing up and being listed on the site are free. During the launch promotion there is no commission per sale: you keep what you earn and you decide." },
+      { q: "How much does it cost to join?", a: "Signing up and being listed on the site are free. You choose the commission per sale: start at 0%, set 1% or whatever you like. We recommend at least 5% so we can promote your deals. The Basic and Marketing packages are optional." },
       { q: "Can I change my deals?", a: "Yes. You can create, pause or delete deals whenever you like from your dashboard." },
       { q: "How do I get paid?", a: "We pay you by bank transfer for the vouchers redeemed at your business, every month. In the dashboard you see what is pending and what you have already received." },
       { q: "How do I validate vouchers?", a: "From your phone: scan the customer's QR or type in the code. The system tells you straight away if it is valid, already used or expired." },
       { q: "Do I need technical skills?", a: "No. The dashboard is very simple and we help you create your first deal, photos included." },
       { q: "Can my staff validate vouchers?", a: "Yes. Create staff users who can only validate vouchers, without seeing your sales or payments." },
     ],
-    chip: "🚀 Launch promo · 0% commission",
+    chip: "🚀 You choose your commission · from 0%",
     h1: "Promote your Tenerife business at no cost",
     lead: "Publish a deal, reach tourists and residents of Tenerife and fill your quiet hours. You only pay when you sell.",
     register: "List your business for free",
@@ -102,14 +94,6 @@ const T = {
       { t: "Six languages", d: "Your deal in Spanish, English, German, French, Italian and Russian to reach more tourists." },
     ],
     priceEyebrow: "Pricing",
-    priceTitle: "No fees. No surprises.",
-    launch: "Launch",
-    launchSub: "commission per sale, for a limited time",
-    launchList: ["Free sign-up and business page", "Unlimited deals", "Dashboard and QR validation", "Monthly payments"],
-    after: "Afterwards",
-    afterSub: "only on vouchers sold. The big portals charge 20–30%.",
-    afterList: ["Everything in the launch plan", "Featured on the home page (optional)", "Google and social campaigns", "Local support in Tenerife"],
-    note: "Vengapass sets the final commission; these figures are indicative for the preview.",
     doubts: "Questions",
     faqTitle: "Frequently asked questions",
     guides: "Guides by sector",
@@ -117,16 +101,16 @@ const T = {
   },
   fr: {
     title: "Vendez sur Vengapass : plus de clients à Tenerife",
-    description: "Publiez vos offres gratuitement et touchez touristes et résidents à Tenerife. Sans abonnement, une simple commission par vente. Offre de lancement : 0 %.",
+    description: "Publiez vos offres gratuitement et touchez touristes et résidents à Tenerife. Sans abonnement : vous choisissez votre commission par vente, à partir de 0 %.",
     faq: [
-      { q: "Combien coûte l’inscription ?", a: "L’inscription et la présence sur le site sont gratuites. Pendant l’offre de lancement, il n’y a aucune commission sur les ventes : vous encaissez la totalité, aux conditions que vous fixez." },
+      { q: "Combien coûte l’inscription ?", a: "L’inscription et la présence sur le site sont gratuites. C’est vous qui choisissez la commission par vente : commencez à 0 %, passez à 1 % ou au taux de votre choix. Nous recommandons au moins 5 % pour pouvoir promouvoir vos offres. Les packs Essentiel et Marketing sont optionnels." },
       { q: "Puis-je modifier mes offres ?", a: "Oui. Vous pouvez créer, suspendre ou supprimer vos offres quand vous le souhaitez depuis votre espace." },
       { q: "Comment suis-je payé ?", a: "Nous vous versons chaque mois, par virement, le montant des bons utilisés dans votre établissement. Votre espace affiche les montants en attente et ceux déjà versés." },
       { q: "Comment valider les bons ?", a: "Depuis votre mobile : scannez le QR du client ou saisissez le code. Le système vous indique immédiatement s’il est valable, déjà utilisé ou expiré." },
       { q: "Faut-il des compétences techniques ?", a: "Non. L’espace est très simple et nous vous aidons à créer votre première offre, photos comprises." },
       { q: "Mes employés peuvent-ils valider les bons ?", a: "Oui. Créez des accès employés limités à la validation des bons, sans visibilité sur vos ventes ni vos paiements." },
     ],
-    chip: "🚀 Offre de lancement · 0 % de commission",
+    chip: "🚀 Vous choisissez votre commission · dès 0 %",
     h1: "Faites connaître votre établissement à Tenerife gratuitement",
     lead: "Publiez une offre, touchez touristes et résidents de Tenerife et remplissez vos heures creuses. Vous ne payez que si vous vendez.",
     register: "Inscrivez votre établissement gratuitement",
@@ -155,14 +139,6 @@ const T = {
       { t: "Six langues", d: "Votre offre en espagnol, anglais, allemand, français, italien et russe pour toucher plus de touristes." },
     ],
     priceEyebrow: "Tarifs",
-    priceTitle: "Sans abonnement. Sans surprise.",
-    launch: "Lancement",
-    launchSub: "de commission par vente, pour une durée limitée",
-    launchList: ["Inscription et fiche établissement gratuites", "Offres illimitées", "Espace pro et validation par QR", "Paiements mensuels"],
-    after: "Ensuite",
-    afterSub: "uniquement sur les bons vendus. Les grandes plateformes prennent 20 à 30 %.",
-    afterList: ["Tout le contenu de l’offre de lancement", "Mise en avant sur la page d’accueil (en option)", "Campagnes Google et réseaux sociaux", "Assistance locale à Tenerife"],
-    note: "La commission définitive est fixée par Vengapass ; les montants ci-dessus sont donnés à titre indicatif.",
     doubts: "Questions",
     faqTitle: "Questions fréquentes",
     guides: "Guides par secteur",
@@ -170,16 +146,16 @@ const T = {
   },
   de: {
     title: "Verkaufen auf Vengapass: mehr Kunden auf Teneriffa",
-    description: "Stellen Sie Ihre Angebote kostenlos ein und erreichen Sie Urlauber und Einheimische auf Teneriffa. Keine Grundgebühr, nur Provision pro Verkauf. Startaktion: 0 %.",
+    description: "Stellen Sie Ihre Angebote kostenlos ein und erreichen Sie Urlauber und Einheimische auf Teneriffa. Keine Grundgebühr: Sie wählen Ihre Provision pro Verkauf selbst, ab 0 %.",
     faq: [
-      { q: "Was kostet die Teilnahme?", a: "Anmeldung und Präsenz auf der Plattform sind kostenlos. Während der Startaktion fällt keine Provision pro Verkauf an: Ihre Einnahmen gehören Ihnen, und Sie entscheiden selbst." },
+      { q: "Was kostet die Teilnahme?", a: "Anmeldung und Präsenz auf der Plattform sind kostenlos. Die Provision pro Verkauf wählen Sie selbst: Starten Sie mit 0 %, nehmen Sie 1 % oder einen anderen Satz. Wir empfehlen mindestens 5 %, damit wir Ihre Angebote bewerben können. Die Pakete Basis und Marketing sind optional." },
       { q: "Kann ich meine Angebote ändern?", a: "Ja. Sie können Angebote jederzeit in Ihrem Partnerbereich erstellen, pausieren oder löschen." },
       { q: "Wie werde ich bezahlt?", a: "Wir überweisen Ihnen jeden Monat den Betrag für die in Ihrem Betrieb eingelösten Gutscheine. Im Partnerbereich sehen Sie offene und bereits ausgezahlte Beträge." },
       { q: "Wie löse ich Gutscheine ein?", a: "Per Smartphone: QR-Code des Kunden scannen oder Code eintippen. Das System zeigt sofort an, ob er gültig, bereits eingelöst oder abgelaufen ist." },
       { q: "Brauche ich technische Kenntnisse?", a: "Nein. Der Partnerbereich ist ganz einfach zu bedienen, und wir helfen Ihnen beim ersten Angebot – inklusive Fotos." },
       { q: "Können meine Mitarbeiter Gutscheine einlösen?", a: "Ja. Legen Sie Mitarbeiterkonten an, die nur Gutscheine einlösen können, ohne Ihre Verkäufe oder Auszahlungen zu sehen." },
     ],
-    chip: "🚀 Startaktion · 0 % Provision",
+    chip: "🚀 Ihre Provision wählen Sie selbst · ab 0 %",
     h1: "Werben Sie kostenlos für Ihr Unternehmen auf Teneriffa",
     lead: "Stellen Sie ein Angebot ein, erreichen Sie Urlauber und Einheimische auf Teneriffa und füllen Sie ruhige Zeiten. Sie zahlen nur, wenn Sie verkaufen.",
     register: "Ihr Unternehmen kostenlos eintragen",
@@ -208,14 +184,6 @@ const T = {
       { t: "Sechs Sprachen", d: "Ihr Angebot auf Spanisch, Englisch, Deutsch, Französisch, Italienisch und Russisch – so erreichen Sie mehr Urlauber." },
     ],
     priceEyebrow: "Preise",
-    priceTitle: "Keine Grundgebühr. Keine Überraschungen.",
-    launch: "Startphase",
-    launchSub: "Provision pro Verkauf, für begrenzte Zeit",
-    launchList: ["Kostenlose Anmeldung und Unternehmensseite", "Unbegrenzt viele Angebote", "Partnerbereich und QR-Einlösung", "Monatliche Auszahlung"],
-    after: "Danach",
-    afterSub: "nur auf verkaufte Gutscheine. Große Portale verlangen 20–30 %.",
-    afterList: ["Alles aus der Startphase", "Hervorhebung auf der Startseite (optional)", "Kampagnen bei Google und in sozialen Netzwerken", "Lokaler Support auf Teneriffa"],
-    note: "Die endgültige Provision legt Vengapass fest; diese Beträge sind Richtwerte für die Vorschau.",
     doubts: "Fragen",
     faqTitle: "Häufige Fragen",
     guides: "Leitfäden nach Branche",
@@ -223,16 +191,16 @@ const T = {
   },
   it: {
     title: "Vendi su Vengapass: più clienti per il tuo locale a Tenerife",
-    description: "Pubblica le tue offerte gratis e raggiungi turisti e residenti a Tenerife. Nessun canone fisso, solo una commissione per vendita. Promo di lancio: 0%.",
+    description: "Pubblica le tue offerte gratis e raggiungi turisti e residenti a Tenerife. Nessun canone fisso: scegli tu la commissione per vendita, da 0%.",
     faq: [
-      { q: "Quanto costa partecipare?", a: "L’iscrizione e la presenza sul sito sono gratuite. Durante la promo di lancio non c’è commissione sulle vendite: incassi l’intero importo e le condizioni le decidi tu." },
+      { q: "Quanto costa partecipare?", a: "L’iscrizione e la presenza sul sito sono gratuite. La commissione per vendita la scegli tu: parti da 0%, metti 1% o quella che preferisci. Ti consigliamo almeno il 5% per poter promuovere le tue offerte. I pacchetti Base e Marketing sono opzionali." },
       { q: "Posso modificare le mie offerte?", a: "Sì. Puoi creare, mettere in pausa o eliminare le offerte quando vuoi dal tuo pannello." },
       { q: "Come ricevo i pagamenti?", a: "Ogni mese ti paghiamo con bonifico i buoni riscattati nella tua attività. Nel pannello vedi quanto è in sospeso e quanto hai già incassato." },
       { q: "Come convalido i buoni?", a: "Dal telefono: scansioni il QR del cliente o digiti il codice. Il sistema ti dice subito se è valido, già usato o scaduto." },
       { q: "Servono competenze tecniche?", a: "No. Il pannello è semplicissimo e ti aiutiamo a creare la prima offerta, foto comprese." },
       { q: "I miei dipendenti possono convalidare i buoni?", a: "Sì. Crea account per i dipendenti abilitati solo alla convalida dei buoni, senza accesso a vendite e pagamenti." },
     ],
-    chip: "🚀 Promo di lancio · 0% di commissione",
+    chip: "🚀 Scegli tu la commissione · da 0%",
     h1: "Promuovi la tua attività a Tenerife a costo zero",
     lead: "Pubblica un’offerta, raggiungi turisti e residenti di Tenerife e riempi le ore morte. Paghi solo quando vendi.",
     register: "Registra la tua attività gratis",
@@ -261,14 +229,6 @@ const T = {
       { t: "Sei lingue", d: "La tua offerta in spagnolo, inglese, tedesco, francese, italiano e russo per raggiungere più turisti." },
     ],
     priceEyebrow: "Prezzi",
-    priceTitle: "Nessun canone. Nessuna sorpresa.",
-    launch: "Lancio",
-    launchSub: "di commissione per vendita, per un periodo limitato",
-    launchList: ["Iscrizione e scheda attività gratis", "Offerte illimitate", "Pannello e convalida con QR", "Pagamenti mensili"],
-    after: "Dopo",
-    afterSub: "solo sui buoni venduti. I grandi portali chiedono il 20–30%.",
-    afterList: ["Tutto ciò che è incluso nel lancio", "In evidenza in home page (opzionale)", "Campagne su Google e social", "Assistenza locale a Tenerife"],
-    note: "La commissione definitiva la stabilisce Vengapass; gli importi mostrati sono puramente indicativi.",
     doubts: "Hai dubbi?",
     faqTitle: "Domande frequenti",
     guides: "Guide per settore",
@@ -276,16 +236,16 @@ const T = {
   },
   ru: {
     title: "Продавайте на Vengapass: больше клиентов на Тенерифе",
-    description: "Размещайте предложения бесплатно и привлекайте туристов и жителей Тенерифе. Без абонплаты, только комиссия с продаж, а на старте — 0 %.",
+    description: "Размещайте предложения бесплатно и привлекайте туристов и жителей Тенерифе. Без абонплаты: комиссию с продаж выбираете вы, от 0 %.",
     faq: [
-      { q: "Сколько стоит участие?", a: "Регистрация и размещение на сайте бесплатны. Пока действует акция в честь запуска, комиссии с продаж нет: вся выручка остаётся у вас." },
+      { q: "Сколько стоит участие?", a: "Регистрация и размещение на сайте бесплатны. Комиссию с продаж выбираете вы: начните с 0 %, поставьте 1 % или любую другую. Мы рекомендуем не меньше 5 %, чтобы продвигать ваши предложения. Пакеты «Базовый» и «Маркетинг» — по желанию." },
       { q: "Можно ли менять предложения?", a: "Да. Создавайте, приостанавливайте или удаляйте предложения в любой момент в своей панели." },
       { q: "Как я получаю выплаты?", a: "Каждый месяц мы переводим вам на счёт деньги за купоны, погашенные в вашем заведении. В панели видно, что ожидает выплаты и что уже получено." },
       { q: "Как погашать купоны?", a: "С телефона: отсканируйте QR-код клиента или введите код. Система сразу покажет, действителен ли купон, использован или истёк." },
       { q: "Нужны ли технические знания?", a: "Нет. Панель очень простая, а с первым предложением и фотографиями мы поможем." },
       { q: "Могут ли сотрудники погашать купоны?", a: "Да. Создайте учётные записи для сотрудников, которые могут только погашать купоны и не видят ваши продажи и выплаты." },
     ],
-    chip: "🚀 В честь запуска · 0 % комиссии",
+    chip: "🚀 Комиссию выбираете вы · от 0 %",
     h1: "Продвигайте свой бизнес на Тенерифе бесплатно",
     lead: "Разместите предложение, привлеките туристов и жителей Тенерифе и загрузите спокойные часы. Платите только с продаж.",
     register: "Добавьте своё заведение бесплатно",
@@ -314,18 +274,143 @@ const T = {
       { t: "Шесть языков", d: "Ваше предложение на испанском, английском, немецком, французском, итальянском и русском — для более широкой аудитории туристов." },
     ],
     priceEyebrow: "Стоимость",
-    priceTitle: "Без абонплаты. Без сюрпризов.",
-    launch: "Запуск",
-    launchSub: "комиссии с продаж, предложение ограничено",
-    launchList: ["Бесплатная регистрация и страница заведения", "Неограниченное число предложений", "Панель и погашение по QR", "Ежемесячные выплаты"],
-    after: "После запуска",
-    afterSub: "только с проданных купонов. Крупные порталы берут 20–30 %.",
-    afterList: ["Всё, что входит в запуск", "Размещение на главной странице (по желанию)", "Кампании в Google и соцсетях", "Местная поддержка на Тенерифе"],
-    note: "Окончательный размер комиссии устанавливает Vengapass; суммы в предварительной версии указаны ориентировочно.",
     doubts: "Вопросы",
     faqTitle: "Частые вопросы",
     guides: "Руководства для бизнеса",
     apply: "Подать заявку бесплатно",
+  },
+};
+
+type PriceCopy = {
+  title: string; lead: string;
+  choose: string; from: string; chooseSub: string; chooseList: string[];
+  recTag: string; rec: string; recBig: string; recSub: string; recList: string[];
+  scale: string;
+  extrasEyebrow: string; extrasTitle: string; optional: string; ask: string;
+  packs: { name: string; d: string; list: string[]; price: string }[];
+  note: string;
+};
+
+const PRICE: Record<Lang, PriceCopy> = {
+  es: {
+    title: "Tú eliges tu comisión.",
+    lead: "Sin cuota fija ni permanencia. Solo pagas un porcentaje sobre los bonos que vendes, y ese porcentaje lo decides tú.",
+    choose: "Tu comisión", from: "desde 0 %",
+    chooseSub: "por bono vendido. Empieza con 0 %, pon 1 % o la que quieras.",
+    chooseList: ["Alta y ficha de negocio gratis", "Ofertas ilimitadas", "Panel y validación con QR", "Pagos mensuales"],
+    recTag: "Recomendado", rec: "Nuestra recomendación", recBig: "5 % o más",
+    recSub: "Con un mínimo del 5 % podemos invertir en dar visibilidad a tus ofertas. Los grandes portales cobran 20–30 %.",
+    recList: ["Todo lo anterior", "Destacados en la portada", "Campañas en Google y redes", "Soporte local en Tenerife"],
+    scale: "Elige tu porcentaje",
+    extrasEyebrow: "Paquetes opcionales", extrasTitle: "Extras para tu negocio, solo si los necesitas",
+    optional: "Opcional", ask: "Pedir información",
+    packs: [
+      { name: "Paquete Básico", d: "Pequeñas mejoras y reparaciones en tu local, para que luzca a punto.",
+        list: ["Pequeñas reparaciones y arreglos", "Actualizaciones básicas del local", "Presupuesto previo, sin compromiso"], price: "Según presupuesto" },
+      { name: "Paquete Marketing", d: "Te ayudamos a vender más con contenido y campañas.",
+        list: ["Fotos y textos profesionales para tus ofertas", "Campañas en Instagram, Facebook y Google", "Destacado en la portada y en la newsletter"], price: "A medida" },
+    ],
+    note: "Al darte de alta nos dices qué comisión quieres, y puedes cambiarla más adelante. Los paquetes se contratan aparte y son totalmente opcionales.",
+  },
+  en: {
+    title: "You choose your commission.",
+    lead: "No fixed fee, no lock-in. You only pay a percentage on the vouchers you sell, and you decide that percentage.",
+    choose: "Your commission", from: "from 0%",
+    chooseSub: "per voucher sold. Start at 0%, set 1% or whatever you like.",
+    chooseList: ["Free sign-up and business page", "Unlimited deals", "Dashboard and QR validation", "Monthly payments"],
+    recTag: "Recommended", rec: "Our recommendation", recBig: "5% or more",
+    recSub: "With at least 5% we can invest in getting your deals seen. The big portals charge 20–30%.",
+    recList: ["Everything above", "Featured on the home page", "Google and social campaigns", "Local support in Tenerife"],
+    scale: "Pick your percentage",
+    extrasEyebrow: "Optional packages", extrasTitle: "Extras for your business, only if you need them",
+    optional: "Optional", ask: "Ask for details",
+    packs: [
+      { name: "Basic package", d: "Small improvements and repairs at your premises, so it looks its best.",
+        list: ["Small repairs and fixes", "Basic updates to your premises", "Quote up front, no obligation"], price: "Quoted per job" },
+      { name: "Marketing package", d: "We help you sell more with content and campaigns.",
+        list: ["Professional photos and copy for your deals", "Instagram, Facebook and Google campaigns", "Featured on the home page and in the newsletter"], price: "Tailored" },
+    ],
+    note: "When you sign up, tell us the commission you want; you can change it later. Packages are booked separately and are entirely optional.",
+  },
+  fr: {
+    title: "Vous choisissez votre commission.",
+    lead: "Sans abonnement ni engagement. Vous ne payez qu’un pourcentage sur les bons vendus, et ce pourcentage, c’est vous qui le fixez.",
+    choose: "Votre commission", from: "dès 0 %",
+    chooseSub: "par bon vendu. Commencez à 0 %, passez à 1 % ou au taux de votre choix.",
+    chooseList: ["Inscription et fiche établissement gratuites", "Offres illimitées", "Espace pro et validation par QR", "Paiements mensuels"],
+    recTag: "Recommandé", rec: "Notre recommandation", recBig: "5 % ou plus",
+    recSub: "Avec au moins 5 %, nous pouvons investir pour rendre vos offres visibles. Les grandes plateformes prennent 20 à 30 %.",
+    recList: ["Tout ce qui précède", "Mise en avant sur la page d’accueil", "Campagnes Google et réseaux sociaux", "Assistance locale à Tenerife"],
+    scale: "Choisissez votre taux",
+    extrasEyebrow: "Packs optionnels", extrasTitle: "Des extras pour votre établissement, seulement si vous en avez besoin",
+    optional: "Optionnel", ask: "Demander des infos",
+    packs: [
+      { name: "Pack Essentiel", d: "Petites améliorations et réparations dans votre établissement, pour qu’il soit impeccable.",
+        list: ["Petites réparations et retouches", "Mises à jour de base de vos locaux", "Devis préalable, sans engagement"], price: "Sur devis" },
+      { name: "Pack Marketing", d: "Nous vous aidons à vendre plus grâce au contenu et aux campagnes.",
+        list: ["Photos et textes professionnels pour vos offres", "Campagnes Instagram, Facebook et Google", "Mise en avant sur l’accueil et dans la newsletter"], price: "Sur mesure" },
+    ],
+    note: "À l’inscription, indiquez-nous la commission souhaitée ; vous pourrez la modifier ensuite. Les packs se souscrivent à part et sont entièrement optionnels.",
+  },
+  de: {
+    title: "Ihre Provision wählen Sie selbst.",
+    lead: "Keine Grundgebühr, keine Bindung. Sie zahlen nur einen Prozentsatz auf verkaufte Gutscheine – und den legen Sie fest.",
+    choose: "Ihre Provision", from: "ab 0 %",
+    chooseSub: "pro verkauftem Gutschein. Starten Sie mit 0 %, nehmen Sie 1 % oder einen beliebigen Satz.",
+    chooseList: ["Kostenlose Anmeldung und Unternehmensseite", "Unbegrenzt viele Angebote", "Partnerbereich und QR-Einlösung", "Monatliche Auszahlung"],
+    recTag: "Empfohlen", rec: "Unsere Empfehlung", recBig: "5 % oder mehr",
+    recSub: "Ab 5 % können wir in die Sichtbarkeit Ihrer Angebote investieren. Große Portale verlangen 20–30 %.",
+    recList: ["Alles von oben", "Hervorhebung auf der Startseite", "Kampagnen bei Google und in sozialen Netzwerken", "Lokaler Support auf Teneriffa"],
+    scale: "Wählen Sie Ihren Satz",
+    extrasEyebrow: "Optionale Pakete", extrasTitle: "Extras für Ihr Unternehmen – nur wenn Sie sie brauchen",
+    optional: "Optional", ask: "Infos anfragen",
+    packs: [
+      { name: "Basis-Paket", d: "Kleine Verbesserungen und Reparaturen in Ihrem Lokal, damit alles top aussieht.",
+        list: ["Kleine Reparaturen und Ausbesserungen", "Einfache Modernisierungen im Lokal", "Kostenvoranschlag vorab, unverbindlich"], price: "Nach Kostenvoranschlag" },
+      { name: "Marketing-Paket", d: "Wir helfen Ihnen, mit Inhalten und Kampagnen mehr zu verkaufen.",
+        list: ["Professionelle Fotos und Texte für Ihre Angebote", "Kampagnen auf Instagram, Facebook und Google", "Hervorhebung auf der Startseite und im Newsletter"], price: "Individuell" },
+    ],
+    note: "Bei der Anmeldung nennen Sie uns Ihre gewünschte Provision; Sie können sie später ändern. Die Pakete werden separat gebucht und sind völlig optional.",
+  },
+  it: {
+    title: "La commissione la scegli tu.",
+    lead: "Nessun canone fisso e nessun vincolo. Paghi solo una percentuale sui buoni venduti, e quella percentuale la decidi tu.",
+    choose: "La tua commissione", from: "da 0%",
+    chooseSub: "per buono venduto. Parti da 0%, metti 1% o quella che preferisci.",
+    chooseList: ["Iscrizione e scheda attività gratis", "Offerte illimitate", "Pannello e convalida con QR", "Pagamenti mensili"],
+    recTag: "Consigliato", rec: "Il nostro consiglio", recBig: "5% o più",
+    recSub: "Con almeno il 5% possiamo investire per dare visibilità alle tue offerte. I grandi portali chiedono il 20–30%.",
+    recList: ["Tutto quanto sopra", "In evidenza in home page", "Campagne su Google e social", "Assistenza locale a Tenerife"],
+    scale: "Scegli la tua percentuale",
+    extrasEyebrow: "Pacchetti opzionali", extrasTitle: "Extra per la tua attività, solo se ti servono",
+    optional: "Opzionale", ask: "Chiedi informazioni",
+    packs: [
+      { name: "Pacchetto Base", d: "Piccoli miglioramenti e riparazioni nel tuo locale, perché sia sempre in ordine.",
+        list: ["Piccole riparazioni e sistemazioni", "Aggiornamenti di base del locale", "Preventivo prima, senza impegno"], price: "Su preventivo" },
+      { name: "Pacchetto Marketing", d: "Ti aiutiamo a vendere di più con contenuti e campagne.",
+        list: ["Foto e testi professionali per le tue offerte", "Campagne su Instagram, Facebook e Google", "In evidenza in home page e nella newsletter"], price: "Su misura" },
+    ],
+    note: "All’iscrizione ci indichi la commissione che vuoi, e puoi cambiarla in seguito. I pacchetti si acquistano a parte e sono del tutto opzionali.",
+  },
+  ru: {
+    title: "Комиссию выбираете вы.",
+    lead: "Без абонплаты и обязательств. Вы платите только процент с проданных купонов, и этот процент определяете сами.",
+    choose: "Ваша комиссия", from: "от 0 %",
+    chooseSub: "с каждого проданного купона. Начните с 0 %, поставьте 1 % или любую другую.",
+    chooseList: ["Бесплатная регистрация и страница заведения", "Неограниченное число предложений", "Личный кабинет и проверка по QR", "Ежемесячные выплаты"],
+    recTag: "Рекомендуем", rec: "Наша рекомендация", recBig: "5 % и выше",
+    recSub: "При комиссии от 5 % мы можем вкладываться в продвижение ваших предложений. Крупные порталы берут 20–30 %.",
+    recList: ["Всё, что выше", "Размещение на главной странице", "Кампании в Google и соцсетях", "Местная поддержка на Тенерифе"],
+    scale: "Выберите свой процент",
+    extrasEyebrow: "Дополнительные пакеты", extrasTitle: "Дополнительно для вашего бизнеса — только если нужно",
+    optional: "По желанию", ask: "Узнать подробнее",
+    packs: [
+      { name: "Пакет «Базовый»", d: "Небольшие улучшения и ремонт в вашем заведении, чтобы всё выглядело отлично.",
+        list: ["Мелкий ремонт и доработки", "Базовое обновление помещения", "Предварительная смета без обязательств"], price: "По смете" },
+      { name: "Пакет «Маркетинг»", d: "Помогаем продавать больше с помощью контента и рекламы.",
+        list: ["Профессиональные фото и тексты для предложений", "Кампании в Instagram, Facebook и Google", "Размещение на главной и в рассылке"], price: "Индивидуально" },
+    ],
+    note: "При регистрации сообщите нам желаемую комиссию — позже её можно изменить. Пакеты оформляются отдельно и полностью по желанию.",
   },
 };
 
@@ -336,11 +421,14 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/para-negoc
 
 const ICONS = [Store, QrCode, BarChart3, Wallet, Users, Globe2];
 
+const RATES = [0, 1, 5, 10, 15];
+
 const CRUMB: Record<Lang, string> = { es: "Para negocios", en: "For businesses", fr: "Professionnels", de: "Für Unternehmen", it: "Per le aziende", ru: "Для бизнеса" };
 
 export default async function ForBusiness({ params }: PageProps<"/[lang]/para-negocios">) {
   const lang = (await params).lang as Lang;
   const t = T[lang];
+  const p = PRICE[lang];
   const faq = t.faq;
   return (
     <>
@@ -427,31 +515,81 @@ export default async function ForBusiness({ params }: PageProps<"/[lang]/para-ne
         </div>
       </section>
 
-      <section className="container-x py-20">
-        <SectionTitle eyebrow={t.priceEyebrow} title={t.priceTitle} center />
+      <section id="precio" className="container-x py-20">
+        <SectionTitle eyebrow={t.priceEyebrow} title={p.title} center />
+        <p className="mx-auto -mt-4 mb-10 max-w-2xl text-center text-lg text-black/60">{p.lead}</p>
         <div className="mx-auto grid max-w-4xl gap-6 md:grid-cols-2">
           <div className="card p-8">
-            <p className="font-display text-sm font-bold uppercase tracking-wider text-black/45">{t.launch}</p>
-            <p className="mt-2 font-display text-5xl font-extrabold">0 %</p>
-            <p className="mt-1 text-black/55">{t.launchSub}</p>
+            <p className="font-display text-sm font-bold uppercase tracking-wider text-black/45">{p.choose}</p>
+            <p className="mt-2 font-display text-5xl font-extrabold">{p.from}</p>
+            <p className="mt-1 text-black/55">{p.chooseSub}</p>
+            <p className="mt-6 text-xs font-semibold uppercase tracking-wider text-black/40">{p.scale}</p>
+            <div className="mt-2 flex flex-wrap gap-2" aria-hidden="true">
+              {RATES.map((r) => (
+                <span
+                  key={r}
+                  className={
+                    r === 5
+                      ? "chip bg-gradient-to-r from-brand-600 to-magenta-500 px-3 py-1.5 text-sm font-bold text-white shadow-lg shadow-brand-600/20"
+                      : r < 5
+                        ? "chip bg-black/[.04] px-3 py-1.5 text-sm text-black/45"
+                        : "chip bg-brand-50 px-3 py-1.5 text-sm font-semibold text-brand-700"
+                  }
+                >
+                  {r} %{r === 5 && <> · {p.recTag}</>}
+                </span>
+              ))}
+            </div>
             <ul className="mt-6 space-y-2 text-sm">
-              {t.launchList.map((t) => (
-                <li key={t} className="flex gap-2"><Check className="size-4 text-emerald-600" />{t}</li>
+              {p.chooseList.map((x) => (
+                <li key={x} className="flex gap-2"><Check className="size-4 text-emerald-600" />{x}</li>
               ))}
             </ul>
           </div>
-          <div className="card p-8 ring-2 ring-brand-500">
-            <p className="font-display text-sm font-bold uppercase tracking-wider text-brand-600">{t.after}</p>
-            <p className="mt-2 font-display text-5xl font-extrabold">10–15 %</p>
-            <p className="mt-1 text-black/55">{t.afterSub}</p>
+          <div className="card relative p-8 ring-2 ring-brand-500">
+            <span className="chip absolute -top-3 right-6 bg-gradient-to-r from-brand-600 to-magenta-500 text-white shadow-lg">★ {p.recTag}</span>
+            <p className="font-display text-sm font-bold uppercase tracking-wider text-brand-600">{p.rec}</p>
+            <p className="mt-2 font-display text-5xl font-extrabold">{p.recBig}</p>
+            <p className="mt-1 text-black/55">{p.recSub}</p>
             <ul className="mt-6 space-y-2 text-sm">
-              {t.afterList.map((t) => (
-                <li key={t} className="flex gap-2"><Check className="size-4 text-emerald-600" />{t}</li>
+              {p.recList.map((x) => (
+                <li key={x} className="flex gap-2"><Check className="size-4 text-emerald-600" />{x}</li>
               ))}
             </ul>
           </div>
         </div>
-        <p className="mt-4 text-center text-xs text-black/40">{t.note}</p>
+
+        <div className="mx-auto mt-16 max-w-4xl">
+          <p className="text-center font-display text-sm font-bold uppercase tracking-[.2em] text-magenta-500">{p.extrasEyebrow}</p>
+          <h3 className="mt-2 text-center font-display text-2xl font-extrabold sm:text-3xl">{p.extrasTitle}</h3>
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
+            {p.packs.map((k, i) => {
+              const Icon = i === 0 ? Wrench : Megaphone;
+              return (
+                <div key={k.name} className="card flex flex-col p-8">
+                  <div className="flex items-start justify-between gap-3">
+                    <span className={`grid size-12 place-items-center rounded-2xl text-white ${i === 0 ? "bg-gradient-to-br from-sun-400 to-sun-500" : "bg-gradient-to-br from-brand-600 to-magenta-500"}`}>
+                      <Icon className="size-6" />
+                    </span>
+                    <span className="chip bg-mist text-xs font-semibold text-black/55">{p.optional}</span>
+                  </div>
+                  <h4 className="mt-5 text-xl font-bold">{k.name}</h4>
+                  <p className="mt-1 text-black/60">{k.d}</p>
+                  <ul className="mt-5 space-y-2 text-sm">
+                    {k.list.map((x) => (
+                      <li key={x} className="flex gap-2"><Plus className="size-4 shrink-0 text-brand-600" />{x}</li>
+                    ))}
+                  </ul>
+                  <div className="mt-auto flex items-center justify-between gap-3 pt-6">
+                    <span className="font-display font-extrabold text-brand-700">{k.price}</span>
+                    <Link href={lp(lang, "/contacto")} className="btn bg-ink px-5 py-2.5 text-sm text-white hover:bg-black">{p.ask} <ArrowRight className="size-4" /></Link>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+        <p className="mt-6 text-center text-xs text-black/40">{p.note}</p>
       </section>
 
       <section className="container-x max-w-3xl">

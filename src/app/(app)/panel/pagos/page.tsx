@@ -31,7 +31,7 @@ export default async function Payouts() {
       <div className="grid gap-4 sm:grid-cols-3">
         <Stat label="Pendiente de pago" value={eur(pending.reduce((s, p) => s + p.net, 0))} tone="amber" hint={`${pending.length} liquidaciones`} />
         <Stat label="Pagado (total)" value={eur(paid.reduce((s, p) => s + p.net, 0))} tone="green" />
-        <Stat label="Tu comisión" value={`${vendor.commission} %`} hint={vendor.commission === 0 ? "Promo de lanzamiento" : "Sobre el importe tras la comisión de Stripe"} />
+        <Stat label="Tu comisión" value={`${vendor.commission} %`} hint={vendor.commission === 0 ? "La comisión que elegiste" : "Sobre el importe tras la comisión de Stripe"} />
       </div>
       {held.length > 0 && (
         <div role="status" className="mt-6 rounded-2xl bg-orange-50 px-4 py-3 text-sm text-orange-900" data-testid="held-payouts">
