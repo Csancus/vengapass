@@ -191,7 +191,7 @@ export function LoginForm({ next, linkError }: { next: string; linkError?: boole
     : null;
   const pending = pwPending || linkPending;
   return (
-    <form action={pwAction} onSubmit={() => setLast("pw")} className="mt-6 space-y-4" data-testid="login-form">
+    <form action={pwAction} onSubmit={(e) => setLast((e.nativeEvent as SubmitEvent).submitter?.getAttribute("data-mode") === "link" ? "link" : "pw")} className="mt-6 space-y-4" data-testid="login-form">
       <input type="hidden" name="next" value={next} />
       <input type="hidden" name="lang" value={lang} />
       <div>
@@ -207,11 +207,11 @@ export function LoginForm({ next, linkError }: { next: string; linkError?: boole
           {err}
         </p>
       )}
-      <button disabled={pending} className="btn-primary w-full py-3">
+      <button data-mode="password" disabled={pending} className="btn-primary w-full py-3">
         {pwPending ? t.loggingIn : t.loginBtn}
       </button>
       <div className="flex items-center gap-3 text-xs text-black/40"><span className="h-px flex-1 bg-black/10" />{t.forgot}<span className="h-px flex-1 bg-black/10" /></div>
-      <button formAction={linkAction} formNoValidate onClick={() => setLast("link")} disabled={pending} className="btn-ghost w-full py-3">
+      <button data-mode="link" formAction={linkAction} formNoValidate disabled={pending} className="btn-ghost w-full py-3">
         {linkPending ? t.sending : t.send}
       </button>
       <p className="text-xs text-black/55">{t.hint} {t.pwHint}</p>

@@ -44,7 +44,7 @@ await step("login", async () => {
   const p = await (await b.newContext()).newPage();
   await p.goto(base + "/panel");
   ok(p.url().includes("/acceder?next=%2Fpanel"), "proxy redirects anonymous /panel to login");
-  ok((await p.locator("#password").count()) === 0, "no password field (email link login)");
+  ok((await p.locator("#password").count()) === 1 && (await p.getByRole("button", { name: "Enviarme el enlace" }).count()) === 1, "login: password field + email-link option");
   await p.fill("#email", "nadie@example.com");
   await p.getByRole("button", { name: "Enviarme el enlace" }).click();
   await p.waitForSelector("text=/solo funcionan los emails/");
