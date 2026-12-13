@@ -7,6 +7,7 @@ import { CONTRACT_LINK_TTL_DAYS, linkExpired, linkExpiresAt } from "@/lib/partne
 import { fmtDate, getCategory } from "@/lib/queries";
 import { adminOnly } from "../guard";
 import { ReviewActions } from "../review-actions";
+import { ImportWpPartner } from "./import-wp";
 
 export const metadata = { title: "Solicitudes de negocios" };
 export const dynamic = "force-dynamic";
@@ -28,6 +29,7 @@ export default async function Applications() {
         sub={`1. Revisa los datos y aprueba → 2. el negocio recibe por email el enlace para firmar el contrato → 3. al firmar se crea su cuenta automáticamente. El enlace caduca a los ${CONTRACT_LINK_TTL_DAYS} días; «Reenviar enlace» genera uno nuevo.`}
       />
       <div className="space-y-4">
+        <ImportWpPartner />
         {apps.map((a) => {
           const approve = approveApplication.bind(null, a.id);
           const reject = rejectApplication.bind(null, a.id);
