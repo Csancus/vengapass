@@ -17,8 +17,11 @@ export const SITE = {
     it: "Creato da gente del posto, pensato per chi viaggia",
     ru: "Создано местными жителями для путешественников",
   } satisfies Record<Lang, string>,
-  /** WhatsApp number in international format without + (e.g. 34600000000). Empty = button links to the contact page. */
-  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP ?? "",
+  /** WhatsApp number in international format without + (NEXT_PUBLIC_WHATSAPP overrides; set it to "-" to hide). */
+  whatsapp: (process.env.NEXT_PUBLIC_WHATSAPP || "34624083619").replace(/\D/g, ""), // WhatsApp Business +34 624 083 619
+  /** Vengapass's own Instagram and Facebook pages (footer, contact page, Organization sameAs). Empty = hidden. */
+  instagram: process.env.NEXT_PUBLIC_INSTAGRAM || "https://www.instagram.com/vengapass.tenerife/",
+  facebook: process.env.NEXT_PUBLIC_FACEBOOK || "https://www.facebook.com/VengaPass",
   launchPromoUntil: "2027-03-31",
 };
 

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { clip, pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { Mail, MessageCircle, Store } from "lucide-react";
+import { SocialIcon } from "@/components/social";
 import { Breadcrumbs, JsonLd } from "@/components/ui";
 import type { Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
@@ -139,6 +140,12 @@ export default async function Contact({ params, searchParams }: PageProps<"/[lan
                 <p className="text-sm text-black/55">{t.waSoon}</p>
               )}
             </div>
+            {(SITE.instagram || SITE.facebook) && (
+              <div className="flex flex-wrap gap-2 rounded-3xl bg-white p-6 ring-1 ring-black/5" data-testid="contact-social">
+                {SITE.instagram && <a href={SITE.instagram} target="_blank" rel="noopener me" className="btn-ghost btn-sm"><SocialIcon kind="instagram" className="size-4" /> Instagram</a>}
+                {SITE.facebook && <a href={SITE.facebook} target="_blank" rel="noopener me" className="btn-ghost btn-sm"><SocialIcon kind="facebook" className="size-4" /> Facebook</a>}
+              </div>
+            )}
             <div className="rounded-3xl bg-gradient-to-br from-brand-600 to-magenta-500 p-6 text-white">
               <Store className="size-6" />
               <h2 className="mt-2 font-display font-bold">{t.bizH}</h2>

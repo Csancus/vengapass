@@ -9,6 +9,7 @@ import { categoryLinks, landingLinks, tenerifeLinks, topZones, zoneLinks, type N
 import { PT } from "@/lib/places/i18n";
 import { CookieSettingsLink } from "./consent";
 import { Logo } from "./ui";
+import { SocialLinks } from "./social";
 
 /** One footer column of keyword links. */
 function Col({ title, links, testId }: { title: string; links: NavLink[]; testId?: string }) {
@@ -66,6 +67,7 @@ export async function Footer({ lang }: { lang: Lang }) {
           <a href={`mailto:${SITE.email}`} className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-sun-400">
             <Mail className="size-4" /> {SITE.email}
           </a>
+          <SocialLinks className="mt-4" />
           <p className="mt-6 inline-flex items-center gap-2 rounded-full bg-white/5 px-3 py-1.5 text-xs">
             <Lock className="size-3.5" /> {t.securePay}
           </p>

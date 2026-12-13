@@ -418,6 +418,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           url: SITE.url,
           logo: `${SITE.url}/logo.png`,
           email: SITE.email,
+          ...([SITE.instagram, SITE.facebook].some(Boolean) ? { sameAs: [SITE.instagram, SITE.facebook].filter(Boolean) } : {}),
         }}
       />
       <JsonLd data={faqJsonLd(t.faq)} />
