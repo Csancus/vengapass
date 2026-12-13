@@ -20,7 +20,8 @@ export default async function MyContract() {
       <PageHead title="Contrato de colaboración" sub="Tu copia del contrato firmado con Vengapass." />
       {app?.contract ? (
         <>
-          <a href="/panel/contrato/pdf" className="btn-primary btn-sm mb-3" data-testid="my-contract-pdf">Descargar contrato (PDF)</a>
+          {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- a PDF download (route handler), not a page */}
+          <a href="/panel/contrato/pdf" download className="btn-primary btn-sm mb-3" data-testid="my-contract-pdf">Descargar contrato (PDF)</a>
           <ContractView c={app.contract} />
         </>
       ) : (
