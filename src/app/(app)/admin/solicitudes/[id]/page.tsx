@@ -2,10 +2,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHead, Panel } from "@/components/dash";
 import { ContractView } from "@/components/contract-view";
-import { setApplicationCommission } from "@/app/actions/partners";
+import { setApplicationCommission, uploadContractPdf } from "@/app/actions/partners";
 import { DEFAULT_COMMISSION } from "@/lib/partners/contract";
 import { get } from "@/lib/partners/store";
 import { CommissionForm } from "./commission-form";
+import { UploadContract } from "./upload-contract";
 import { getCategory } from "@/lib/queries";
 import { adminOnly } from "../../guard";
 
@@ -54,6 +55,7 @@ export default async function ApplicationDetail({ params }: { params: Promise<{ 
         </Panel>
         {a.contract ? (
           <><a href={`/admin/solicitudes/${a.id}/pdf`} className="btn-primary btn-sm mb-3" data-testid="contract-pdf">Descargar contrato (PDF)</a>
+          <UploadContract save={uploadContractPdf.bind(null, a.id)} stored={!!a.contract.pdfPath} />
           {a.payoutIban && <p className="mb-3 rounded-xl bg-emerald-50 px-3 py-2 text-sm">IBAN para liquidaciones (añadido desde el panel): <b>{a.payoutIban}</b></p>}
           <ContractView c={a.contract} showIban /></>
         ) : (

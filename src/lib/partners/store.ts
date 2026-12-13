@@ -26,6 +26,9 @@ export interface SignedContract {
   consent?: string;
   /** Where the contract was signed when it was not on this site, e.g. "wordpress". */
   source?: string;
+  /** The original signed PDF (private storage bucket "contracts"), served instead of a generated one. */
+  pdfPath?: string;
+  pdfHash?: string; // sha256 of that file
   ip: string;
   userAgent: string;
   signedAt: string;

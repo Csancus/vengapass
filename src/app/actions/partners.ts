@@ -14,6 +14,7 @@ import { fmtDate, todayCanary, unoptimizedSrc } from "@/lib/format";
 import { logActivity } from "@/lib/activity";
 import { passwordProblem, setPreviewPassword } from "@/lib/passwords";
 import { contractFileName, signedContractPdf } from "@/lib/partners/contract-pdf";
+import { storeOriginalContract } from "@/lib/partners/contract-file";
 import { isLang, pickLang, type Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
 import { SITE, onSale } from "@/lib/queries";
@@ -656,4 +657,28 @@ export async function setApplicationCommission(id: string, _p: FormState, fd: Fo
   revalidatePath(`/admin/solicitudes/${id}`);
   revalidatePath("/admin/solicitudes");
   return { status: "ok", message: `Comisión guardada: ${commission} %. Se aplicará en el contrato que firme el negocio.` };
+}
+
+// ---------------------------------------------------------------- original signed contract PDF
+
+/** Admin: store the original signed contract PDF of an application (served instead of the generated one). */
+export async function uploadContractPdf(id: string, _p: FormState, fd: FormData): Promise<FormState> {
+  const me = await requireAdmin();
+  const a = await get("application", id);
+  if (!a?.contract) return { status: "error", message: "Esta solicitud no tiene contrato firmado." };
+  const file = fd.get("file");
+  if (!(file instanceof File) || !file.size) return { status: "error", message: "Elige el PDF." };
+  if (file.size > 10 * 1024 * 1024) return { status: "error", message: "El PDF pesa más de 10 MB." };
+  const buf = Buffer.from(await file.arrayBuffer());
+  if (buf.subarray(0, 5).toString() !== "%PDF-") return { status: "error", message: "El archivo no es un PDF." };
+  try {
+    const { path, hash } = await storeOriginalContract(a.id, buf);
+    await update("application", a.id, { contract: { ...a.contract, pdfPath: path, pdfHash: hash } });
+    await logActivity(me, "contrato.pdf_original", `Contrato ${a.company} (${a.id})`, { sha256: hash, bytes: buf.length });
+  } catch (e) {
+    console.error("[contract] original upload:", e);
+    return { status: "error", message: "No se pudo guardar el PDF. Inténtalo de nuevo." };
+  }
+  revalidatePath(`/admin/solicitudes/${id}`);
+  return { status: "ok", message: "PDF original guardado. Las descargas del contrato entregan ahora este archivo." };
 }

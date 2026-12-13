@@ -96,6 +96,8 @@ await step("partner logs in with the password chosen at signing, and changes it"
   await p.getByRole("button", { name: "Entrar", exact: true }).click();
   await p.waitForURL((u) => u.pathname.startsWith("/panel"), { timeout: 15000 });
   ok(true, "email + password → partner panel");
+  const cr = await p.request.get(base + "/panel/contrato/pdf");
+  ok(cr.status() === 200 && (await cr.body()).subarray(0, 4).toString() === "%PDF", "partner downloads their contract PDF (Panel › Contrato)");
   await p.goto(base + "/panel/contrasena");
   await p.fill("#password", "NuevaClave2027"); await p.fill("#password2", "NuevaClave2027");
   await p.getByRole("button", { name: "Guardar contraseña" }).click();
