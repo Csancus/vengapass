@@ -202,10 +202,11 @@ await step("admin opens a partner panel (Ver su panel) and edits an offer", asyn
   await a.waitForURL((u) => u.pathname === "/admin/negocios");
   ok(true, "back to the admin");
   await a.goto(base + "/admin/ofertas");
-  const btn = a.locator("[data-testid^=edit-offer-]").first();
+  const btn = a.locator("tr", { hasText: "Teide Moto Experience" }).locator("[data-testid^=edit-offer-]").first();
   await btn.click();
   await a.waitForURL((u) => u.pathname === "/panel/ofertas/nueva" && u.search.includes("editar="));
   const title = a.locator("input[name=title]");
+  await title.waitFor({ timeout: 15000 });
   const old = await title.inputValue();
   await title.fill(old.replace(/\s*·?\s*editado$/, "") + " · editado");
   await a.getByRole("button", { name: "Enviar cambios a revisión" }).click();
