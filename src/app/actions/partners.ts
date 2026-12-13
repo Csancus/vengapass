@@ -12,6 +12,7 @@ import { findApplicationByToken, get, insert, list, newId, newToken, update, typ
 import { MAX_OFFER_IMAGES, applyOfferFields, findOffer, findVendor, linkExpired, offerFields, offerImages, offerSections, partnerContact, setOfferLiveStatus, vendorCanSell } from "@/lib/partners/lifecycle";
 import { fmtDate, todayCanary, unoptimizedSrc } from "@/lib/format";
 import { logActivity } from "@/lib/activity";
+import { passwordProblem, setPreviewPassword } from "@/lib/passwords";
 import { contractFileName, signedContractPdf } from "@/lib/partners/contract-pdf";
 import { isLang, pickLang, type Lang } from "@/lib/i18n/config";
 import { lp } from "@/lib/i18n/paths";
@@ -123,7 +124,7 @@ const APP_MAIL: Record<
     rejectQuestions: "Si tienes dudas, responde a este email.",
     welcomeSubject: "✅ ¡Contrato confirmado y cuenta activada en VENGA!PASS",
     welcomeHeading: "¡Bienvenido oficialmente a VENGA!PASS, {{nombre}}! ❤️",
-    welcomeBody: (x) => `Hemos recibido correctamente tu aceptación del Contrato de Colaboración Comercial de ${x.company} y te confirmamos que ha sido firmado digitalmente. Desde este momento tu cuenta está activa.\n\nEntra con este email (${x.email}): te enviamos un enlace de acceso, sin contraseña.\n\nYa puedes subir tu primera oferta con fotos, descripción, precios y condiciones. Nuestro equipo revisará tu publicación antes de hacerla visible al público.\n\nTienes una copia del contrato firmado en tu panel (Negocio › Contrato).${x.iban ? "" : " Recuerda añadir tu IBAN en Panel › Pagos para recibir las liquidaciones."}\n\nSi tienes cualquier duda: info@vengapass.com`,
+    welcomeBody: (x) => `Hemos recibido correctamente tu aceptación del Contrato de Colaboración Comercial de ${x.company} y te confirmamos que ha sido firmado digitalmente. Desde este momento tu cuenta está activa.\n\nEntra en vengapass.com/acceder con tu email (${x.email}) y la contraseña que has elegido al firmar. Si la olvidas, pide allí un enlace de acceso.\n\nYa puedes subir tu primera oferta con fotos, descripción, precios y condiciones. Nuestro equipo revisará tu publicación antes de hacerla visible al público.\n\nTienes una copia del contrato firmado en tu panel (Negocio › Contrato).${x.iban ? "" : " Recuerda añadir tu IBAN en Panel › Pagos para recibir las liquidaciones."}\n\nSi tienes cualquier duda: info@vengapass.com`,
     welcomeCta: "Entrar a mi panel",
   },
   en: {
@@ -138,7 +139,7 @@ const APP_MAIL: Record<
     rejectQuestions: "If you have questions, just reply to this email.",
     welcomeSubject: "✅ Agreement confirmed and account activated on VENGA!PASS",
     welcomeHeading: "Welcome to VENGA!PASS, {{nombre}}! ❤️",
-    welcomeBody: (x) => `The agreement for ${x.company} is signed and your partner account is active.\n\nLog in with this email address (${x.email}): we send you a login link, no password needed. From your dashboard you can create your first offer, validate vouchers and see your payouts.\n\nYou can download the signed agreement from your dashboard (Business › Agreement).${x.iban ? "" : " Remember to add your IBAN under Dashboard › Payouts to receive your payments."}`,
+    welcomeBody: (x) => `The agreement for ${x.company} is signed and your partner account is active.\n\nLog in at vengapass.com/acceder with your email (${x.email}) and the password you chose when signing. If you forget it, request a login link there. From your dashboard you can create your first offer, validate vouchers and see your payouts.\n\nYou can download the signed agreement from your dashboard (Business › Agreement).${x.iban ? "" : " Remember to add your IBAN under Dashboard › Payouts to receive your payments."}`,
     welcomeCta: "Go to my dashboard",
   },
   fr: {
@@ -153,7 +154,7 @@ const APP_MAIL: Record<
     rejectQuestions: "Pour toute question, il vous suffit de répondre à cet e-mail.",
     welcomeSubject: "✅ Contrat confirmé et compte activé sur VENGA!PASS",
     welcomeHeading: "Bienvenue sur VENGA!PASS, {{nombre}} ! ❤️",
-    welcomeBody: (x) => `Le contrat de ${x.company} est signé et votre compte partenaire est actif.\n\nConnectez-vous avec cette adresse e-mail (${x.email}) : nous vous envoyons un lien de connexion, sans mot de passe. Depuis votre espace, vous pouvez créer votre première offre, valider des bons et suivre vos versements.\n\nVous pouvez télécharger le contrat signé depuis votre espace (Établissement › Contrat).${x.iban ? "" : " N'oubliez pas d'ajouter votre IBAN dans Espace › Versements pour recevoir vos paiements."}`,
+    welcomeBody: (x) => `Le contrat de ${x.company} est signé et votre compte partenaire est actif.\n\nConnectez-vous sur vengapass.com/acceder avec votre e-mail (${x.email}) et le mot de passe choisi lors de la signature. En cas d’oubli, demandez-y un lien de connexion. Depuis votre espace, vous pouvez créer votre première offre, valider des bons et suivre vos versements.\n\nVous pouvez télécharger le contrat signé depuis votre espace (Établissement › Contrat).${x.iban ? "" : " N'oubliez pas d'ajouter votre IBAN dans Espace › Versements pour recevoir vos paiements."}`,
     welcomeCta: "Accéder à mon espace",
   },
   de: {
@@ -168,7 +169,7 @@ const APP_MAIL: Record<
     rejectQuestions: "Bei Fragen antworten Sie einfach auf diese E-Mail.",
     welcomeSubject: "✅ Vertrag bestätigt und Konto bei VENGA!PASS aktiviert",
     welcomeHeading: "Willkommen bei VENGA!PASS, {{nombre}}! ❤️",
-    welcomeBody: (x) => `Der Vertrag für ${x.company} ist unterzeichnet und Ihr Partnerkonto ist aktiv.\n\nMelden Sie sich mit dieser E-Mail-Adresse an (${x.email}): Wir senden Ihnen einen Anmeldelink, ein Passwort ist nicht nötig. In Ihrem Partnerbereich können Sie Ihr erstes Angebot erstellen, Gutscheine einlösen und Ihre Auszahlungen einsehen.\n\nDen unterzeichneten Vertrag können Sie in Ihrem Partnerbereich herunterladen (Betrieb › Vertrag).${x.iban ? "" : " Denken Sie daran, Ihre IBAN unter Partnerbereich › Auszahlungen zu hinterlegen, damit wir Ihnen Ihre Zahlungen überweisen können."}`,
+    welcomeBody: (x) => `Der Vertrag für ${x.company} ist unterzeichnet und Ihr Partnerkonto ist aktiv.\n\nMelden Sie sich unter vengapass.com/acceder mit Ihrer E-Mail-Adresse (${x.email}) und dem bei der Unterzeichnung gewählten Passwort an. Falls Sie es vergessen, fordern Sie dort einen Anmeldelink an. In Ihrem Partnerbereich können Sie Ihr erstes Angebot erstellen, Gutscheine einlösen und Ihre Auszahlungen einsehen.\n\nDen unterzeichneten Vertrag können Sie in Ihrem Partnerbereich herunterladen (Betrieb › Vertrag).${x.iban ? "" : " Denken Sie daran, Ihre IBAN unter Partnerbereich › Auszahlungen zu hinterlegen, damit wir Ihnen Ihre Zahlungen überweisen können."}`,
     welcomeCta: "Zu meinem Partnerbereich",
   },
   it: {
@@ -183,7 +184,7 @@ const APP_MAIL: Record<
     rejectQuestions: "Per qualsiasi domanda, rispondi pure a questa email.",
     welcomeSubject: "✅ Contratto confermato e account attivato su VENGA!PASS",
     welcomeHeading: "Ti diamo il benvenuto in VENGA!PASS, {{nombre}}! ❤️",
-    welcomeBody: (x) => `Il contratto di ${x.company} è firmato e il tuo account partner è attivo.\n\nAccedi con questo indirizzo email (${x.email}): ti invieremo un link di accesso, senza password. Dal tuo pannello puoi creare la tua prima offerta, convalidare i buoni e consultare i pagamenti.\n\nPuoi scaricare il contratto firmato dal tuo pannello (Attività › Contratto).${x.iban ? "" : " Ricordati di aggiungere il tuo IBAN in Pannello › Pagamenti per ricevere i pagamenti."}`,
+    welcomeBody: (x) => `Il contratto di ${x.company} è firmato e il tuo account partner è attivo.\n\nAccedi su vengapass.com/acceder con la tua email (${x.email}) e la password scelta alla firma. Se la dimentichi, richiedi lì un link di accesso. Dal tuo pannello puoi creare la tua prima offerta, convalidare i buoni e consultare i pagamenti.\n\nPuoi scaricare il contratto firmato dal tuo pannello (Attività › Contratto).${x.iban ? "" : " Ricordati di aggiungere il tuo IBAN in Pannello › Pagamenti per ricevere i pagamenti."}`,
     welcomeCta: "Vai al mio pannello",
   },
   ru: {
@@ -198,7 +199,7 @@ const APP_MAIL: Record<
     rejectQuestions: "Если у вас есть вопросы, просто ответьте на это письмо.",
     welcomeSubject: "✅ Договор подтверждён, аккаунт в VENGA!PASS активирован",
     welcomeHeading: "Добро пожаловать в VENGA!PASS, {{nombre}}! ❤️",
-    welcomeBody: (x) => `Договор с ${x.company} подписан, ваш партнёрский аккаунт активен.\n\nВходите с этим адресом электронной почты (${x.email}): мы пришлём вам ссылку для входа, пароль не нужен. В личном кабинете вы можете создать первое предложение, погашать купоны и следить за выплатами.\n\nПодписанный договор можно скачать в личном кабинете (Заведение › Договор).${x.iban ? "" : " Не забудьте указать IBAN в разделе «Кабинет › Выплаты», чтобы получать платежи."}`,
+    welcomeBody: (x) => `Договор с ${x.company} подписан, ваш партнёрский аккаунт активен.\n\nВходите на vengapass.com/acceder с эл. почтой (${x.email}) и паролем, выбранным при подписании. Если забудете пароль, запросите там ссылку для входа. В личном кабинете вы можете создать первое предложение, погашать купоны и следить за выплатами.\n\nПодписанный договор можно скачать в личном кабинете (Заведение › Договор).${x.iban ? "" : " Не забудьте указать IBAN в разделе «Кабинет › Выплаты», чтобы получать платежи."}`,
     welcomeCta: "Перейти в личный кабинет",
   },
 };
@@ -277,6 +278,10 @@ export async function signContract(_p: FormState, fd: FormData): Promise<FormSta
   if (f.iban && !validIban(f.iban)) return { status: "error", field: "iban", values }; // optional, as in the old contract (can be added later)
   const signature = String(fd.get("signature") ?? "");
   if (!/^data:image\/png;base64,[A-Za-z0-9+/=]+$/.test(signature) || signature.length < 1500 || signature.length > 400_000) return { status: "error", field: "signature", values };
+  // The partner chooses the password of the account here (login: email + password; "link" login still works).
+  const password = String(fd.get("password") ?? "");
+  const pwProblem = passwordProblem(password, String(fd.get("password2") ?? ""));
+  if (pwProblem) return { status: "error", field: pwProblem === "mismatch" ? "password2" : "password", message: pwProblem, values };
   if (fd.get("accept") !== "on") return { status: "error", field: "accept", values };
 
   const { ip, ua } = await clientInfo();
@@ -285,7 +290,7 @@ export async function signContract(_p: FormState, fd: FormData): Promise<FormSta
   const signedAt = new Date().toISOString();
   const contract = { version: CONTRACT_VERSION, textHash: hashText(text), text, legalName: f.empresa, taxId: f.cif, fiscalAddress: f.direccion, iban: f.iban, signerName: f.representante, signerId: f.dni, signature, ip, userAgent: ua, signedAt };
 
-  const vendorSlug = await activatePartner(a, f.empresa);
+  const vendorSlug = await activatePartner(a, f.empresa, password);
   await update("application", a.id, { status: "firmada", contract, vendorSlug, token: undefined });
   await logActivity({ email: a.email, name: f.representante, role: "colaborador" }, "contrato.firmar", `Contrato ${a.company} (${a.id})`, { version: CONTRACT_VERSION, ip, comision: a.commission ?? DEFAULT_COMMISSION, negocio: vendorSlug });
 
@@ -316,7 +321,7 @@ export async function signContract(_p: FormState, fd: FormData): Promise<FormSta
 }
 
 /** Creates the business + the owner's account. Returns the vendor slug. */
-async function activatePartner(a: PartnerApplication, legalName: string): Promise<string> {
+async function activatePartner(a: PartnerApplication, legalName: string, password: string): Promise<string> {
   let slug = slugify(a.company) || a.id;
   if (vendors.some((v) => v.slug === slug)) slug = `${slug}-${a.id.slice(-4)}`;
   const zone = guessZone(a.city);
@@ -328,11 +333,16 @@ async function activatePartner(a: PartnerApplication, legalName: string): Promis
       .select("id")
       .single();
     if (error) throw new Error(error.message);
-    const { data: created } = await db.auth.admin.createUser({ email: a.email, email_confirm: true, user_metadata: { name: `${a.firstName} ${a.lastName}`.trim() } });
+    const { data: created } = await db.auth.admin.createUser({ email: a.email, password, email_confirm: true, user_metadata: { name: `${a.firstName} ${a.lastName}`.trim() } });
     let uid = created?.user?.id;
     if (!uid) {
+      // Existing account (e.g. a customer): the contract link proves the inbox, so the chosen password is set on it.
       const { data: all } = await db.auth.admin.listUsers({ perPage: 1000 });
       uid = all?.users.find((u) => u.email?.toLowerCase() === a.email)?.id;
+      if (uid) {
+        const { error: pwErr } = await db.auth.admin.updateUserById(uid, { password });
+        if (pwErr) console.error("[contract] setting the password failed:", pwErr.message);
+      }
     }
     if (uid) await db.from("profiles").upsert({ id: uid, name: `${a.firstName} ${a.lastName}`.trim(), role: "colaborador", vendor_id: v.id, city: a.city });
     await refreshCatalog(true); // the new business is in the catalogue (panel, partner page) right away
@@ -345,6 +355,7 @@ async function activatePartner(a: PartnerApplication, legalName: string): Promis
     rating: 0, reviews: 0, status: "activo", commission: a.commission ?? DEFAULT_COMMISSION, joined: new Date().toISOString().slice(0, 10), languages: ["Español"], hours: "",
   };
   vendors.push(vendor);
+  setPreviewPassword(a.email, password);
   if (!users.some((u) => u.email === a.email)) users.push({ id: `u-${a.id}`, name: `${a.firstName} ${a.lastName}`.trim(), email: a.email, role: "colaborador", vendor: slug, createdAt: vendor.joined, city: a.city });
   return slug;
 }

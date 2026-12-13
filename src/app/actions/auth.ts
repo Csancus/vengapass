@@ -2,7 +2,10 @@
 
 import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
-import { SESSION_COOKIE, homeFor } from "@/lib/auth";
+import { SESSION_COOKIE, getUser, homeFor, ownerAdminRole } from "@/lib/auth";
+import { checkPreviewPassword, passwordProblem, setPreviewPassword, type PasswordProblem } from "@/lib/passwords";
+import { logActivity } from "@/lib/activity";
+import type { Role } from "@/lib/types";
 import { users } from "@/lib/data/ops";
 import { isLang, langOfPath } from "@/lib/i18n/config";
 import { SITE } from "@/lib/queries";
@@ -90,6 +93,67 @@ async function sendOwnLoginEmail(email: string, lang: Lang, target: string, iph:
   const ok = res.sent === 1;
   await logEmail({ to_email: email, kind: "acceso", subject: mail.subject, status: ok ? "enviado" : "fallido", error: ok ? null : (res.error ?? "send failed"), lang, ip_hash: iph });
   return ok ? "sent" : "failed";
+}
+
+// ---------------------------------------------------------------- password login
+
+export type PasswordLoginState = { status: "idle" | "error"; email?: string; code?: "invalid" | "wrong" | "rate" | "failed" };
+
+// Brute-force brake per IP and per email (in memory per server instance; Supabase Auth limits too).
+const attempts = new Map<string, number[]>();
+function tooMany(key: string, max: number, windowMs: number) {
+  const now = Date.now();
+  const list = (attempts.get(key) ?? []).filter((t) => now - t < windowMs);
+  list.push(now);
+  attempts.set(key, list);
+  return list.length > max;
+}
+
+/** Email + password login (partners, staff and customers who chose a password). */
+export async function passwordLogin(_prev: PasswordLoginState, formData: FormData): Promise<PasswordLoginState> {
+  const email = String(formData.get("email") ?? "").trim().toLowerCase();
+  const password = String(formData.get("password") ?? "");
+  const next = safeNext(String(formData.get("next") ?? "")) ?? "";
+  const formLang = String(formData.get("lang") ?? "");
+  const lang: Lang = next ? langOf(next) : isLang(formLang) ? formLang : "es";
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !password) return { status: "error", email, code: "invalid" };
+  const h = await headers();
+  const ip = (h.get("x-forwarded-for") ?? "").split(",")[0].trim() || h.get("x-real-ip") || "unknown";
+  if (tooMany(`ip:${ip}`, 20, 15 * 60_000) || tooMany(`em:${email}`, 8, 15 * 60_000)) return { status: "error", email, code: "rate" };
+
+  if (!supabaseEnabled) {
+    const user = users.find((u) => u.email === email);
+    if (!user || !checkPreviewPassword(email, password)) return { status: "error", email, code: "wrong" };
+    await startDemoSession(user.id, next);
+    return { status: "idle" };
+  }
+
+  const supabase = await createClient();
+  const { data, error } = await supabase.auth.signInWithPassword({ email, password });
+  if (error || !data.user) return { status: "error", email, code: error && /rate|too many/i.test(error.message) ? "rate" : "wrong" };
+  const { data: p } = await supabase.from("profiles").select("name, role").eq("id", data.user.id).maybeSingle();
+  const role = await ownerAdminRole(data.user.id, data.user.email, (p?.role as Role) ?? "cliente");
+  const name = (p?.name as string) || email.split("@")[0];
+  (await cookies()).set("vp_who", JSON.stringify({ name, home: homeFor(role) }), { path: "/", sameSite: "lax", maxAge: 60 * 60 * 24 * 30 });
+  redirect(next || homeFor(role, lang));
+}
+
+export type SetPasswordState = { status: "idle" | "ok" | "error"; code?: PasswordProblem | "auth" | "same" | "failed" };
+
+/** Choose or change the password of the signed-in account. */
+export async function setPassword(_prev: SetPasswordState, formData: FormData): Promise<SetPasswordState> {
+  const u = await getUser();
+  if (!u) return { status: "error", code: "auth" };
+  const pw = String(formData.get("password") ?? "");
+  const problem = passwordProblem(pw, String(formData.get("password2") ?? ""));
+  if (problem) return { status: "error", code: problem };
+  if (!supabaseEnabled) setPreviewPassword(u.email, pw);
+  else {
+    const { error } = await (await createClient()).auth.updateUser({ password: pw });
+    if (error) return { status: "error", code: /different|same/i.test(error.message) ? "same" : /weak|short|characters/i.test(error.message) ? "weak" : "failed" };
+  }
+  await logActivity(u, "cuenta.contrasena", `Cuenta ${u.email}`);
+  return { status: "ok" };
 }
 
 export async function logout() {

@@ -11,7 +11,10 @@ export default async function VendorLayout({ children }: { children: React.React
   const v = getVendor(user.vendor!);
   const nav: NavItem[] =
     user.role === "empleado"
-      ? [{ href: "/panel/canjear", label: "Validar bonos", icon: "ScanLine" }]
+      ? [
+          { href: "/panel/canjear", label: "Validar bonos", icon: "ScanLine" },
+          { href: "/panel/contrasena", label: "Contraseña", icon: "KeyRound" },
+        ]
       : [
           { href: "/panel", label: "Resumen", icon: "LayoutDashboard" },
           { href: "/panel/canjear", label: "Validar bonos", icon: "ScanLine" },
@@ -23,6 +26,7 @@ export default async function VendorLayout({ children }: { children: React.React
           { href: "/panel/contrato", label: "Contrato", icon: "FileText" },
           { href: "/panel/negocio", label: "Mi negocio", icon: "Store" },
           { href: "/panel/equipo", label: "Equipo", icon: "Users" },
+          { href: "/panel/contrasena", label: "Contraseña", icon: "KeyRound" },
         ];
   return (
     <DashShell user={user} nav={nav} area={v?.name ?? "Panel"}>

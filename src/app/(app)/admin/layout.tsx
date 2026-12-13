@@ -29,6 +29,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
     { href: "/admin/seo", label: "SEO y landings", icon: "MapPinned", roles: ["admin", "editor"] },
     { href: "/admin/blog", label: "Blog", icon: "FileText", roles: ["admin", "editor"] },
     { href: "/admin/ajustes", label: "Ajustes", icon: "Settings", roles: ["admin"] },
+    { href: "/admin/contrasena", label: "Contraseña", icon: "KeyRound", roles: ["admin", "editor"] },
   ];
   const nav: NavItem[] = all.filter((n) => n.roles.includes(user.role)).map((n) => ({ href: n.href, label: n.label, icon: n.icon, badge: n.badge }));
   return (

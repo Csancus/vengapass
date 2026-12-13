@@ -1,14 +1,22 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useState } from "react";
 import { MailCheck } from "lucide-react";
 import Link from "next/link";
-import { sendLoginLink, type LoginState } from "@/app/actions/auth";
+import { passwordLogin, sendLoginLink, type LoginState, type PasswordLoginState } from "@/app/actions/auth";
 import { useLang } from "@/components/lang";
 
 const T = {
   es: {
     email: "Tu email",
+    password: "Contraseña",
+    loginBtn: "Entrar",
+    loggingIn: "Entrando…",
+    wrong: "Email o contraseña incorrectos.",
+    forgot: "¿Olvidaste la contraseña o aún no tienes una?",
+    useLink: "Recibir un enlace de acceso por email",
+    usePassword: "Entrar con email y contraseña",
+    pwHint: "Después de entrar con el enlace podrás elegir una contraseña nueva.",
     emailPh: "ana@ejemplo.com",
     send: "Enviarme el enlace",
     sending: "Enviando…",
@@ -26,6 +34,14 @@ const T = {
   },
   en: {
     email: "Your email",
+    password: "Password",
+    loginBtn: "Log in",
+    loggingIn: "Logging in…",
+    wrong: "Wrong email or password.",
+    forgot: "Forgot your password or don't have one yet?",
+    useLink: "Get a login link by email",
+    usePassword: "Log in with email and password",
+    pwHint: "After logging in with the link you can choose a new password.",
     emailPh: "jane@example.com",
     send: "Email me a login link",
     sending: "Sending…",
@@ -43,6 +59,14 @@ const T = {
   },
   fr: {
     email: "Votre e-mail",
+    password: "Mot de passe",
+    loginBtn: "Se connecter",
+    loggingIn: "Connexion…",
+    wrong: "E-mail ou mot de passe incorrect.",
+    forgot: "Mot de passe oublié ou pas encore de mot de passe ?",
+    useLink: "Recevoir un lien de connexion par e-mail",
+    usePassword: "Se connecter avec e-mail et mot de passe",
+    pwHint: "Après la connexion par lien, vous pourrez choisir un nouveau mot de passe.",
     emailPh: "marie@exemple.fr",
     send: "Recevoir mon lien de connexion",
     sending: "Envoi en cours…",
@@ -60,6 +84,14 @@ const T = {
   },
   de: {
     email: "Deine E-Mail-Adresse",
+    password: "Passwort",
+    loginBtn: "Anmelden",
+    loggingIn: "Anmeldung…",
+    wrong: "E-Mail-Adresse oder Passwort ist falsch.",
+    forgot: "Passwort vergessen oder noch keins?",
+    useLink: "Anmeldelink per E-Mail erhalten",
+    usePassword: "Mit E-Mail und Passwort anmelden",
+    pwHint: "Nach der Anmeldung per Link kannst du ein neues Passwort wählen.",
     emailPh: "anna@beispiel.de",
     send: "Anmeldelink senden",
     sending: "Wird gesendet…",
@@ -77,6 +109,14 @@ const T = {
   },
   it: {
     email: "La tua email",
+    password: "Password",
+    loginBtn: "Entra",
+    loggingIn: "Accesso in corso…",
+    wrong: "Email o password non corretti.",
+    forgot: "Hai dimenticato la password o non ne hai ancora una?",
+    useLink: "Ricevi un link di accesso via email",
+    usePassword: "Entra con email e password",
+    pwHint: "Dopo l'accesso con il link potrai scegliere una nuova password.",
     emailPh: "giulia@esempio.it",
     send: "Inviami il link di accesso",
     sending: "Invio in corso…",
@@ -94,6 +134,14 @@ const T = {
   },
   ru: {
     email: "Ваша эл. почта",
+    password: "Пароль",
+    loginBtn: "Войти",
+    loggingIn: "Вход…",
+    wrong: "Неверная эл. почта или пароль.",
+    forgot: "Забыли пароль или ещё не задали его?",
+    useLink: "Получить ссылку для входа по почте",
+    usePassword: "Войти по почте и паролю",
+    pwHint: "После входа по ссылке вы сможете задать новый пароль.",
     emailPh: "anna@primer.ru",
     send: "Получить ссылку для входа",
     sending: "Отправка…",
@@ -111,32 +159,48 @@ const T = {
   },
 };
 
+/**
+ * One form, two ways in: email + password ("Entrar"), or a one-time login link by email for a forgotten
+ * password or an account without one. After a link login the password can be chosen in the dashboard.
+ */
 export function LoginForm({ next, linkError }: { next: string; linkError?: boolean }) {
   const { lang, href } = useLang();
   const t = T[lang];
-  const [state, action, pending] = useActionState<LoginState, FormData>(sendLoginLink, { status: "idle" });
+  const [pw, pwAction, pwPending] = useActionState<PasswordLoginState, FormData>(passwordLogin, { status: "idle" });
+  const [link, linkAction, linkPending] = useActionState<LoginState, FormData>(sendLoginLink, { status: "idle" });
+  const [last, setLast] = useState<"pw" | "link" | null>(null);
 
-  if (state.status === "sent")
+  if (link.status === "sent")
     return (
       <div className="mt-6 rounded-3xl bg-emerald-50 p-6 text-emerald-900" role="status">
         <MailCheck className="size-8" />
         <p className="mt-3 font-display text-lg font-bold">{t.sentH}</p>
-        <p className="mt-1 text-sm">{t.sentP(state.email ?? "")}</p>
+        <p className="mt-1 text-sm">{t.sentP(link.email ?? "")}</p>
         <button type="button" onClick={() => location.reload()} className="mt-4 text-sm font-semibold underline underline-offset-2">
           {t.other}
         </button>
       </div>
     );
 
-  const errors = { invalid: t.invalid, rate: t.rate, failed: t.failed, "demo-unknown": t.demoUnknown };
-  const err = state.status === "error" ? errors[state.code ?? "failed"] : linkError ? t.linkError : null;
+  const linkErrors = { invalid: t.invalid, rate: t.rate, failed: t.failed, "demo-unknown": t.demoUnknown };
+  const pwErrors = { invalid: t.invalid, wrong: t.wrong, rate: t.rate, failed: t.failed };
+  const err =
+    last === "pw" && pw.status === "error" ? pwErrors[pw.code ?? "failed"]
+    : last === "link" && link.status === "error" ? linkErrors[link.code ?? "failed"]
+    : !last && linkError ? t.linkError
+    : null;
+  const pending = pwPending || linkPending;
   return (
-    <form action={action} className="mt-6 space-y-4">
+    <form action={pwAction} onSubmit={() => setLast("pw")} className="mt-6 space-y-4" data-testid="login-form">
       <input type="hidden" name="next" value={next} />
       <input type="hidden" name="lang" value={lang} />
       <div>
         <label className="label" htmlFor="email">{t.email}</label>
-        <input id="email" name="email" type="email" required className="input" autoComplete="email" placeholder={t.emailPh} defaultValue={state.email} />
+        <input id="email" name="email" type="email" required className="input" autoComplete="username" placeholder={t.emailPh} defaultValue={(last === "link" ? link.email : pw.email) ?? link.email} />
+      </div>
+      <div>
+        <label className="label" htmlFor="password">{t.password}</label>
+        <input id="password" name="password" type="password" className="input" autoComplete="current-password" />
       </div>
       {err && (
         <p className="rounded-xl bg-red-50 px-3 py-2 text-sm text-red-700" role="alert">
@@ -144,9 +208,13 @@ export function LoginForm({ next, linkError }: { next: string; linkError?: boole
         </p>
       )}
       <button disabled={pending} className="btn-primary w-full py-3">
-        {pending ? t.sending : t.send}
+        {pwPending ? t.loggingIn : t.loginBtn}
       </button>
-      <p className="text-xs text-black/55">{t.hint}</p>
+      <div className="flex items-center gap-3 text-xs text-black/40"><span className="h-px flex-1 bg-black/10" />{t.forgot}<span className="h-px flex-1 bg-black/10" /></div>
+      <button formAction={linkAction} formNoValidate onClick={() => setLast("link")} disabled={pending} className="btn-ghost w-full py-3">
+        {linkPending ? t.sending : t.send}
+      </button>
+      <p className="text-xs text-black/55">{t.hint} {t.pwHint}</p>
       <p className="text-xs">
         {t.business}{" "}
         <Link href={href("/registro-de-vendedor")} className="font-semibold text-brand-600">

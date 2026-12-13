@@ -60,7 +60,7 @@ await step("sign", async () => {
   await p.mouse.move(bb.x + 30, bb.y + 100); await p.mouse.down();
   for (let i = 0; i < 40; i++) await p.mouse.move(bb.x + 30 + i * 8, bb.y + 100 - Math.sin(i / 3) * 40);
   await p.mouse.up();
-  await p.locator("input[name=accept]").check();
+  await p.fill("#password", "Prueba2026x"); await p.fill("#password2", "Prueba2026x"); await p.locator("input[name=accept]").check();
   await p.getByRole("button", { name: "Firmar y activar mi cuenta" }).click();
   await p.waitForSelector("text=El IBAN no es válido");
   ok(true, "invalid IBAN rejected");
@@ -83,6 +83,32 @@ await step("owner admin contact@vengapass.com: signed-contract email with PDF, a
   await owner.goto(base + "/admin/solicitudes");
   ok((await owner.locator("text=" + COMPANY).count()) > 0, "owner admin sees the application in Admin › Solicitudes");
   await owner.context().close();
+});
+
+await step("partner logs in with the password chosen at signing, and changes it", async () => {
+  const p = await (await b.newContext()).newPage();
+  await p.goto(base + "/acceder");
+  await p.fill("#email", EMAIL); await p.fill("#password", "Incorrecta99");
+  await p.getByRole("button", { name: "Entrar", exact: true }).click();
+  await p.waitForSelector("text=Email o contraseña incorrectos.");
+  ok(true, "wrong password rejected");
+  await p.fill("#password", "Prueba2026x");
+  await p.getByRole("button", { name: "Entrar", exact: true }).click();
+  await p.waitForURL((u) => u.pathname.startsWith("/panel"), { timeout: 15000 });
+  ok(true, "email + password → partner panel");
+  await p.goto(base + "/panel/contrasena");
+  await p.fill("#password", "NuevaClave2027"); await p.fill("#password2", "NuevaClave2027");
+  await p.getByRole("button", { name: "Guardar contraseña" }).click();
+  await p.waitForSelector("text=Contraseña guardada");
+  ok(true, "password changed in Panel › Contraseña");
+  await p.context().close();
+  const q = await (await b.newContext()).newPage();
+  await q.goto(base + "/acceder");
+  await q.fill("#email", EMAIL); await q.fill("#password", "NuevaClave2027");
+  await q.getByRole("button", { name: "Entrar", exact: true }).click();
+  await q.waitForURL((u) => u.pathname.startsWith("/panel"), { timeout: 15000 });
+  ok(true, "new password works");
+  await q.context().close();
 });
 
 await step("admin sees contract", async () => {

@@ -53,7 +53,7 @@ await step("sign with commission", async () => {
   const pad = p.getByTestId("signature-pad"); await pad.scrollIntoViewIfNeeded(); const bb = await pad.boundingBox();
   await p.mouse.move(bb.x + 30, bb.y + 100); await p.mouse.down();
   for (let i = 0; i < 40; i++) await p.mouse.move(bb.x + 30 + i * 8, bb.y + 100 - Math.sin(i / 3) * 40);
-  await p.mouse.up(); await p.locator("input[name=accept]").check();
+  await p.mouse.up(); await p.fill("#password", "Prueba2026x"); await p.fill("#password2", "Prueba2026x"); await p.locator("input[name=accept]").check();
   await p.getByRole("button", { name: "Firmar y activar mi cuenta" }).click();
   await p.waitForSelector("text=¡Cuenta activada!", { timeout: 15000 });
   await admin.goto(base + "/admin/solicitudes");

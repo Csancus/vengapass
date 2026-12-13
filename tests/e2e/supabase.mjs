@@ -85,7 +85,7 @@ await step("db: sign → vendor + account in the database", async () => {
   await p.mouse.move(bb.x + 30, bb.y + 100); await p.mouse.down();
   for (let i = 0; i < 40; i++) await p.mouse.move(bb.x + 30 + i * 8, bb.y + 100 - Math.sin(i / 3) * 40);
   await p.mouse.up();
-  await p.locator("input[name=accept]").check();
+  await p.fill("#password", "Prueba2026x"); await p.fill("#password2", "Prueba2026x"); await p.locator("input[name=accept]").check();
   await p.getByRole("button", { name: "Firmar y activar mi cuenta" }).click();
   await p.waitForSelector("text=¡Cuenta activada!", { timeout: 20000 });
   const { data: v } = await db.from("vendors").select("id, slug, commission, status").eq("name", COMPANY).maybeSingle();
@@ -93,6 +93,25 @@ await step("db: sign → vendor + account in the database", async () => {
   ok(v?.status === "activo" && Number(v.commission) === 30, `vendors row created (${vendorSlug}, 30 %)`);
   const { data: prof } = await db.from("profiles").select("role, vendor_id").eq("vendor_id", v?.id).maybeSingle();
   ok(prof?.role === "colaborador", "partner account with role colaborador");
+});
+
+await step("db: partner logs in with the password chosen at signing", async () => {
+  const p = await (await b.newContext()).newPage();
+  await p.goto(base + "/acceder");
+  await p.fill("#email", EMAIL); await p.fill("#password", "Incorrecta99");
+  await p.getByRole("button", { name: "Entrar", exact: true }).click();
+  await p.waitForSelector("text=Email o contraseña incorrectos.", { timeout: 15000 });
+  ok(true, "wrong password rejected (Supabase Auth)");
+  await p.fill("#password", "Prueba2026x");
+  await p.getByRole("button", { name: "Entrar", exact: true }).click();
+  await p.waitForURL((u) => u.pathname.startsWith("/panel"), { timeout: 20000 });
+  ok(true, "email + password → /panel (Supabase Auth)");
+  await p.goto(base + "/panel/contrasena");
+  await p.fill("#password", "NuevaClave2027"); await p.fill("#password2", "NuevaClave2027");
+  await p.getByRole("button", { name: "Guardar contraseña" }).click();
+  await p.waitForSelector("text=Contraseña guardada", { timeout: 15000 });
+  ok(true, "password changed in Panel › Contraseña (Supabase Auth)");
+  await p.context().close();
 });
 
 await step("db: partner logs in, submits offer, admin publishes", async () => {
