@@ -2,6 +2,8 @@ import { PageHead, Panel } from "@/components/dash";
 import { SITE } from "@/lib/queries";
 import { DemoButton } from "../actions";
 import { adminOnly } from "../guard";
+import { wpPhotosLeft } from "@/app/actions/media";
+import { CopyPhotos } from "./copy-photos";
 
 export const metadata = { title: "Ajustes" };
 
@@ -14,8 +16,11 @@ const INTEGRATIONS = [
   { name: "Consentimiento de cookies (Consent Mode v2)", state: "Por conectar", hint: "Sustituye a Complianz" },
 ];
 
+export const dynamic = "force-dynamic";
+
 export default async function Settings() {
   await adminOnly("/admin/ajustes");
+  const photosLeft = await wpPhotosLeft();
   return (
     <>
       <PageHead title="Ajustes de la plataforma" />
@@ -30,6 +35,9 @@ export default async function Settings() {
             <div><label className="label">IGIC</label><input className="input" defaultValue="7 % (incluido en precio)" placeholder="7 %" /></div>
           </div>
           <div className="mt-4"><DemoButton label="Guardar ajustes" /></div>
+        </Panel>
+        <Panel title="Fotos del WordPress antiguo">
+          <CopyPhotos left={photosLeft} />
         </Panel>
         <Panel title="Idiomas">
           <ul className="space-y-2 text-sm">
