@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { getUser } from "@/lib/auth";
 import { logActivity } from "@/lib/activity";
+import { limited } from "@/lib/rate-limit";
 import { getVoucher, saveIf } from "@/lib/commerce/store";
 import { vouchers as seedVouchers } from "@/lib/data/ops";
 import { fmtDate, getOfferById } from "@/lib/queries";
@@ -34,6 +35,9 @@ const view = (v: Voucher): RedeemView => ({
 async function staffVoucher(code: string) {
   const user = await getUser();
   if (!user || (user.role !== "colaborador" && user.role !== "empleado") || !user.vendor) return { error: "Sin permiso." } as const;
+  // Guessing codes: 60 lookups per 10 min per user and 300 per business.
+  if (limited(`redeem:${user.id}`, 60, 10 * 60_000) || limited(`redeem-v:${user.vendor}`, 300, 10 * 60_000))
+    return { error: "Demasiados intentos. Espera unos minutos." } as const;
   const c = String(code ?? "").trim().toUpperCase().slice(0, 40);
   const v = c ? await getVoucher(c) : undefined;
   if (!v || getOfferById(v.offerId)?.vendor !== user.vendor) return { user, v: undefined } as const;

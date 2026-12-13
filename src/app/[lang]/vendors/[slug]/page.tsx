@@ -169,7 +169,7 @@ export default async function VendorPage({ params }: PageProps<"/[lang]/vendors/
             {v.hours && <span className="flex gap-2 rounded-2xl bg-white p-3 shadow-card"><Clock className="size-4 shrink-0 text-brand-600" />{v.hours}</span>}
             <span className="flex gap-2 rounded-2xl bg-white p-3 shadow-card"><Languages className="size-4 shrink-0 text-brand-600" />{v.languages.join(", ")}</span>
           </div>
-          {v.web && (
+          {v.web && /^https?:\/\//i.test(v.web) && (
             <a href={v.web} target="_blank" rel="noopener nofollow" className="btn-ghost btn-sm mt-4"><Globe className="size-3.5" /> {t.web}</a>
           )}
           {VENDOR_POS[v.slug] && (

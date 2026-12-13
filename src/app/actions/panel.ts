@@ -74,7 +74,8 @@ export async function saveBusiness(_p: FormState, fd: FormData): Promise<FormSta
       .from("vendors")
       .update({ description: f.description, address: f.address, zone: f.zone, phone: f.phone, web: f.web || null, instagram: f.instagram || null, facebook: f.facebook || null, hours: f.hours, languages: f.languages })
       .eq("slug", v.slug);
-    if (error) return { status: "error", message: `No se pudo guardar: ${error.message}`, values };
+    if (error) console.error("[panel] saveBusiness:", error.message);
+    if (error) return { status: "error", message: "No se pudo guardar. Inténtalo de nuevo en un momento.", values };
   }
   Object.assign(v, patch);
   if (dbMode()) await refreshCatalog(true);
@@ -171,6 +172,7 @@ export async function uploadOfferImage(fd: FormData): Promise<UploadResult> {
   const path = `offers/${me.vendor.slug}/${randomBytes(12).toString("hex")}.${ext}`;
   const store = createAdminClient().storage.from("media");
   const { error } = await store.upload(path, buf, { contentType: file.type, cacheControl: "31536000", upsert: false });
-  if (error) return { ok: false, error: `No se pudo subir la foto: ${error.message}` };
+  if (error) console.error("[panel] upload:", error.message);
+  if (error) return { ok: false, error: "No se pudo subir la foto. Inténtalo de nuevo en un momento." };
   return { ok: true, url: store.getPublicUrl(path).data.publicUrl };
 }

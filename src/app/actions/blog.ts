@@ -98,6 +98,7 @@ export async function saveBlogPost(input: PostInput): Promise<BlogResult> {
 
 export async function setBlogStatus(id: string, status: PostStatus): Promise<BlogResult> {
   await staff();
+  if (status !== "borrador" && status !== "publicado") return { status: "error", message: "Estado no válido" };
   const p = await patchPost(id, { status });
   if (!p) return { status: "error", message: "No encontrado" };
   refresh();

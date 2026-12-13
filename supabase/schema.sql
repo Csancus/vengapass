@@ -178,7 +178,7 @@ create policy "voucher visibility" on vouchers for select using (customer_id = a
 create policy "vendor payouts" on payouts for select using ((vendor_id = my_vendor() and my_role() = 'colaborador') or my_role() = 'admin');
 create policy "admin payouts" on payouts for all using (my_role() = 'admin');
 
-create policy "anyone applies" on vendor_applications for insert with check (true);
+-- No public insert policy on vendor_applications: applications go through a server action with the service role.
 create policy "admin applications" on vendor_applications for all using (my_role() = 'admin');
 
 create policy "own credits" on credits for select using (customer_id = auth.uid() or my_role() = 'admin');
@@ -446,3 +446,7 @@ create policy "admin partner records" on partner_records for all using (my_role(
 -- Offer prices / status change only through moderation (server actions); editors keep read access via "public offers".
 drop policy if exists "staff moderates offers" on offers;
 create policy "admin moderates offers" on offers for all using (my_role() = 'admin');
+
+-- 2026-12-13 hardening
+revoke all on function redeem_voucher(text) from public, anon, authenticated;
+revoke all on function handle_new_user() from public, anon, authenticated;

@@ -200,6 +200,7 @@ export function Composer({ contacts, categories, zones, siteUrl, live }: { conta
                   title={t.name}
                   tabIndex={-1}
                   aria-hidden="true"
+                  sandbox=""
                   srcDoc={renderEmail(t.id, { ...EXAMPLES[t.id], lang }, { name: "Lucía", siteUrl }).html}
                   className="h-[700px] w-[640px] origin-top-left scale-[0.22] border-0"
                 />
@@ -258,7 +259,7 @@ export function Composer({ contacts, categories, zones, siteUrl, live }: { conta
         </div>
         <div className="mt-2 rounded-xl bg-mist p-3">
           <p className="mb-2 truncate text-xs text-black/60"><b>{c.subject.replace(/\{\{\s*nombre\s*\}\}/gi, sampleName.split(" ")[0])}</b> · {c.preheader}</p>
-          <iframe title="Vista previa del email" srcDoc={preview} className={clsx("mx-auto block h-[640px] rounded-lg border-0 bg-white", device === "desk" ? "w-full" : "w-[375px] max-w-full")} />
+          <iframe title="Vista previa del email" sandbox="" srcDoc={preview} className={clsx("mx-auto block h-[640px] rounded-lg border-0 bg-white", device === "desk" ? "w-full" : "w-[375px] max-w-full")} />
         </div>
 
         {state.status === "error" && <p role="alert" className="mt-4 rounded-xl bg-red-50 px-4 py-3 text-sm font-semibold text-red-700">{state.message}</p>}

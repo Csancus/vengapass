@@ -51,6 +51,7 @@ await step("/mi-cuenta: own vouchers and orders only", async () => {
   ok(![o1.code, oA.code, oB.code].some((c) => t.includes(c)), "another customer sees none of them");
   await pt.goto(base + "/panel/ventas");
   ok((await pt.locator("main").textContent()).includes(o1.orderId), "the business sees the sale in Panel › Ventas");
+  ok(!(await pt.content()).includes(o1.code), "the unredeemed code is not in the Panel › Ventas page source (" + o1.code + ")");
 });
 
 await step("RLS: what a customer's own Supabase session can read and write", async () => {

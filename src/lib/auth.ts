@@ -4,7 +4,7 @@ import { lp } from "@/lib/i18n/paths";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { users } from "./data/ops";
-import { createAdminClient, createClient, supabaseEnabled } from "./supabase/server";
+import { createAdminClient, createClient, productionDeploy, supabaseEnabled } from "./supabase/server";
 import { isOwnerAdmin } from "./admins";
 import type { Role, User } from "./types";
 
@@ -18,7 +18,9 @@ export async function getUser(): Promise<User | null> {
   if (supabaseEnabled) {
     const supabase = await createClient();
     const { data } = await supabase.auth.getUser();
-    if (!data.user) return null;
+    // Unconfirmed e-mail (e.g. a password sign-up through the public API): not a session, so no owner-admin
+    // promotion and no access to orders placed with that e-mail.
+    if (!data.user || !data.user.email_confirmed_at) return null;
     const { data: p } = await supabase.from("profiles").select("name, role, city, marketing_opt_in, created_at, vendors(slug)").eq("id", data.user.id).maybeSingle();
     const role = await ownerAdminRole(data.user.id, data.user.email, (p?.role as Role) ?? "cliente");
     return {
@@ -32,6 +34,7 @@ export async function getUser(): Promise<User | null> {
       createdAt: p?.created_at ?? data.user.created_at,
     };
   }
+  if (productionDeploy) return null; // fail closed: never trust the unsigned demo cookie in production
   const id = (await cookies()).get(SESSION_COOKIE)?.value;
   return users.find((u) => u.id === id) ?? null;
 }

@@ -1,4 +1,5 @@
 import "server-only";
+import { randomInt } from "node:crypto";
 import { offers } from "@/lib/data/catalog";
 import { makeCode } from "@/lib/data/ops";
 import { createAdminClient, supabaseEnabled } from "@/lib/supabase/server";
@@ -21,9 +22,12 @@ export function voucherExpiry(purchasedAt: Date, validityDays: number) {
   return new Date(Math.min(threeMonths.getTime(), offer.getTime()));
 }
 
+/** Uniform [0, 1) from the CSPRNG, for voucher codes. */
+const cryptoRand = () => randomInt(0, 2 ** 32) / 2 ** 32;
+
 async function newOrderId() {
   for (let i = 0; i < 20; i++) {
-    const id = `VP${Math.floor(20000 + Math.random() * 79999)}`;
+    const id = `VP${randomInt(20000, 100000)}`;
     if (!(await getOrder(id))) return id;
   }
   return `VP${Date.now().toString().slice(-7)}`;
@@ -130,8 +134,8 @@ async function issue(order: Order): Promise<{ order: Order; vouchers: Voucher[] 
     const offer = getOfferById(item.offerId);
     const expires = voucherExpiry(now, offer?.validityDays ?? 90);
     for (let u = 0; u < item.qty; u++) {
-      let code = makeCode();
-      while (taken.has(code)) code = makeCode();
+      let code = makeCode(cryptoRand);
+      while (taken.has(code)) code = makeCode(cryptoRand);
       taken.add(code);
       issued.push({
         code,

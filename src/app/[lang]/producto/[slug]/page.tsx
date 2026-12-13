@@ -329,7 +329,7 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/product
             <ul className="mt-3 space-y-2 text-sm text-black/70">
               <li className="flex gap-2"><MapPin className="mt-0.5 size-4 shrink-0" />{v.address}</li>
               <li className="flex gap-2"><Phone className="mt-0.5 size-4 shrink-0" /><a href={`tel:${v.phone.replace(/\s/g, "")}`} className="hover:underline">{v.phone}</a></li>
-              {v.web && <li className="flex gap-2"><Globe className="mt-0.5 size-4 shrink-0" /><a href={v.web} target="_blank" rel="noopener nofollow" className="hover:underline">{t.visitWeb}</a></li>}
+              {v.web && /^https?:\/\//i.test(v.web) && <li className="flex gap-2"><Globe className="mt-0.5 size-4 shrink-0" /><a href={v.web} target="_blank" rel="noopener nofollow" className="hover:underline">{t.visitWeb}</a></li>}
             </ul>
             {VENDOR_POS[v.slug] && (
               <OfferMap

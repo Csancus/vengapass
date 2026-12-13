@@ -87,7 +87,7 @@ export async function createCheckoutSession(o: {
       discounts,
       success_url: o.successUrl,
       cancel_url: o.cancelUrl,
-      expires_at: Math.floor(Date.now() / 1000) + 3600,
+      expires_at: Math.floor(Date.now() / 1000) + 1800, // Stripe minimum: unpaid orders hold stock for 30 min at most
     },
     `session-${o.orderId}`,
   );

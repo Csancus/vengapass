@@ -5,7 +5,7 @@ import { CsvLink } from "@/components/csv-link";
 import { StatusPill, Table } from "@/components/dash-ui";
 import { eur } from "@/lib/format";
 
-type Row = { code: string; orderId: string; holder: string; offer: string; price: number; status: string; purchased: string; expires: string };
+type Row = { key: string; code: string; orderId: string; holder: string; offer: string; price: number; status: string; purchased: string; expires: string };
 
 export function SalesTable({ rows }: { rows: Row[] }) {
   const [status, setStatus] = useState("");
@@ -31,9 +31,9 @@ export function SalesTable({ rows }: { rows: Row[] }) {
       </div>
       <Table head={["Pedido", "Código", "Cliente", "Oferta", "Precio", "Compra", "Caduca", "Estado"]}>
         {list.slice(0, 100).map((r) => (
-          <tr key={r.code}>
+          <tr key={r.key}>
             <td className="px-5 py-2.5 font-mono text-xs font-semibold">{r.orderId}</td>
-            <td className="px-5 py-2.5 font-mono text-xs text-black/40">{r.status === "activo" ? "VP-••••-" + r.code.slice(-4) : r.code}</td>
+            <td className="px-5 py-2.5 font-mono text-xs text-black/40">{r.code}</td>
             <td className="px-5 py-2.5">{r.holder}</td>
             <td className="px-5 py-2.5">{r.offer}</td>
             <td className="px-5 py-2.5">{eur(r.price)}</td>

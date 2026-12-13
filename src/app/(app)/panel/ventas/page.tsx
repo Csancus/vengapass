@@ -9,9 +9,10 @@ export default async function Sales() {
   const { myVouchers } = await vendorContext("/panel/ventas");
   const rows = [...myVouchers]
     .sort((a, b) => b.purchasedAt.localeCompare(a.purchasedAt))
-    .map((v) => {
+    .map((v, i) => {
       const o = getOfferById(v.offerId)!;
-      return { code: v.code, orderId: v.orderId, holder: v.holder, offer: o.shortTitle, price: v.paid ?? o.price, status: v.status, purchased: fmtDate(v.purchasedAt), expires: fmtDate(v.expiresAt) };
+      // Unredeemed codes never leave the server: the partner learns a code only when the customer shows it.
+      return { key: String(i), code: v.status === "activo" ? "VP-••••-" + v.code.slice(-4) : v.code, orderId: v.orderId, holder: v.holder, offer: o.shortTitle, price: v.paid ?? o.price, status: v.status, purchased: fmtDate(v.purchasedAt), expires: fmtDate(v.expiresAt) };
     });
   return (
     <>

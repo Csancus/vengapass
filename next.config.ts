@@ -75,13 +75,44 @@ const retiredLandingRedirects = PREFIXED_LANGS.flatMap((lang) =>
     .map(([old, es]) => ({ source: `/${lang}/${old}`, destination: `/${lang}/${LANDING_SLUGS[lang][es]}`, permanent: true })),
 );
 
+// Security headers. Next inlines its bootstrap script, so a nonce-free CSP needs 'unsafe-inline' (a nonce would make
+// every page dynamic); the policy still blocks foreign script hosts, framing, plugins and <base> hijacking.
+const CSP = [
+  "default-src 'self'",
+  "base-uri 'self'",
+  "object-src 'none'",
+  "frame-ancestors 'none'",
+  "form-action 'self' https://checkout.stripe.com",
+  `script-src 'self' 'unsafe-inline'${process.env.NODE_ENV === "development" ? " 'unsafe-eval'" : ""} https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://connect.facebook.net`,
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: blob: https:",
+  "font-src 'self' data:",
+  "media-src 'self' blob: mediastream:",
+  "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.google.com https://*.doubleclick.net https://www.facebook.com https://connect.facebook.net",
+  "frame-src https://www.googletagmanager.com https://td.doubleclick.net https://www.facebook.com",
+  "worker-src 'self' blob:",
+].join("; ");
+const SECURITY_HEADERS = [
+  { key: "Content-Security-Policy", value: CSP },
+  { key: "X-Frame-Options", value: "DENY" },
+  { key: "X-Content-Type-Options", value: "nosniff" },
+  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+  // camera: the QR scanner in Panel › Canjear.
+  { key: "Permissions-Policy", value: "camera=(self), microphone=(), geolocation=(), payment=(), usb=()" },
+  { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains" },
+];
+
 const nextConfig: NextConfig = {
+  async headers() {
+    return [{ source: "/:path*", headers: SECURITY_HEADERS }];
+  },
   images: {
     remotePatterns: [
       { protocol: "https", hostname: "vengapass.com", pathname: "/wp-content/uploads/**" },
       { protocol: "https", hostname: "images.unsplash.com" },
       // Offer photos uploaded from Panel › Nueva oferta (Supabase Storage, public bucket "media"), live and test project.
-      { protocol: "https", hostname: "*.supabase.co", pathname: "/storage/v1/object/public/media/**" },
+      { protocol: "https", hostname: "jutxadykboxztvwyitux.supabase.co", pathname: "/storage/v1/object/public/media/**" },
+      { protocol: "https", hostname: "yxsizvjjjmiphmezcmnf.supabase.co", pathname: "/storage/v1/object/public/media/**" },
     ],
   },
   // Photo uploads (server action, max. 10 MB + multipart overhead); /panel goes through the proxy, which buffers the body too.

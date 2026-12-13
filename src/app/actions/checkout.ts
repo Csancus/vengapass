@@ -1,5 +1,6 @@
 "use server";
 
+import { timingSafeEqual } from "node:crypto";
 import { headers } from "next/headers";
 import { getUser } from "@/lib/auth";
 import { canSeeOrder } from "@/lib/commerce/access";
@@ -8,7 +9,7 @@ import { priceCart, type CouponError } from "@/lib/commerce/pricing";
 import { createCheckoutSession, stripeEnabled } from "@/lib/commerce/stripe";
 import { getOrder, save, vouchersOfOrder } from "@/lib/commerce/store";
 import { isLang, type Lang } from "@/lib/i18n/config";
-import { supabaseEnabled } from "@/lib/supabase/server";
+import { productionDeploy, supabaseEnabled } from "@/lib/supabase/server";
 import { lp } from "@/lib/i18n/paths";
 import { SITE } from "@/lib/queries";
 
@@ -140,13 +141,14 @@ export async function orderConfirmation(orderId: string, key: string, langIn: st
   const lang: Lang = isLang(langIn) ? langIn : "es";
   const order = await getOrder(str(orderId, 20));
   if (!order) return null;
-  const okKey = !!order.accessKey && typeof key === "string" && key.length > 10 && key === order.accessKey;
+  const okKey = !!order.accessKey && typeof key === "string" && key.length === order.accessKey.length && timingSafeEqual(Buffer.from(key), Buffer.from(order.accessKey));
   if (!okKey && !canSeeOrder(order, await getUser())) return null;
   const vouchers = order.status === "pagado" ? (await vouchersOfOrder(order.id)).map((v) => voucherView(v, lang, true)) : [];
   return { status: order.status, email: order.email, vouchers };
 }
 
 function simulatedPaymentAllowed() {
+  if (productionDeploy) return false; // production takes real payments only
   if (process.env.ALLOW_SIMULATED_PAYMENT === "1") return true;
   return !(supabaseEnabled && process.env.SUPABASE_SERVICE_ROLE_KEY);
 }

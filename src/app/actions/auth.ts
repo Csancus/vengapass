@@ -6,7 +6,7 @@ import { SESSION_COOKIE, homeFor } from "@/lib/auth";
 import { users } from "@/lib/data/ops";
 import { isLang, langOfPath } from "@/lib/i18n/config";
 import { SITE } from "@/lib/queries";
-import { createAdminClient, createClient, supabaseEnabled } from "@/lib/supabase/server";
+import { createAdminClient, createClient, productionDeploy, supabaseEnabled } from "@/lib/supabase/server";
 import { renderLoginEmail } from "@/lib/email/login-email";
 import { countLogins, ipHash, logEmail } from "@/lib/email/log";
 import { emailEnabled, sendMany } from "@/lib/email/send";
@@ -29,7 +29,7 @@ async function startDemoSession(userId: string, next?: string) {
 
 /** Demo only: one-click login per role on the preview. */
 export async function demoLogin(formData: FormData) {
-  if (supabaseEnabled) return; // real accounts only once the database is connected
+  if (supabaseEnabled || productionDeploy) return; // real accounts only once the database is connected
   await startDemoSession(String(formData.get("userId")), String(formData.get("next") ?? ""));
 }
 

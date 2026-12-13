@@ -10,7 +10,7 @@ import { notify, notifyAdmin } from "@/lib/email/notify";
 import { contractText, CONTRACT_VERSION, DEFAULT_COMMISSION, hashText, maskIban, normalizeIban, validIban, validTaxId } from "@/lib/partners/contract";
 import { findApplicationByToken, get, insert, list, newId, newToken, update, type Feedback, type OfferFields, type OfferSubmission, type PartnerApplication } from "@/lib/partners/store";
 import { MAX_OFFER_IMAGES, applyOfferFields, findOffer, findVendor, linkExpired, offerFields, offerImages, offerSections, partnerContact, setOfferLiveStatus, vendorCanSell } from "@/lib/partners/lifecycle";
-import { fmtDate, todayCanary } from "@/lib/format";
+import { fmtDate, todayCanary, unoptimizedSrc } from "@/lib/format";
 import { logActivity } from "@/lib/activity";
 import { contractFileName, signedContractPdf } from "@/lib/partners/contract-pdf";
 import { isLang, pickLang, type Lang } from "@/lib/i18n/config";
@@ -73,6 +73,11 @@ export async function submitApplication(_p: FormState, fd: FormData): Promise<Fo
     web: s(fd, "web", 200), instagram: s(fd, "instagram", 200), facebook: s(fd, "facebook", 200), description: s(fd, "description", 2000),
   };
   if (fd.get("website")) return { status: "ok" }; // honeypot
+  // Links end up on the public partner page once approved: http(s) only (a bare domain gets https://).
+  for (const k of ["web", "instagram", "facebook"] as const) {
+    const x = v[k];
+    if (x && !/^https?:\/\//i.test(x)) v[k] = /^[^\s/@:]+\.[a-z]{2,}(\/\S*)?$/i.test(x) ? `https://${x}` : "";
+  }
   if (v.firstName.length < 2 || v.company.length < 2 || !EMAIL_RE.test(v.email) || v.phone.length < 6 || !CATS.has(v.sector) || v.city.length < 2 || v.description.length < 10)
     return { status: "error", message: "invalid", values: v };
   const { ip } = await clientInfo();
@@ -368,7 +373,8 @@ export async function submitOffer(_p: FormState, fd: FormData): Promise<FormStat
   const lines = (k: string) => s(fd, k, 3000).split("\n").map((x) => x.trim()).filter(Boolean).slice(0, 20);
   const rawImages = fd.getAll("images").map((x) => String(x).trim()).filter(Boolean);
   if (rawImages.length > MAX_OFFER_IMAGES) return { status: "error", message: `Máximo ${MAX_OFFER_IMAGES} fotos por oferta.` };
-  if (rawImages.some((x) => x.length > 500 || !/^https:\/\/\S+$/.test(x))) return { status: "error", message: "Cada foto debe ser un enlace que empiece por https://" };
+  // Only our own storage (uploads) and the known photo hosts: a foreign host would see every admin and customer who views it.
+  if (rawImages.some((x) => x.length > 500 || !/^https:\/\/\S+$/.test(x) || unoptimizedSrc(x))) return { status: "error", message: "Sube las fotos desde tu equipo: no se admiten enlaces a otras webs." };
   const images = [...new Set(rawImages)];
   const publishRaw = s(fd, "publishAt", 10);
   const today = todayCanary();
@@ -457,6 +463,7 @@ export async function submitOffer(_p: FormState, fd: FormData): Promise<FormStat
 
 export async function reviewOffer(id: string, decision: "publicada" | "rechazada", note: string): Promise<FormState> {
   const me = await requireStaff();
+  if (decision !== "publicada" && decision !== "rechazada") return { status: "error", message: "Decisión no válida." };
   const o = await get("offer", id);
   if (!o || o.status !== "pendiente") return { status: "error", message: "La oferta ya no está pendiente." };
   const n = note.trim().slice(0, 1000);
@@ -598,6 +605,7 @@ export async function submitFeedback(_p: FormState, fd: FormData): Promise<FormS
 
 export async function moderateFeedback(id: string, status: "publicada" | "oculta"): Promise<FormState> {
   const me = await requireStaff();
+  if (status !== "publicada" && status !== "oculta") return { status: "error", message: "Estado no válido." };
   const f = await update("feedback", id, { status });
   if (!f) return { status: "error", message: "No encontrada." };
   await logActivity(me, "opinion.moderar", `Opinión de ${f.name} sobre ${vendors.find((v) => v.slug === f.vendorSlug)?.name ?? f.vendorSlug} (${f.id})`, `${f.rating}★ → ${status}`);

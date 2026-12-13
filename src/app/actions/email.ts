@@ -36,6 +36,7 @@ const EMAIL_RE = /^[^\s@,;<>]+@[^\s@,;<>]+\.[a-z]{2,}$/i;
 const isPlaceholder = (e: string) => /(^|\.|@)example\.(com|org|net)$/i.test(e);
 
 export async function campaignHistory(): Promise<Campaign[]> {
+  if ((await getUser())?.role !== "admin") return [];
   if (supabaseEnabled && process.env.SUPABASE_SERVICE_ROLE_KEY) {
     const { data } = await createAdminClient().from("email_campaigns").select("*").order("at", { ascending: false }).limit(30);
     return (data ?? []) as Campaign[];
