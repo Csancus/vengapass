@@ -265,6 +265,16 @@ await step("review → moderation → vendor page", async () => {
   await p.context().close();
 });
 
+// Server actions write the row a moment after the click (slower on a loaded machine): poll instead of a fixed wait.
+const offerStatusBecomes = async (id, want, ms = 15000) => {
+  let st;
+  for (const end = Date.now() + ms; Date.now() < end; await new Promise((r) => setTimeout(r, 300))) {
+    st = (await db.from("offers").select("status").eq("id", id).single()).data?.status;
+    if (st === want) break;
+  }
+  return st;
+};
+
 await step("pause → archive (404) → admin restore → reactivate", async () => {
   await partner.goto(base + "/panel/ofertas");
   await partner.locator(`button[aria-label='Pausar ${newTitle}']`).click();
@@ -272,21 +282,15 @@ await step("pause → archive (404) → admin restore → reactivate", async () 
   await partner.goto(base + "/panel/ofertas");
   await partner.locator(`button[aria-label='Archivar ${newTitle}']`).click();
   await partner.getByRole("button", { name: "Archivar", exact: true }).click();
-  await partner.waitForTimeout(1500);
-  let { data: o } = await db.from("offers").select("status").eq("id", offer.id).single();
-  ok(o.status === "archivada", "offers row archivada");
+  ok((await offerStatusBecomes(offer.id, "archivada")) === "archivada", "offers row archivada");
   const pub = await (await b.newContext()).newPage();
   ok((await pub.goto(`${base}/producto/${offer.slug}`)).status() === 404, "archived product page → 404");
   await admin.goto(base + "/admin/ofertas");
   await admin.locator("tr").filter({ hasText: newTitle.slice(0, 30) }).getByRole("button", { name: "Restaurar" }).click();
-  await admin.waitForTimeout(1500);
-  ({ data: o } = await db.from("offers").select("status").eq("id", offer.id).single());
-  ok(o.status === "pausada", "admin restore → pausada");
+  ok((await offerStatusBecomes(offer.id, "pausada")) === "pausada", "admin restore → pausada");
   await partner.goto(base + "/panel/ofertas");
   await partner.locator(`button[aria-label='Activar ${newTitle}']`).click();
-  await partner.waitForTimeout(1500);
-  ({ data: o } = await db.from("offers").select("status").eq("id", offer.id).single());
-  ok(o.status === "publicada", "partner reactivates → publicada");
+  ok((await offerStatusBecomes(offer.id, "publicada")) === "publicada", "partner reactivates → publicada");
   ok((await pub.goto(`${base}/producto/${offer.slug}`)).status() === 200, "product page back (200)");
   await pub.context().close();
 });
