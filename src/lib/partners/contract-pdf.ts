@@ -17,6 +17,7 @@ export function signedContractPdf(a: Pick<PartnerApplication, "company" | "payou
     signerName: c.signerName,
     signerId: c.signerId,
     signature: c.signature,
+    consent: c.consent,
     signedAt: c.signedAt,
     ip: c.ip,
     version: c.version,

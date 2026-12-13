@@ -24,8 +24,14 @@ export function ContractView({ c, showIban = false }: { c: SignedContract; showI
           <div>IP: {c.ip} · Versión {c.version}</div>
           <div className="break-all">Huella SHA-256 del texto: {c.textHash}</div>
         </dl>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={c.signature} alt={`Firma de ${c.signerName}`} className="h-28 w-auto rounded-xl bg-mist p-2" />
+        {c.signature ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={c.signature} alt={`Firma de ${c.signerName}`} className="h-28 w-auto rounded-xl bg-mist p-2" />
+        ) : (
+          <p className="max-w-xs rounded-xl bg-mist p-3 text-xs text-black/60" data-testid="contract-consent">
+            Aceptado online{c.source === "wordpress" ? " en el formulario de contratación de la web anterior (WordPress)" : ""}, marcando la casilla: «{c.consent ?? "acepto el contrato"}»
+          </p>
+        )}
       </div>
     </section>
   );

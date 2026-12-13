@@ -21,7 +21,11 @@ export interface SignedContract {
   iban: string;
   signerName: string;
   signerId: string;
-  signature: string; // PNG data URL
+  signature: string; // PNG data URL ("" for contracts accepted on the old WordPress form: see consent)
+  /** Contracts migrated from the old WordPress: the accepted checkbox text (there was no drawn signature). */
+  consent?: string;
+  /** Where the contract was signed when it was not on this site, e.g. "wordpress". */
+  source?: string;
   ip: string;
   userAgent: string;
   signedAt: string;

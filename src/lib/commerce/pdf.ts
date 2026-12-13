@@ -400,7 +400,8 @@ export interface ContractPdfData {
   taxId: string;
   signerName: string;
   signerId: string;
-  signature: string; // PNG data URL
+  signature: string; // PNG data URL ("" = accepted with a checkbox on the old site, see consent)
+  consent?: string;
   signedAt: string;
   ip: string;
   version: string;
@@ -455,6 +456,8 @@ export async function contractPdf(d: ContractPdfData): Promise<Uint8Array> {
     } catch {
       w.text("[firma no disponible]", { size: 8.5, color: MUTED });
     }
+  } else if (d.consent) {
+    w.text(`Aceptado online marcando la casilla: «${d.consent}»`, { size: 8.5, color: MUTED });
   }
   return doc.save();
 }
