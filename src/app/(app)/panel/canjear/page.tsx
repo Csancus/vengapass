@@ -15,7 +15,7 @@ export default async function RedeemPage() {
     .map((v, i) => ({ key: `${i}-${v.redeemedAt}`, holder: v.holder, offer: getOfferById(v.offerId)?.shortTitle ?? "", redeemedAt: fmtDate(v.redeemedAt!) }));
   return (
     <>
-      <PageHead title="Validar bonos" sub="Escanea el QR del cliente o escribe el código. Prueba con VP-TEID-E189." />
+      <PageHead title="Validar bonos" sub="Escanea el QR del cliente o escribe el código." />
       <Redeemer recent={recent} />
     </>
   );
