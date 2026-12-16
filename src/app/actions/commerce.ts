@@ -2,8 +2,11 @@
 
 import { revalidatePath } from "next/cache";
 import { getUser } from "@/lib/auth";
+import { logActivity } from "@/lib/activity";
+import { sendVoucherEmail } from "@/lib/commerce/emails";
 import { refundOrder as refund } from "@/lib/commerce/refund";
-import { allCoupons, getCoupon, getVoucher, newKey, save, saveIf } from "@/lib/commerce/store";
+import { stripeEnabled } from "@/lib/commerce/stripe";
+import { allCoupons, getCoupon, getOrder, getVoucher, newKey, save, saveIf, vouchersOfOrder } from "@/lib/commerce/store";
 import { categories } from "@/lib/data/catalog";
 import { getVendor } from "@/lib/queries";
 import type { CategorySlug, Coupon } from "@/lib/types";
@@ -40,6 +43,20 @@ export async function refundOrder(orderId: string, reason: string): Promise<{ st
   revalidatePath("/admin/pedidos");
   revalidatePath("/admin/bonos");
   return { status: "ok", message: `Pedido ${r.order.id} reembolsado${r.order.stripeRefundId ? " en Stripe" : ""}: ${r.vouchers.length} ${r.vouchers.length === 1 ? "bono anulado" : "bonos anulados"} y cliente avisado.` };
+}
+
+/** Admin: send the voucher email of a paid order again (customer says it never arrived). Active vouchers only. */
+export async function resendVoucherEmail(orderId: string): Promise<{ status: "ok" | "error"; message: string }> {
+  const user = await getUser();
+  if (user?.role !== "admin") return { status: "error", message: "Sin permiso." };
+  const order = await getOrder(String(orderId));
+  if (!order || order.status !== "pagado") return { status: "error", message: "Solo se puede reenviar el email de un pedido pagado." };
+  const list = (await vouchersOfOrder(order.id)).filter((v) => v.status === "activo");
+  if (!list.length) return { status: "error", message: "Este pedido no tiene bonos activos." };
+  await sendVoucherEmail(order, list, !stripeEnabled);
+  await logActivity(user, "pedido.reenviar_bono", `Pedido ${order.id}`, `Email del bono reenviado a ${order.email}`);
+  revalidatePath("/admin/emails");
+  return { status: "ok", message: `Email con ${list.length === 1 ? "el bono" : `${list.length} bonos`} reenviado a ${order.email}.` };
 }
 
 const num = (v: FormDataEntryValue | null) => {

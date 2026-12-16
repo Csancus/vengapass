@@ -2,7 +2,7 @@ import { PageHead, Panel, StatusPill, Table } from "@/components/dash";
 import { invoicePdfPath } from "@/lib/commerce/access";
 import { allOrders } from "@/lib/commerce/store";
 import { eur, fmtDate, getOfferById } from "@/lib/queries";
-import { refundOrder } from "@/app/actions/commerce";
+import { refundOrder, resendVoucherEmail } from "@/app/actions/commerce";
 import { ReviewActions } from "../review-actions";
 import { adminOnly } from "../guard";
 
@@ -62,7 +62,14 @@ export default async function AdminOrders({ searchParams }: PageProps<"/admin/pe
                 <div className="flex flex-col items-end gap-2">
                   <StatusPill s={o.status} />
                   {o.status === "reembolsado" && o.refundedAt && <span className="text-xs text-black/45">{fmtDate(o.refundedAt)}{o.stripeRefundId ? " · Stripe" : ""}</span>}
-                  {o.status === "pagado" && <ReviewActions actions={[{ label: "Reembolsar", run: refundOrder.bind(null, o.id), tone: "danger", needsNote: "Motivo del reembolso (se guarda en el registro)" }]} />}
+                  {o.status === "pagado" && (
+                    <ReviewActions
+                      actions={[
+                        { label: "Reenviar email al cliente", run: resendVoucherEmail.bind(null, o.id), tone: "ghost" },
+                        { label: "Reembolsar", run: refundOrder.bind(null, o.id), tone: "danger", needsNote: "Motivo del reembolso (se guarda en el registro)" },
+                      ]}
+                    />
+                  )}
                 </div>
               </td>
             </tr>
