@@ -3,6 +3,7 @@ import QRCode from "qrcode";
 import { PDFDocument, StandardFonts, rgb, type PDFFont, type PDFPage } from "pdf-lib";
 import { LOCALE, type Lang } from "@/lib/i18n/config";
 import { SELLER } from "./seller";
+import { redeemUrl } from "@/lib/redeem-url";
 
 // Server-side PDFs (pure JS, runs on Vercel serverless): voucher and simplified invoice.
 
@@ -223,7 +224,7 @@ export async function voucherPdf(d: VoucherPdfData, language: Lang): Promise<Uin
   const p = w.page;
   const qrSize = 150;
   const top = w.y;
-  drawQr(p, d.code, W - M - qrSize, top - qrSize, qrSize);
+  drawQr(p, redeemUrl(d.code), W - M - qrSize, top - qrSize, qrSize);
   const colW = W - 2 * M - qrSize - 24;
   w.text(d.offerTitle, { size: 17, bold: true, width: colW, gap: 4 });
   w.text(d.vendorName, { size: 12, bold: true, color: BRAND, width: colW, gap: 2 });

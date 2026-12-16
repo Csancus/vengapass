@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import QRCode from "qrcode";
+import { redeemUrl } from "@/lib/redeem-url";
 import { useEffect, useState } from "react";
 import { clsx } from "clsx";
 import { FileDown } from "lucide-react";
@@ -79,7 +80,7 @@ export function VoucherCard({ v }: { v: VoucherView }) {
   const x = T[lang];
   const [qr, setQr] = useState<string>("");
   useEffect(() => {
-    QRCode.toDataURL(v.code, { margin: 1, width: 240, color: { dark: "#1d1530", light: "#ffffff" } }).then(setQr);
+    QRCode.toDataURL(redeemUrl(v.code), { margin: 1, width: 240, color: { dark: "#1d1530", light: "#ffffff" } }).then(setQr);
   }, [v.code]);
   const st = v.status ?? "activo";
   const dim = v.status && v.status !== "activo";

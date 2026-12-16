@@ -5,6 +5,7 @@ import { AlertTriangle, Camera, CheckCircle2, Search, XCircle } from "lucide-rea
 import { clsx } from "clsx";
 import { toast } from "@/components/toast";
 import { lookupVoucher, redeemVoucher, type RedeemView } from "@/app/actions/redeem";
+import { codeFromScan } from "@/lib/redeem-url";
 
 export interface RecentRedeem {
   key: string;
@@ -15,12 +16,13 @@ export interface RecentRedeem {
 
 type Detector = { detect: (src: CanvasImageSource) => Promise<{ rawValue: string }[]> };
 
-const normalize = (s: string) => {
+const normalize = (scanned: string) => {
+  const s = codeFromScan(scanned);
   const raw = s.toUpperCase().replace(/[^A-Z0-9]/g, "").replace(/^VP/, "");
   return raw.length === 8 ? `VP-${raw.slice(0, 4)}-${raw.slice(4)}` : s.toUpperCase().trim();
 };
 
-export function Redeemer({ recent: initialRecent }: { recent: RecentRedeem[] }) {
+export function Redeemer({ recent: initialRecent, initialCode }: { recent: RecentRedeem[]; initialCode?: string }) {
   const [recent, setRecent] = useState(initialRecent);
   const [input, setInput] = useState("");
   const [found, setFound] = useState<RedeemView | null | "none">(null);
@@ -60,10 +62,20 @@ export function Redeemer({ recent: initialRecent }: { recent: RecentRedeem[] }) 
 
   useEffect(() => stop, []);
 
+  // Opened from the voucher QR with the phone's own camera (/panel/canjear?c=CODE): look it up right away.
+  const opened = useRef(false);
+  useEffect(() => {
+    if (initialCode && !opened.current) {
+      opened.current = true;
+      lookup(initialCode);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [initialCode]);
+
   const scan = async () => {
     const BD = (window as unknown as { BarcodeDetector?: new (o: { formats: string[] }) => Detector }).BarcodeDetector;
     if (!BD || !navigator.mediaDevices) {
-      toast("Tu navegador no permite escanear. Escribe el código a mano.", "info");
+      toast("Este navegador no escanea aquí. Abre la cámara del móvil y apunta al QR del bono: el enlace abre esta página con el código.", "info");
       return;
     }
     try {

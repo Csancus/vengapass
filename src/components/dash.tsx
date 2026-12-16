@@ -8,6 +8,9 @@ import { DashNav, type NavItem } from "./dash-nav";
 import { Logo } from "./ui";
 export { StatusPill, Table } from "./dash-ui";
 
+// Demo banner only when the site runs on demo data (no Supabase project configured).
+const DB = !!(process.env.NEXT_PUBLIC_SUPABASE_URL && process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY);
+
 export function DashShell({ user, nav, area, children }: { user: User; nav: NavItem[]; area: string; children: React.ReactNode }) {
   return (
     <div className="flex min-h-screen bg-mist">
@@ -33,7 +36,7 @@ export function DashShell({ user, nav, area, children }: { user: User; nav: NavI
           </div>
           <DashNav items={nav} mobile />
         </header>
-        <div className="bg-amber-50 px-4 py-1.5 text-center text-[11px] text-amber-800">Modo demo · datos de ejemplo, los cambios no se guardan</div>
+        {!DB && <div className="bg-amber-50 px-4 py-1.5 text-center text-[11px] text-amber-800">Modo demo · datos de ejemplo, los cambios no se guardan</div>}
         <main className="mx-auto max-w-7xl p-4 sm:p-6 lg:p-8">{children}</main>
       </div>
     </div>
