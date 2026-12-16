@@ -4,9 +4,15 @@ import type { Lang } from "@/lib/i18n/config";
 import type { Order, User } from "@/lib/types";
 
 // Signed download links for the voucher/invoice PDFs in emails: whoever got the email can open them
-// without an account. Set DOWNLOAD_SECRET in production (otherwise links stop working after a restart).
+// without an account. DOWNLOAD_SECRET (or EMAIL_UNSUB_SECRET) is used when set; otherwise the key is
+// derived from SUPABASE_SERVICE_ROLE_KEY so every server instance signs the same way. Only a preview
+// without any of these falls back to a per-process random key (links then die on restart).
 const g = globalThis as unknown as { __vpDlSecret?: string };
-const SECRET = () => process.env.DOWNLOAD_SECRET || process.env.EMAIL_UNSUB_SECRET || (g.__vpDlSecret ??= randomBytes(32).toString("hex"));
+const derived = (k: string) => createHmac("sha256", k).update("vengapass:download-links").digest("hex");
+const SECRET = () =>
+  process.env.DOWNLOAD_SECRET ||
+  process.env.EMAIL_UNSUB_SECRET ||
+  (process.env.SUPABASE_SERVICE_ROLE_KEY ? derived(process.env.SUPABASE_SERVICE_ROLE_KEY) : (g.__vpDlSecret ??= randomBytes(32).toString("hex")));
 
 export const docToken = (kind: "bono" | "factura", id: string) => createHmac("sha256", SECRET()).update(`${kind}:${id}`).digest("base64url").slice(0, 32);
 
