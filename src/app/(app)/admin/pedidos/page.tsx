@@ -2,7 +2,7 @@ import { PageHead, Panel, StatusPill, Table } from "@/components/dash";
 import { invoicePdfPath } from "@/lib/commerce/access";
 import { allOrders } from "@/lib/commerce/store";
 import { eur, fmtDate, getOfferById } from "@/lib/queries";
-import { refundOrder, resendVoucherEmail } from "@/app/actions/commerce";
+import { refundOrder, resendSaleNotice, resendVoucherEmail } from "@/app/actions/commerce";
 import { ReviewActions } from "../review-actions";
 import { adminOnly } from "../guard";
 
@@ -66,6 +66,7 @@ export default async function AdminOrders({ searchParams }: PageProps<"/admin/pe
                     <ReviewActions
                       actions={[
                         { label: "Reenviar email al cliente", run: resendVoucherEmail.bind(null, o.id), tone: "ghost" },
+                        { label: "Reenviar aviso al negocio", run: resendSaleNotice.bind(null, o.id), tone: "ghost" },
                         { label: "Reembolsar", run: refundOrder.bind(null, o.id), tone: "danger", needsNote: "Motivo del reembolso (se guarda en el registro)" },
                       ]}
                     />

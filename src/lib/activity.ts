@@ -33,6 +33,7 @@ export const ACTION_LABEL: Record<string, string> = {
   "bono.canjear": "Bono canjeado",
   "pedido.reembolsar": "Pedido reembolsado",
   "pedido.reenviar_bono": "Email del bono reenviado",
+  "pedido.reenviar_aviso_negocio": "Aviso de venta reenviado al negocio",
   "negocio.datos": "Datos del negocio cambiados",
   "negocio.cambio_solicitado": "Cambio de datos solicitado",
   "equipo.invitar": "Empleado invitado",

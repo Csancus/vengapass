@@ -3,7 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { getUser } from "@/lib/auth";
 import { logActivity } from "@/lib/activity";
-import { sendVoucherEmail } from "@/lib/commerce/emails";
+import { sendSaleNotifications, sendVoucherEmail } from "@/lib/commerce/emails";
 import { refundOrder as refund } from "@/lib/commerce/refund";
 import { stripeEnabled } from "@/lib/commerce/stripe";
 import { allCoupons, getCoupon, getOrder, getVoucher, newKey, save, saveIf, vouchersOfOrder } from "@/lib/commerce/store";
@@ -57,6 +57,20 @@ export async function resendVoucherEmail(orderId: string): Promise<{ status: "ok
   await logActivity(user, "pedido.reenviar_bono", `Pedido ${order.id}`, `Email del bono reenviado a ${order.email}`);
   revalidatePath("/admin/emails");
   return { status: "ok", message: `Email con ${list.length === 1 ? "el bono" : `${list.length} bonos`} reenviado a ${order.email}.` };
+}
+
+/** Admin: send the "new sale" email of a paid order to its business(es) again. */
+export async function resendSaleNotice(orderId: string): Promise<{ status: "ok" | "error"; message: string }> {
+  const user = await getUser();
+  if (user?.role !== "admin") return { status: "error", message: "Sin permiso." };
+  const order = await getOrder(String(orderId));
+  if (!order || order.status !== "pagado") return { status: "error", message: "Solo se puede avisar de un pedido pagado." };
+  const list = (await vouchersOfOrder(order.id)).filter((v) => v.status !== "reembolsado");
+  if (!list.length) return { status: "error", message: "Este pedido no tiene bonos." };
+  await sendSaleNotifications(order, list, !stripeEnabled);
+  await logActivity(user, "pedido.reenviar_aviso_negocio", `Pedido ${order.id}`, "Aviso de nueva venta reenviado al negocio");
+  revalidatePath("/admin/emails");
+  return { status: "ok", message: `Aviso de venta del pedido ${order.id} reenviado al negocio.` };
 }
 
 const num = (v: FormDataEntryValue | null) => {
